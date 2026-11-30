@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "FUTSTATS FUTEBOL F360",
-  "as_of_date_brt": "2026-11-27",
+  "as_of_date_brt": "2026-11-30",
   "repository": "azevedosouza22/futstats",
   "ref": "research/f360-hub-chats-2026-11-21",
   "hub_root": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360",
@@ -45,7 +45,8 @@
     "Coleta F360 26/11: São Paulo x Remo por tlP20OtQ (20h BRT); Saudi Al Faysaly x Al Diriyah (14h30 BRT) verificar conflito SPL upcoming versus FotMob PP antes de qualquer POSJOGO; 24 celulas com 23 sinais historicos (4 Elite), 1 ABSTER BR gols 2T; 36 UEFA ABSTER. Nenhuma odd ou aposta executada comprovada; sem homologacao TS.",
     "F360 26/11 PRELIMINAR: Brasil São Paulo 3-1 Remo, 11 OBSERVAR 3A/8E, 1 ABSTER; Saudi Al Faysaly 2-2 Diriyah 12 OBSERVAR_CONDICIONADO 12A/0E com 2T derivado, fornecedor/ID Flashscore ainda a homologar. Total 15A/8E entre 23 linhas, 4 Elite documentais 4A. Bilhete Stake simples vencedor 1 unidade odd1.82 retorno1.82, lucro0.82; múltipla 2 seleções derrotada sem valor; ROI do dia N/D. Confirmar estatisticas por FT/1T/2T Flashscore e resultado Saudi antes de integrar bases; sem treino.",
     "26NOV FINAL supersede PREL apenas na agregação:14A/9E/1ABSTER;Elite4/4. Saudi Is9GaRcs realização confirmada e finalizações1T12, linhaO12.5 ERRO.48valores diretos integrados CP17=5734. Sem pendência de coleta nesses2jogos; classes documentais das previsões preservadas.",
-    "Aprendizagem27NOV: protocolo antes da execução, backtest temporal617jogos;H123 +0.9433pp com81.7323% cobertura;recência isolada piorou. Manter experimental; exigir coorte prospectiva e dados vintage antes de promoção. Nenhuma alteração LV4/Elite."
+    "Aprendizagem27NOV: protocolo antes da execução, backtest temporal617jogos;H123 +0.9433pp com81.7323% cobertura;recência isolada piorou. Manter experimental; exigir coorte prospectiva e dados vintage antes de promoção. Nenhuma alteração LV4/Elite.",
+    "F360v1 29/11 PAPER PRELIMINAR: Drive 27 jogos,14 APROVADA PAPER liquidadas 6 acertos/8 erros, simulado -3.40u ROI -24.29%;50 OBSERVAR,19 acertos/26 erros/5 ND escanteios 1T;376 ABSTER+157 sem odds; apostar real NAO COMPROVADO, nenhum sinal homologado nativo. Validar 5 ND no Flashscore e revisitar outros valores; sem treinar/promover."
   ],
   "safety": {
     "protected": [
@@ -299,6 +300,40 @@
       "auditoria": "POSJOGO/F360-POS-20261126-PREL-COND/AUDITORIA_24_PRELIMINAR.csv",
       "shadow_v1": false,
       "official_prospective": false
+    },
+    {
+      "registro_id": "F360-POS-20261129-F360V1-PAPER-PARCIAL",
+      "status": "DOCUMENTAL_PRELIMINAR_FONTES_EXTERNAS",
+      "asof_date_brt": "2026-11-29",
+      "prejogo_source": "F360v1_29NOV2026_FINAL_27jogos.xlsx",
+      "prejogo_source_drive": "https://docs.google.com/spreadsheets/d/1xfp5y-OXPTWOGVb3Ul1-UtadhFyy3XiG/edit",
+      "jogos_planejados": 27,
+      "linhas_com_odds": 440,
+      "aprovadas_paper": {
+        "n": 14,
+        "acertos": 6,
+        "erros": 8,
+        "nd": 0,
+        "roi_simulado_pct": -24.29,
+        "unidades_saldo": -3.4
+      },
+      "observar": {
+        "n": 50,
+        "acertos": 19,
+        "erros": 26,
+        "nd": 5
+      },
+      "abster_prejogo": 376,
+      "sem_odds": 157,
+      "apostas_reais_comprovadas": 0,
+      "roi_real": "N/D",
+      "flashscore_24valores_verificados": false,
+      "elite_distinta": "N/D",
+      "arquivo": "POSJOGO/F360-POS-20261129-F360V1-PAPER-PARCIAL/RELATORIO_PRELIMINAR.md",
+      "auditoria": "POSJOGO/F360-POS-20261129-F360V1-PAPER-PARCIAL/AUDITORIA_64_SINAIS.csv",
+      "production_modified": false,
+      "shadow_v1": false,
+      "official_prospective": false
     }
   ],
   "latest_quality_experiment": "F360-EXP-20261127-ROBUSTEZ-AMOSTRA",
@@ -397,7 +432,7 @@
     "deploy": false,
     "report_path": "POSJOGO/F360-POS-20261126-FINAL-COND/RELATORIO_FINAL.md"
   },
-  "latest_preliminary_postgame_imported_to_hub": "F360-POS-20261126-PREL-COND",
+  "latest_preliminary_postgame_imported_to_hub": "F360-POS-20261129-F360V1-PAPER-PARCIAL",
   "analysis_prejogo_records": [
     "F360-PRE-20261126-SPFC-REMO",
     "F360-PRE-20261126-ALFAYSALY-DIRIYAH"
