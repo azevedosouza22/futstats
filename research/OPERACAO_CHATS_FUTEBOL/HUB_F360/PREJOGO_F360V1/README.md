@@ -9,6 +9,9 @@ Registros pré-jogo congelados produzidos no chat de Análise (Claude). Paper tr
 - Bases: CP17 (5.734, SHA 5288c3a2…f928c) e **CP18** (5.879, SHA 077e932f036645f4da4f81ad94328e6c0c4222300d0e9afa4ac39892e8420e4a), ambas no Drive 01_F360_FUTEBOL (não versionadas aqui).
 - Odds: Stake via Chrome (29/11) ou prints do usuário (30/11, evidência BRONZE).
 
+## Regras vigentes
+- **v1.2-F a partir de 01/12/2026**: ver F360_REGRAS_v1.2-F.md (odd mínima por sinal, calibração empírica, só Escanteios e Gols 1T/2T).
+
 ## Registros
 | Data | Jogos | Situação | Pick v1.1-F |
 |---|---|---|---|
