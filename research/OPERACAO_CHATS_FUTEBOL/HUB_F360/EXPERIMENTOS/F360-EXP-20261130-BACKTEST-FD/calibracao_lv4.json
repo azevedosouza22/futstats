@@ -1,0 +1,602 @@
+[
+ {
+  "mercado": "Gols FT",
+  "linha": 1.5,
+  "hits": 5,
+  "n": 820,
+  "real": 0.739,
+  "base": 0.775
+ },
+ {
+  "mercado": "Gols FT",
+  "linha": 1.5,
+  "hits": 7,
+  "n": 3776,
+  "real": 0.7664,
+  "base": 0.775
+ },
+ {
+  "mercado": "Gols FT",
+  "linha": 1.5,
+  "hits": 8,
+  "n": 4652,
+  "real": 0.7719,
+  "base": 0.775
+ },
+ {
+  "mercado": "Gols FT",
+  "linha": 1.5,
+  "hits": 9,
+  "n": 3813,
+  "real": 0.7975,
+  "base": 0.775
+ },
+ {
+  "mercado": "Gols FT",
+  "linha": 1.5,
+  "hits": 10,
+  "n": 1507,
+  "real": 0.8096,
+  "base": 0.775
+ },
+ {
+  "mercado": "Gols FT",
+  "linha": 2.5,
+  "hits": 5,
+  "n": 3857,
+  "real": 0.5292,
+  "base": 0.5382
+ },
+ {
+  "mercado": "Gols FT",
+  "linha": 2.5,
+  "hits": 7,
+  "n": 2566,
+  "real": 0.5705,
+  "base": 0.5382
+ },
+ {
+  "mercado": "Gols FT",
+  "linha": 2.5,
+  "hits": 8,
+  "n": 1212,
+  "real": 0.6056,
+  "base": 0.5382
+ },
+ {
+  "mercado": "Gols FT",
+  "linha": 2.5,
+  "hits": 9,
+  "n": 381,
+  "real": 0.6089,
+  "base": 0.5382
+ },
+ {
+  "mercado": "Gols FT",
+  "linha": 2.5,
+  "hits": 10,
+  "n": 70,
+  "real": 0.7143,
+  "base": 0.5382
+ },
+ {
+  "mercado": "Gols FT",
+  "linha": 3.5,
+  "hits": 5,
+  "n": 1848,
+  "real": 0.3598,
+  "base": 0.3121
+ },
+ {
+  "mercado": "Gols FT",
+  "linha": 3.5,
+  "hits": 7,
+  "n": 299,
+  "real": 0.388,
+  "base": 0.3121
+ },
+ {
+  "mercado": "Gols FT",
+  "linha": 3.5,
+  "hits": 8,
+  "n": 82,
+  "real": 0.439,
+  "base": 0.3121
+ },
+ {
+  "mercado": "Gols FT",
+  "linha": 3.5,
+  "hits": 9,
+  "n": 14,
+  "real": 0.5714,
+  "base": 0.3121
+ },
+ {
+  "mercado": "Gols FT",
+  "linha": 3.5,
+  "hits": 10,
+  "n": 1,
+  "real": 0.0,
+  "base": 0.3121
+ },
+ {
+  "mercado": "Gols 1T",
+  "linha": 0.5,
+  "hits": 5,
+  "n": 1597,
+  "real": 0.7095,
+  "base": 0.7167
+ },
+ {
+  "mercado": "Gols 1T",
+  "linha": 0.5,
+  "hits": 7,
+  "n": 4199,
+  "real": 0.7111,
+  "base": 0.7167
+ },
+ {
+  "mercado": "Gols 1T",
+  "linha": 0.5,
+  "hits": 8,
+  "n": 4046,
+  "real": 0.7197,
+  "base": 0.7167
+ },
+ {
+  "mercado": "Gols 1T",
+  "linha": 0.5,
+  "hits": 9,
+  "n": 2500,
+  "real": 0.7388,
+  "base": 0.7167
+ },
+ {
+  "mercado": "Gols 1T",
+  "linha": 0.5,
+  "hits": 10,
+  "n": 650,
+  "real": 0.7308,
+  "base": 0.7167
+ },
+ {
+  "mercado": "Gols 1T",
+  "linha": 1.5,
+  "hits": 5,
+  "n": 2679,
+  "real": 0.3804,
+  "base": 0.3563
+ },
+ {
+  "mercado": "Gols 1T",
+  "linha": 1.5,
+  "hits": 7,
+  "n": 457,
+  "real": 0.3632,
+  "base": 0.3563
+ },
+ {
+  "mercado": "Gols 1T",
+  "linha": 1.5,
+  "hits": 8,
+  "n": 101,
+  "real": 0.4356,
+  "base": 0.3563
+ },
+ {
+  "mercado": "Gols 1T",
+  "linha": 1.5,
+  "hits": 9,
+  "n": 10,
+  "real": 0.1,
+  "base": 0.3563
+ },
+ {
+  "mercado": "Gols 1T",
+  "linha": 1.5,
+  "hits": 10,
+  "n": 2,
+  "real": 0.5,
+  "base": 0.3563
+ },
+ {
+  "mercado": "Escanteios FT",
+  "linha": 8.5,
+  "hits": 5,
+  "n": 2876,
+  "real": 0.5963,
+  "base": 0.6213
+ },
+ {
+  "mercado": "Escanteios FT",
+  "linha": 8.5,
+  "hits": 7,
+  "n": 3768,
+  "real": 0.6444,
+  "base": 0.6213
+ },
+ {
+  "mercado": "Escanteios FT",
+  "linha": 8.5,
+  "hits": 8,
+  "n": 2553,
+  "real": 0.6627,
+  "base": 0.6213
+ },
+ {
+  "mercado": "Escanteios FT",
+  "linha": 8.5,
+  "hits": 9,
+  "n": 1063,
+  "real": 0.6529,
+  "base": 0.6213
+ },
+ {
+  "mercado": "Escanteios FT",
+  "linha": 8.5,
+  "hits": 10,
+  "n": 245,
+  "real": 0.6898,
+  "base": 0.6213
+ },
+ {
+  "mercado": "Escanteios FT",
+  "linha": 9.5,
+  "hits": 5,
+  "n": 3856,
+  "real": 0.4933,
+  "base": 0.5035
+ },
+ {
+  "mercado": "Escanteios FT",
+  "linha": 9.5,
+  "hits": 7,
+  "n": 2156,
+  "real": 0.5473,
+  "base": 0.5035
+ },
+ {
+  "mercado": "Escanteios FT",
+  "linha": 9.5,
+  "hits": 8,
+  "n": 872,
+  "real": 0.5619,
+  "base": 0.5035
+ },
+ {
+  "mercado": "Escanteios FT",
+  "linha": 9.5,
+  "hits": 9,
+  "n": 251,
+  "real": 0.5857,
+  "base": 0.5035
+ },
+ {
+  "mercado": "Escanteios FT",
+  "linha": 9.5,
+  "hits": 10,
+  "n": 33,
+  "real": 0.5455,
+  "base": 0.5035
+ },
+ {
+  "mercado": "Escanteios FT",
+  "linha": 10.5,
+  "hits": 5,
+  "n": 3111,
+  "real": 0.4073,
+  "base": 0.3885
+ },
+ {
+  "mercado": "Escanteios FT",
+  "linha": 10.5,
+  "hits": 7,
+  "n": 716,
+  "real": 0.4497,
+  "base": 0.3885
+ },
+ {
+  "mercado": "Escanteios FT",
+  "linha": 10.5,
+  "hits": 8,
+  "n": 212,
+  "real": 0.5,
+  "base": 0.3885
+ },
+ {
+  "mercado": "Escanteios FT",
+  "linha": 10.5,
+  "hits": 9,
+  "n": 52,
+  "real": 0.5192,
+  "base": 0.3885
+ },
+ {
+  "mercado": "Escanteios FT",
+  "linha": 10.5,
+  "hits": 10,
+  "n": 5,
+  "real": 0.2,
+  "base": 0.3885
+ },
+ {
+  "mercado": "Finalizações FT",
+  "linha": 20.5,
+  "hits": 5,
+  "n": 1043,
+  "real": 0.628,
+  "base": 0.7638
+ },
+ {
+  "mercado": "Finalizações FT",
+  "linha": 20.5,
+  "hits": 7,
+  "n": 3283,
+  "real": 0.7463,
+  "base": 0.7638
+ },
+ {
+  "mercado": "Finalizações FT",
+  "linha": 20.5,
+  "hits": 8,
+  "n": 4003,
+  "real": 0.7914,
+  "base": 0.7638
+ },
+ {
+  "mercado": "Finalizações FT",
+  "linha": 20.5,
+  "hits": 9,
+  "n": 3760,
+  "real": 0.8218,
+  "base": 0.7638
+ },
+ {
+  "mercado": "Finalizações FT",
+  "linha": 20.5,
+  "hits": 10,
+  "n": 1957,
+  "real": 0.8733,
+  "base": 0.7638
+ },
+ {
+  "mercado": "Finalizações FT",
+  "linha": 22.5,
+  "hits": 5,
+  "n": 2405,
+  "real": 0.5663,
+  "base": 0.6398
+ },
+ {
+  "mercado": "Finalizações FT",
+  "linha": 22.5,
+  "hits": 7,
+  "n": 3345,
+  "real": 0.6816,
+  "base": 0.6398
+ },
+ {
+  "mercado": "Finalizações FT",
+  "linha": 22.5,
+  "hits": 8,
+  "n": 2790,
+  "real": 0.7215,
+  "base": 0.6398
+ },
+ {
+  "mercado": "Finalizações FT",
+  "linha": 22.5,
+  "hits": 9,
+  "n": 1726,
+  "real": 0.7671,
+  "base": 0.6398
+ },
+ {
+  "mercado": "Finalizações FT",
+  "linha": 22.5,
+  "hits": 10,
+  "n": 597,
+  "real": 0.8392,
+  "base": 0.6398
+ },
+ {
+  "mercado": "Finalizações FT",
+  "linha": 24.5,
+  "hits": 5,
+  "n": 3219,
+  "real": 0.512,
+  "base": 0.5105
+ },
+ {
+  "mercado": "Finalizações FT",
+  "linha": 24.5,
+  "hits": 7,
+  "n": 2149,
+  "real": 0.6166,
+  "base": 0.5105
+ },
+ {
+  "mercado": "Finalizações FT",
+  "linha": 24.5,
+  "hits": 8,
+  "n": 1315,
+  "real": 0.6707,
+  "base": 0.5105
+ },
+ {
+  "mercado": "Finalizações FT",
+  "linha": 24.5,
+  "hits": 9,
+  "n": 537,
+  "real": 0.7095,
+  "base": 0.5105
+ },
+ {
+  "mercado": "Finalizações FT",
+  "linha": 24.5,
+  "hits": 10,
+  "n": 113,
+  "real": 0.7699,
+  "base": 0.5105
+ },
+ {
+  "mercado": "Finalizações FT",
+  "linha": 26.5,
+  "hits": 5,
+  "n": 2582,
+  "real": 0.4338,
+  "base": 0.375
+ },
+ {
+  "mercado": "Finalizações FT",
+  "linha": 26.5,
+  "hits": 7,
+  "n": 843,
+  "real": 0.554,
+  "base": 0.375
+ },
+ {
+  "mercado": "Finalizações FT",
+  "linha": 26.5,
+  "hits": 8,
+  "n": 376,
+  "real": 0.6383,
+  "base": 0.375
+ },
+ {
+  "mercado": "Finalizações FT",
+  "linha": 26.5,
+  "hits": 9,
+  "n": 116,
+  "real": 0.6379,
+  "base": 0.375
+ },
+ {
+  "mercado": "Finalizações FT",
+  "linha": 26.5,
+  "hits": 10,
+  "n": 12,
+  "real": 0.4167,
+  "base": 0.375
+ },
+ {
+  "mercado": "Chutes no gol FT",
+  "linha": 6.5,
+  "hits": 5,
+  "n": 1101,
+  "real": 0.683,
+  "base": 0.7613
+ },
+ {
+  "mercado": "Chutes no gol FT",
+  "linha": 6.5,
+  "hits": 7,
+  "n": 3615,
+  "real": 0.7397,
+  "base": 0.7613
+ },
+ {
+  "mercado": "Chutes no gol FT",
+  "linha": 6.5,
+  "hits": 8,
+  "n": 4290,
+  "real": 0.7811,
+  "base": 0.7613
+ },
+ {
+  "mercado": "Chutes no gol FT",
+  "linha": 6.5,
+  "hits": 9,
+  "n": 3528,
+  "real": 0.8058,
+  "base": 0.7613
+ },
+ {
+  "mercado": "Chutes no gol FT",
+  "linha": 6.5,
+  "hits": 10,
+  "n": 1567,
+  "real": 0.8315,
+  "base": 0.7613
+ },
+ {
+  "mercado": "Chutes no gol FT",
+  "linha": 7.5,
+  "hits": 5,
+  "n": 2592,
+  "real": 0.5949,
+  "base": 0.6431
+ },
+ {
+  "mercado": "Chutes no gol FT",
+  "linha": 7.5,
+  "hits": 7,
+  "n": 3616,
+  "real": 0.6654,
+  "base": 0.6431
+ },
+ {
+  "mercado": "Chutes no gol FT",
+  "linha": 7.5,
+  "hits": 8,
+  "n": 2779,
+  "real": 0.6995,
+  "base": 0.6431
+ },
+ {
+  "mercado": "Chutes no gol FT",
+  "linha": 7.5,
+  "hits": 9,
+  "n": 1484,
+  "real": 0.723,
+  "base": 0.6431
+ },
+ {
+  "mercado": "Chutes no gol FT",
+  "linha": 7.5,
+  "hits": 10,
+  "n": 411,
+  "real": 0.8029,
+  "base": 0.6431
+ },
+ {
+  "mercado": "Chutes no gol FT",
+  "linha": 8.5,
+  "hits": 5,
+  "n": 3506,
+  "real": 0.5037,
+  "base": 0.5184
+ },
+ {
+  "mercado": "Chutes no gol FT",
+  "linha": 8.5,
+  "hits": 7,
+  "n": 2256,
+  "real": 0.6064,
+  "base": 0.5184
+ },
+ {
+  "mercado": "Chutes no gol FT",
+  "linha": 8.5,
+  "hits": 8,
+  "n": 1122,
+  "real": 0.6595,
+  "base": 0.5184
+ },
+ {
+  "mercado": "Chutes no gol FT",
+  "linha": 8.5,
+  "hits": 9,
+  "n": 447,
+  "real": 0.6734,
+  "base": 0.5184
+ },
+ {
+  "mercado": "Chutes no gol FT",
+  "linha": 8.5,
+  "hits": 10,
+  "n": 90,
+  "real": 0.6778,
+  "base": 0.5184
+ }
+]
