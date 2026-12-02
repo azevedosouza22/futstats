@@ -18,6 +18,7 @@ Registros pré-jogo congelados produzidos no chat de Análise (Claude). Paper tr
 | 29/11 | 27 com odd | v1: 14 APROVADAS (liquidadas no POSJOGO F360-POS-20261129: 6A/8E). Retroteste v1.1-F: 2 | — (v1.1-F não vigente) |
 | 30/11 | 7 com odd (Göztepe excluído, já iniciado) | 144 linhas com odd; 0 aprovadas v1.1-F | ABSTER |
 | 01/12 | 1 (Coventry × Ipswich, 17:00) | LV4 congelado 30/11 20:53 BRT; odds pendentes | pendente |
+| 02/12 | 19 (9 Premier League 17:00 + 10 Brasileirão 21:30) | v1.2-F congelado 01/12 22:59 BRT; base CP18 + suplemento football-data EPL 24–29/11; Brasileirão sem R37 | aguardando odds |
 
 ## Arquivos
 - `*_CELULAS.csv` / `*_JOGOS.csv`: grade LV4 congelada (campo `congelado_brt`).
