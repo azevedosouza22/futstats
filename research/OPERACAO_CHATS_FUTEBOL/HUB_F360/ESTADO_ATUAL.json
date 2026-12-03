@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "FUTSTATS FUTEBOL F360",
-  "as_of_date_brt": "2026-11-30",
+  "as_of_date_brt": "2026-12-03",
   "repository": "azevedosouza22/futstats",
   "ref": "research/f360-hub-chats-2026-11-21",
   "hub_root": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360",
@@ -46,7 +46,9 @@
     "F360 26/11 PRELIMINAR: Brasil São Paulo 3-1 Remo, 11 OBSERVAR 3A/8E, 1 ABSTER; Saudi Al Faysaly 2-2 Diriyah 12 OBSERVAR_CONDICIONADO 12A/0E com 2T derivado, fornecedor/ID Flashscore ainda a homologar. Total 15A/8E entre 23 linhas, 4 Elite documentais 4A. Bilhete Stake simples vencedor 1 unidade odd1.82 retorno1.82, lucro0.82; múltipla 2 seleções derrotada sem valor; ROI do dia N/D. Confirmar estatisticas por FT/1T/2T Flashscore e resultado Saudi antes de integrar bases; sem treino.",
     "26NOV FINAL supersede PREL apenas na agregação:14A/9E/1ABSTER;Elite4/4. Saudi Is9GaRcs realização confirmada e finalizações1T12, linhaO12.5 ERRO.48valores diretos integrados CP17=5734. Sem pendência de coleta nesses2jogos; classes documentais das previsões preservadas.",
     "Aprendizagem27NOV: protocolo antes da execução, backtest temporal617jogos;H123 +0.9433pp com81.7323% cobertura;recência isolada piorou. Manter experimental; exigir coorte prospectiva e dados vintage antes de promoção. Nenhuma alteração LV4/Elite.",
-    "F360v1 29/11 PAPER PRELIMINAR: Drive 27 jogos,14 APROVADA PAPER liquidadas 6 acertos/8 erros, simulado -3.40u ROI -24.29%;50 OBSERVAR,19 acertos/26 erros/5 ND escanteios 1T;376 ABSTER+157 sem odds; apostar real NAO COMPROVADO, nenhum sinal homologado nativo. Validar 5 ND no Flashscore e revisitar outros valores; sem treinar/promover."
+    "F360v1 29/11 PAPER PRELIMINAR: Drive 27 jogos,14 APROVADA PAPER liquidadas 6 acertos/8 erros, simulado -3.40u ROI -24.29%;50 OBSERVAR,19 acertos/26 erros/5 ND escanteios 1T;376 ABSTER+157 sem odds; apostar real NAO COMPROVADO, nenhum sinal homologado nativo. Validar 5 ND no Flashscore e revisitar outros valores; sem treinar/promover.",
+    "01/12: original congelado 9A/1E/2ABSTER Elite3A; adendo 10A/1E/1ABSTER; v1.2-F 6A/4E sem odds; conferir 24 valores diretamente Flashscore, divergência 13/14 shots visitante; recuperar dois jogos de 28/11. Sem homologação/treino.",
+    "02/12 estudo 83A32E102ND23ABSTER Elite14A4E9ND; original 69A31E95ND21ABSTER12FORADATA; v12F63A22E70ND10FORADATA. Conferir 20 jogos Flashscore FT/1T/2T, reconciliar fontes, recuperar rodadas anteriores; Tottenham-Fulham 03/12. Nenhuma homologação, importação ou treino."
   ],
   "safety": {
     "protected": [
@@ -432,7 +434,7 @@
     "deploy": false,
     "report_path": "POSJOGO/F360-POS-20261126-FINAL-COND/RELATORIO_FINAL.md"
   },
-  "latest_preliminary_postgame_imported_to_hub": "F360-POS-20261129-F360V1-PAPER-PARCIAL",
+  "latest_preliminary_postgame_imported_to_hub": "F360-POS-20261202-PREL-COND",
   "analysis_prejogo_records": [
     "F360-PRE-20261126-SPFC-REMO",
     "F360-PRE-20261126-ALFAYSALY-DIRIYAH"
@@ -479,5 +481,63 @@
     "native_TS": false,
     "vintage_verified": false,
     "promoted": false
+  },
+  "latest_postgame_01dec": {
+    "id": "F360-POS-20261201-PREL-COND",
+    "status": "DOCUMENTAL_PRELIMINAR_NAO_HOMOLOGADO",
+    "original": {
+      "acertos": 9,
+      "erros": 1,
+      "abster": 2,
+      "elite_acertos": 3,
+      "elite_erros": 0
+    },
+    "adendo": {
+      "acertos": 10,
+      "erros": 1,
+      "abster": 1
+    },
+    "v12f": {
+      "acertos": 6,
+      "erros": 4,
+      "paper_aprovado_comprovado": 0
+    },
+    "path": "POSJOGO/F360-POS-20261201-PREL-COND/RELATORIO_PRELIMINAR.md",
+    "source_id_indicated": "4vX7BnAT",
+    "flashscore_direct": false,
+    "roi": null
+  },
+  "latest_postgame_02dec": {
+    "id": "F360-POS-20261202-PREL-COND",
+    "status": "DOCUMENTAL_PRELIMINAR_BLOQUEADO_RECENCIA",
+    "study": {
+      "games": 20,
+      "acertos": 83,
+      "erros": 32,
+      "nd": 102,
+      "abster": 23,
+      "elite": {
+        "acertos": 14,
+        "erros": 4,
+        "nd": 9
+      }
+    },
+    "original": {
+      "games_on_date": 18,
+      "acertos": 69,
+      "erros": 31,
+      "nd": 95,
+      "abster": 21,
+      "fora_data": 12
+    },
+    "v12f": {
+      "acertos": 63,
+      "erros": 22,
+      "nd": 70,
+      "fora_data": 10
+    },
+    "roi": null,
+    "flashscore_direct": false,
+    "path": "POSJOGO/F360-POS-20261202-PREL-COND/RELATORIO_PRELIMINAR.md"
   }
 }
