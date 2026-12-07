@@ -51,7 +51,8 @@
     "02/12 estudo 83A32E102ND23ABSTER Elite14A4E9ND; original 69A31E95ND21ABSTER12FORADATA; v12F63A22E70ND10FORADATA. Conferir 20 jogos Flashscore FT/1T/2T, reconciliar fontes, recuperar rodadas anteriores; Tottenham-Fulham 03/12. Nenhuma homologação, importação ou treino.",
     "03/12: estudo 17A13E12ND6ABSTER Elite6A1E1ND; congelado16A14E12ND6ABSTER12FORAAGENDA; v12F16A11E10ND9FORAAGENDA. Al Riyadh x Al-Ittihad fora da agenda SAFF; conferir 4 jogos e divergência de SOT Al Hilal nas abas Flashscore. Sem homologação, importação ou treino.",
     "04/12: estudo33A12E46ND5ABSTER Elite8A1E4ND; original30A14E45ND7ABSTER; v12F12A7E34ND; PAPER Sporting under1.5 gols1T @1.69 ERRO, -1u ROI simulado -100%. Conferir estatísticas 1T/2T e divergências de Bayern/Toulouse/Telstar por ID Flashscore, sem homologação ou importação.",
-    "06/12: estudo 106A39E167ND36ABSTER, Elite24A4E21ND; congelado68A25E92ND67ABSTER12ADIADO; v12F60A29E65ND7ADIADO; conferir estatísticas e recência, sem importação ou homologação."
+    "06/12: estudo 106A39E167ND36ABSTER, Elite24A4E21ND; congelado68A25E92ND67ABSTER12ADIADO; v12F60A29E65ND7ADIADO; conferir estatísticas e recência, sem importação ou homologação.",
+    "P0 CP19 07/12: CP18 recuperada 5879/55col validada estruturalmente; fila inicial 99 candidatos, nao exaustiva; completar 14 calendarios e leitura visual 24 valores por jogo antes de integrar."
   ],
   "safety": {
     "protected": [
@@ -651,5 +652,27 @@
     "roi_real": null,
     "flashscore_direct": false,
     "path": "POSJOGO/F360-POS-20261206-PREL-COND/RELATORIO_PRELIMINAR.md"
+  },
+  "latest_cp18_structural_revalidation": {
+    "date": "2026-12-07",
+    "games": 5879,
+    "unique_ids": 5879,
+    "columns": 55,
+    "duplicate_ids": 0,
+    "missing_stat_rows": 0,
+    "invalid_sums": 0,
+    "invalid_period_sums": 0,
+    "invalid_sot": 0,
+    "drive_base": "https://drive.google.com/file/d/1Bn_ujuBTLO92YLb5EpftJVUsdIoopOlP/view",
+    "last_match_date": "2026-11-29",
+    "coverage_homologated": false
+  },
+  "cp19_staging": {
+    "status": "NAO_INTEGRADO",
+    "cutoff": "2026-12-06",
+    "candidate_count": 99,
+    "documented_portugal_scores": 17,
+    "added": 0,
+    "path": "COLETAS/ATUALIZACAO_20261207_CP19_STAGING/RELATORIO_STAGING.md"
   }
 }
