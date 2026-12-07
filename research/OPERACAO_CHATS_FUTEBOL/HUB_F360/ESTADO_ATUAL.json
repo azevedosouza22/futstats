@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "FUTSTATS FUTEBOL F360",
-  "as_of_date_brt": "2026-12-05",
+  "as_of_date_brt": "2026-12-07",
   "repository": "azevedosouza22/futstats",
   "ref": "research/f360-hub-chats-2026-11-21",
   "hub_root": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360",
@@ -50,7 +50,8 @@
     "01/12: original congelado 9A/1E/2ABSTER Elite3A; adendo 10A/1E/1ABSTER; v1.2-F 6A/4E sem odds; conferir 24 valores diretamente Flashscore, divergência 13/14 shots visitante; recuperar dois jogos de 28/11. Sem homologação/treino.",
     "02/12 estudo 83A32E102ND23ABSTER Elite14A4E9ND; original 69A31E95ND21ABSTER12FORADATA; v12F63A22E70ND10FORADATA. Conferir 20 jogos Flashscore FT/1T/2T, reconciliar fontes, recuperar rodadas anteriores; Tottenham-Fulham 03/12. Nenhuma homologação, importação ou treino.",
     "03/12: estudo 17A13E12ND6ABSTER Elite6A1E1ND; congelado16A14E12ND6ABSTER12FORAAGENDA; v12F16A11E10ND9FORAAGENDA. Al Riyadh x Al-Ittihad fora da agenda SAFF; conferir 4 jogos e divergência de SOT Al Hilal nas abas Flashscore. Sem homologação, importação ou treino.",
-    "04/12: estudo33A12E46ND5ABSTER Elite8A1E4ND; original30A14E45ND7ABSTER; v12F12A7E34ND; PAPER Sporting under1.5 gols1T @1.69 ERRO, -1u ROI simulado -100%. Conferir estatísticas 1T/2T e divergências de Bayern/Toulouse/Telstar por ID Flashscore, sem homologação ou importação."
+    "04/12: estudo33A12E46ND5ABSTER Elite8A1E4ND; original30A14E45ND7ABSTER; v12F12A7E34ND; PAPER Sporting under1.5 gols1T @1.69 ERRO, -1u ROI simulado -100%. Conferir estatísticas 1T/2T e divergências de Bayern/Toulouse/Telstar por ID Flashscore, sem homologação ou importação.",
+    "06/12: estudo 106A39E167ND36ABSTER, Elite24A4E21ND; congelado68A25E92ND67ABSTER12ADIADO; v12F60A29E65ND7ADIADO; conferir estatísticas e recência, sem importação ou homologação."
   ],
   "safety": {
     "protected": [
@@ -436,7 +437,7 @@
     "deploy": false,
     "report_path": "POSJOGO/F360-POS-20261126-FINAL-COND/RELATORIO_FINAL.md"
   },
-  "latest_preliminary_postgame_imported_to_hub": "F360-POS-20261204-PREL-COND",
+  "latest_preliminary_postgame_imported_to_hub": "F360-POS-20261206-PREL-COND",
   "analysis_prejogo_records": [
     "F360-PRE-20261126-SPFC-REMO",
     "F360-PRE-20261126-ALFAYSALY-DIRIYAH"
@@ -614,5 +615,41 @@
     "roi_real": null,
     "flashscore_direct": false,
     "path": "POSJOGO/F360-POS-20261204-PREL-COND/RELATORIO_PRELIMINAR.md"
+  },
+  "latest_postgame_06dec": {
+    "id": "F360-POS-20261206-PREL-COND",
+    "status": "DOCUMENTAL_PRELIMINAR_BLOQUEADO_RECENCIA",
+    "study": {
+      "games": 29,
+      "acertos": 106,
+      "erros": 39,
+      "nd": 167,
+      "abster": 36,
+      "elite": {
+        "acertos": 24,
+        "erros": 4,
+        "nd": 21
+      }
+    },
+    "original": {
+      "games": 22,
+      "acertos": 68,
+      "erros": 25,
+      "nd": 92,
+      "abster": 67,
+      "adiado": 12
+    },
+    "v12f": {
+      "acertos": 60,
+      "erros": 29,
+      "nd": 65,
+      "adiado": 7
+    },
+    "paper": {
+      "approved_found": 0
+    },
+    "roi_real": null,
+    "flashscore_direct": false,
+    "path": "POSJOGO/F360-POS-20261206-PREL-COND/RELATORIO_PRELIMINAR.md"
   }
 }
