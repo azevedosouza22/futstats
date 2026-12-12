@@ -1,0 +1,38 @@
+{
+  "id": "F360-POS-20261129-F360V1-PAPER-PARCIAL",
+  "date_brt": "2026-11-29",
+  "status": "DOCUMENTAL_PRELIMINAR_FONTES_EXTERNAS",
+  "source_spreadsheet": "https://docs.google.com/spreadsheets/d/1xfp5y-OXPTWOGVb3Ul1-UtadhFyy3XiG/edit",
+  "games_prelisted": 27,
+  "odd_lines": 440,
+  "approved_paper": {
+    "n": 14,
+    "a": 6,
+    "e": 8,
+    "nd": 0
+  },
+  "observed": {
+    "n": 50,
+    "a": 19,
+    "e": 26,
+    "nd": 5
+  },
+  "abstain_pre": 376,
+  "without_odds": 157,
+  "approved_net_paper_unit": -3.4,
+  "approved_roi_paper_pct": -24.29,
+  "actual_bets_evidenced": 0,
+  "actual_roi": "N/D",
+  "elite_breakdown": "N/D",
+  "flashscore_full_verified": false,
+  "missing_first_half_corners_matches": [
+    "Portland Timbers × FC Dallas",
+    "Auxerre × Marseille",
+    "Coritiba × Flamengo"
+  ],
+  "model_modified": false,
+  "experimental_cp17_records": 5734,
+  "production_modified": false,
+  "merge": false,
+  "deploy": false
+}

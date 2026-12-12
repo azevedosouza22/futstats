@@ -1,0 +1,42 @@
+[
+ {
+  "registro": "F360-PRE-20261207-VENEZIA-SASSUOLO",
+  "liga": "Serie A italiana 2026/27",
+  "data": "2026-12-07",
+  "hora_brt": "14:30",
+  "mandante": "Venezia",
+  "visitante": "Sassuolo",
+  "mandante_base": "Venezia",
+  "visitante_base": "Sassuolo"
+ },
+ {
+  "registro": "F360-PRE-20261207-FIORENTINA-CAGLIARI",
+  "liga": "Serie A italiana 2026/27",
+  "data": "2026-12-07",
+  "hora_brt": "16:45",
+  "mandante": "Fiorentina",
+  "visitante": "Cagliari",
+  "mandante_base": "Fiorentina",
+  "visitante_base": "Cagliari"
+ },
+ {
+  "registro": "F360-PRE-20261207-SEVILLA-MALAGA",
+  "liga": "La Liga espanhola 2026/27",
+  "data": "2026-12-07",
+  "hora_brt": "17:00",
+  "mandante": "Sevilla",
+  "visitante": "Málaga",
+  "mandante_base": "Sevilla",
+  "visitante_base": "Málaga"
+ },
+ {
+  "registro": "F360-PRE-20261207-ALVERCA-MOREIRENSE",
+  "liga": "Liga Portugal 2026/27",
+  "data": "2026-12-07",
+  "hora_brt": "17:15",
+  "mandante": "Alverca",
+  "visitante": "Moreirense",
+  "mandante_base": "Alverca",
+  "visitante_base": "Moreirense"
+ }
+]
