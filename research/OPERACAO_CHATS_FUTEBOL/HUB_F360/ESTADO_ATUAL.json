@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "FUTSTATS FUTEBOL F360",
-  "as_of_date_brt": "2026-12-07",
+  "as_of_date_brt": "2026-12-13",
   "repository": "azevedosouza22/futstats",
   "ref": "research/f360-hub-chats-2026-11-21",
   "hub_root": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360",
@@ -17,7 +17,7 @@
       "verified": "PR_DRAFT"
     }
   ],
-  "latest_verified_postgame_imported_to_hub": "F360-POS-20261118",
+  "latest_verified_postgame_imported_to_hub": "F360-POS-20261212-RECUP-WORK",
   "latest_approved_strategy_version": null,
   "approved_strategy_changes": 0,
   "pending": [
@@ -674,5 +674,31 @@
     "documented_portugal_scores": 17,
     "added": 0,
     "path": "COLETAS/ATUALIZACAO_20261207_CP19_STAGING/RELATORIO_STAGING.md"
+  },
+  "latest_postgame_12dec": {
+    "registro_id": "F360-POS-20261212-RECUP-WORK",
+    "status": "CONCLUIDO_DOCUMENTAL",
+    "base_origem": 5879,
+    "base_total": 5913,
+    "novos": 34,
+    "jogos_recuperados": 34,
+    "valores_individuais": 816,
+    "counts": {
+      "ERRO": 100,
+      "ACERTO": 254,
+      "ABSTER": 54
+    },
+    "pendentes_estatisticos": 0,
+    "prospectiva_homologada": false,
+    "path": "POSJOGO/F360-POS-20261212-RECUP-WORK/RELATORIO_FINAL.md"
+  },
+  "latest_experimental_recovery_12dec": {
+    "games": 5913,
+    "new": 34,
+    "source_cp18": 5879,
+    "coverage_homologated": false,
+    "last_match_date": "2026-12-12",
+    "drive_folder": "https://drive.google.com/drive/folders/1-JMKYBDbJrTSNsVuUcAtufjtMjpL3zVh",
+    "drive_base": "https://drive.google.com/file/d/1NbChtVYZZzK0-PLrgy8QWGkXw73acfQD/view?usp=drivesdk"
   }
 }

@@ -1,0 +1,181 @@
+grupo,mercado,periodo,direcao,acertos,erros,n,taxa_pct,ic95_inferior,ic95_superior,nd,abster,void,ic_metodo
+ELITE,Chutes no gol,1T,Over,2,0,2,100.0,34.238,100.0,0,0,0,Wilson95_descritivo_sinais_correlacionados
+ELITE,TODOS,1T,Over,8,2,10,80.0,49.0162,94.3318,0,0,0,Wilson95_descritivo_sinais_correlacionados
+ELITE,Gols,1T,Over,4,1,5,80.0,37.5535,96.3776,0,0,0,Wilson95_descritivo_sinais_correlacionados
+ELITE,Escanteios,1T,Over,2,1,3,66.6667,20.766,93.8508,0,0,0,Wilson95_descritivo_sinais_correlacionados
+ELITE,Finalizações,1T,Over,0,0,0,,,,0,0,0,Wilson95_descritivo_sinais_correlacionados
+ELITE,Chutes no gol,1T,TODOS,2,0,2,100.0,34.238,100.0,0,0,0,Wilson95_descritivo_sinais_correlacionados
+ELITE,TODOS,1T,TODOS,8,2,10,80.0,49.0162,94.3318,0,0,0,Wilson95_descritivo_sinais_correlacionados
+ELITE,Gols,1T,TODOS,4,1,5,80.0,37.5535,96.3776,0,0,0,Wilson95_descritivo_sinais_correlacionados
+ELITE,Escanteios,1T,TODOS,2,1,3,66.6667,20.766,93.8508,0,0,0,Wilson95_descritivo_sinais_correlacionados
+ELITE,Finalizações,1T,TODOS,0,0,0,,,,0,0,0,Wilson95_descritivo_sinais_correlacionados
+ELITE,Chutes no gol,1T,Under,0,0,0,,,,0,0,0,Wilson95_descritivo_sinais_correlacionados
+ELITE,Escanteios,1T,Under,0,0,0,,,,0,0,0,Wilson95_descritivo_sinais_correlacionados
+ELITE,Finalizações,1T,Under,0,0,0,,,,0,0,0,Wilson95_descritivo_sinais_correlacionados
+ELITE,Gols,1T,Under,0,0,0,,,,0,0,0,Wilson95_descritivo_sinais_correlacionados
+ELITE,TODOS,1T,Under,0,0,0,,,,0,0,0,Wilson95_descritivo_sinais_correlacionados
+ELITE,TODOS,2T,Over,19,0,19,100.0,83.1821,100.0,0,0,0,Wilson95_descritivo_sinais_correlacionados
+ELITE,Gols,2T,Over,8,0,8,100.0,67.5592,100.0,0,0,0,Wilson95_descritivo_sinais_correlacionados
+ELITE,Escanteios,2T,Over,6,0,6,100.0,60.9666,100.0,0,0,0,Wilson95_descritivo_sinais_correlacionados
+ELITE,Chutes no gol,2T,Over,5,0,5,100.0,56.5518,100.0,0,0,0,Wilson95_descritivo_sinais_correlacionados
+ELITE,Finalizações,2T,Over,0,0,0,,,,0,0,0,Wilson95_descritivo_sinais_correlacionados
+ELITE,TODOS,2T,TODOS,19,0,19,100.0,83.1821,100.0,0,0,0,Wilson95_descritivo_sinais_correlacionados
+ELITE,Gols,2T,TODOS,8,0,8,100.0,67.5592,100.0,0,0,0,Wilson95_descritivo_sinais_correlacionados
+ELITE,Escanteios,2T,TODOS,6,0,6,100.0,60.9666,100.0,0,0,0,Wilson95_descritivo_sinais_correlacionados
+ELITE,Chutes no gol,2T,TODOS,5,0,5,100.0,56.5518,100.0,0,0,0,Wilson95_descritivo_sinais_correlacionados
+ELITE,Finalizações,2T,TODOS,0,0,0,,,,0,0,0,Wilson95_descritivo_sinais_correlacionados
+ELITE,Chutes no gol,2T,Under,0,0,0,,,,0,0,0,Wilson95_descritivo_sinais_correlacionados
+ELITE,Escanteios,2T,Under,0,0,0,,,,0,0,0,Wilson95_descritivo_sinais_correlacionados
+ELITE,Finalizações,2T,Under,0,0,0,,,,0,0,0,Wilson95_descritivo_sinais_correlacionados
+ELITE,Gols,2T,Under,0,0,0,,,,0,0,0,Wilson95_descritivo_sinais_correlacionados
+ELITE,TODOS,2T,Under,0,0,0,,,,0,0,0,Wilson95_descritivo_sinais_correlacionados
+ELITE,Chutes no gol,FT,Over,1,0,1,100.0,20.6549,100.0,0,0,0,Wilson95_descritivo_sinais_correlacionados
+ELITE,Gols,FT,Over,3,1,4,75.0,30.0642,95.4413,0,0,0,Wilson95_descritivo_sinais_correlacionados
+ELITE,TODOS,FT,Over,4,2,6,66.6667,29.9993,90.3229,0,0,0,Wilson95_descritivo_sinais_correlacionados
+ELITE,Escanteios,FT,Over,0,1,1,0.0,0.0,79.3451,0,0,0,Wilson95_descritivo_sinais_correlacionados
+ELITE,Finalizações,FT,Over,0,0,0,,,,0,0,0,Wilson95_descritivo_sinais_correlacionados
+ELITE,Chutes no gol,FT,TODOS,1,0,1,100.0,20.6549,100.0,0,0,0,Wilson95_descritivo_sinais_correlacionados
+ELITE,Gols,FT,TODOS,3,1,4,75.0,30.0642,95.4413,0,0,0,Wilson95_descritivo_sinais_correlacionados
+ELITE,TODOS,FT,TODOS,4,2,6,66.6667,29.9993,90.3229,0,0,0,Wilson95_descritivo_sinais_correlacionados
+ELITE,Escanteios,FT,TODOS,0,1,1,0.0,0.0,79.3451,0,0,0,Wilson95_descritivo_sinais_correlacionados
+ELITE,Finalizações,FT,TODOS,0,0,0,,,,0,0,0,Wilson95_descritivo_sinais_correlacionados
+ELITE,Chutes no gol,FT,Under,0,0,0,,,,0,0,0,Wilson95_descritivo_sinais_correlacionados
+ELITE,Escanteios,FT,Under,0,0,0,,,,0,0,0,Wilson95_descritivo_sinais_correlacionados
+ELITE,Finalizações,FT,Under,0,0,0,,,,0,0,0,Wilson95_descritivo_sinais_correlacionados
+ELITE,Gols,FT,Under,0,0,0,,,,0,0,0,Wilson95_descritivo_sinais_correlacionados
+ELITE,TODOS,FT,Under,0,0,0,,,,0,0,0,Wilson95_descritivo_sinais_correlacionados
+ELITE,Chutes no gol,TODOS,Over,8,0,8,100.0,67.5592,100.0,0,0,0,Wilson95_descritivo_sinais_correlacionados
+ELITE,TODOS,TODOS,Over,31,4,35,88.5714,74.0485,95.4648,0,0,0,Wilson95_descritivo_sinais_correlacionados
+ELITE,Gols,TODOS,Over,15,2,17,88.2353,65.6636,96.712,0,0,0,Wilson95_descritivo_sinais_correlacionados
+ELITE,Escanteios,TODOS,Over,8,2,10,80.0,49.0162,94.3318,0,0,0,Wilson95_descritivo_sinais_correlacionados
+ELITE,Finalizações,TODOS,Over,0,0,0,,,,0,0,0,Wilson95_descritivo_sinais_correlacionados
+ELITE,Chutes no gol,TODOS,TODOS,8,0,8,100.0,67.5592,100.0,0,0,0,Wilson95_descritivo_sinais_correlacionados
+ELITE,TODOS,TODOS,TODOS,31,4,35,88.5714,74.0485,95.4648,0,0,0,Wilson95_descritivo_sinais_correlacionados
+ELITE,Gols,TODOS,TODOS,15,2,17,88.2353,65.6636,96.712,0,0,0,Wilson95_descritivo_sinais_correlacionados
+ELITE,Escanteios,TODOS,TODOS,8,2,10,80.0,49.0162,94.3318,0,0,0,Wilson95_descritivo_sinais_correlacionados
+ELITE,Finalizações,TODOS,TODOS,0,0,0,,,,0,0,0,Wilson95_descritivo_sinais_correlacionados
+ELITE,Chutes no gol,TODOS,Under,0,0,0,,,,0,0,0,Wilson95_descritivo_sinais_correlacionados
+ELITE,Escanteios,TODOS,Under,0,0,0,,,,0,0,0,Wilson95_descritivo_sinais_correlacionados
+ELITE,Finalizações,TODOS,Under,0,0,0,,,,0,0,0,Wilson95_descritivo_sinais_correlacionados
+ELITE,Gols,TODOS,Under,0,0,0,,,,0,0,0,Wilson95_descritivo_sinais_correlacionados
+ELITE,TODOS,TODOS,Under,0,0,0,,,,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_CONVENCIONAL,Chutes no gol,1T,Over,17,7,24,70.8333,50.8323,85.0854,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_CONVENCIONAL,Escanteios,1T,Over,15,7,22,68.1818,47.3186,83.6394,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_CONVENCIONAL,Gols,1T,Over,10,5,15,66.6667,41.7135,84.8237,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_CONVENCIONAL,TODOS,1T,Over,58,32,90,64.4444,54.1502,73.5561,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_CONVENCIONAL,Finalizações,1T,Over,16,13,29,55.1724,37.548,71.5868,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_CONVENCIONAL,Chutes no gol,1T,TODOS,17,7,24,70.8333,50.8323,85.0854,0,8,0,Wilson95_descritivo_sinais_correlacionados
+LV4_CONVENCIONAL,Escanteios,1T,TODOS,15,7,22,68.1818,47.3186,83.6394,0,9,0,Wilson95_descritivo_sinais_correlacionados
+LV4_CONVENCIONAL,Gols,1T,TODOS,10,5,15,66.6667,41.7135,84.8237,0,14,0,Wilson95_descritivo_sinais_correlacionados
+LV4_CONVENCIONAL,TODOS,1T,TODOS,58,32,90,64.4444,54.1502,73.5561,0,36,0,Wilson95_descritivo_sinais_correlacionados
+LV4_CONVENCIONAL,Finalizações,1T,TODOS,16,13,29,55.1724,37.548,71.5868,0,5,0,Wilson95_descritivo_sinais_correlacionados
+LV4_CONVENCIONAL,Chutes no gol,1T,Under,0,0,0,,,,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_CONVENCIONAL,Escanteios,1T,Under,0,0,0,,,,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_CONVENCIONAL,Finalizações,1T,Under,0,0,0,,,,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_CONVENCIONAL,Gols,1T,Under,0,0,0,,,,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_CONVENCIONAL,TODOS,1T,Under,0,0,0,,,,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_CONVENCIONAL,Finalizações,2T,Over,26,7,33,78.7879,62.2484,89.324,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_CONVENCIONAL,Chutes no gol,2T,Over,21,7,28,75.0,56.6443,87.3235,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_CONVENCIONAL,Escanteios,2T,Over,20,8,28,71.4286,52.9407,84.746,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_CONVENCIONAL,TODOS,2T,Over,80,35,115,69.5652,60.636,77.2296,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_CONVENCIONAL,Gols,2T,Over,13,13,26,50.0,32.0606,67.9394,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_CONVENCIONAL,Finalizações,2T,TODOS,26,7,33,78.7879,62.2484,89.324,0,1,0,Wilson95_descritivo_sinais_correlacionados
+LV4_CONVENCIONAL,Chutes no gol,2T,TODOS,21,7,28,75.0,56.6443,87.3235,0,1,0,Wilson95_descritivo_sinais_correlacionados
+LV4_CONVENCIONAL,Escanteios,2T,TODOS,20,8,28,71.4286,52.9407,84.746,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_CONVENCIONAL,TODOS,2T,TODOS,80,35,115,69.5652,60.636,77.2296,0,2,0,Wilson95_descritivo_sinais_correlacionados
+LV4_CONVENCIONAL,Gols,2T,TODOS,13,13,26,50.0,32.0606,67.9394,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_CONVENCIONAL,Chutes no gol,2T,Under,0,0,0,,,,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_CONVENCIONAL,Escanteios,2T,Under,0,0,0,,,,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_CONVENCIONAL,Finalizações,2T,Under,0,0,0,,,,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_CONVENCIONAL,Gols,2T,Under,0,0,0,,,,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_CONVENCIONAL,TODOS,2T,Under,0,0,0,,,,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_CONVENCIONAL,Escanteios,FT,Over,26,3,29,89.6552,73.6149,96.4185,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_CONVENCIONAL,Finalizações,FT,Over,24,8,32,75.0,57.8934,86.7476,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_CONVENCIONAL,TODOS,FT,Over,85,29,114,74.5614,65.8568,81.6647,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_CONVENCIONAL,Chutes no gol,FT,Over,19,9,28,67.8571,49.3388,82.0668,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_CONVENCIONAL,Gols,FT,Over,16,9,25,64.0,44.5185,79.7521,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_CONVENCIONAL,Escanteios,FT,TODOS,26,3,29,89.6552,73.6149,96.4185,0,4,0,Wilson95_descritivo_sinais_correlacionados
+LV4_CONVENCIONAL,Finalizações,FT,TODOS,24,8,32,75.0,57.8934,86.7476,0,2,0,Wilson95_descritivo_sinais_correlacionados
+LV4_CONVENCIONAL,TODOS,FT,TODOS,85,29,114,74.5614,65.8568,81.6647,0,16,0,Wilson95_descritivo_sinais_correlacionados
+LV4_CONVENCIONAL,Chutes no gol,FT,TODOS,19,9,28,67.8571,49.3388,82.0668,0,5,0,Wilson95_descritivo_sinais_correlacionados
+LV4_CONVENCIONAL,Gols,FT,TODOS,16,9,25,64.0,44.5185,79.7521,0,5,0,Wilson95_descritivo_sinais_correlacionados
+LV4_CONVENCIONAL,Chutes no gol,FT,Under,0,0,0,,,,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_CONVENCIONAL,Escanteios,FT,Under,0,0,0,,,,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_CONVENCIONAL,Finalizações,FT,Under,0,0,0,,,,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_CONVENCIONAL,Gols,FT,Under,0,0,0,,,,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_CONVENCIONAL,TODOS,FT,Under,0,0,0,,,,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_CONVENCIONAL,Escanteios,TODOS,Over,61,18,79,77.2152,66.8332,85.0732,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_CONVENCIONAL,Chutes no gol,TODOS,Over,57,23,80,71.25,60.5397,80.0131,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_CONVENCIONAL,Finalizações,TODOS,Over,66,28,94,70.2128,60.3228,78.5156,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_CONVENCIONAL,TODOS,TODOS,Over,223,96,319,69.906,64.6603,74.6779,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_CONVENCIONAL,Gols,TODOS,Over,39,27,66,59.0909,47.0492,70.1326,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_CONVENCIONAL,Escanteios,TODOS,TODOS,61,18,79,77.2152,66.8332,85.0732,0,13,0,Wilson95_descritivo_sinais_correlacionados
+LV4_CONVENCIONAL,Chutes no gol,TODOS,TODOS,57,23,80,71.25,60.5397,80.0131,0,14,0,Wilson95_descritivo_sinais_correlacionados
+LV4_CONVENCIONAL,Finalizações,TODOS,TODOS,66,28,94,70.2128,60.3228,78.5156,0,8,0,Wilson95_descritivo_sinais_correlacionados
+LV4_CONVENCIONAL,TODOS,TODOS,TODOS,223,96,319,69.906,64.6603,74.6779,0,54,0,Wilson95_descritivo_sinais_correlacionados
+LV4_CONVENCIONAL,Gols,TODOS,TODOS,39,27,66,59.0909,47.0492,70.1326,0,19,0,Wilson95_descritivo_sinais_correlacionados
+LV4_CONVENCIONAL,Chutes no gol,TODOS,Under,0,0,0,,,,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_CONVENCIONAL,Escanteios,TODOS,Under,0,0,0,,,,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_CONVENCIONAL,Finalizações,TODOS,Under,0,0,0,,,,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_CONVENCIONAL,Gols,TODOS,Under,0,0,0,,,,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_CONVENCIONAL,TODOS,TODOS,Under,0,0,0,,,,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_TOTAL,Chutes no gol,1T,Over,19,7,26,73.0769,53.917,86.2956,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_TOTAL,Gols,1T,Over,14,6,20,70.0,48.1027,85.4523,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_TOTAL,Escanteios,1T,Over,17,8,25,68.0,48.4103,82.7948,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_TOTAL,TODOS,1T,Over,66,34,100,66.0,56.2777,74.5385,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_TOTAL,Finalizações,1T,Over,16,13,29,55.1724,37.548,71.5868,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_TOTAL,Chutes no gol,1T,TODOS,19,7,26,73.0769,53.917,86.2956,0,8,0,Wilson95_descritivo_sinais_correlacionados
+LV4_TOTAL,Gols,1T,TODOS,14,6,20,70.0,48.1027,85.4523,0,14,0,Wilson95_descritivo_sinais_correlacionados
+LV4_TOTAL,Escanteios,1T,TODOS,17,8,25,68.0,48.4103,82.7948,0,9,0,Wilson95_descritivo_sinais_correlacionados
+LV4_TOTAL,TODOS,1T,TODOS,66,34,100,66.0,56.2777,74.5385,0,36,0,Wilson95_descritivo_sinais_correlacionados
+LV4_TOTAL,Finalizações,1T,TODOS,16,13,29,55.1724,37.548,71.5868,0,5,0,Wilson95_descritivo_sinais_correlacionados
+LV4_TOTAL,Chutes no gol,1T,Under,0,0,0,,,,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_TOTAL,Escanteios,1T,Under,0,0,0,,,,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_TOTAL,Finalizações,1T,Under,0,0,0,,,,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_TOTAL,Gols,1T,Under,0,0,0,,,,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_TOTAL,TODOS,1T,Under,0,0,0,,,,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_TOTAL,Chutes no gol,2T,Over,26,7,33,78.7879,62.2484,89.324,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_TOTAL,Finalizações,2T,Over,26,7,33,78.7879,62.2484,89.324,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_TOTAL,Escanteios,2T,Over,26,8,34,76.4706,60.0039,87.563,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_TOTAL,TODOS,2T,Over,99,35,134,73.8806,65.8515,80.5786,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_TOTAL,Gols,2T,Over,21,13,34,61.7647,45.041,76.0998,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_TOTAL,Chutes no gol,2T,TODOS,26,7,33,78.7879,62.2484,89.324,0,1,0,Wilson95_descritivo_sinais_correlacionados
+LV4_TOTAL,Finalizações,2T,TODOS,26,7,33,78.7879,62.2484,89.324,0,1,0,Wilson95_descritivo_sinais_correlacionados
+LV4_TOTAL,Escanteios,2T,TODOS,26,8,34,76.4706,60.0039,87.563,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_TOTAL,TODOS,2T,TODOS,99,35,134,73.8806,65.8515,80.5786,0,2,0,Wilson95_descritivo_sinais_correlacionados
+LV4_TOTAL,Gols,2T,TODOS,21,13,34,61.7647,45.041,76.0998,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_TOTAL,Chutes no gol,2T,Under,0,0,0,,,,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_TOTAL,Escanteios,2T,Under,0,0,0,,,,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_TOTAL,Finalizações,2T,Under,0,0,0,,,,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_TOTAL,Gols,2T,Under,0,0,0,,,,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_TOTAL,TODOS,2T,Under,0,0,0,,,,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_TOTAL,Escanteios,FT,Over,26,4,30,86.6667,70.3187,94.6903,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_TOTAL,Finalizações,FT,Over,24,8,32,75.0,57.8934,86.7476,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_TOTAL,TODOS,FT,Over,89,31,120,74.1667,65.6715,81.1626,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_TOTAL,Chutes no gol,FT,Over,20,9,29,68.9655,50.7699,82.7244,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_TOTAL,Gols,FT,Over,19,10,29,65.5172,47.3451,80.0593,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_TOTAL,Escanteios,FT,TODOS,26,4,30,86.6667,70.3187,94.6903,0,4,0,Wilson95_descritivo_sinais_correlacionados
+LV4_TOTAL,Finalizações,FT,TODOS,24,8,32,75.0,57.8934,86.7476,0,2,0,Wilson95_descritivo_sinais_correlacionados
+LV4_TOTAL,TODOS,FT,TODOS,89,31,120,74.1667,65.6715,81.1626,0,16,0,Wilson95_descritivo_sinais_correlacionados
+LV4_TOTAL,Chutes no gol,FT,TODOS,20,9,29,68.9655,50.7699,82.7244,0,5,0,Wilson95_descritivo_sinais_correlacionados
+LV4_TOTAL,Gols,FT,TODOS,19,10,29,65.5172,47.3451,80.0593,0,5,0,Wilson95_descritivo_sinais_correlacionados
+LV4_TOTAL,Chutes no gol,FT,Under,0,0,0,,,,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_TOTAL,Escanteios,FT,Under,0,0,0,,,,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_TOTAL,Finalizações,FT,Under,0,0,0,,,,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_TOTAL,Gols,FT,Under,0,0,0,,,,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_TOTAL,TODOS,FT,Under,0,0,0,,,,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_TOTAL,Escanteios,TODOS,Over,69,20,89,77.5281,67.8226,84.9555,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_TOTAL,Chutes no gol,TODOS,Over,65,23,88,73.8636,63.8242,81.9068,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_TOTAL,TODOS,TODOS,Over,254,100,354,71.7514,66.8474,76.1884,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_TOTAL,Finalizações,TODOS,Over,66,28,94,70.2128,60.3228,78.5156,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_TOTAL,Gols,TODOS,Over,54,29,83,65.0602,54.3442,74.4439,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_TOTAL,Escanteios,TODOS,TODOS,69,20,89,77.5281,67.8226,84.9555,0,13,0,Wilson95_descritivo_sinais_correlacionados
+LV4_TOTAL,Chutes no gol,TODOS,TODOS,65,23,88,73.8636,63.8242,81.9068,0,14,0,Wilson95_descritivo_sinais_correlacionados
+LV4_TOTAL,TODOS,TODOS,TODOS,254,100,354,71.7514,66.8474,76.1884,0,54,0,Wilson95_descritivo_sinais_correlacionados
+LV4_TOTAL,Finalizações,TODOS,TODOS,66,28,94,70.2128,60.3228,78.5156,0,8,0,Wilson95_descritivo_sinais_correlacionados
+LV4_TOTAL,Gols,TODOS,TODOS,54,29,83,65.0602,54.3442,74.4439,0,19,0,Wilson95_descritivo_sinais_correlacionados
+LV4_TOTAL,Chutes no gol,TODOS,Under,0,0,0,,,,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_TOTAL,Escanteios,TODOS,Under,0,0,0,,,,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_TOTAL,Finalizações,TODOS,Under,0,0,0,,,,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_TOTAL,Gols,TODOS,Under,0,0,0,,,,0,0,0,Wilson95_descritivo_sinais_correlacionados
+LV4_TOTAL,TODOS,TODOS,Under,0,0,0,,,,0,0,0,Wilson95_descritivo_sinais_correlacionados
