@@ -1,0 +1,553 @@
+decisao_id,n,missing,n_declarado,media_declarada,media_reproduzida,frequencia_declarada,frequencia_reproduzida,delta_media,media_arredondada_confere,frequencia_confere,cronologia_valida,duplicados_hist
+F360-13DEC-01-FT-Gols,10,,10,2.5,2.5,7,7,0.0,True,True,True,0
+F360-13DEC-01-1T-Gols,10,,10,1.3,1.3,8,8,0.0,True,True,True,0
+F360-13DEC-01-2T-Gols,10,,N/D,N/D,1.2,N/D,,,,,True,0
+F360-13DEC-01-FT-Finalizações,10,,10,24.2,24.2,7,7,0.0,True,True,True,0
+F360-13DEC-01-1T-Finalizações,10,,10,11.4,11.4,10,10,0.0,True,True,True,0
+F360-13DEC-01-2T-Finalizações,10,,10,12.8,12.8,8,8,0.0,True,True,True,0
+F360-13DEC-01-FT-Chutes no gol,10,,10,8.2,8.2,7,7,0.0,True,True,True,0
+F360-13DEC-01-1T-Chutes no gol,10,,10,4.2,4.2,7,7,0.0,True,True,True,0
+F360-13DEC-01-2T-Chutes no gol,10,,10,4,4,7,7,0.0,True,True,True,0
+F360-13DEC-01-FT-Escanteios,10,,N/D,N/D,7.9,N/D,,,,,True,0
+F360-13DEC-01-1T-Escanteios,10,,10,2.8,2.8,7,7,0.0,True,True,True,0
+F360-13DEC-01-2T-Escanteios,10,,10,5.1,5.1,9,9,0.0,True,True,True,0
+F360-13DEC-02-FT-Gols,10,,10,4.5,4.5,8,8,0.0,True,True,True,0
+F360-13DEC-02-1T-Gols,10,,10,2.5,2.5,8,8,0.0,True,True,True,0
+F360-13DEC-02-2T-Gols,10,,10,2,2,9,9,0.0,True,True,True,0
+F360-13DEC-02-FT-Finalizações,10,,10,29.4,29.4,7,7,0.0,True,True,True,0
+F360-13DEC-02-1T-Finalizações,10,,10,11.9,11.9,7,7,0.0,True,True,True,0
+F360-13DEC-02-2T-Finalizações,10,,10,17.5,17.5,7,7,0.0,True,True,True,0
+F360-13DEC-02-FT-Chutes no gol,10,,10,11.4,11.4,9,9,0.0,True,True,True,0
+F360-13DEC-02-1T-Chutes no gol,10,,10,5.1,5.1,7,7,0.0,True,True,True,0
+F360-13DEC-02-2T-Chutes no gol,10,,10,6.3,6.3,7,7,0.0,True,True,True,0
+F360-13DEC-02-FT-Escanteios,10,,10,10.7,10.7,8,8,0.0,True,True,True,0
+F360-13DEC-02-1T-Escanteios,10,,10,4.6,4.6,9,9,0.0,True,True,True,0
+F360-13DEC-02-2T-Escanteios,10,,10,6.1,6.1,8,8,0.0,True,True,True,0
+F360-13DEC-03-FT-Gols,10,,10,4.7,4.7,9,9,0.0,True,True,True,0
+F360-13DEC-03-1T-Gols,10,,10,2.1,2.1,9,9,0.0,True,True,True,0
+F360-13DEC-03-2T-Gols,10,,10,2.6,2.6,7,7,0.0,True,True,True,0
+F360-13DEC-03-FT-Finalizações,10,,10,30.3,30.3,7,7,0.0,True,True,True,0
+F360-13DEC-03-1T-Finalizações,10,,10,15.7,15.7,7,7,0.0,True,True,True,0
+F360-13DEC-03-2T-Finalizações,10,,10,14.6,14.6,8,8,0.0,True,True,True,0
+F360-13DEC-03-FT-Chutes no gol,10,,10,11.5,11.5,8,8,0.0,True,True,True,0
+F360-13DEC-03-1T-Chutes no gol,10,,10,5.6,5.6,8,8,0.0,True,True,True,0
+F360-13DEC-03-2T-Chutes no gol,10,,10,5.9,5.9,8,8,0.0,True,True,True,0
+F360-13DEC-03-FT-Escanteios,10,,10,10.5,10.5,8,8,0.0,True,True,True,0
+F360-13DEC-03-1T-Escanteios,10,,10,5.3,5.3,7,7,0.0,True,True,True,0
+F360-13DEC-03-2T-Escanteios,10,,10,5.2,5.2,8,8,0.0,True,True,True,0
+F360-13DEC-04-FT-Gols,10,,N/D,N/D,1.8,N/D,,,,,True,0
+F360-13DEC-04-1T-Gols,10,,N/D,N/D,0.9,N/D,,,,,True,0
+F360-13DEC-04-2T-Gols,10,,10,0.9,0.9,8,8,0.0,True,True,True,0
+F360-13DEC-04-FT-Finalizações,10,,10,28.3,28.3,7,7,0.0,True,True,True,0
+F360-13DEC-04-1T-Finalizações,10,,10,13,13,8,8,0.0,True,True,True,0
+F360-13DEC-04-2T-Finalizações,10,,10,15.3,15.3,7,7,0.0,True,True,True,0
+F360-13DEC-04-FT-Chutes no gol,10,,10,8.4,8.4,7,7,0.0,True,True,True,0
+F360-13DEC-04-1T-Chutes no gol,10,,N/D,N/D,3.7,N/D,,,,,True,0
+F360-13DEC-04-2T-Chutes no gol,10,,10,4.7,4.7,7,7,0.0,True,True,True,0
+F360-13DEC-04-FT-Escanteios,10,,10,9.7,9.7,7,7,0.0,True,True,True,0
+F360-13DEC-04-1T-Escanteios,10,,10,4.9,4.9,7,7,0.0,True,True,True,0
+F360-13DEC-04-2T-Escanteios,10,,10,4.8,4.8,9,9,0.0,True,True,True,0
+F360-13DEC-05-FT-Gols,10,,10,2.8,2.8,8,8,0.0,True,True,True,0
+F360-13DEC-05-1T-Gols,10,,10,1.5,1.5,9,9,0.0,True,True,True,0
+F360-13DEC-05-2T-Gols,10,,10,1.3,1.3,8,8,0.0,True,True,True,0
+F360-13DEC-05-FT-Finalizações,10,,10,25,25,7,7,0.0,True,True,True,0
+F360-13DEC-05-1T-Finalizações,10,,10,11.8,11.8,7,7,0.0,True,True,True,0
+F360-13DEC-05-2T-Finalizações,10,,10,13.2,13.2,9,9,0.0,True,True,True,0
+F360-13DEC-05-FT-Chutes no gol,10,,10,9,9,7,7,0.0,True,True,True,0
+F360-13DEC-05-1T-Chutes no gol,10,,10,4.9,4.9,9,9,0.0,True,True,True,0
+F360-13DEC-05-2T-Chutes no gol,10,,10,4.1,4.1,8,8,0.0,True,True,True,0
+F360-13DEC-05-FT-Escanteios,10,,N/D,N/D,8.8,N/D,,,,,True,0
+F360-13DEC-05-1T-Escanteios,10,,N/D,N/D,3.3,N/D,,,,,True,0
+F360-13DEC-05-2T-Escanteios,10,,10,5.5,5.5,9,9,0.0,True,True,True,0
+F360-13DEC-06-FT-Gols,10,,10,4.1,4.1,7,7,0.0,True,True,True,0
+F360-13DEC-06-1T-Gols,10,,10,1.8,1.8,8,8,0.0,True,True,True,0
+F360-13DEC-06-2T-Gols,10,,10,2.3,2.3,9,9,0.0,True,True,True,0
+F360-13DEC-06-FT-Finalizações,10,,10,29.4,29.4,8,8,0.0,True,True,True,0
+F360-13DEC-06-1T-Finalizações,10,,10,13.8,13.8,7,7,0.0,True,True,True,0
+F360-13DEC-06-2T-Finalizações,10,,10,15.6,15.6,8,8,0.0,True,True,True,0
+F360-13DEC-06-FT-Chutes no gol,10,,10,10.5,10.5,7,7,0.0,True,True,True,0
+F360-13DEC-06-1T-Chutes no gol,10,,10,4.7,4.7,8,8,0.0,True,True,True,0
+F360-13DEC-06-2T-Chutes no gol,10,,10,5.8,5.8,7,7,0.0,True,True,True,0
+F360-13DEC-06-FT-Escanteios,10,,10,9.4,9.4,7,7,0.0,True,True,True,0
+F360-13DEC-06-1T-Escanteios,10,,N/D,N/D,3.3,N/D,,,,,True,0
+F360-13DEC-06-2T-Escanteios,10,,10,6.1,6.1,9,9,0.0,True,True,True,0
+F360-13DEC-07-FT-Gols,10,,10,4.1,4.1,10,10,0.0,True,True,True,0
+F360-13DEC-07-1T-Gols,10,,10,1.9,1.9,9,9,0.0,True,True,True,0
+F360-13DEC-07-2T-Gols,10,,10,2.2,2.2,9,9,0.0,True,True,True,0
+F360-13DEC-07-FT-Finalizações,10,,10,29.4,29.4,7,7,0.0,True,True,True,0
+F360-13DEC-07-1T-Finalizações,10,,10,13.8,13.8,7,7,0.0,True,True,True,0
+F360-13DEC-07-2T-Finalizações,10,,10,15.6,15.6,8,8,0.0,True,True,True,0
+F360-13DEC-07-FT-Chutes no gol,10,,10,12.1,12.1,7,7,0.0,True,True,True,0
+F360-13DEC-07-1T-Chutes no gol,10,,10,5.6,5.6,7,7,0.0,True,True,True,0
+F360-13DEC-07-2T-Chutes no gol,10,,10,6.5,6.5,7,7,0.0,True,True,True,0
+F360-13DEC-07-FT-Escanteios,10,,10,9.3,9.3,7,7,0.0,True,True,True,0
+F360-13DEC-07-1T-Escanteios,10,,10,4.6,4.6,8,8,0.0,True,True,True,0
+F360-13DEC-07-2T-Escanteios,10,,10,4.7,4.7,7,7,0.0,True,True,True,0
+F360-13DEC-08-FT-Gols,10,,10,4.1,4.1,7,7,0.0,True,True,True,0
+F360-13DEC-08-1T-Gols,10,,10,1.7,1.7,9,9,0.0,True,True,True,0
+F360-13DEC-08-2T-Gols,10,,10,2.4,2.4,7,7,0.0,True,True,True,0
+F360-13DEC-08-FT-Finalizações,10,,10,31,31,7,7,0.0,True,True,True,0
+F360-13DEC-08-1T-Finalizações,10,,10,14.8,14.8,7,7,0.0,True,True,True,0
+F360-13DEC-08-2T-Finalizações,10,,10,16.2,16.2,8,8,0.0,True,True,True,0
+F360-13DEC-08-FT-Chutes no gol,10,,10,11.4,11.4,8,8,0.0,True,True,True,0
+F360-13DEC-08-1T-Chutes no gol,10,,10,5.2,5.2,8,8,0.0,True,True,True,0
+F360-13DEC-08-2T-Chutes no gol,10,,10,6.2,6.2,7,7,0.0,True,True,True,0
+F360-13DEC-08-FT-Escanteios,10,,10,10.4,10.4,7,7,0.0,True,True,True,0
+F360-13DEC-08-1T-Escanteios,10,,10,5.4,5.4,7,7,0.0,True,True,True,0
+F360-13DEC-08-2T-Escanteios,10,,10,5,5,8,8,0.0,True,True,True,0
+F360-13DEC-09-FT-Gols,10,,10,2.1,2.1,7,7,0.0,True,True,True,0
+F360-13DEC-09-1T-Gols,10,,10,1,1,8,8,0.0,True,True,True,0
+F360-13DEC-09-2T-Gols,10,,10,1.1,1.1,8,8,0.0,True,True,True,0
+F360-13DEC-09-FT-Finalizações,10,,10,27.3,27.3,8,8,0.0,True,True,True,0
+F360-13DEC-09-1T-Finalizações,10,,10,12.7,12.7,7,7,0.0,True,True,True,0
+F360-13DEC-09-2T-Finalizações,10,,10,14.6,14.6,7,7,0.0,True,True,True,0
+F360-13DEC-09-FT-Chutes no gol,10,,N/D,N/D,6.7,N/D,,,,,True,0
+F360-13DEC-09-1T-Chutes no gol,10,,10,3.3,3.3,8,8,0.0,True,True,True,0
+F360-13DEC-09-2T-Chutes no gol,10,,10,3.4,3.4,7,7,0.0,True,True,True,0
+F360-13DEC-09-FT-Escanteios,10,,10,10.4,10.4,8,8,0.0,True,True,True,0
+F360-13DEC-09-1T-Escanteios,10,,10,5.2,5.2,8,8,0.0,True,True,True,0
+F360-13DEC-09-2T-Escanteios,10,,10,5.2,5.2,8,8,0.0,True,True,True,0
+F360-13DEC-10-FT-Gols,10,,10,2.5,2.5,8,8,0.0,True,True,True,0
+F360-13DEC-10-1T-Gols,10,,N/D,N/D,1.1,N/D,,,,,True,0
+F360-13DEC-10-2T-Gols,10,,10,1.4,1.4,7,7,0.0,True,True,True,0
+F360-13DEC-10-FT-Finalizações,10,,10,27.2,27.2,8,8,0.0,True,True,True,0
+F360-13DEC-10-1T-Finalizações,10,,10,13.4,13.4,7,7,0.0,True,True,True,0
+F360-13DEC-10-2T-Finalizações,10,,10,13.8,13.8,7,7,0.0,True,True,True,0
+F360-13DEC-10-FT-Chutes no gol,10,,10,8.9,8.9,8,8,0.0,True,True,True,0
+F360-13DEC-10-1T-Chutes no gol,10,,10,4.6,4.6,7,7,0.0,True,True,True,0
+F360-13DEC-10-2T-Chutes no gol,10,,10,4.3,4.3,7,7,0.0,True,True,True,0
+F360-13DEC-10-FT-Escanteios,10,,10,9.5,9.5,7,7,0.0,True,True,True,0
+F360-13DEC-10-1T-Escanteios,10,,10,4.7,4.7,7,7,0.0,True,True,True,0
+F360-13DEC-10-2T-Escanteios,10,,10,4.8,4.8,8,8,0.0,True,True,True,0
+F360-13DEC-11-FT-Gols,10,,N/D,N/D,1.8,N/D,,,,,True,0
+F360-13DEC-11-1T-Gols,10,,10,1.1,1.1,7,7,0.0,True,True,True,0
+F360-13DEC-11-2T-Gols,10,,N/D,N/D,0.7,N/D,,,,,True,0
+F360-13DEC-11-FT-Finalizações,10,,10,26.1,26.1,8,8,0.0,True,True,True,0
+F360-13DEC-11-1T-Finalizações,10,,10,11.6,11.6,7,7,0.0,True,True,True,0
+F360-13DEC-11-2T-Finalizações,10,,10,14.5,14.5,7,7,0.0,True,True,True,0
+F360-13DEC-11-FT-Chutes no gol,10,,N/D,N/D,6.4,N/D,,,,,True,0
+F360-13DEC-11-1T-Chutes no gol,10,,10,3.4,3.4,7,7,0.0,True,True,True,0
+F360-13DEC-11-2T-Chutes no gol,10,,N/D,N/D,3,N/D,,,,,True,0
+F360-13DEC-11-FT-Escanteios,10,,10,8.4,8.4,7,7,0.0,True,True,True,0
+F360-13DEC-11-1T-Escanteios,10,,10,3.9,3.9,7,7,0.0,True,True,True,0
+F360-13DEC-11-2T-Escanteios,10,,10,4.5,4.5,10,10,0.0,True,True,True,0
+F360-13DEC-12-FT-Gols,10,,10,3.3,3.3,9,9,0.0,True,True,True,0
+F360-13DEC-12-1T-Gols,10,,N/D,N/D,1.1,N/D,,,,,True,0
+F360-13DEC-12-2T-Gols,10,,10,2.2,2.2,7,7,0.0,True,True,True,0
+F360-13DEC-12-FT-Finalizações,10,,10,27.8,27.8,7,7,0.0,True,True,True,0
+F360-13DEC-12-1T-Finalizações,10,,10,12.3,12.3,7,7,0.0,True,True,True,0
+F360-13DEC-12-2T-Finalizações,10,,10,15.5,15.5,7,7,0.0,True,True,True,0
+F360-13DEC-12-FT-Chutes no gol,10,,10,9.8,9.8,7,7,0.0,True,True,True,0
+F360-13DEC-12-1T-Chutes no gol,10,,10,3.9,3.9,7,7,0.0,True,True,True,0
+F360-13DEC-12-2T-Chutes no gol,10,,10,5.9,5.9,8,8,0.0,True,True,True,0
+F360-13DEC-12-FT-Escanteios,10,,10,10.1,10.1,7,7,0.0,True,True,True,0
+F360-13DEC-12-1T-Escanteios,10,,10,4.9,4.9,7,7,0.0,True,True,True,0
+F360-13DEC-12-2T-Escanteios,10,,10,5.2,5.2,7,7,0.0,True,True,True,0
+F360-13DEC-13-FT-Gols,10,,N/D,N/D,1.6,N/D,,,,,True,0
+F360-13DEC-13-1T-Gols,10,,N/D,N/D,0.8,N/D,,,,,True,0
+F360-13DEC-13-2T-Gols,10,,10,0.8,0.8,7,7,0.0,True,True,True,0
+F360-13DEC-13-FT-Finalizações,10,,10,23.8,23.8,8,8,0.0,True,True,True,0
+F360-13DEC-13-1T-Finalizações,10,,10,9.3,9.3,7,7,0.0,True,True,True,0
+F360-13DEC-13-2T-Finalizações,10,,10,14.5,14.5,7,7,0.0,True,True,True,0
+F360-13DEC-13-FT-Chutes no gol,10,,N/D,N/D,7.2,N/D,,,,,True,0
+F360-13DEC-13-1T-Chutes no gol,10,,N/D,N/D,2.1,N/D,,,,,True,0
+F360-13DEC-13-2T-Chutes no gol,10,,10,5.1,5.1,8,8,0.0,True,True,True,0
+F360-13DEC-13-FT-Escanteios,10,,10,9.6,9.6,9,9,0.0,True,True,True,0
+F360-13DEC-13-1T-Escanteios,10,,10,4.8,4.8,7,7,0.0,True,True,True,0
+F360-13DEC-13-2T-Escanteios,10,,10,4.8,4.8,7,7,0.0,True,True,True,0
+F360-13DEC-14-FT-Gols,10,,10,3.1,3.1,7,7,0.0,True,True,True,0
+F360-13DEC-14-1T-Gols,10,,10,1.5,1.5,8,8,0.0,True,True,True,0
+F360-13DEC-14-2T-Gols,10,,10,1.6,1.6,7,7,0.0,True,True,True,0
+F360-13DEC-14-FT-Finalizações,10,,10,26.6,26.6,8,8,0.0,True,True,True,0
+F360-13DEC-14-1T-Finalizações,10,,10,11.4,11.4,7,7,0.0,True,True,True,0
+F360-13DEC-14-2T-Finalizações,10,,10,15.2,15.2,8,8,0.0,True,True,True,0
+F360-13DEC-14-FT-Chutes no gol,10,,10,9.5,9.5,7,7,0.0,True,True,True,0
+F360-13DEC-14-1T-Chutes no gol,10,,10,4.2,4.2,7,7,0.0,True,True,True,0
+F360-13DEC-14-2T-Chutes no gol,10,,10,5.3,5.3,7,7,0.0,True,True,True,0
+F360-13DEC-14-FT-Escanteios,10,,N/D,N/D,8.9,N/D,,,,,True,0
+F360-13DEC-14-1T-Escanteios,10,,10,4.7,4.7,8,8,0.0,True,True,True,0
+F360-13DEC-14-2T-Escanteios,10,,10,4.2,4.2,7,7,0.0,True,True,True,0
+F360-13DEC-15-FT-Gols,10,,10,2.4,2.4,7,7,0.0,True,True,True,0
+F360-13DEC-15-1T-Gols,10,,N/D,N/D,1,N/D,,,,,True,0
+F360-13DEC-15-2T-Gols,10,,10,1.4,1.4,8,8,0.0,True,True,True,0
+F360-13DEC-15-FT-Finalizações,10,,10,26.6,26.6,7,7,0.0,True,True,True,0
+F360-13DEC-15-1T-Finalizações,10,,10,12,12,7,7,0.0,True,True,True,0
+F360-13DEC-15-2T-Finalizações,10,,10,14.6,14.6,8,8,0.0,True,True,True,0
+F360-13DEC-15-FT-Chutes no gol,10,,10,8.4,8.4,7,7,0.0,True,True,True,0
+F360-13DEC-15-1T-Chutes no gol,10,,10,4,4,10,10,0.0,True,True,True,0
+F360-13DEC-15-2T-Chutes no gol,10,,10,4.4,4.4,7,7,0.0,True,True,True,0
+F360-13DEC-15-FT-Escanteios,10,,10,10.1,10.1,7,7,0.0,True,True,True,0
+F360-13DEC-15-1T-Escanteios,10,,10,4.8,4.8,9,9,0.0,True,True,True,0
+F360-13DEC-15-2T-Escanteios,10,,10,5.3,5.3,7,7,0.0,True,True,True,0
+F360-13DEC-16-FT-Gols,10,,N/D,N/D,2.2,N/D,,,,,True,0
+F360-13DEC-16-1T-Gols,10,,N/D,N/D,0.9,N/D,,,,,True,0
+F360-13DEC-16-2T-Gols,10,,10,1.3,1.3,9,9,0.0,True,True,True,0
+F360-13DEC-16-FT-Finalizações,10,,10,25.8,25.8,7,7,0.0,True,True,True,0
+F360-13DEC-16-1T-Finalizações,10,,10,11,11,7,7,0.0,True,True,True,0
+F360-13DEC-16-2T-Finalizações,10,,10,14.8,14.8,7,7,0.0,True,True,True,0
+F360-13DEC-16-FT-Chutes no gol,10,,10,9,9,7,7,0.0,True,True,True,0
+F360-13DEC-16-1T-Chutes no gol,10,,10,3.4,3.4,7,7,0.0,True,True,True,0
+F360-13DEC-16-2T-Chutes no gol,10,,10,5.6,5.6,8,8,0.0,True,True,True,0
+F360-13DEC-16-FT-Escanteios,10,,10,10.8,10.8,9,9,0.0,True,True,True,0
+F360-13DEC-16-1T-Escanteios,10,,10,4.9,4.9,8,8,0.0,True,True,True,0
+F360-13DEC-16-2T-Escanteios,10,,10,5.9,5.9,9,9,0.0,True,True,True,0
+F360-13DEC-17-FT-Gols,10,,10,2.8,2.8,7,7,0.0,True,True,True,0
+F360-13DEC-17-1T-Gols,10,,N/D,N/D,0.8,N/D,,,,,True,0
+F360-13DEC-17-2T-Gols,10,,10,2,2,10,10,0.0,True,True,True,0
+F360-13DEC-17-FT-Finalizações,10,,10,24.8,24.8,7,7,0.0,True,True,True,0
+F360-13DEC-17-1T-Finalizações,10,,10,11.3,11.3,9,9,0.0,True,True,True,0
+F360-13DEC-17-2T-Finalizações,10,,10,13.5,13.5,7,7,0.0,True,True,True,0
+F360-13DEC-17-FT-Chutes no gol,10,,10,7.2,7.2,7,7,0.0,True,True,True,0
+F360-13DEC-17-1T-Chutes no gol,10,,N/D,N/D,3.1,N/D,,,,,True,0
+F360-13DEC-17-2T-Chutes no gol,10,,10,4.1,4.1,7,7,0.0,True,True,True,0
+F360-13DEC-17-FT-Escanteios,10,,10,8.3,8.3,7,7,0.0,True,True,True,0
+F360-13DEC-17-1T-Escanteios,10,,10,4.1,4.1,7,7,0.0,True,True,True,0
+F360-13DEC-17-2T-Escanteios,10,,10,4.2,4.2,9,9,0.0,True,True,True,0
+F360-13DEC-18-FT-Gols,10,,10,3.1,3.1,7,7,0.0,True,True,True,0
+F360-13DEC-18-1T-Gols,10,,10,1.5,1.5,8,8,0.0,True,True,True,0
+F360-13DEC-18-2T-Gols,10,,10,1.6,1.6,8,8,0.0,True,True,True,0
+F360-13DEC-18-FT-Finalizações,10,,10,28,28,7,7,0.0,True,True,True,0
+F360-13DEC-18-1T-Finalizações,10,,10,12.4,12.4,7,7,0.0,True,True,True,0
+F360-13DEC-18-2T-Finalizações,10,,10,15.6,15.6,7,7,0.0,True,True,True,0
+F360-13DEC-18-FT-Chutes no gol,10,,10,9.1,9.1,7,7,0.0,True,True,True,0
+F360-13DEC-18-1T-Chutes no gol,10,,10,3.9,3.9,7,7,0.0,True,True,True,0
+F360-13DEC-18-2T-Chutes no gol,10,,10,5.2,5.2,7,7,0.0,True,True,True,0
+F360-13DEC-18-FT-Escanteios,10,,10,10.1,10.1,8,8,0.0,True,True,True,0
+F360-13DEC-18-1T-Escanteios,10,,10,3.9,3.9,8,8,0.0,True,True,True,0
+F360-13DEC-18-2T-Escanteios,10,,10,6.2,6.2,8,8,0.0,True,True,True,0
+F360-13DEC-19-FT-Gols,10,,10,3.2,3.2,9,9,0.0,True,True,True,0
+F360-13DEC-19-1T-Gols,10,,10,1.2,1.2,8,8,0.0,True,True,True,0
+F360-13DEC-19-2T-Gols,10,,10,2,2,8,8,0.0,True,True,True,0
+F360-13DEC-19-FT-Finalizações,10,,10,29.9,29.9,7,7,0.0,True,True,True,0
+F360-13DEC-19-1T-Finalizações,10,,10,15,15,7,7,0.0,True,True,True,0
+F360-13DEC-19-2T-Finalizações,10,,10,14.9,14.9,9,9,0.0,True,True,True,0
+F360-13DEC-19-FT-Chutes no gol,10,,10,11.5,11.5,7,7,0.0,True,True,True,0
+F360-13DEC-19-1T-Chutes no gol,10,,10,5.7,5.7,8,8,0.0,True,True,True,0
+F360-13DEC-19-2T-Chutes no gol,10,,10,5.8,5.8,8,8,0.0,True,True,True,0
+F360-13DEC-19-FT-Escanteios,10,,10,10.3,10.3,7,7,0.0,True,True,True,0
+F360-13DEC-19-1T-Escanteios,10,,10,4.3,4.3,7,7,0.0,True,True,True,0
+F360-13DEC-19-2T-Escanteios,10,,10,6,6,7,7,0.0,True,True,True,0
+F360-13DEC-20-FT-Gols,10,,10,3.3,3.3,9,9,0.0,True,True,True,0
+F360-13DEC-20-1T-Gols,10,,10,1.6,1.6,7,7,0.0,True,True,True,0
+F360-13DEC-20-2T-Gols,10,,10,1.7,1.7,8,8,0.0,True,True,True,0
+F360-13DEC-20-FT-Finalizações,10,,10,33.1,33.1,7,7,0.0,True,True,True,0
+F360-13DEC-20-1T-Finalizações,10,,10,16.1,16.1,8,8,0.0,True,True,True,0
+F360-13DEC-20-2T-Finalizações,10,,10,17,17,7,7,0.0,True,True,True,0
+F360-13DEC-20-FT-Chutes no gol,10,,10,9.8,9.8,7,7,0.0,True,True,True,0
+F360-13DEC-20-1T-Chutes no gol,10,,10,5.2,5.2,7,7,0.0,True,True,True,0
+F360-13DEC-20-2T-Chutes no gol,10,,10,4.6,4.6,7,7,0.0,True,True,True,0
+F360-13DEC-20-FT-Escanteios,10,,10,12.4,12.4,7,7,0.0,True,True,True,0
+F360-13DEC-20-1T-Escanteios,10,,10,5.4,5.4,8,8,0.0,True,True,True,0
+F360-13DEC-20-2T-Escanteios,10,,10,7,7,7,7,0.0,True,True,True,0
+F360-13DEC-21-FT-Gols,10,,10,4.9,4.9,9,9,0.0,True,True,True,0
+F360-13DEC-21-1T-Gols,10,,10,2,2,7,7,0.0,True,True,True,0
+F360-13DEC-21-2T-Gols,10,,10,2.9,2.9,10,10,0.0,True,True,True,0
+F360-13DEC-21-FT-Finalizações,10,,10,33.6,33.6,9,9,0.0,True,True,True,0
+F360-13DEC-21-1T-Finalizações,10,,10,14.4,14.4,7,7,0.0,True,True,True,0
+F360-13DEC-21-2T-Finalizações,10,,10,19.2,19.2,7,7,0.0,True,True,True,0
+F360-13DEC-21-FT-Chutes no gol,10,,10,11.7,11.7,8,8,0.0,True,True,True,0
+F360-13DEC-21-1T-Chutes no gol,10,,10,5.7,5.7,9,9,0.0,True,True,True,0
+F360-13DEC-21-2T-Chutes no gol,10,,10,6,6,7,7,0.0,True,True,True,0
+F360-13DEC-21-FT-Escanteios,10,,10,13.3,13.3,7,7,0.0,True,True,True,0
+F360-13DEC-21-1T-Escanteios,10,,10,6.3,6.3,7,7,0.0,True,True,True,0
+F360-13DEC-21-2T-Escanteios,10,,10,7,7,7,7,0.0,True,True,True,0
+F360-13DEC-22-FT-Gols,9,,9,5.11,5.11111,7,7,0.00111,True,True,True,0
+F360-13DEC-22-1T-Gols,9,,9,2.33,2.33333,7,7,0.00333,True,True,True,0
+F360-13DEC-22-2T-Gols,9,,9,2.78,2.77778,8,8,-0.00222,True,True,True,0
+F360-13DEC-22-FT-Finalizações,9,,9,31.11,31.11111,7,7,0.00111,True,True,True,0
+F360-13DEC-22-1T-Finalizações,9,,9,13.11,13.11111,7,7,0.00111,True,True,True,0
+F360-13DEC-22-2T-Finalizações,9,,9,18,18,7,7,0.0,True,True,True,0
+F360-13DEC-22-FT-Chutes no gol,9,,9,10.78,10.77778,7,7,-0.00222,True,True,True,0
+F360-13DEC-22-1T-Chutes no gol,9,,9,5,5,7,7,0.0,True,True,True,0
+F360-13DEC-22-2T-Chutes no gol,9,,9,5.78,5.77778,7,7,-0.00222,True,True,True,0
+F360-13DEC-22-FT-Escanteios,9,,9,10.89,10.88889,7,7,-0.00111,True,True,True,0
+F360-13DEC-22-1T-Escanteios,9,,9,4.78,4.77778,7,7,-0.00222,True,True,True,0
+F360-13DEC-22-2T-Escanteios,9,,9,6.11,6.11111,7,7,0.00111,True,True,True,0
+F360-13DEC-23-FT-Gols,10,,10,3.7,3.7,7,7,0.0,True,True,True,0
+F360-13DEC-23-1T-Gols,10,,10,1.7,1.7,9,9,0.0,True,True,True,0
+F360-13DEC-23-2T-Gols,10,,10,2,2,8,8,0.0,True,True,True,0
+F360-13DEC-23-FT-Finalizações,10,,10,32.4,32.4,9,9,0.0,True,True,True,0
+F360-13DEC-23-1T-Finalizações,10,,10,14.6,14.6,7,7,0.0,True,True,True,0
+F360-13DEC-23-2T-Finalizações,10,,10,17.8,17.8,7,7,0.0,True,True,True,0
+F360-13DEC-23-FT-Chutes no gol,10,,10,9.5,9.5,8,8,0.0,True,True,True,0
+F360-13DEC-23-1T-Chutes no gol,10,,10,4.2,4.2,7,7,0.0,True,True,True,0
+F360-13DEC-23-2T-Chutes no gol,10,,10,5.3,5.3,7,7,0.0,True,True,True,0
+F360-13DEC-23-FT-Escanteios,10,,10,10.2,10.2,7,7,0.0,True,True,True,0
+F360-13DEC-23-1T-Escanteios,10,,10,4.6,4.6,8,8,0.0,True,True,True,0
+F360-13DEC-23-2T-Escanteios,10,,10,5.6,5.6,8,8,0.0,True,True,True,0
+F360-13DEC-24-FT-Gols,10,,10,3.2,3.2,9,9,0.0,True,True,True,0
+F360-13DEC-24-1T-Gols,10,,10,1.4,1.4,8,8,0.0,True,True,True,0
+F360-13DEC-24-2T-Gols,10,,10,1.8,1.8,8,8,0.0,True,True,True,0
+F360-13DEC-24-FT-Finalizações,10,,10,28.4,28.4,9,9,0.0,True,True,True,0
+F360-13DEC-24-1T-Finalizações,10,,10,14.2,14.2,7,7,0.0,True,True,True,0
+F360-13DEC-24-2T-Finalizações,10,,10,14.2,14.2,8,8,0.0,True,True,True,0
+F360-13DEC-24-FT-Chutes no gol,10,,10,9.3,9.3,7,7,0.0,True,True,True,0
+F360-13DEC-24-1T-Chutes no gol,10,,10,4.7,4.7,7,7,0.0,True,True,True,0
+F360-13DEC-24-2T-Chutes no gol,10,,10,4.6,4.6,7,7,0.0,True,True,True,0
+F360-13DEC-24-FT-Escanteios,10,,10,9.2,9.2,7,7,0.0,True,True,True,0
+F360-13DEC-24-1T-Escanteios,10,,10,5,5,7,7,0.0,True,True,True,0
+F360-13DEC-24-2T-Escanteios,10,,10,4.2,4.2,7,7,0.0,True,True,True,0
+F360-13DEC-25-FT-Gols,10,,10,4.1,4.1,9,9,0.0,True,True,True,0
+F360-13DEC-25-1T-Gols,10,,10,1.5,1.5,8,8,0.0,True,True,True,0
+F360-13DEC-25-2T-Gols,10,,10,2.6,2.6,9,9,0.0,True,True,True,0
+F360-13DEC-25-FT-Finalizações,10,,10,31.5,31.5,9,9,0.0,True,True,True,0
+F360-13DEC-25-1T-Finalizações,10,,10,12.6,12.6,8,8,0.0,True,True,True,0
+F360-13DEC-25-2T-Finalizações,10,,10,18.9,18.9,7,7,0.0,True,True,True,0
+F360-13DEC-25-FT-Chutes no gol,10,,10,9.9,9.9,7,7,0.0,True,True,True,0
+F360-13DEC-25-1T-Chutes no gol,10,,10,4.2,4.2,7,7,0.0,True,True,True,0
+F360-13DEC-25-2T-Chutes no gol,10,,10,5.7,5.7,7,7,0.0,True,True,True,0
+F360-13DEC-25-FT-Escanteios,10,,10,9.3,9.3,7,7,0.0,True,True,True,0
+F360-13DEC-25-1T-Escanteios,10,,10,4.4,4.4,7,7,0.0,True,True,True,0
+F360-13DEC-25-2T-Escanteios,10,,10,4.9,4.9,7,7,0.0,True,True,True,0
+F360-13DEC-26-FT-Gols,10,,10,3.7,3.7,7,7,0.0,True,True,True,0
+F360-13DEC-26-1T-Gols,10,,10,2.2,2.2,8,8,0.0,True,True,True,0
+F360-13DEC-26-2T-Gols,10,,10,1.5,1.5,8,8,0.0,True,True,True,0
+F360-13DEC-26-FT-Finalizações,10,,10,34.8,34.8,9,9,0.0,True,True,True,0
+F360-13DEC-26-1T-Finalizações,10,,10,16.2,16.2,7,7,0.0,True,True,True,0
+F360-13DEC-26-2T-Finalizações,10,,10,18.6,18.6,7,7,0.0,True,True,True,0
+F360-13DEC-26-FT-Chutes no gol,10,,10,11.6,11.6,7,7,0.0,True,True,True,0
+F360-13DEC-26-1T-Chutes no gol,10,,10,6.2,6.2,7,7,0.0,True,True,True,0
+F360-13DEC-26-2T-Chutes no gol,10,,10,5.4,5.4,8,8,0.0,True,True,True,0
+F360-13DEC-26-FT-Escanteios,10,,10,11,11,7,7,0.0,True,True,True,0
+F360-13DEC-26-1T-Escanteios,10,,10,4.9,4.9,7,7,0.0,True,True,True,0
+F360-13DEC-26-2T-Escanteios,10,,10,6.1,6.1,7,7,0.0,True,True,True,0
+F360-13DEC-27-FT-Gols,10,,10,3.7,3.7,8,8,0.0,True,True,True,0
+F360-13DEC-27-1T-Gols,10,,10,1.7,1.7,7,7,0.0,True,True,True,0
+F360-13DEC-27-2T-Gols,10,,10,2,2,7,7,0.0,True,True,True,0
+F360-13DEC-27-FT-Finalizações,10,,10,28.7,28.7,7,7,0.0,True,True,True,0
+F360-13DEC-27-1T-Finalizações,10,,10,13.1,13.1,7,7,0.0,True,True,True,0
+F360-13DEC-27-2T-Finalizações,10,,10,15.6,15.6,7,7,0.0,True,True,True,0
+F360-13DEC-27-FT-Chutes no gol,10,,10,8.1,8.1,7,7,0.0,True,True,True,0
+F360-13DEC-27-1T-Chutes no gol,10,,10,3.6,3.6,8,8,0.0,True,True,True,0
+F360-13DEC-27-2T-Chutes no gol,10,,10,4.5,4.5,7,7,0.0,True,True,True,0
+F360-13DEC-27-FT-Escanteios,10,,10,8.8,8.8,7,7,0.0,True,True,True,0
+F360-13DEC-27-1T-Escanteios,10,,10,3.9,3.9,8,8,0.0,True,True,True,0
+F360-13DEC-27-2T-Escanteios,10,,10,4.9,4.9,7,7,0.0,True,True,True,0
+F360-13DEC-28-FT-Gols,10,,10,3.3,3.3,9,9,0.0,True,True,True,0
+F360-13DEC-28-1T-Gols,10,,10,1.8,1.8,9,9,0.0,True,True,True,0
+F360-13DEC-28-2T-Gols,10,,10,1.5,1.5,9,9,0.0,True,True,True,0
+F360-13DEC-28-FT-Finalizações,10,,10,26.5,26.5,7,7,0.0,True,True,True,0
+F360-13DEC-28-1T-Finalizações,10,,10,11.8,11.8,7,7,0.0,True,True,True,0
+F360-13DEC-28-2T-Finalizações,10,,10,14.7,14.7,7,7,0.0,True,True,True,0
+F360-13DEC-28-FT-Chutes no gol,10,,10,9.4,9.4,7,7,0.0,True,True,True,0
+F360-13DEC-28-1T-Chutes no gol,10,,N/D,N/D,4,N/D,,,,,True,0
+F360-13DEC-28-2T-Chutes no gol,10,,10,5.4,5.4,8,8,0.0,True,True,True,0
+F360-13DEC-28-FT-Escanteios,10,,10,8.2,8.2,7,7,0.0,True,True,True,0
+F360-13DEC-28-1T-Escanteios,10,,N/D,N/D,3.9,N/D,,,,,True,0
+F360-13DEC-28-2T-Escanteios,10,,10,4.3,4.3,8,8,0.0,True,True,True,0
+F360-13DEC-29-FT-Gols,10,,10,3.2,3.2,7,7,0.0,True,True,True,0
+F360-13DEC-29-1T-Gols,10,,10,1.4,1.4,7,7,0.0,True,True,True,0
+F360-13DEC-29-2T-Gols,10,,10,1.8,1.8,8,8,0.0,True,True,True,0
+F360-13DEC-29-FT-Finalizações,10,,10,28.6,28.6,7,7,0.0,True,True,True,0
+F360-13DEC-29-1T-Finalizações,10,,10,12,12,8,8,0.0,True,True,True,0
+F360-13DEC-29-2T-Finalizações,10,,10,16.6,16.6,7,7,0.0,True,True,True,0
+F360-13DEC-29-FT-Chutes no gol,10,,N/D,N/D,8.4,N/D,,,,,True,0
+F360-13DEC-29-1T-Chutes no gol,10,,10,3.8,3.8,7,7,0.0,True,True,True,0
+F360-13DEC-29-2T-Chutes no gol,10,,10,4.6,4.6,7,7,0.0,True,True,True,0
+F360-13DEC-29-FT-Escanteios,10,,10,9.2,9.2,7,7,0.0,True,True,True,0
+F360-13DEC-29-1T-Escanteios,10,,10,4.5,4.5,7,7,0.0,True,True,True,0
+F360-13DEC-29-2T-Escanteios,10,,10,4.7,4.7,8,8,0.0,True,True,True,0
+F360-13DEC-30-FT-Gols,10,,10,3.2,3.2,7,7,0.0,True,True,True,0
+F360-13DEC-30-1T-Gols,10,,10,1.3,1.3,8,8,0.0,True,True,True,0
+F360-13DEC-30-2T-Gols,10,,10,1.9,1.9,7,7,0.0,True,True,True,0
+F360-13DEC-30-FT-Finalizações,10,,10,33,33,7,7,0.0,True,True,True,0
+F360-13DEC-30-1T-Finalizações,10,,10,16.2,16.2,7,7,0.0,True,True,True,0
+F360-13DEC-30-2T-Finalizações,10,,10,16.8,16.8,7,7,0.0,True,True,True,0
+F360-13DEC-30-FT-Chutes no gol,10,,10,10.7,10.7,7,7,0.0,True,True,True,0
+F360-13DEC-30-1T-Chutes no gol,10,,10,4.4,4.4,7,7,0.0,True,True,True,0
+F360-13DEC-30-2T-Chutes no gol,10,,10,6.3,6.3,8,8,0.0,True,True,True,0
+F360-13DEC-30-FT-Escanteios,10,,10,10.5,10.5,7,7,0.0,True,True,True,0
+F360-13DEC-30-1T-Escanteios,10,,10,4.2,4.2,8,8,0.0,True,True,True,0
+F360-13DEC-30-2T-Escanteios,10,,10,6.3,6.3,8,8,0.0,True,True,True,0
+F360-13DEC-31-FT-Gols,10,,10,3.5,3.5,9,9,0.0,True,True,True,0
+F360-13DEC-31-1T-Gols,10,,N/D,N/D,0.8,N/D,,,,,True,0
+F360-13DEC-31-2T-Gols,10,,10,2.7,2.7,9,9,0.0,True,True,True,0
+F360-13DEC-31-FT-Finalizações,10,,10,33.3,33.3,7,7,0.0,True,True,True,0
+F360-13DEC-31-1T-Finalizações,10,,10,16,16,8,8,0.0,True,True,True,0
+F360-13DEC-31-2T-Finalizações,10,,10,17.3,17.3,7,7,0.0,True,True,True,0
+F360-13DEC-31-FT-Chutes no gol,10,,10,10.7,10.7,8,8,0.0,True,True,True,0
+F360-13DEC-31-1T-Chutes no gol,10,,10,3.9,3.9,8,8,0.0,True,True,True,0
+F360-13DEC-31-2T-Chutes no gol,10,,10,6.8,6.8,7,7,0.0,True,True,True,0
+F360-13DEC-31-FT-Escanteios,10,,10,11.1,11.1,7,7,0.0,True,True,True,0
+F360-13DEC-31-1T-Escanteios,10,,10,5.9,5.9,7,7,0.0,True,True,True,0
+F360-13DEC-31-2T-Escanteios,10,,10,5.2,5.2,9,9,0.0,True,True,True,0
+F360-13DEC-32-FT-Gols,10,,10,3.4,3.4,7,7,0.0,True,True,True,0
+F360-13DEC-32-1T-Gols,10,,10,1.7,1.7,8,8,0.0,True,True,True,0
+F360-13DEC-32-2T-Gols,10,,10,1.7,1.7,8,8,0.0,True,True,True,0
+F360-13DEC-32-FT-Finalizações,10,,10,29.5,29.5,7,7,0.0,True,True,True,0
+F360-13DEC-32-1T-Finalizações,10,,10,13.2,13.2,7,7,0.0,True,True,True,0
+F360-13DEC-32-2T-Finalizações,10,,10,16.3,16.3,7,7,0.0,True,True,True,0
+F360-13DEC-32-FT-Chutes no gol,10,,10,9.1,9.1,7,7,0.0,True,True,True,0
+F360-13DEC-32-1T-Chutes no gol,10,,10,4.7,4.7,8,8,0.0,True,True,True,0
+F360-13DEC-32-2T-Chutes no gol,10,,10,4.4,4.4,8,8,0.0,True,True,True,0
+F360-13DEC-32-FT-Escanteios,10,,10,10.9,10.9,7,7,0.0,True,True,True,0
+F360-13DEC-32-1T-Escanteios,10,,10,5.5,5.5,10,10,0.0,True,True,True,0
+F360-13DEC-32-2T-Escanteios,10,,10,5.4,5.4,8,8,0.0,True,True,True,0
+F360-13DEC-33-FT-Gols,10,,N/D,N/D,2.2,N/D,,,,,True,0
+F360-13DEC-33-1T-Gols,10,,10,0.8,0.8,7,7,0.0,True,True,True,0
+F360-13DEC-33-2T-Gols,10,,10,1.4,1.4,7,7,0.0,True,True,True,0
+F360-13DEC-33-FT-Finalizações,10,,10,26,26,7,7,0.0,True,True,True,0
+F360-13DEC-33-1T-Finalizações,10,,10,11.2,11.2,7,7,0.0,True,True,True,0
+F360-13DEC-33-2T-Finalizações,10,,10,14.8,14.8,9,9,0.0,True,True,True,0
+F360-13DEC-33-FT-Chutes no gol,10,,10,7.4,7.4,7,7,0.0,True,True,True,0
+F360-13DEC-33-1T-Chutes no gol,10,,10,3.4,3.4,9,9,0.0,True,True,True,0
+F360-13DEC-33-2T-Chutes no gol,10,,10,4,4,7,7,0.0,True,True,True,0
+F360-13DEC-33-FT-Escanteios,10,,10,9.7,9.7,7,7,0.0,True,True,True,0
+F360-13DEC-33-1T-Escanteios,10,,10,4.4,4.4,7,7,0.0,True,True,True,0
+F360-13DEC-33-2T-Escanteios,10,,10,5.3,5.3,10,10,0.0,True,True,True,0
+F360-13DEC-34-FT-Gols,10,,10,3.5,3.5,8,8,0.0,True,True,True,0
+F360-13DEC-34-1T-Gols,10,,10,1.3,1.3,7,7,0.0,True,True,True,0
+F360-13DEC-34-2T-Gols,10,,10,2.2,2.2,8,8,0.0,True,True,True,0
+F360-13DEC-34-FT-Finalizações,10,,10,31.4,31.4,7,7,0.0,True,True,True,0
+F360-13DEC-34-1T-Finalizações,10,,10,13.9,13.9,9,9,0.0,True,True,True,0
+F360-13DEC-34-2T-Finalizações,10,,10,17.5,17.5,7,7,0.0,True,True,True,0
+F360-13DEC-34-FT-Chutes no gol,10,,10,11,11,7,7,0.0,True,True,True,0
+F360-13DEC-34-1T-Chutes no gol,10,,N/D,N/D,5.2,N/D,,,,,True,0
+F360-13DEC-34-2T-Chutes no gol,10,,10,5.8,5.8,9,9,0.0,True,True,True,0
+F360-13DEC-34-FT-Escanteios,10,,10,9.8,9.8,9,9,0.0,True,True,True,0
+F360-13DEC-34-1T-Escanteios,10,,10,4.1,4.1,9,9,0.0,True,True,True,0
+F360-13DEC-34-2T-Escanteios,10,,10,5.7,5.7,9,9,0.0,True,True,True,0
+F360-13DEC-35-FT-Gols,10,,10,3.7,3.7,10,10,0.0,True,True,True,0
+F360-13DEC-35-1T-Gols,10,,10,1.8,1.8,8,8,0.0,True,True,True,0
+F360-13DEC-35-2T-Gols,10,,10,1.9,1.9,10,10,0.0,True,True,True,0
+F360-13DEC-35-FT-Finalizações,10,,10,30.8,30.8,7,7,0.0,True,True,True,0
+F360-13DEC-35-1T-Finalizações,10,,10,13.2,13.2,7,7,0.0,True,True,True,0
+F360-13DEC-35-2T-Finalizações,10,,10,17.6,17.6,8,8,0.0,True,True,True,0
+F360-13DEC-35-FT-Chutes no gol,10,,10,11.4,11.4,7,7,0.0,True,True,True,0
+F360-13DEC-35-1T-Chutes no gol,10,,10,5.5,5.5,7,7,0.0,True,True,True,0
+F360-13DEC-35-2T-Chutes no gol,10,,10,5.9,5.9,9,9,0.0,True,True,True,0
+F360-13DEC-35-FT-Escanteios,10,,10,12.2,12.2,7,7,0.0,True,True,True,0
+F360-13DEC-35-1T-Escanteios,10,,10,5,5,7,7,0.0,True,True,True,0
+F360-13DEC-35-2T-Escanteios,10,,10,7.2,7.2,10,10,0.0,True,True,True,0
+F360-13DEC-36-FT-Gols,10,,10,4,4,8,8,0.0,True,True,True,0
+F360-13DEC-36-1T-Gols,10,,10,2.2,2.2,10,10,0.0,True,True,True,0
+F360-13DEC-36-2T-Gols,10,,N/D,N/D,1.8,N/D,,,,,True,0
+F360-13DEC-36-FT-Finalizações,10,,10,28.1,28.1,8,8,0.0,True,True,True,0
+F360-13DEC-36-1T-Finalizações,10,,10,12.5,12.5,7,7,0.0,True,True,True,0
+F360-13DEC-36-2T-Finalizações,10,,10,15.6,15.6,7,7,0.0,True,True,True,0
+F360-13DEC-36-FT-Chutes no gol,10,,10,10.1,10.1,7,7,0.0,True,True,True,0
+F360-13DEC-36-1T-Chutes no gol,10,,10,4.9,4.9,9,9,0.0,True,True,True,0
+F360-13DEC-36-2T-Chutes no gol,10,,10,5.2,5.2,8,8,0.0,True,True,True,0
+F360-13DEC-36-FT-Escanteios,10,,10,8.9,8.9,7,7,0.0,True,True,True,0
+F360-13DEC-36-1T-Escanteios,10,,N/D,N/D,3.2,N/D,,,,,True,0
+F360-13DEC-36-2T-Escanteios,10,,10,5.7,5.7,7,7,0.0,True,True,True,0
+F360-13DEC-37-FT-Gols,10,,10,3.7,3.7,9,9,0.0,True,True,True,0
+F360-13DEC-37-1T-Gols,10,,10,1.7,1.7,8,8,0.0,True,True,True,0
+F360-13DEC-37-2T-Gols,10,,10,2,2,9,9,0.0,True,True,True,0
+F360-13DEC-37-FT-Finalizações,10,,10,28.2,28.2,8,8,0.0,True,True,True,0
+F360-13DEC-37-1T-Finalizações,10,,10,13.8,13.8,7,7,0.0,True,True,True,0
+F360-13DEC-37-2T-Finalizações,10,,10,14.4,14.4,7,7,0.0,True,True,True,0
+F360-13DEC-37-FT-Chutes no gol,10,,10,10.5,10.5,7,7,0.0,True,True,True,0
+F360-13DEC-37-1T-Chutes no gol,10,,10,4.9,4.9,9,9,0.0,True,True,True,0
+F360-13DEC-37-2T-Chutes no gol,10,,10,5.6,5.6,7,7,0.0,True,True,True,0
+F360-13DEC-37-FT-Escanteios,10,,10,10.1,10.1,7,7,0.0,True,True,True,0
+F360-13DEC-37-1T-Escanteios,10,,10,4.8,4.8,8,8,0.0,True,True,True,0
+F360-13DEC-37-2T-Escanteios,10,,10,5.3,5.3,7,7,0.0,True,True,True,0
+F360-13DEC-38-FT-Gols,10,,10,3.4,3.4,9,9,0.0,True,True,True,0
+F360-13DEC-38-1T-Gols,10,,10,1.7,1.7,9,9,0.0,True,True,True,0
+F360-13DEC-38-2T-Gols,10,,10,1.7,1.7,7,7,0.0,True,True,True,0
+F360-13DEC-38-FT-Finalizações,10,,10,27.2,27.2,7,7,0.0,True,True,True,0
+F360-13DEC-38-1T-Finalizações,10,,10,13.1,13.1,8,8,0.0,True,True,True,0
+F360-13DEC-38-2T-Finalizações,10,,10,14.1,14.1,8,8,0.0,True,True,True,0
+F360-13DEC-38-FT-Chutes no gol,10,,10,10.8,10.8,7,7,0.0,True,True,True,0
+F360-13DEC-38-1T-Chutes no gol,10,,10,5.2,5.2,8,8,0.0,True,True,True,0
+F360-13DEC-38-2T-Chutes no gol,10,,10,5.6,5.6,8,8,0.0,True,True,True,0
+F360-13DEC-38-FT-Escanteios,10,,10,8.9,8.9,10,10,0.0,True,True,True,0
+F360-13DEC-38-1T-Escanteios,10,,10,4.6,4.6,7,7,0.0,True,True,True,0
+F360-13DEC-38-2T-Escanteios,10,,10,4.3,4.3,10,10,0.0,True,True,True,0
+F360-13DEC-39-FT-Gols,10,,10,2.7,2.7,9,9,0.0,True,True,True,0
+F360-13DEC-39-1T-Gols,10,,10,1.3,1.3,9,9,0.0,True,True,True,0
+F360-13DEC-39-2T-Gols,10,,10,1.4,1.4,8,8,0.0,True,True,True,0
+F360-13DEC-39-FT-Finalizações,10,,10,27.5,27.5,7,7,0.0,True,True,True,0
+F360-13DEC-39-1T-Finalizações,10,,10,13.8,13.8,8,8,0.0,True,True,True,0
+F360-13DEC-39-2T-Finalizações,10,,10,13.7,13.7,7,7,0.0,True,True,True,0
+F360-13DEC-39-FT-Chutes no gol,10,,10,9.3,9.3,7,7,0.0,True,True,True,0
+F360-13DEC-39-1T-Chutes no gol,10,,10,4.7,4.7,7,7,0.0,True,True,True,0
+F360-13DEC-39-2T-Chutes no gol,10,,10,4.6,4.6,7,7,0.0,True,True,True,0
+F360-13DEC-39-FT-Escanteios,10,,10,9,9,7,7,0.0,True,True,True,0
+F360-13DEC-39-1T-Escanteios,10,,10,4.2,4.2,9,9,0.0,True,True,True,0
+F360-13DEC-39-2T-Escanteios,10,,10,4.8,4.8,7,7,0.0,True,True,True,0
+F360-13DEC-40-FT-Gols,10,,10,2.8,2.8,8,8,0.0,True,True,True,0
+F360-13DEC-40-1T-Gols,10,,10,1,1,8,8,0.0,True,True,True,0
+F360-13DEC-40-2T-Gols,10,,10,1.8,1.8,8,8,0.0,True,True,True,0
+F360-13DEC-40-FT-Finalizações,10,,10,25.4,25.4,9,9,0.0,True,True,True,0
+F360-13DEC-40-1T-Finalizações,10,,10,12.5,12.5,7,7,0.0,True,True,True,0
+F360-13DEC-40-2T-Finalizações,10,,10,12.9,12.9,7,7,0.0,True,True,True,0
+F360-13DEC-40-FT-Chutes no gol,10,,N/D,N/D,8.2,N/D,,,,,True,0
+F360-13DEC-40-1T-Chutes no gol,10,,10,3.2,3.2,7,7,0.0,True,True,True,0
+F360-13DEC-40-2T-Chutes no gol,10,,10,5,5,8,8,0.0,True,True,True,0
+F360-13DEC-40-FT-Escanteios,10,,10,8.9,8.9,7,7,0.0,True,True,True,0
+F360-13DEC-40-1T-Escanteios,10,,10,5.3,5.3,7,7,0.0,True,True,True,0
+F360-13DEC-40-2T-Escanteios,10,,N/D,N/D,3.6,N/D,,,,,True,0
+F360-14DEC-01-FT-Gols,10,,10,2.9,2.9,9,9,0.0,True,True,True,0
+F360-14DEC-01-1T-Gols,10,,10,1.1,1.1,7,7,0.0,True,True,True,0
+F360-14DEC-01-2T-Gols,10,,10,1.8,1.8,8,8,0.0,True,True,True,0
+F360-14DEC-01-FT-Finalizações,10,,10,27.3,27.3,7,7,0.0,True,True,True,0
+F360-14DEC-01-1T-Finalizações,10,,10,12.8,12.8,7,7,0.0,True,True,True,0
+F360-14DEC-01-2T-Finalizações,10,,10,14.5,14.5,7,7,0.0,True,True,True,0
+F360-14DEC-01-FT-Chutes no gol,10,,10,10.5,10.5,8,8,0.0,True,True,True,0
+F360-14DEC-01-1T-Chutes no gol,10,,10,4.5,4.5,8,8,0.0,True,True,True,0
+F360-14DEC-01-2T-Chutes no gol,10,,10,6,6,7,7,0.0,True,True,True,0
+F360-14DEC-01-FT-Escanteios,10,,N/D,N/D,7,N/D,,,,,True,0
+F360-14DEC-01-1T-Escanteios,10,,N/D,N/D,3.2,N/D,,,,,True,0
+F360-14DEC-01-2T-Escanteios,10,,10,3.8,3.8,8,8,0.0,True,True,True,0
+F360-14DEC-02-FT-Gols,10,,10,3.5,3.5,8,8,0.0,True,True,True,0
+F360-14DEC-02-1T-Gols,10,,10,2,2,9,9,0.0,True,True,True,0
+F360-14DEC-02-2T-Gols,10,,N/D,N/D,1.5,N/D,,,,,True,0
+F360-14DEC-02-FT-Finalizações,10,,10,32.1,32.1,7,7,0.0,True,True,True,0
+F360-14DEC-02-1T-Finalizações,10,,10,15.5,15.5,7,7,0.0,True,True,True,0
+F360-14DEC-02-2T-Finalizações,10,,10,16.6,16.6,7,7,0.0,True,True,True,0
+F360-14DEC-02-FT-Chutes no gol,10,,10,11.1,11.1,8,8,0.0,True,True,True,0
+F360-14DEC-02-1T-Chutes no gol,10,,10,5.1,5.1,9,9,0.0,True,True,True,0
+F360-14DEC-02-2T-Chutes no gol,10,,10,6,6,7,7,0.0,True,True,True,0
+F360-14DEC-02-FT-Escanteios,10,,10,10.6,10.6,8,8,0.0,True,True,True,0
+F360-14DEC-02-1T-Escanteios,10,,10,5.4,5.4,7,7,0.0,True,True,True,0
+F360-14DEC-02-2T-Escanteios,10,,10,5.2,5.2,7,7,0.0,True,True,True,0
+F360-14DEC-03-FT-Gols,10,,10,3.1,3.1,9,9,0.0,True,True,True,0
+F360-14DEC-03-1T-Gols,10,,10,1.2,1.2,7,7,0.0,True,True,True,0
+F360-14DEC-03-2T-Gols,10,,10,1.9,1.9,8,8,0.0,True,True,True,0
+F360-14DEC-03-FT-Finalizações,10,,10,28,28,7,7,0.0,True,True,True,0
+F360-14DEC-03-1T-Finalizações,10,,10,12.9,12.9,8,8,0.0,True,True,True,0
+F360-14DEC-03-2T-Finalizações,10,,10,15.1,15.1,8,8,0.0,True,True,True,0
+F360-14DEC-03-FT-Chutes no gol,10,,10,9.7,9.7,7,7,0.0,True,True,True,0
+F360-14DEC-03-1T-Chutes no gol,10,,N/D,N/D,3.7,N/D,,,,,True,0
+F360-14DEC-03-2T-Chutes no gol,10,,10,6,6,7,7,0.0,True,True,True,0
+F360-14DEC-03-FT-Escanteios,10,,10,10.1,10.1,9,9,0.0,True,True,True,0
+F360-14DEC-03-1T-Escanteios,10,,10,5.7,5.7,7,7,0.0,True,True,True,0
+F360-14DEC-03-2T-Escanteios,10,,10,4.4,4.4,7,7,0.0,True,True,True,0
+F360-14DEC-04-FT-Gols,10,,10,2.1,2.1,7,7,0.0,True,True,True,0
+F360-14DEC-04-1T-Gols,10,,N/D,N/D,0.6,N/D,,,,,True,0
+F360-14DEC-04-2T-Gols,10,,10,1.5,1.5,9,9,0.0,True,True,True,0
+F360-14DEC-04-FT-Finalizações,10,,10,26.4,26.4,7,7,0.0,True,True,True,0
+F360-14DEC-04-1T-Finalizações,10,,10,10.9,10.9,8,8,0.0,True,True,True,0
+F360-14DEC-04-2T-Finalizações,10,,10,15.5,15.5,10,10,0.0,True,True,True,0
+F360-14DEC-04-FT-Chutes no gol,10,,10,8.8,8.8,7,7,0.0,True,True,True,0
+F360-14DEC-04-1T-Chutes no gol,10,,10,4.1,4.1,8,8,0.0,True,True,True,0
+F360-14DEC-04-2T-Chutes no gol,10,,10,4.7,4.7,7,7,0.0,True,True,True,0
+F360-14DEC-04-FT-Escanteios,10,,10,11.1,11.1,7,7,0.0,True,True,True,0
+F360-14DEC-04-1T-Escanteios,10,,10,5.4,5.4,9,9,0.0,True,True,True,0
+F360-14DEC-04-2T-Escanteios,10,,10,5.7,5.7,8,8,0.0,True,True,True,0
+F360-14DEC-05-FT-Gols,10,,N/D,N/D,1.5,N/D,,,,,True,0
+F360-14DEC-05-1T-Gols,10,,N/D,N/D,0.2,N/D,,,,,True,0
+F360-14DEC-05-2T-Gols,10,,10,1.3,1.3,7,7,0.0,True,True,True,0
+F360-14DEC-05-FT-Finalizações,10,,10,26,26,7,7,0.0,True,True,True,0
+F360-14DEC-05-1T-Finalizações,10,,10,11.6,11.6,7,7,0.0,True,True,True,0
+F360-14DEC-05-2T-Finalizações,10,,10,14.4,14.4,7,7,0.0,True,True,True,0
+F360-14DEC-05-FT-Chutes no gol,10,,10,8.4,8.4,7,7,0.0,True,True,True,0
+F360-14DEC-05-1T-Chutes no gol,10,,N/D,N/D,3,N/D,,,,,True,0
+F360-14DEC-05-2T-Chutes no gol,10,,10,5.4,5.4,8,8,0.0,True,True,True,0
+F360-14DEC-05-FT-Escanteios,10,,10,10,10,9,9,0.0,True,True,True,0
+F360-14DEC-05-1T-Escanteios,10,,10,4.2,4.2,7,7,0.0,True,True,True,0
+F360-14DEC-05-2T-Escanteios,10,,10,5.8,5.8,9,9,0.0,True,True,True,0
+F360-14DEC-06-FT-Gols,10,,10,2.7,2.7,7,7,0.0,True,True,True,0
+F360-14DEC-06-1T-Gols,10,,10,0.7,0.7,7,7,0.0,True,True,True,0
+F360-14DEC-06-2T-Gols,10,,10,2,2,9,9,0.0,True,True,True,0
+F360-14DEC-06-FT-Finalizações,10,,10,25.3,25.3,7,7,0.0,True,True,True,0
+F360-14DEC-06-1T-Finalizações,10,,N/D,N/D,10.3,N/D,,,,,True,0
+F360-14DEC-06-2T-Finalizações,10,,10,15,15,7,7,0.0,True,True,True,0
+F360-14DEC-06-FT-Chutes no gol,10,,N/D,N/D,7.2,N/D,,,,,True,0
+F360-14DEC-06-1T-Chutes no gol,10,,N/D,N/D,2.5,N/D,,,,,True,0
+F360-14DEC-06-2T-Chutes no gol,10,,10,4.7,4.7,7,7,0.0,True,True,True,0
+F360-14DEC-06-FT-Escanteios,10,,10,9,9,7,7,0.0,True,True,True,0
+F360-14DEC-06-1T-Escanteios,10,,N/D,N/D,4.3,N/D,,,,,True,0
+F360-14DEC-06-2T-Escanteios,10,,10,4.7,4.7,7,7,0.0,True,True,True,0
