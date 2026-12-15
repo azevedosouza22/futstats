@@ -1,0 +1,2047 @@
+{
+  "registro_id": "F360-POS-20261213-14-RECUP-WORK",
+  "status": "PARCIAL",
+  "consulta_utc": "2026-12-15T09:26:00.637915+00:00",
+  "base_origem": 5913,
+  "base_total": 5918,
+  "novos": 5,
+  "jogos_recuperados": 5,
+  "esperados": 46,
+  "valores_individuais": 120,
+  "esperados_valores": 1104,
+  "counts": {
+    "N_D": 449,
+    "ABSTER": 47,
+    "ACERTO": 49,
+    "ERRO": 7
+  },
+  "invalid": [],
+  "duplicates": [],
+  "completed_ids": [
+    "YcmJRJHO",
+    "hKo3V1Ia",
+    "pfreXNmm",
+    "Op5wFtYI",
+    "lOdPxpQP"
+  ],
+  "remaining": [
+    {
+      "key": "F360-13DEC-01",
+      "data": "2026-12-13",
+      "hora_prejogo": "07:30",
+      "mandante": "Kocaelispor",
+      "visitante": "Genclerbirligi",
+      "historicos": [
+        [
+          "tlbfEuq3",
+          "2026-11-29"
+        ],
+        [
+          "nyIcqLqT",
+          "2026-11-21"
+        ],
+        [
+          "0tybz5q1",
+          "2026-11-07"
+        ],
+        [
+          "lKrCq9ME",
+          "2026-10-31"
+        ],
+        [
+          "p6SJ5gvA",
+          "2026-10-23"
+        ],
+        [
+          "6HMshkS0",
+          "2026-11-28"
+        ],
+        [
+          "KtIZlPFi",
+          "2026-11-21"
+        ],
+        [
+          "Iy8nYZJU",
+          "2026-11-08"
+        ],
+        [
+          "2qfAPmVr",
+          "2026-11-02"
+        ],
+        [
+          "dSK5dk1d",
+          "2026-10-25"
+        ]
+      ]
+    },
+    {
+      "key": "F360-13DEC-02",
+      "data": "2026-12-13",
+      "hora_prejogo": "08:15",
+      "mandante": "PSV",
+      "visitante": "Telstar",
+      "historicos": [
+        [
+          "YmOtuU1C",
+          "2026-11-28"
+        ],
+        [
+          "CxCKSaCk",
+          "2026-11-21"
+        ],
+        [
+          "YqdLARj4",
+          "2026-11-08"
+        ],
+        [
+          "86lT3JwK",
+          "2026-10-31"
+        ],
+        [
+          "vkadkKOQ",
+          "2026-10-25"
+        ],
+        [
+          "GAxgUCmf",
+          "2026-11-28"
+        ],
+        [
+          "xbCDlsZ8",
+          "2026-11-21"
+        ],
+        [
+          "EVoSlpUp",
+          "2026-11-07"
+        ],
+        [
+          "OIbtbl7b",
+          "2026-11-01"
+        ],
+        [
+          "QuGb2On9",
+          "2026-10-23"
+        ]
+      ]
+    },
+    {
+      "key": "F360-13DEC-03",
+      "data": "2026-12-13",
+      "hora_prejogo": "08:30",
+      "mandante": "Lazio",
+      "visitante": "AS Roma",
+      "historicos": [
+        [
+          "dYHdwsEi",
+          "2026-11-21"
+        ],
+        [
+          "SY7oSelg",
+          "2026-11-08"
+        ],
+        [
+          "r581JR5L",
+          "2026-11-01"
+        ],
+        [
+          "QgHKnTUq",
+          "2026-10-27"
+        ],
+        [
+          "CpQJssmm",
+          "2026-10-24"
+        ],
+        [
+          "tMNkSG5j",
+          "2026-11-21"
+        ],
+        [
+          "MF91ODmI",
+          "2026-11-07"
+        ],
+        [
+          "QBrZXQKE",
+          "2026-10-31"
+        ],
+        [
+          "UNVlhk7M",
+          "2026-10-27"
+        ],
+        [
+          "SzXZwanC",
+          "2026-10-24"
+        ]
+      ]
+    },
+    {
+      "key": "F360-13DEC-04",
+      "data": "2026-12-13",
+      "hora_prejogo": "10:00",
+      "mandante": "Atl. Madrid",
+      "visitante": "Valencia",
+      "historicos": [
+        [
+          "GQCupQ8E",
+          "2026-11-22"
+        ],
+        [
+          "A9JgHzZA",
+          "2026-11-08"
+        ],
+        [
+          "6gvM2yKH",
+          "2026-10-31"
+        ],
+        [
+          "61tVial2",
+          "2026-10-24"
+        ],
+        [
+          "bB7ejnDc",
+          "2026-10-17"
+        ],
+        [
+          "Yq8ZYa0D",
+          "2026-11-21"
+        ],
+        [
+          "4SrapZ2c",
+          "2026-11-07"
+        ],
+        [
+          "Y7Kb8ujt",
+          "2026-11-01"
+        ],
+        [
+          "ELhT9X9m",
+          "2026-10-24"
+        ],
+        [
+          "MRky3Pd3",
+          "2026-10-17"
+        ]
+      ]
+    },
+    {
+      "key": "F360-13DEC-05",
+      "data": "2026-12-13",
+      "hora_prejogo": "10:00",
+      "mandante": "Goztepe",
+      "visitante": "Konyaspor",
+      "historicos": [
+        [
+          "IJ8Twa7j",
+          "2026-11-22"
+        ],
+        [
+          "4WhPwvjg",
+          "2026-11-07"
+        ],
+        [
+          "rNeQL5U7",
+          "2026-10-31"
+        ],
+        [
+          "l2HcbBWq",
+          "2026-10-25"
+        ],
+        [
+          "Yk7p4t35",
+          "2026-10-18"
+        ],
+        [
+          "AoHUcKbM",
+          "2026-11-27"
+        ],
+        [
+          "S6Lsm3p4",
+          "2026-11-22"
+        ],
+        [
+          "ATZgxnWo",
+          "2026-11-07"
+        ],
+        [
+          "A9cINRae",
+          "2026-10-30"
+        ],
+        [
+          "dSK5dk1d",
+          "2026-10-25"
+        ]
+      ]
+    },
+    {
+      "key": "F360-13DEC-06",
+      "data": "2026-12-13",
+      "hora_prejogo": "10:00",
+      "mandante": "Rizespor",
+      "visitante": "Basaksehir",
+      "historicos": [
+        [
+          "6H20hbMq",
+          "2026-11-27"
+        ],
+        [
+          "hzQmRLNp",
+          "2026-11-21"
+        ],
+        [
+          "d6kHu0Lt",
+          "2026-11-08"
+        ],
+        [
+          "lKrCq9ME",
+          "2026-10-31"
+        ],
+        [
+          "IJQR3X8M",
+          "2026-10-26"
+        ],
+        [
+          "IwaNatU9",
+          "2026-11-29"
+        ],
+        [
+          "d4vIWs0N",
+          "2026-11-23"
+        ],
+        [
+          "4WhPwvjg",
+          "2026-11-07"
+        ],
+        [
+          "bm5WWVx9",
+          "2026-11-01"
+        ],
+        [
+          "zw6aIWNF",
+          "2026-10-26"
+        ]
+      ]
+    },
+    {
+      "key": "F360-13DEC-07",
+      "data": "2026-12-13",
+      "hora_prejogo": "10:30",
+      "mandante": "Groningen",
+      "visitante": "Feyenoord",
+      "historicos": [
+        [
+          "Ozt1SjI6",
+          "2026-11-27"
+        ],
+        [
+          "SCOvGMSq",
+          "2026-11-21"
+        ],
+        [
+          "AZdldSyB",
+          "2026-11-01"
+        ],
+        [
+          "WOelitfE",
+          "2026-10-25"
+        ],
+        [
+          "bZNCvLf2",
+          "2026-10-18"
+        ],
+        [
+          "UXr9QUnJ",
+          "2026-11-29"
+        ],
+        [
+          "YTHtzrKF",
+          "2026-11-21"
+        ],
+        [
+          "ENcy7qjT",
+          "2026-11-08"
+        ],
+        [
+          "GC1stGoD",
+          "2026-10-31"
+        ],
+        [
+          "vkadkKOQ",
+          "2026-10-25"
+        ]
+      ]
+    },
+    {
+      "key": "F360-13DEC-08",
+      "data": "2026-12-13",
+      "hora_prejogo": "10:30",
+      "mandante": "Willem II",
+      "visitante": "Den Haag",
+      "historicos": [
+        [
+          "Ozt1SjI6",
+          "2026-11-27"
+        ],
+        [
+          "zwSnE0cd",
+          "2026-11-22"
+        ],
+        [
+          "Ia0df66N",
+          "2026-11-06"
+        ],
+        [
+          "86lT3JwK",
+          "2026-10-31"
+        ],
+        [
+          "Uy5xetuq",
+          "2026-10-24"
+        ],
+        [
+          "rcvoWYIs",
+          "2026-11-29"
+        ],
+        [
+          "Wtw9Lr5M",
+          "2026-11-22"
+        ],
+        [
+          "6cfT85LG",
+          "2026-11-07"
+        ],
+        [
+          "QPqNhgVI",
+          "2026-11-01"
+        ],
+        [
+          "zZ7pgK9e",
+          "2026-10-24"
+        ]
+      ]
+    },
+    {
+      "key": "F360-13DEC-11",
+      "data": "2026-12-13",
+      "hora_prejogo": "11:00",
+      "mandante": "Sunderland",
+      "visitante": "Nottingham",
+      "historicos": [
+        [
+          "6VagL2x2",
+          "2026-11-21"
+        ],
+        [
+          "2ZAFSppS",
+          "2026-11-08"
+        ],
+        [
+          "dbBD3wBa",
+          "2026-10-31"
+        ],
+        [
+          "ImWz7i0f",
+          "2026-10-25"
+        ],
+        [
+          "Y34wXpJN",
+          "2026-10-18"
+        ],
+        [
+          "YH1oNO7k",
+          "2026-11-21"
+        ],
+        [
+          "f977U6FF",
+          "2026-11-07"
+        ],
+        [
+          "S0CzBLIP",
+          "2026-10-31"
+        ],
+        [
+          "lEkBjWFD",
+          "2026-10-23"
+        ],
+        [
+          "hAOr0qmA",
+          "2026-10-18"
+        ]
+      ]
+    },
+    {
+      "key": "F360-13DEC-12",
+      "data": "2026-12-13",
+      "hora_prejogo": "11:00",
+      "mandante": "Inter",
+      "visitante": "Torino",
+      "historicos": [
+        [
+          "jkjRvZXb",
+          "2026-11-22"
+        ],
+        [
+          "UugSM0CD",
+          "2026-11-08"
+        ],
+        [
+          "QihuCqbe",
+          "2026-10-31"
+        ],
+        [
+          "QRMD8Ai3",
+          "2026-10-28"
+        ],
+        [
+          "GEvlm3PP",
+          "2026-10-25"
+        ],
+        [
+          "AwXJXxrT",
+          "2026-11-21"
+        ],
+        [
+          "fT79MiIU",
+          "2026-11-07"
+        ],
+        [
+          "8YC7cpq2",
+          "2026-11-01"
+        ],
+        [
+          "bLURp7ad",
+          "2026-10-27"
+        ],
+        [
+          "0lVsxwHO",
+          "2026-10-23"
+        ]
+      ]
+    },
+    {
+      "key": "F360-13DEC-13",
+      "data": "2026-12-13",
+      "hora_prejogo": "11:00",
+      "mandante": "Lorient",
+      "visitante": "Lille",
+      "historicos": [
+        [
+          "6y7zRIVj",
+          "2026-11-22"
+        ],
+        [
+          "AXu8zW2m",
+          "2026-11-08"
+        ],
+        [
+          "0KHPEFtR",
+          "2026-11-02"
+        ],
+        [
+          "Iu2e47Mi",
+          "2026-10-25"
+        ],
+        [
+          "8SJFiUxn",
+          "2026-10-18"
+        ],
+        [
+          "zgG4Wv8T",
+          "2026-11-21"
+        ],
+        [
+          "Mm1sxqvh",
+          "2026-11-08"
+        ],
+        [
+          "hfEHGyCE",
+          "2026-10-30"
+        ],
+        [
+          "2Nzx4bS8",
+          "2026-10-25"
+        ],
+        [
+          "I3v6XQiU",
+          "2026-10-17"
+        ]
+      ]
+    },
+    {
+      "key": "F360-13DEC-14",
+      "data": "2026-12-13",
+      "hora_prejogo": "11:30",
+      "mandante": "Mainz",
+      "visitante": "Freiburg",
+      "historicos": [
+        [
+          "tjJShBTG",
+          "2026-11-22"
+        ],
+        [
+          "xdZWqGpn",
+          "2026-11-07"
+        ],
+        [
+          "j9drDZFO",
+          "2026-10-30"
+        ],
+        [
+          "rsnE2Rek",
+          "2026-10-24"
+        ],
+        [
+          "6yPlFqOc",
+          "2026-10-17"
+        ],
+        [
+          "G6zXl2Sr",
+          "2026-11-21"
+        ],
+        [
+          "nXgNPCaU",
+          "2026-11-08"
+        ],
+        [
+          "0xJ20dWI",
+          "2026-10-31"
+        ],
+        [
+          "4YizA93F",
+          "2026-10-25"
+        ],
+        [
+          "r7ZNv3no",
+          "2026-10-18"
+        ]
+      ]
+    },
+    {
+      "key": "F360-13DEC-15",
+      "data": "2026-12-13",
+      "hora_prejogo": "12:15",
+      "mandante": "A Coruna",
+      "visitante": "Ath. Bilbao",
+      "historicos": [
+        [
+          "8tJwQ4Hr",
+          "2026-11-21"
+        ],
+        [
+          "K2eJXeJi",
+          "2026-11-07"
+        ],
+        [
+          "tGhi4TwP",
+          "2026-11-02"
+        ],
+        [
+          "61tVial2",
+          "2026-10-24"
+        ],
+        [
+          "6HK9SrLj",
+          "2026-10-16"
+        ],
+        [
+          "G6MoOrne",
+          "2026-11-20"
+        ],
+        [
+          "YP1ZTDIG",
+          "2026-11-07"
+        ],
+        [
+          "Mody8Bv0",
+          "2026-11-01"
+        ],
+        [
+          "YmrNgLJk",
+          "2026-10-25"
+        ],
+        [
+          "UagHqsek",
+          "2026-10-21"
+        ]
+      ]
+    },
+    {
+      "key": "F360-13DEC-16",
+      "data": "2026-12-13",
+      "hora_prejogo": "12:30",
+      "mandante": "Casa Pia",
+      "visitante": "Nacional",
+      "historicos": [
+        [
+          "r751Moz2",
+          "2026-11-07"
+        ],
+        [
+          "vJ4EBULq",
+          "2026-10-30"
+        ],
+        [
+          "rkrOizVA",
+          "2026-10-24"
+        ],
+        [
+          "OtXhNn9K",
+          "2026-10-10"
+        ],
+        [
+          "OrdYcWu9",
+          "2026-09-20"
+        ],
+        [
+          "zsMzObB6",
+          "2026-11-08"
+        ],
+        [
+          "dWKzJCT9",
+          "2026-11-01"
+        ],
+        [
+          "vgZn8eFi",
+          "2026-10-25"
+        ],
+        [
+          "t0SnCM0J",
+          "2026-10-11"
+        ],
+        [
+          "troCjlYr",
+          "2026-09-19"
+        ]
+      ]
+    },
+    {
+      "key": "F360-13DEC-17",
+      "data": "2026-12-13",
+      "hora_prejogo": "12:30",
+      "mandante": "Moreirense",
+      "visitante": "Famalicão",
+      "historicos": [
+        [
+          "4G20vKem",
+          "2026-11-07"
+        ],
+        [
+          "n3bGVkDF",
+          "2026-10-31"
+        ],
+        [
+          "G2tWkEaN",
+          "2026-10-25"
+        ],
+        [
+          "z3PvErW6",
+          "2026-10-09"
+        ],
+        [
+          "6NiL8mfR",
+          "2026-09-20"
+        ],
+        [
+          "SGISPKtf",
+          "2026-11-06"
+        ],
+        [
+          "UqJrHjbM",
+          "2026-11-01"
+        ],
+        [
+          "C6Xf6Zq4",
+          "2026-10-25"
+        ],
+        [
+          "fPNOHQWs",
+          "2026-10-12"
+        ],
+        [
+          "troCjlYr",
+          "2026-09-19"
+        ]
+      ]
+    },
+    {
+      "key": "F360-13DEC-18",
+      "data": "2026-12-13",
+      "hora_prejogo": "12:45",
+      "mandante": "Alkmaar",
+      "visitante": "Nijmegen",
+      "historicos": [
+        [
+          "0zQYtjXa",
+          "2026-11-29"
+        ],
+        [
+          "pjASQws2",
+          "2026-11-22"
+        ],
+        [
+          "pnr7dyWg",
+          "2026-10-31"
+        ],
+        [
+          "8nbZsxH0",
+          "2026-10-25"
+        ],
+        [
+          "CIP4tsQk",
+          "2026-10-18"
+        ],
+        [
+          "hAMQrC2m",
+          "2026-11-29"
+        ],
+        [
+          "CxCKSaCk",
+          "2026-11-21"
+        ],
+        [
+          "x0ygPQ5c",
+          "2026-11-08"
+        ],
+        [
+          "vkuabc1s",
+          "2026-10-31"
+        ],
+        [
+          "WOelitfE",
+          "2026-10-25"
+        ]
+      ]
+    },
+    {
+      "key": "F360-13DEC-19",
+      "data": "2026-12-13",
+      "hora_prejogo": "13:00",
+      "mandante": "Fenerbahce",
+      "visitante": "Trabzonspor",
+      "historicos": [
+        [
+          "E1d2CJDF",
+          "2026-11-29"
+        ],
+        [
+          "nyIcqLqT",
+          "2026-11-21"
+        ],
+        [
+          "CddXyIK5",
+          "2026-11-08"
+        ],
+        [
+          "rNeQL5U7",
+          "2026-10-31"
+        ],
+        [
+          "lM7iKhg3",
+          "2026-10-26"
+        ],
+        [
+          "rsY1zQ0b",
+          "2026-11-22"
+        ],
+        [
+          "6wv6YrED",
+          "2026-11-08"
+        ],
+        [
+          "vZfwBlGk",
+          "2026-11-01"
+        ],
+        [
+          "IJQR3X8M",
+          "2026-10-26"
+        ],
+        [
+          "KSKRboRP",
+          "2026-10-19"
+        ]
+      ]
+    },
+    {
+      "key": "F360-13DEC-20",
+      "data": "2026-12-13",
+      "hora_prejogo": "13:00",
+      "mandante": "Bodo/Glimt",
+      "visitante": "Sarpsborg 08",
+      "historicos": [
+        [
+          "Ueb0KAF7",
+          "2026-11-20"
+        ],
+        [
+          "rP7Q7XV1",
+          "2026-11-08"
+        ],
+        [
+          "bVd89Yqh",
+          "2026-10-30"
+        ],
+        [
+          "4vI2ZWRs",
+          "2026-10-24"
+        ],
+        [
+          "W485gMgf",
+          "2026-10-17"
+        ],
+        [
+          "d2jnrE7E",
+          "2026-11-22"
+        ],
+        [
+          "d8qqefnd",
+          "2026-11-08"
+        ],
+        [
+          "4jr3b8yi",
+          "2026-11-01"
+        ],
+        [
+          "fTWpnABm",
+          "2026-10-25"
+        ],
+        [
+          "p8Yv8L8m",
+          "2026-10-18"
+        ]
+      ]
+    },
+    {
+      "key": "F360-13DEC-21",
+      "data": "2026-12-13",
+      "hora_prejogo": "13:00",
+      "mandante": "Brann",
+      "visitante": "Aalesund",
+      "historicos": [
+        [
+          "0G6qOhGr",
+          "2026-11-22"
+        ],
+        [
+          "0tjzcGHq",
+          "2026-11-08"
+        ],
+        [
+          "KpoH7CE4",
+          "2026-11-01"
+        ],
+        [
+          "Uo3STSeJ",
+          "2026-10-25"
+        ],
+        [
+          "WO4MoVio",
+          "2026-10-18"
+        ],
+        [
+          "IFayMNjC",
+          "2026-11-22"
+        ],
+        [
+          "pUPwHy9F",
+          "2026-11-08"
+        ],
+        [
+          "j7442xfM",
+          "2026-10-31"
+        ],
+        [
+          "fTWpnABm",
+          "2026-10-25"
+        ],
+        [
+          "SW1Ei0O6",
+          "2026-10-17"
+        ]
+      ]
+    },
+    {
+      "key": "F360-13DEC-22",
+      "data": "2026-12-13",
+      "hora_prejogo": "13:00",
+      "mandante": "Fredrikstad",
+      "visitante": "Molde",
+      "historicos": [
+        [
+          "WplLTEhL",
+          "2026-11-21"
+        ],
+        [
+          "0tjzcGHq",
+          "2026-11-08"
+        ],
+        [
+          "SAlP5jqH",
+          "2026-10-31"
+        ],
+        [
+          "zqjEiWmQ",
+          "2026-10-25"
+        ],
+        [
+          "EmQe4w8C",
+          "2026-10-17"
+        ],
+        [
+          "Ueb0KAF7",
+          "2026-11-20"
+        ],
+        [
+          "za4I9g1k",
+          "2026-11-08"
+        ],
+        [
+          "KpoH7CE4",
+          "2026-11-01"
+        ],
+        [
+          "YT4MkvgJ",
+          "2026-10-18"
+        ]
+      ]
+    },
+    {
+      "key": "F360-13DEC-23",
+      "data": "2026-12-13",
+      "hora_prejogo": "13:00",
+      "mandante": "Start",
+      "visitante": "Kristiansund",
+      "historicos": [
+        [
+          "Mm6SNqMa",
+          "2026-11-21"
+        ],
+        [
+          "jRSoFFwS",
+          "2026-11-07"
+        ],
+        [
+          "MRCm6Kfc",
+          "2026-11-01"
+        ],
+        [
+          "StVhplt0",
+          "2026-10-25"
+        ],
+        [
+          "YT4MkvgJ",
+          "2026-10-18"
+        ],
+        [
+          "8tAiMWpe",
+          "2026-11-22"
+        ],
+        [
+          "l2WUIcv3",
+          "2026-11-09"
+        ],
+        [
+          "4jr3b8yi",
+          "2026-11-01"
+        ],
+        [
+          "8WEJVlR6",
+          "2026-10-25"
+        ],
+        [
+          "SW1Ei0O6",
+          "2026-10-17"
+        ]
+      ]
+    },
+    {
+      "key": "F360-13DEC-24",
+      "data": "2026-12-13",
+      "hora_prejogo": "13:00",
+      "mandante": "Lillestrom",
+      "visitante": "Tromso",
+      "historicos": [
+        [
+          "d2jnrE7E",
+          "2026-11-22"
+        ],
+        [
+          "pUPwHy9F",
+          "2026-11-08"
+        ],
+        [
+          "MRCm6Kfc",
+          "2026-11-01"
+        ],
+        [
+          "Uo3STSeJ",
+          "2026-10-25"
+        ],
+        [
+          "EPs9DsoQ",
+          "2026-10-18"
+        ],
+        [
+          "lz8KP5im",
+          "2026-11-21"
+        ],
+        [
+          "rP7Q7XV1",
+          "2026-11-08"
+        ],
+        [
+          "UiGe4bP9",
+          "2026-11-01"
+        ],
+        [
+          "O8O1rSAC",
+          "2026-10-25"
+        ],
+        [
+          "tzSm6aw0",
+          "2026-10-18"
+        ]
+      ]
+    },
+    {
+      "key": "F360-13DEC-25",
+      "data": "2026-12-13",
+      "hora_prejogo": "13:00",
+      "mandante": "Rosenborg",
+      "visitante": "KFUM Oslo",
+      "historicos": [
+        [
+          "IFayMNjC",
+          "2026-11-22"
+        ],
+        [
+          "jRSoFFwS",
+          "2026-11-07"
+        ],
+        [
+          "SAlP5jqH",
+          "2026-10-31"
+        ],
+        [
+          "06BBXAdf",
+          "2026-10-24"
+        ],
+        [
+          "p8Yv8L8m",
+          "2026-10-18"
+        ],
+        [
+          "0G6qOhGr",
+          "2026-11-22"
+        ],
+        [
+          "bXkDVzO8",
+          "2026-11-08"
+        ],
+        [
+          "8KdX3UDT",
+          "2026-11-01"
+        ],
+        [
+          "8WEJVlR6",
+          "2026-10-25"
+        ],
+        [
+          "tzSm6aw0",
+          "2026-10-18"
+        ]
+      ]
+    },
+    {
+      "key": "F360-13DEC-26",
+      "data": "2026-12-13",
+      "hora_prejogo": "13:00",
+      "mandante": "Sandefjord",
+      "visitante": "Valerenga",
+      "historicos": [
+        [
+          "8tAiMWpe",
+          "2026-11-22"
+        ],
+        [
+          "za4I9g1k",
+          "2026-11-08"
+        ],
+        [
+          "j7442xfM",
+          "2026-10-31"
+        ],
+        [
+          "StVhplt0",
+          "2026-10-25"
+        ],
+        [
+          "EPs9DsoQ",
+          "2026-10-18"
+        ],
+        [
+          "Mm6SNqMa",
+          "2026-11-21"
+        ],
+        [
+          "l2WUIcv3",
+          "2026-11-09"
+        ],
+        [
+          "UiGe4bP9",
+          "2026-11-01"
+        ],
+        [
+          "4vI2ZWRs",
+          "2026-10-24"
+        ],
+        [
+          "WO4MoVio",
+          "2026-10-18"
+        ]
+      ]
+    },
+    {
+      "key": "F360-13DEC-27",
+      "data": "2026-12-13",
+      "hora_prejogo": "13:00",
+      "mandante": "Viking",
+      "visitante": "HamKam",
+      "historicos": [
+        [
+          "lz8KP5im",
+          "2026-11-21"
+        ],
+        [
+          "bXkDVzO8",
+          "2026-11-08"
+        ],
+        [
+          "bVd89Yqh",
+          "2026-10-30"
+        ],
+        [
+          "O8O1rSAC",
+          "2026-10-25"
+        ],
+        [
+          "EmQe4w8C",
+          "2026-10-17"
+        ],
+        [
+          "WplLTEhL",
+          "2026-11-21"
+        ],
+        [
+          "d8qqefnd",
+          "2026-11-08"
+        ],
+        [
+          "8KdX3UDT",
+          "2026-11-01"
+        ],
+        [
+          "06BBXAdf",
+          "2026-10-24"
+        ],
+        [
+          "W485gMgf",
+          "2026-10-17"
+        ]
+      ]
+    },
+    {
+      "key": "F360-13DEC-28",
+      "data": "2026-12-13",
+      "hora_prejogo": "13:15",
+      "mandante": "Rennes",
+      "visitante": "Monaco",
+      "historicos": [
+        [
+          "6y7zRIVj",
+          "2026-11-22"
+        ],
+        [
+          "Mm1sxqvh",
+          "2026-11-08"
+        ],
+        [
+          "dOOA5B3D",
+          "2026-10-30"
+        ],
+        [
+          "6JPFdGKr",
+          "2026-10-25"
+        ],
+        [
+          "nwLVmnxB",
+          "2026-10-18"
+        ],
+        [
+          "6ecUn0hA",
+          "2026-11-21"
+        ],
+        [
+          "IcqGY9Xa",
+          "2026-11-08"
+        ],
+        [
+          "lIBdTEeK",
+          "2026-11-01"
+        ],
+        [
+          "2Nzx4bS8",
+          "2026-10-25"
+        ],
+        [
+          "8SJFiUxn",
+          "2026-10-18"
+        ]
+      ]
+    },
+    {
+      "key": "F360-13DEC-30",
+      "data": "2026-12-13",
+      "hora_prejogo": "13:30",
+      "mandante": "Hoffenheim",
+      "visitante": "Bayern",
+      "historicos": [
+        [
+          "zgGKfXb4",
+          "2026-11-21"
+        ],
+        [
+          "EJeFRYUH",
+          "2026-11-08"
+        ],
+        [
+          "Wv0SGHGa",
+          "2026-10-31"
+        ],
+        [
+          "WKgSBVY2",
+          "2026-10-25"
+        ],
+        [
+          "zZsPbOwH",
+          "2026-10-18"
+        ],
+        [
+          "zZPQYkxo",
+          "2026-11-20"
+        ],
+        [
+          "xdZWqGpn",
+          "2026-11-07"
+        ],
+        [
+          "E1Ev602s",
+          "2026-10-31"
+        ],
+        [
+          "4YizA93F",
+          "2026-10-25"
+        ],
+        [
+          "nylhpPON",
+          "2026-10-17"
+        ]
+      ]
+    },
+    {
+      "key": "F360-13DEC-31",
+      "data": "2026-12-13",
+      "hora_prejogo": "14:00",
+      "mandante": "Parma",
+      "visitante": "Fiorentina",
+      "historicos": [
+        [
+          "tMNkSG5j",
+          "2026-11-21"
+        ],
+        [
+          "Ek6gQZI5",
+          "2026-11-07"
+        ],
+        [
+          "buLL6lMF",
+          "2026-11-02"
+        ],
+        [
+          "McStfBxA",
+          "2026-10-28"
+        ],
+        [
+          "CpQJssmm",
+          "2026-10-24"
+        ],
+        [
+          "xQYBZbDG",
+          "2026-11-23"
+        ],
+        [
+          "l2iCQrDl",
+          "2026-11-08"
+        ],
+        [
+          "YHemANS7",
+          "2026-11-02"
+        ],
+        [
+          "xU8afKWh",
+          "2026-10-29"
+        ],
+        [
+          "GEvlm3PP",
+          "2026-10-25"
+        ]
+      ]
+    },
+    {
+      "key": "F360-13DEC-32",
+      "data": "2026-12-13",
+      "hora_prejogo": "14:30",
+      "mandante": "Real Sociedad",
+      "visitante": "Getafe",
+      "historicos": [
+        [
+          "QJ4RzMV0",
+          "2026-11-22"
+        ],
+        [
+          "6w0sSimT",
+          "2026-11-08"
+        ],
+        [
+          "Mody8Bv0",
+          "2026-11-01"
+        ],
+        [
+          "GSwA4xY7",
+          "2026-10-25"
+        ],
+        [
+          "hh9Bn4CM",
+          "2026-10-18"
+        ],
+        [
+          "GQCupQ8E",
+          "2026-11-22"
+        ],
+        [
+          "xts7rDX9",
+          "2026-11-08"
+        ],
+        [
+          "EoME4ck5",
+          "2026-11-01"
+        ],
+        [
+          "YmrNgLJk",
+          "2026-10-25"
+        ],
+        [
+          "pS53lQsA",
+          "2026-10-19"
+        ]
+      ]
+    },
+    {
+      "key": "F360-13DEC-33",
+      "data": "2026-12-13",
+      "hora_prejogo": "15:00",
+      "mandante": "Vitória de Guimarães",
+      "visitante": "Alverca",
+      "historicos": [
+        [
+          "xU08xbQa",
+          "2026-11-08"
+        ],
+        [
+          "nq8M98jd",
+          "2026-11-02"
+        ],
+        [
+          "MaPtcV6j",
+          "2026-10-23"
+        ],
+        [
+          "Sby8eIVo",
+          "2026-10-11"
+        ],
+        [
+          "6NiL8mfR",
+          "2026-09-20"
+        ],
+        [
+          "r751Moz2",
+          "2026-11-07"
+        ],
+        [
+          "zs2gO75k",
+          "2026-11-02"
+        ],
+        [
+          "zPvGgd0b",
+          "2026-10-24"
+        ],
+        [
+          "fPNOHQWs",
+          "2026-10-12"
+        ],
+        [
+          "OO5vxkJk",
+          "2026-09-19"
+        ]
+      ]
+    },
+    {
+      "key": "F360-13DEC-34",
+      "data": "2026-12-13",
+      "hora_prejogo": "15:30",
+      "mandante": "Bremen",
+      "visitante": "Leverkusen",
+      "historicos": [
+        [
+          "n9yfdpz9",
+          "2026-11-22"
+        ],
+        [
+          "MBw8Tf05",
+          "2026-11-07"
+        ],
+        [
+          "Wv0SGHGa",
+          "2026-10-31"
+        ],
+        [
+          "rsnE2Rek",
+          "2026-10-24"
+        ],
+        [
+          "Esx3itWj",
+          "2026-10-17"
+        ],
+        [
+          "SSCCdgUi",
+          "2026-11-21"
+        ],
+        [
+          "IZzmtYqB",
+          "2026-11-08"
+        ],
+        [
+          "nFCn4vXg",
+          "2026-10-31"
+        ],
+        [
+          "WKgSBVY2",
+          "2026-10-25"
+        ],
+        [
+          "r7ZNv3no",
+          "2026-10-18"
+        ]
+      ]
+    },
+    {
+      "key": "F360-13DEC-36",
+      "data": "2026-12-13",
+      "hora_prejogo": "16:00",
+      "mandante": "Ajax",
+      "visitante": "Cambuur",
+      "historicos": [
+        [
+          "UXr9QUnJ",
+          "2026-11-29"
+        ],
+        [
+          "Wtw9Lr5M",
+          "2026-11-22"
+        ],
+        [
+          "p6l71NDj",
+          "2026-11-08"
+        ],
+        [
+          "pnr7dyWg",
+          "2026-10-31"
+        ],
+        [
+          "zLpSqbnl",
+          "2026-10-25"
+        ],
+        [
+          "K4Mlw8WO",
+          "2026-11-28"
+        ],
+        [
+          "0GJYy4k3",
+          "2026-11-21"
+        ],
+        [
+          "YqdLARj4",
+          "2026-11-08"
+        ],
+        [
+          "IatFfF06",
+          "2026-10-31"
+        ],
+        [
+          "Uy5xetuq",
+          "2026-10-24"
+        ]
+      ]
+    },
+    {
+      "key": "F360-13DEC-37",
+      "data": "2026-12-13",
+      "hora_prejogo": "16:45",
+      "mandante": "Napoli",
+      "visitante": "AC Milan",
+      "historicos": [
+        [
+          "AwXJXxrT",
+          "2026-11-21"
+        ],
+        [
+          "SY7oSelg",
+          "2026-11-08"
+        ],
+        [
+          "zu5gLmy9",
+          "2026-11-01"
+        ],
+        [
+          "EXOYeX7c",
+          "2026-10-28"
+        ],
+        [
+          "SzXZwanC",
+          "2026-10-24"
+        ],
+        [
+          "UaV3yLr4",
+          "2026-11-22"
+        ],
+        [
+          "MFkKOMs1",
+          "2026-11-08"
+        ],
+        [
+          "QihuCqbe",
+          "2026-10-31"
+        ],
+        [
+          "MwxmYTFj",
+          "2026-10-28"
+        ],
+        [
+          "U35idt2t",
+          "2026-10-25"
+        ]
+      ]
+    },
+    {
+      "key": "F360-13DEC-38",
+      "data": "2026-12-13",
+      "hora_prejogo": "16:45",
+      "mandante": "Lyon",
+      "visitante": "Marseille",
+      "historicos": [
+        [
+          "zgG4Wv8T",
+          "2026-11-21"
+        ],
+        [
+          "E1fxthuQ",
+          "2026-11-08"
+        ],
+        [
+          "dj3e9g4l",
+          "2026-11-01"
+        ],
+        [
+          "zyZq2xcL",
+          "2026-10-26"
+        ],
+        [
+          "EPMNk87b",
+          "2026-10-18"
+        ],
+        [
+          "bVgMlMNc",
+          "2026-11-22"
+        ],
+        [
+          "OfnOWm2C",
+          "2026-11-08"
+        ],
+        [
+          "4G637XY0",
+          "2026-11-01"
+        ],
+        [
+          "xpqjtez2",
+          "2026-10-25"
+        ],
+        [
+          "j9vrwVNh",
+          "2026-10-18"
+        ]
+      ]
+    },
+    {
+      "key": "F360-13DEC-39",
+      "data": "2026-12-13",
+      "hora_prejogo": "17:00",
+      "mandante": "Real Madrid",
+      "visitante": "Osasuna",
+      "historicos": [
+        [
+          "QweLd3hK",
+          "2026-11-21"
+        ],
+        [
+          "4SrapZ2c",
+          "2026-11-07"
+        ],
+        [
+          "v7xU0FlU",
+          "2026-11-01"
+        ],
+        [
+          "6ZoODtBL",
+          "2026-10-25"
+        ],
+        [
+          "dlbkuM4d",
+          "2026-10-18"
+        ],
+        [
+          "Ig1Jxr1l",
+          "2026-11-22"
+        ],
+        [
+          "YP1ZTDIG",
+          "2026-11-07"
+        ],
+        [
+          "tGhi4TwP",
+          "2026-11-02"
+        ],
+        [
+          "8MQeSuQE",
+          "2026-10-26"
+        ],
+        [
+          "lOfssrzp",
+          "2026-10-18"
+        ]
+      ]
+    },
+    {
+      "key": "F360-13DEC-40",
+      "data": "2026-12-13",
+      "hora_prejogo": "17:30",
+      "mandante": "Porto",
+      "visitante": "Estrela da Amadora",
+      "historicos": [
+        [
+          "xU08xbQa",
+          "2026-11-08"
+        ],
+        [
+          "vBGNTTsS",
+          "2026-10-31"
+        ],
+        [
+          "Cns1phNp",
+          "2026-10-24"
+        ],
+        [
+          "SxMWF41f",
+          "2026-10-10"
+        ],
+        [
+          "EeqKlS2e",
+          "2026-09-20"
+        ],
+        [
+          "ADcmpkS8",
+          "2026-11-08"
+        ],
+        [
+          "n3bGVkDF",
+          "2026-10-31"
+        ],
+        [
+          "rkrOizVA",
+          "2026-10-24"
+        ],
+        [
+          "pWoa15n1",
+          "2026-10-11"
+        ],
+        [
+          "Wl9nzTm2",
+          "2026-09-20"
+        ]
+      ]
+    },
+    {
+      "key": "F360-14DEC-01",
+      "data": "2026-12-14",
+      "hora_prejogo": "14:00",
+      "mandante": "Gaziantep",
+      "visitante": "Besiktas",
+      "historicos": [
+        [
+          "ADeF12ac",
+          "2026-11-28"
+        ],
+        [
+          "KtIZlPFi",
+          "2026-11-21"
+        ],
+        [
+          "hGXkxREl",
+          "2026-11-06"
+        ],
+        [
+          "vZfwBlGk",
+          "2026-11-01"
+        ],
+        [
+          "C2XPqCHj",
+          "2026-10-24"
+        ],
+        [
+          "S6Lsm3p4",
+          "2026-11-22"
+        ],
+        [
+          "Iy8nYZJU",
+          "2026-11-08"
+        ],
+        [
+          "nabo9Sp2",
+          "2026-11-01"
+        ],
+        [
+          "zw6aIWNF",
+          "2026-10-26"
+        ],
+        [
+          "KSKRboRP",
+          "2026-10-19"
+        ]
+      ]
+    },
+    {
+      "key": "F360-14DEC-02",
+      "data": "2026-12-14",
+      "hora_prejogo": "14:30",
+      "mandante": "Atalanta",
+      "visitante": "Genoa",
+      "historicos": [
+        [
+          "jkjRvZXb",
+          "2026-11-22"
+        ],
+        [
+          "fL9wUHJt",
+          "2026-11-08"
+        ],
+        [
+          "buLL6lMF",
+          "2026-11-02"
+        ],
+        [
+          "xU8afKWh",
+          "2026-10-29"
+        ],
+        [
+          "GMSvV33s",
+          "2026-10-25"
+        ],
+        [
+          "6aFyjKcc",
+          "2026-11-22"
+        ],
+        [
+          "MFkKOMs1",
+          "2026-11-08"
+        ],
+        [
+          "vyfXD5Tr",
+          "2026-11-01"
+        ],
+        [
+          "I7AFjxWH",
+          "2026-10-28"
+        ],
+        [
+          "4QX2PaXI",
+          "2026-10-25"
+        ]
+      ]
+    },
+    {
+      "key": "F360-14DEC-03",
+      "data": "2026-12-14",
+      "hora_prejogo": "16:45",
+      "mandante": "Juventus",
+      "visitante": "Monza",
+      "historicos": [
+        [
+          "2BrDVUfo",
+          "2026-11-22"
+        ],
+        [
+          "l2iCQrDl",
+          "2026-11-08"
+        ],
+        [
+          "zu5gLmy9",
+          "2026-11-01"
+        ],
+        [
+          "I7AFjxWH",
+          "2026-10-28"
+        ],
+        [
+          "KATRuLHa",
+          "2026-10-25"
+        ],
+        [
+          "xQYBZbDG",
+          "2026-11-23"
+        ],
+        [
+          "fL9wUHJt",
+          "2026-11-08"
+        ],
+        [
+          "65OT4SjS",
+          "2026-10-31"
+        ],
+        [
+          "EXOYeX7c",
+          "2026-10-28"
+        ],
+        [
+          "0lVsxwHO",
+          "2026-10-23"
+        ]
+      ]
+    },
+    {
+      "key": "F360-14DEC-05",
+      "data": "2026-12-14",
+      "hora_prejogo": "17:00",
+      "mandante": "Espanyol",
+      "visitante": "Celta de Vigo",
+      "historicos": [
+        [
+          "G6MoOrne",
+          "2026-11-20"
+        ],
+        [
+          "K2eJXeJi",
+          "2026-11-07"
+        ],
+        [
+          "xdLoJd4b",
+          "2026-10-30"
+        ],
+        [
+          "25Xg8KYr",
+          "2026-10-24"
+        ],
+        [
+          "bB7ejnDc",
+          "2026-10-17"
+        ],
+        [
+          "QweLd3hK",
+          "2026-11-21"
+        ],
+        [
+          "dQH1FE3N",
+          "2026-11-08"
+        ],
+        [
+          "UVHwLIZo",
+          "2026-10-31"
+        ],
+        [
+          "b9rGF2t9",
+          "2026-10-25"
+        ],
+        [
+          "zZTwY4cT",
+          "2026-10-18"
+        ]
+      ]
+    },
+    {
+      "key": "F360-14DEC-06",
+      "data": "2026-12-14",
+      "hora_prejogo": "17:15",
+      "mandante": "Benfica",
+      "visitante": "Braga",
+      "historicos": [
+        [
+          "ADcmpkS8",
+          "2026-11-08"
+        ],
+        [
+          "zs2gO75k",
+          "2026-11-02"
+        ],
+        [
+          "KWz34DEG",
+          "2026-10-26"
+        ],
+        [
+          "Sby8eIVo",
+          "2026-10-11"
+        ],
+        [
+          "EeqKlS2e",
+          "2026-09-20"
+        ],
+        [
+          "8fKrMxtJ",
+          "2026-11-08"
+        ],
+        [
+          "UqJrHjbM",
+          "2026-11-01"
+        ],
+        [
+          "vgZn8eFi",
+          "2026-10-25"
+        ],
+        [
+          "rX6GkgVb",
+          "2026-10-19"
+        ],
+        [
+          "Iqp7aqHD",
+          "2026-10-09"
+        ]
+      ]
+    }
+  ],
+  "frozen_study_sha256": "4c31204d645953b3d275e2d38286708d63af3a73b44a105b4947ec018714d9b3",
+  "base_sha256": "3e5a8b41971f35aae35d22a89fe46e265fb05f972b5e580ac8e087d4c0f5db00",
+  "merge": false,
+  "deploy": false,
+  "models_changed": false,
+  "base_CP18_preserved": true,
+  "preliminary_provided_by_user": {
+    "evaluated": 220,
+    "hits": 159,
+    "errors": 61,
+    "pending": 285
+  },
+  "preliminary_cell_file_found": false
+}
