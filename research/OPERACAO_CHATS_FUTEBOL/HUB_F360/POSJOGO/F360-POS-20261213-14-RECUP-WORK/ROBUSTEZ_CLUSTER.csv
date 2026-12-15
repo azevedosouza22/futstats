@@ -1,4 +1,4 @@
-data,jogos,n,se_cluster_pct,se_iid_pct,design_effect,n_efetivo_aprox,ic95_cluster_inf,ic95_cluster_sup
+﻿data,jogos,n,se_cluster_pct,se_iid_pct,design_effect,n_efetivo_aprox,ic95_cluster_inf,ic95_cluster_sup
 2026-12-13,40,445,4.0522,2.2013,3.3887,131.32,60.2804,76.1491
 2026-12-14,6,60,8.23,5.164,2.54,23.62,64.5161,92.8571
 CONSOLIDADO,46,505,3.7068,2.0411,3.298,153.12,62.474,76.772

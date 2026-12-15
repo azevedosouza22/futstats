@@ -1,4 +1,4 @@
-grupo,n,acertos,erros,taxa_pct,jogos
+﻿grupo,n,acertos,erros,taxa_pct,jogos
 ATE_21_DIAS,148,99,49,66.8919,13
 MAIS_21_DIAS,357,254,103,71.1485,33
 N_HIST_MENOR_10,12,11,1,91.6667,1

@@ -1,4 +1,4 @@
-jogo,mandante,visitante,data,acertos,erros,n,jogos,nd,abster,void,taxa_pct,ic95_wilson_inf,ic95_wilson_sup,ic95_cluster_inf,ic95_cluster_sup
+﻿jogo,mandante,visitante,data,acertos,erros,n,jogos,nd,abster,void,taxa_pct,ic95_wilson_inf,ic95_wilson_sup,ic95_cluster_inf,ic95_cluster_sup
 F360-13DEC-01,Kocaelispor,Genclerbirligi,2026-12-13,8,2,10,1,0,2,0,80.0,49.0162,94.3318,,
 F360-13DEC-02,PSV,Telstar,2026-12-13,11,1,12,1,0,0,0,91.6667,64.612,98.5135,,
 F360-13DEC-03,Lazio,AS Roma,2026-12-13,5,7,12,1,0,0,0,41.6667,19.326,68.0489,,

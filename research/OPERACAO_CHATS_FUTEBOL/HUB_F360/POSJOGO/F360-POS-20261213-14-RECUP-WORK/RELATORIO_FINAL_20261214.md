@@ -202,6 +202,8 @@ Não foram localizados bilhetes comprovados de13/14 nas referências consultadas
 
 IC95% Wilson é reportado conforme solicitado e trata sinais como Bernoulli individuais; FT/1T/2T e mercados do mesmo jogo são dependentes. ROBUSTEZ_CLUSTER.csv e RANKING_IC95.csv trazem complemento por5.000reamostragens de partidas, estratificadas por dia, semente13142026. Mantêm juntos todos os sinais de cada partida. Design effect e n efetivo são aproximações descritivas; não equivalem a novas partidas independentes. Muitas comparações exploratórias, sem ajuste multiplicidade; não afirmar superioridade por ranking. Elite14/12 tem apenas10sinais em6jogos.
 
+Consolidado: IC95% Wilson65,76–73,74%; bootstrap por partida62,47–76,77%. Design effect3,30; os505sinais não são505partidas independentes. Os cinco jogos com mais erros concentram45dos152erros.
+
 ## Erros e aprendizagem
 
 152erros no consolidado, incluindo43 em finalizações e46 em escanteios. AUDITORIA_ERROS.csv contém cada linha, média histórica, margem, valor real e distância da linha; PERFIS_CASOS_ERROS.csv compara produção de cada equipe, adversários e casa/fora para quatro casos críticos. A frequência10/10 não é garantia: amostra curta e antiga pode concentrar contexto que não se repete.

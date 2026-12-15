@@ -1,4 +1,4 @@
-data,candidato,n,acertos,erros,taxa_pct,cobertura_pct,acertos_perdidos,erros_evitados
+﻿data,candidato,n,acertos,erros,taxa_pct,cobertura_pct,acertos_perdidos,erros_evitados
 2026-12-12,BASELINE,354,254,100,71.7514,100.0,0,0
 2026-12-12,FREQ_8_10,146,112,34,76.7123,41.2429,142,66
 2026-12-12,FREQ_9_10,45,36,9,80.0,12.7119,218,91

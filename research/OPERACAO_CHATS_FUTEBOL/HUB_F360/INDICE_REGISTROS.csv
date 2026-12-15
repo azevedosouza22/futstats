@@ -1,4 +1,4 @@
-registro_id,tipo,data_evento,mercados,origem,status,linha_referencia,pode_treinar,observacao
+﻿registro_id,tipo,data_evento,mercados,origem,status,linha_referencia,pode_treinar,observacao
 F360-CTRL-29,CONTROLE,2026-10-27,geral,issue_29,referencia_mestre,N_D,NAO,Issue mestre do projeto; consultar atualizacoes
 F360-PRE-V4-20261030,PREJOGO,2026-10-30,gols_finalizacoes_chutes_no_gol_escanteios_FT_1T_2T,pr_103,PR_DRAFT_congelado,pr_103,NAO,Referencia a arquivo imutavel de 120 decisoes segundo PR; requer auditoria vinculada
 F360-POS-V4-20261030-AUDIT09,POSJOGO,2026-10-30,gols_finalizacoes_chutes_no_gol_escanteios_FT_1T_2T,drive_auditoria_108_mais_PR103,RECONCILIADO_PARCIAL_9_DE_10,research/OPERACAO_CHATS_FUTEBOL/HUB_F360/POSJOGO/F360-POS-V4-20261030-AUDIT09.md,NAO,108_decisoes_71_acertos_22_erros_15_sem_sinal_0_divergencias_Corinthians_Mirassol_fora

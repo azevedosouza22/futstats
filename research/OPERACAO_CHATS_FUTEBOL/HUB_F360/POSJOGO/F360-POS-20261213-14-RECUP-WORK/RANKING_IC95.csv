@@ -1,4 +1,4 @@
-data,metodo,dimensao,grupo,acertos,erros,n,jogos,nd,abster,void,taxa_pct,ic95_wilson_inf,ic95_wilson_sup,ic95_cluster_inf,ic95_cluster_sup
+﻿data,metodo,dimensao,grupo,acertos,erros,n,jogos,nd,abster,void,taxa_pct,ic95_wilson_inf,ic95_wilson_sup,ic95_cluster_inf,ic95_cluster_sup
 2026-12-13,ELITE,DIRECAO,Over,43,12,55,32,0,0,0,78.1818,65.63,87.054,63.3316,90.5675
 2026-12-13,ELITE,DIRECAO,Under,0,0,0,0,0,0,0,,,,,
 2026-12-13,ELITE,FREQUENCIA,10/10,10,2,12,10,0,0,0,83.3333,55.1969,95.3035,55.5556,100.0

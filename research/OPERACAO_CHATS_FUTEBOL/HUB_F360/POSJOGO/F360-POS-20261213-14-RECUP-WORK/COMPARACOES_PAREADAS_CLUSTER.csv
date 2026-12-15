@@ -1,4 +1,4 @@
-data,candidato,delta_pp,ic95_cluster_delta_inf,ic95_cluster_delta_sup
+﻿data,candidato,delta_pp,ic95_cluster_delta_inf,ic95_cluster_delta_sup
 2026-12-13,FREQ_8_10,6.9815,2.6244,10.9255
 2026-12-13,FREQ_9_10,3.8291,-6.2079,12.8591
 2026-12-13,MARGEM_REL_10PCT,2.124,0.2302,4.1056

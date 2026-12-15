@@ -1,4 +1,4 @@
-jogo_key,equipe,lado_alvo,mercado,periodo,ids,adversarios,valores,media_producao,desvio_padrao,n_casa,media_casa,n_fora,media_fora,valor_real,media_total_congelada,linha,resultado
+﻿jogo_key,equipe,lado_alvo,mercado,periodo,ids,adversarios,valores,media_producao,desvio_padrao,n_casa,media_casa,n_fora,media_fora,valor_real,media_total_congelada,linha,resultado
 F360-13DEC-08,Willem II,mandante,Finalizações,FT,Ozt1SjI6;zwSnE0cd;Ia0df66N;86lT3JwK;Uy5xetuq,Groningen;Twente;Zwolle;PSV;Cambuur,8;2;13;4;11,7.6,4.615,2,12,3,4.667,6,31,28.5,ERRO
 F360-13DEC-08,Den Haag,visitante,Finalizações,FT,rcvoWYIs;Wtw9Lr5M;6cfT85LG;QPqNhgVI;zZ7pgK9e,Utrecht;Ajax;Sparta Rotterdam;Zwolle;Heerenveen,22;4;13;12;22,14.6,7.603,3,19,2,8,15,31,28.5,ERRO
 F360-13DEC-08,Willem II,mandante,Finalizações,1T,Ozt1SjI6;zwSnE0cd;Ia0df66N;86lT3JwK;Uy5xetuq,Groningen;Twente;Zwolle;PSV;Cambuur,6;1;7;0;6,4,3.24,2,6.5,3,2.333,2,14.8,13.5,ERRO
