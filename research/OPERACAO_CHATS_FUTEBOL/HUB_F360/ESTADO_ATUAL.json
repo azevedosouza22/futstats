@@ -17,7 +17,7 @@
       "verified": "PR_DRAFT"
     }
   ],
-  "latest_verified_postgame_imported_to_hub": "F360-POS-20261213-14-RECUP-WORK",
+  "latest_verified_postgame_imported_to_hub": "F360-POS-20261215-RECUP-WORK",
   "latest_approved_strategy_version": null,
   "approved_strategy_changes": 0,
   "pending": [
@@ -725,5 +725,39 @@
     "coverage_homologated": false,
     "drive_folder": "https://drive.google.com/drive/folders/1-PNo9HUPxOGnFqz6hg0RjwAI0hCimr9S",
     "drive_base": "https://drive.google.com/file/d/1eR8gXtKeYxRL5ujFX5XLxAolpxYbYyoO/view?usp=drivesdk"
+  },
+  "latest_postgame_15dec": {
+    "id": "F360-POS-20261215-RECUP-WORK",
+    "status": "CONCLUIDO_DOCUMENTAL",
+    "games": 2,
+    "signals": 23,
+    "hits": 20,
+    "errors": 3,
+    "abster": 1,
+    "elite_hits": 2,
+    "elite_errors": 0,
+    "nd": 0,
+    "native_ts": false,
+    "path": "POSJOGO/F360-POS-20261215-RECUP-WORK/RELATORIO_FINAL_20261215.md"
+  },
+  "latest_experimental_recovery_15dec": {
+    "before": 5959,
+    "new": 2,
+    "games": 5961,
+    "columns": 55,
+    "last_match_date": "2026-12-15",
+    "coverage_homologated": false,
+    "drive_folder": "https://drive.google.com/drive/folders/1sHUIsnRJKmfrs-zRQ9er08o_Oyfr_lHc",
+    "drive_base": "https://drive.google.com/file/d/16RhhH6smvQScKDnjB-nZ70au7e3du2Ge/view?usp=drivesdk"
+  },
+  "latest_consolidated_12_15dec": {
+    "games": 82,
+    "signals": 882,
+    "hits": 627,
+    "errors": 255,
+    "abster": 102,
+    "elite_hits": 84,
+    "elite_errors": 18,
+    "path": "POSJOGO/F360-POS-20261215-RECUP-WORK/RELATORIO_CONSOLIDADO_12_15_DEZ.md"
   }
 }

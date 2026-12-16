@@ -1,0 +1,35 @@
+[
+  {
+    "id": "zwxPvoN7",
+    "tipo": "FINALIZACOES",
+    "flashscore": {
+      "FT": [
+        5,
+        16
+      ],
+      "1T": [
+        3,
+        6
+      ],
+      "2T": [
+        2,
+        10
+      ]
+    },
+    "fotmob_FT": [
+      5,
+      16
+    ],
+    "status": "RESOLVIDA_PARA_FECHAMENTO:21FT=9_1T+12_2T;alternativa_provisoria_nao_fornecida",
+    "fonte_complementar": "https://www.fotmob.com/es-419/matches/al-hazem-vs-al-qadsiah/9jk10q4"
+  },
+  {
+    "id": "OGqwlk0L",
+    "tipo": "HORARIO",
+    "prejogo_BRT": "14:30",
+    "flashscore_BRT": "14:00",
+    "fotmob_UTC": "17:00",
+    "status": "DIFERENCA_DE_AGENDA_REGISTRADA;ORIGINAL_NAO_ALTERADO;MESMA_IDENTIDADE_DATA",
+    "fonte_complementar": "https://www.fotmob.com/matches/al-ahli-vs-al-ettifaq/2i7fg11"
+  }
+]
