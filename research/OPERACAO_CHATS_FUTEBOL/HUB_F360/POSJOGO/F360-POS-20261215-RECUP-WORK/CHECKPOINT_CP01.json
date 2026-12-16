@@ -1,0 +1,37 @@
+{
+  "registro_id": "F360-POS-20261215-RECUP-WORK",
+  "status": "CONCLUIDO",
+  "consulta_utc": "2026-12-16T00:27:51.584357+00:00",
+  "base_origem": 5959,
+  "base_total": 5961,
+  "novos": 2,
+  "jogos_recuperados": 2,
+  "esperados": 2,
+  "valores_individuais": 48,
+  "esperados_valores": 48,
+  "counts": {
+    "ACERTO": 20,
+    "ERRO": 3,
+    "ABSTER": 1
+  },
+  "invalid": [],
+  "duplicates": [],
+  "completed_ids": [
+    "zwxPvoN7",
+    "OGqwlk0L"
+  ],
+  "remaining": [],
+  "frozen_study_sha256": "f7e953887f6e494cda4ddcaf7001bc413057e59f9434dc784a5ba87cf6547fb3",
+  "base_sha256": "d3983ca2d0541e157a4cd1e206d5992f0ae5c027d9613f72991f816573e87b09",
+  "merge": false,
+  "deploy": false,
+  "models_changed": false,
+  "base_CP18_preserved": true,
+  "preliminary_provided_by_user": {
+    "evaluated": 21,
+    "hits": 18,
+    "errors": 3,
+    "pending": 2
+  },
+  "preliminary_cell_file_found": false
+}
