@@ -1,0 +1,19 @@
+{
+  "id": "F360-AUD-HIST-LIGAS-20261218",
+  "source_base_sha256": "a1791b8c27549a9754cb8c9baf6ff38329e5fa35a529647b6380489968bc417e",
+  "cutoff": "2026-12-17",
+  "lv4_source": "6ef66d14:src/radarV4LabToday.ts",
+  "elite_source": "6ef66d14:research/radar-v4-lab/LV4_ELITE_2026-11-04_TRIAGEM_BRASILEIRAO.json",
+  "history": "5 jogos anteriores por equipe na mesma liga e temporada; pelo menos 8 IDs distintos; data e titulo anteriores ao alvo; ordenacao por data e ID",
+  "line": "maior Over da grade original com frequencia >= 70%; nenhum Under criado",
+  "elite": "10 observacoes, >=9 acertos historicos, media arredondada a 1 decimal menos linha >= buffer original: gols0.8, finalizacoes3, alvo1.5, escanteios2",
+  "cohorts": "retrospectivo principal ate 11/12 e recente documental 12-17/12 separados; replay recente suplementar separado",
+  "quality": "base preservada; aliases documentados apenas em vista analitica; All-Stars fora; Liga Europa sem temporada explicitada sem elegibilidade; FT90 derivados validamente documentados identificados",
+  "inference": "Wilson95 por sinal; sandwich cluster por partida com t e minimo30 partidas; bootstrap por semana para agregados; comparacoes descritivas com BH; sem otimizar ou promover",
+  "heatmap_minimum": "cinza se menos30 sinais ou menos10 partidas; apenas convencao de exibicao, nao filtro de selecao",
+  "freeze": "arquivo de previsoes escrito e hash calculado antes da liquidacao",
+  "production_write": false,
+  "base_write": false,
+  "merge": false,
+  "deploy": false
+}

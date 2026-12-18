@@ -797,5 +797,41 @@
     "abster": 113,
     "late_simulation_excluded": 12,
     "path": "POSJOGO/F360-POS-20261216-17-RECUP-WORK/RELATORIO_CONSOLIDADO_12_17_DEZ.md"
+  },
+  "latest_historical_league_audit": {
+    "id": "F360-AUD-HIST-LIGAS-20261218",
+    "status": "RETROSPECTIVO_ANALITICO_COM_LIMITACOES",
+    "as_of_date_brt": "2026-12-18",
+    "path": "AUDITORIAS/F360-AUD-HIST-LIGAS-20261218/README.md",
+    "base_preserved": 5966,
+    "eligible_games": 4775,
+    "reproduced_signals": 49062,
+    "hits": 34630,
+    "errors": 14432,
+    "abster": 8238,
+    "nd_ineligible_cells": 14292,
+    "result_pending": 0,
+    "leagues_cataloged": 15,
+    "leagues_evaluated": 14,
+    "league_season_groups": 24,
+    "documented_season_groups": 23,
+    "core_TS_parity_cells": 57300,
+    "core_TS_differences": 0,
+    "native_end_to_end": false,
+    "vintage_verified": false,
+    "models_changed": false,
+    "filters_promoted": false,
+    "recency_block_preserved": true,
+    "drive_folder": "https://drive.google.com/drive/folders/1XA85Ao1i4BdudXU7sPuZ3vXvO4w5VkrX",
+    "pdf": "https://drive.google.com/file/d/1G2c3iAf3IgaOK2YI2YubUfDCnr2Fc2N5/view?usp=drivesdk",
+    "xlsx": "https://docs.google.com/spreadsheets/d/11KaY0GiXwozmiJlv-Bos1jGv8A20DHId/edit?usp=drivesdk&ouid=116165943672446633954&rtpof=true&sd=true",
+    "recent_documental_preserved": {
+      "games": 86,
+      "signals": 919,
+      "hits": 651,
+      "errors": 268
+    },
+    "merge": false,
+    "deploy": false
   }
 }
