@@ -1,0 +1,82 @@
+[
+ {
+  "registro": "F360-PRE-20261204-TELSTAR-GRONINGEN",
+  "liga": "Eredivisie Holanda 2026/27",
+  "data": "2026-12-04",
+  "hora_brt": "16:00",
+  "mandante": "Telstar",
+  "visitante": "Groningen",
+  "mandante_base": "Telstar",
+  "visitante_base": "Groningen"
+ },
+ {
+  "registro": "F360-PRE-20261204-BAYERN-PADERBORN",
+  "liga": "Bundesliga 2026/27",
+  "data": "2026-12-04",
+  "hora_brt": "16:30",
+  "mandante": "Bayern",
+  "visitante": "Paderborn",
+  "mandante_base": "Bayern",
+  "visitante_base": "Paderborn"
+ },
+ {
+  "registro": "F360-PRE-20261204-BOLOGNA-ASROMA",
+  "liga": "Serie A italiana 2026/27",
+  "data": "2026-12-04",
+  "hora_brt": "16:45",
+  "mandante": "Bologna",
+  "visitante": "AS Roma",
+  "mandante_base": "Bologna",
+  "visitante_base": "AS Roma"
+ },
+ {
+  "registro": "F360-PRE-20261204-TOULOUSE-PSG",
+  "liga": "Ligue 1 francesa 2026/27",
+  "data": "2026-12-04",
+  "hora_brt": "16:45",
+  "mandante": "Toulouse",
+  "visitante": "PSG",
+  "mandante_base": "Toulouse",
+  "visitante_base": "PSG"
+ },
+ {
+  "registro": "F360-PRE-20261204-ALAVES-ESPANYOL",
+  "liga": "La Liga espanhola 2026/27",
+  "data": "2026-12-04",
+  "hora_brt": "17:00",
+  "mandante": "Alavés",
+  "visitante": "Espanyol",
+  "mandante_base": "Alavés",
+  "visitante_base": "Espanyol"
+ },
+ {
+  "registro": "F360-PRE-20261204-SPORTING-MARITIMO",
+  "liga": "Liga Portugal 2026/27",
+  "data": "2026-12-04",
+  "hora_brt": "17:15",
+  "mandante": "Sporting",
+  "visitante": "Marítimo",
+  "mandante_base": "Sporting",
+  "visitante_base": "Marítimo"
+ },
+ {
+  "registro": "F360-PRE-20261204-ALAHLI-ALFAYSALY",
+  "liga": "Saudi Pro League 2026/27",
+  "data": "2026-12-04",
+  "hora_brt": "12:15",
+  "mandante": "Al Ahli",
+  "visitante": "Al Faysaly",
+  "mandante_base": "Al Ahli",
+  "visitante_base": "Al Faysaly"
+ },
+ {
+  "registro": "F360-PRE-20261204-ALNASSR-ALQADSIAH",
+  "liga": "Saudi Pro League 2026/27",
+  "data": "2026-12-04",
+  "hora_brt": "14:30",
+  "mandante": "Al Nassr",
+  "visitante": "Al-Qadsiah",
+  "mandante_base": "Al Nassr|Al Nassr Riyadh",
+  "visitante_base": "Al-Qadsiah"
+ }
+]

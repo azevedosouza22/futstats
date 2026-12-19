@@ -1,0 +1,352 @@
+[
+ {
+  "registro": "F360-PRE-20261205-CHELSEA-LIVERPOOL",
+  "liga": "Premier League inglesa 2026/27",
+  "data": "2026-12-05",
+  "hora_brt": "09:30",
+  "mandante": "Chelsea",
+  "visitante": "Liverpool",
+  "mandante_base": "Chelsea",
+  "visitante_base": "Liverpool"
+ },
+ {
+  "registro": "F360-PRE-20261205-MANCHESTER-COVENTRY",
+  "liga": "Premier League inglesa 2026/27",
+  "data": "2026-12-05",
+  "hora_brt": "12:00",
+  "mandante": "Manchester Utd",
+  "visitante": "Coventry",
+  "mandante_base": "Manchester Utd",
+  "visitante_base": "Coventry"
+ },
+ {
+  "registro": "F360-PRE-20261205-ASTONVILLA-CRYSTALPAL",
+  "liga": "Premier League inglesa 2026/27",
+  "data": "2026-12-05",
+  "hora_brt": "12:00",
+  "mandante": "Aston Villa",
+  "visitante": "Crystal Palace",
+  "mandante_base": "Aston Villa",
+  "visitante_base": "Crystal Palace"
+ },
+ {
+  "registro": "F360-PRE-20261205-BOURNEMOUT-HULL",
+  "liga": "Premier League inglesa 2026/27",
+  "data": "2026-12-05",
+  "hora_brt": "12:00",
+  "mandante": "Bournemouth",
+  "visitante": "Hull",
+  "mandante_base": "Bournemouth",
+  "visitante_base": "Hull"
+ },
+ {
+  "registro": "F360-PRE-20261205-LEEDS-IPSWICH",
+  "liga": "Premier League inglesa 2026/27",
+  "data": "2026-12-05",
+  "hora_brt": "12:00",
+  "mandante": "Leeds",
+  "visitante": "Ipswich",
+  "mandante_base": "Leeds",
+  "visitante_base": "Ipswich"
+ },
+ {
+  "registro": "F360-PRE-20261205-NOTTINGHAM-BRIGHTON",
+  "liga": "Premier League inglesa 2026/27",
+  "data": "2026-12-05",
+  "hora_brt": "14:30",
+  "mandante": "Nottingham",
+  "visitante": "Brighton",
+  "mandante_base": "Nottingham",
+  "visitante_base": "Brighton"
+ },
+ {
+  "registro": "F360-PRE-20261205-BRENTFORD-MANCHESTER",
+  "liga": "Premier League inglesa 2026/27",
+  "data": "2026-12-05",
+  "hora_brt": "17:00",
+  "mandante": "Brentford",
+  "visitante": "Manchester City",
+  "mandante_base": "Brentford",
+  "visitante_base": "Manchester City"
+ },
+ {
+  "registro": "F360-PRE-20261205-RACINGSANT-ACORUNA",
+  "liga": "La Liga espanhola 2026/27",
+  "data": "2026-12-05",
+  "hora_brt": "10:00",
+  "mandante": "Racing Santander",
+  "visitante": "A Coruna",
+  "mandante_base": "Racing Santander",
+  "visitante_base": "A Coruna"
+ },
+ {
+  "registro": "F360-PRE-20261205-RAYOVALLEC-LEVANTE",
+  "liga": "La Liga espanhola 2026/27",
+  "data": "2026-12-05",
+  "hora_brt": "12:15",
+  "mandante": "Rayo Vallecano",
+  "visitante": "Levante",
+  "mandante_base": "Rayo Vallecano",
+  "visitante_base": "Levante"
+ },
+ {
+  "registro": "F360-PRE-20261205-VILLARREAL-REALSOCIED",
+  "liga": "La Liga espanhola 2026/27",
+  "data": "2026-12-05",
+  "hora_brt": "14:30",
+  "mandante": "Villarreal",
+  "visitante": "Real Sociedad",
+  "mandante_base": "Villarreal",
+  "visitante_base": "Real Sociedad"
+ },
+ {
+  "registro": "F360-PRE-20261205-BARCELONA-CELTADEVIG",
+  "liga": "La Liga espanhola 2026/27",
+  "data": "2026-12-05",
+  "hora_brt": "17:00",
+  "mandante": "Barcelona",
+  "visitante": "Celta de Vigo",
+  "mandante_base": "Barcelona",
+  "visitante_base": "Celta de Vigo"
+ },
+ {
+  "registro": "F360-PRE-20261205-RBLEIPZIG-MAINZ",
+  "liga": "Bundesliga 2026/27",
+  "data": "2026-12-05",
+  "hora_brt": "11:30",
+  "mandante": "RB Leipzig",
+  "visitante": "Mainz",
+  "mandante_base": "RB Leipzig",
+  "visitante_base": "Mainz"
+ },
+ {
+  "registro": "F360-PRE-20261205-LEVERKUSEN-MONCHENGLA",
+  "liga": "Bundesliga 2026/27",
+  "data": "2026-12-05",
+  "hora_brt": "11:30",
+  "mandante": "Leverkusen",
+  "visitante": "Monchengladbach",
+  "mandante_base": "Leverkusen",
+  "visitante_base": "Monchengladbach"
+ },
+ {
+  "registro": "F360-PRE-20261205-FREIBURG-HOFFENHEIM",
+  "liga": "Bundesliga 2026/27",
+  "data": "2026-12-05",
+  "hora_brt": "11:30",
+  "mandante": "Freiburg",
+  "visitante": "Hoffenheim",
+  "mandante_base": "Freiburg",
+  "visitante_base": "Hoffenheim"
+ },
+ {
+  "registro": "F360-PRE-20261205-AUGSBURG-KOLN",
+  "liga": "Bundesliga 2026/27",
+  "data": "2026-12-05",
+  "hora_brt": "11:30",
+  "mandante": "Augsburg",
+  "visitante": "Köln",
+  "mandante_base": "Augsburg",
+  "visitante_base": "Köln"
+ },
+ {
+  "registro": "F360-PRE-20261205-UNIONBERLI-HAMBURGERS",
+  "liga": "Bundesliga 2026/27",
+  "data": "2026-12-05",
+  "hora_brt": "11:30",
+  "mandante": "Union Berlin",
+  "visitante": "Hamburger SV",
+  "mandante_base": "Union Berlin",
+  "visitante_base": "Hamburger SV"
+ },
+ {
+  "registro": "F360-PRE-20261205-FRANKFURT-BREMEN",
+  "liga": "Bundesliga 2026/27",
+  "data": "2026-12-05",
+  "hora_brt": "14:30",
+  "mandante": "Frankfurt",
+  "visitante": "Bremen",
+  "mandante_base": "Frankfurt",
+  "visitante_base": "Bremen"
+ },
+ {
+  "registro": "F360-PRE-20261205-MONZA-COMO",
+  "liga": "Serie A italiana 2026/27",
+  "data": "2026-12-05",
+  "hora_brt": "11:00",
+  "mandante": "Monza",
+  "visitante": "Como",
+  "mandante_base": "Monza",
+  "visitante_base": "Como"
+ },
+ {
+  "registro": "F360-PRE-20261205-FROSINONE-INTER",
+  "liga": "Serie A italiana 2026/27",
+  "data": "2026-12-05",
+  "hora_brt": "14:00",
+  "mandante": "Frosinone",
+  "visitante": "Inter",
+  "mandante_base": "Frosinone",
+  "visitante_base": "Inter"
+ },
+ {
+  "registro": "F360-PRE-20261205-NAPOLI-LECCE",
+  "liga": "Serie A italiana 2026/27",
+  "data": "2026-12-05",
+  "hora_brt": "16:45",
+  "mandante": "Napoli",
+  "visitante": "Lecce",
+  "mandante_base": "Napoli",
+  "visitante_base": "Lecce"
+ },
+ {
+  "registro": "F360-PRE-20261205-LILLE-AUXERRE",
+  "liga": "Ligue 1 francesa 2026/27",
+  "data": "2026-12-05",
+  "hora_brt": "13:15",
+  "mandante": "Lille",
+  "visitante": "Auxerre",
+  "mandante_base": "Lille",
+  "visitante_base": "Auxerre"
+ },
+ {
+  "registro": "F360-PRE-20261205-LENS-LEHAVRE",
+  "liga": "Ligue 1 francesa 2026/27",
+  "data": "2026-12-05",
+  "hora_brt": "16:45",
+  "mandante": "Lens",
+  "visitante": "Le Havre",
+  "mandante_base": "Lens",
+  "visitante_base": "Le Havre"
+ },
+ {
+  "registro": "F360-PRE-20261205-MONACO-ANGERS",
+  "liga": "Ligue 1 francesa 2026/27",
+  "data": "2026-12-05",
+  "hora_brt": "16:45",
+  "mandante": "Monaco",
+  "visitante": "Angers",
+  "mandante_base": "Monaco",
+  "visitante_base": "Angers"
+ },
+ {
+  "registro": "F360-PRE-20261205-PARISFC-LEMANS",
+  "liga": "Ligue 1 francesa 2026/27",
+  "data": "2026-12-05",
+  "hora_brt": "16:45",
+  "mandante": "Paris FC",
+  "visitante": "Le Mans",
+  "mandante_base": "Paris FC",
+  "visitante_base": "Le Mans"
+ },
+ {
+  "registro": "F360-PRE-20261205-STRASBOURG-LORIENT",
+  "liga": "Ligue 1 francesa 2026/27",
+  "data": "2026-12-05",
+  "hora_brt": "16:45",
+  "mandante": "Strasbourg",
+  "visitante": "Lorient",
+  "mandante_base": "Strasbourg",
+  "visitante_base": "Lorient"
+ },
+ {
+  "registro": "F360-PRE-20261205-NACIONAL-BENFICA",
+  "liga": "Liga Portugal 2026/27",
+  "data": "2026-12-05",
+  "hora_brt": "12:30",
+  "mandante": "Nacional",
+  "visitante": "Benfica",
+  "mandante_base": "Nacional",
+  "visitante_base": "Benfica"
+ },
+ {
+  "registro": "F360-PRE-20261205-SANTACLARA-PORTO",
+  "liga": "Liga Portugal 2026/27",
+  "data": "2026-12-05",
+  "hora_brt": "15:00",
+  "mandante": "Santa Clara",
+  "visitante": "Porto",
+  "mandante_base": "Santa Clara",
+  "visitante_base": "Porto"
+ },
+ {
+  "registro": "F360-PRE-20261205-BRAGA-AROUCA",
+  "liga": "Liga Portugal 2026/27",
+  "data": "2026-12-05",
+  "hora_brt": "17:30",
+  "mandante": "Braga",
+  "visitante": "Arouca",
+  "mandante_base": "Braga",
+  "visitante_base": "Arouca"
+ },
+ {
+  "registro": "F360-PRE-20261205-WILLEMII-FEYENOORD",
+  "liga": "Eredivisie Holanda 2026/27",
+  "data": "2026-12-05",
+  "hora_brt": "12:30",
+  "mandante": "Willem II",
+  "visitante": "Feyenoord",
+  "mandante_base": "Willem II",
+  "visitante_base": "Feyenoord"
+ },
+ {
+  "registro": "F360-PRE-20261205-SPARTAROTT-NIJMEGEN",
+  "liga": "Eredivisie Holanda 2026/27",
+  "data": "2026-12-05",
+  "hora_brt": "14:45",
+  "mandante": "Sparta Rotterdam",
+  "visitante": "Nijmegen",
+  "mandante_base": "Sparta Rotterdam",
+  "visitante_base": "Nijmegen"
+ },
+ {
+  "registro": "F360-PRE-20261205-ALKMAAR-PSV",
+  "liga": "Eredivisie Holanda 2026/27",
+  "data": "2026-12-05",
+  "hora_brt": "16:00",
+  "mandante": "Alkmaar",
+  "visitante": "PSV",
+  "mandante_base": "Alkmaar",
+  "visitante_base": "PSV"
+ },
+ {
+  "registro": "F360-PRE-20261205-SITTARD-ZWOLLE",
+  "liga": "Eredivisie Holanda 2026/27",
+  "data": "2026-12-05",
+  "hora_brt": "17:00",
+  "mandante": "Sittard",
+  "visitante": "Zwolle",
+  "mandante_base": "Sittard",
+  "visitante_base": "Zwolle"
+ },
+ {
+  "registro": "F360-PRE-20261205-BASAKSEHIR-FENERBAHCE",
+  "liga": "Super Lig Turquia 2026/27",
+  "data": "2026-12-05",
+  "hora_brt": "13:00",
+  "mandante": "Basaksehir",
+  "visitante": "Fenerbahce",
+  "mandante_base": "Basaksehir",
+  "visitante_base": "Fenerbahce"
+ },
+ {
+  "registro": "F360-PRE-20261205-ALFAYHA-ALFATEH",
+  "liga": "Saudi Pro League 2026/27",
+  "data": "2026-12-05",
+  "hora_brt": "09:15",
+  "mandante": "Al-Fayha",
+  "visitante": "Al-Fateh",
+  "mandante_base": "Al-Fayha",
+  "visitante_base": "Al-Fateh"
+ },
+ {
+  "registro": "F360-PRE-20261205-ALRIYADH-ALHAZEM",
+  "liga": "Saudi Pro League 2026/27",
+  "data": "2026-12-05",
+  "hora_brt": "11:40",
+  "mandante": "Al Riyadh",
+  "visitante": "Al Hazem",
+  "mandante_base": "Al Riyadh",
+  "visitante_base": "Al Hazem"
+ }
+]

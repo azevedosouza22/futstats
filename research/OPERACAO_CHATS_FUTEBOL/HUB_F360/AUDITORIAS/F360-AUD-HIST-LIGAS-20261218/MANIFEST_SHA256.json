@@ -1,0 +1,251 @@
+{
+  "id": "F360-AUD-HIST-LIGAS-20261218",
+  "status": "CONCLUIDO_ANALITICO_COM_LIMITACOES_EXPLICITAS",
+  "as_of_brt": "2026-12-18",
+  "source_branch_head": "a28c088da8ebfe74fc71eb794f90b665aaf08f43",
+  "original_base_games": 5966,
+  "base_after": 5966,
+  "base_unchanged": true,
+  "source_base_sha256": "a1791b8c27549a9754cb8c9baf6ff38329e5fa35a529647b6380489968bc417e",
+  "source_base_drive": "https://drive.google.com/file/d/1SpY0qx_oILkCFIISNZDjMXRILZzyVzku/view",
+  "ligas_catalogadas": 15,
+  "ligas_avaliadas": 14,
+  "grupos_liga_temporada": 24,
+  "grupos_temporada_documentada": 23,
+  "eligible_games": 4775,
+  "reproduced_signals": 49062,
+  "hits": 34630,
+  "errors": 14432,
+  "abster": 8238,
+  "ineligible_games": 1191,
+  "insufficient_window": 1188,
+  "scope_exclusions": 3,
+  "nd_ineligible_cells": 14292,
+  "result_pending_eligible_signals": 0,
+  "raw_date_alerts": 598,
+  "frozen_predictions_sha256": "0ab613beee08cf430300cbbc383df36e6634abe8f9bfff6084f2bd95da0416c9",
+  "protocol_sha256": "3f2ef37f056a0cc239c6241bb0bb20080591838c11059758ab3a8f641fb57858",
+  "core_original_git_blob": "b39e8a8a7e90b1016f3d6367a175f9838416f21c",
+  "core_parity_cells": 57300,
+  "core_differences": 0,
+  "native_ui_end_to_end_certified": false,
+  "vintage_verified": false,
+  "calendar_complete_verified": false,
+  "recent_documental_preserved": {
+    "games": 86,
+    "signals": 919,
+    "hits": 651,
+    "errors": 268,
+    "abster": 113,
+    "late_excluded": 12
+  },
+  "drive_folder": "https://drive.google.com/drive/folders/1XA85Ao1i4BdudXU7sPuZ3vXvO4w5VkrX",
+  "software": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "matplotlib": "3.10.8",
+    "workbook_author": "Artifact Tool JS",
+    "native_validation": "LibreOfficeDev26.8",
+    "microsoft_excel_tested": false
+  },
+  "files": [
+    {
+      "name": "RELATORIO_EXECUTIVO_POR_LIGA.pdf",
+      "bytes": 1058208,
+      "sha256": "97fa6deb1e51cf88de9b42ec9a4a35eb9381f19d11fd42a1d5e945db4f8ddabf",
+      "drive": {
+        "id": "1G2c3iAf3IgaOK2YI2YubUfDCnr2Fc2N5",
+        "url": "https://drive.google.com/file/d/1G2c3iAf3IgaOK2YI2YubUfDCnr2Fc2N5/view?usp=drivesdk",
+        "title": "RELATORIO_EXECUTIVO_POR_LIGA.pdf"
+      }
+    },
+    {
+      "name": "AUDITORIA_HISTORICA_COMPLETA.xlsx",
+      "bytes": 7261080,
+      "sha256": "3dee3b2b8ee51eb713f1e7db72e4e2b372b61f1a2ba76bdea5d806c652db931b",
+      "drive": {
+        "id": "11KaY0GiXwozmiJlv-Bos1jGv8A20DHId",
+        "url": "https://docs.google.com/spreadsheets/d/11KaY0GiXwozmiJlv-Bos1jGv8A20DHId/edit?usp=drivesdk&ouid=116165943672446633954&rtpof=true&sd=true",
+        "title": "AUDITORIA_HISTORICA_COMPLETA.xlsx"
+      }
+    },
+    {
+      "name": "RANKING_LIGAS_IC95.csv",
+      "bytes": 14670,
+      "sha256": "c5dae71f6598cf464c75ff28bd88dbaede6a62551d292089925a130eef13335c",
+      "drive": {
+        "id": "1bOblFcyj5Z5A_HuK6HtVwt1rD0T8MtUB",
+        "url": "https://drive.google.com/file/d/1bOblFcyj5Z5A_HuK6HtVwt1rD0T8MtUB/view?usp=drivesdk",
+        "title": "RANKING_LIGAS_IC95.csv"
+      }
+    },
+    {
+      "name": "RANKING_LIGA_MERCADO_PERIODO.csv",
+      "bytes": 752442,
+      "sha256": "a04a3080428169fad4aa9d4c8879e2937a6237e93b85602eb327282be44e5a56",
+      "drive": {
+        "id": "1wZAEDFs2ezNCtQ1SpmcFKEXLFkIhHoPN",
+        "url": "https://drive.google.com/file/d/1wZAEDFs2ezNCtQ1SpmcFKEXLFkIhHoPN/view?usp=drivesdk",
+        "title": "RANKING_LIGA_MERCADO_PERIODO.csv"
+      }
+    },
+    {
+      "name": "RANKING_LV4_VS_ELITE.csv",
+      "bytes": 62035,
+      "sha256": "cfa2fa7588c1f33ec15cc4abc5808db715a9c1f672cde59f80763a9f84b52f26",
+      "drive": {
+        "id": "1yad7HW7H_nfZn0hE7p_q1Vo1sWo-FV6-",
+        "url": "https://drive.google.com/file/d/1yad7HW7H_nfZn0hE7p_q1Vo1sWo-FV6-/view?usp=drivesdk",
+        "title": "RANKING_LV4_VS_ELITE.csv"
+      }
+    },
+    {
+      "name": "MATRIZ_DESEMPENHO_MAPA_CALOR.png",
+      "bytes": 335900,
+      "sha256": "16a0054382c2ecbbf263a530e27407d01f2a0f812cfae201572afc9fa086f50a",
+      "drive": {
+        "id": "1HkTK6blB83nC1qhcD3zqt2Biuqka8oH9",
+        "url": "https://drive.google.com/file/d/1HkTK6blB83nC1qhcD3zqt2Biuqka8oH9/view?usp=drivesdk",
+        "title": "MATRIZ_DESEMPENHO_MAPA_CALOR.png"
+      }
+    },
+    {
+      "name": "RANKING_VISUAL_LIGAS_IC95.png",
+      "bytes": 242646,
+      "sha256": "25c1e43274643d342e02f65ce0efab71dcd1c36ace2daedafa1001446ad6f8c2",
+      "drive": {
+        "id": "10vEswfdHqqej8sUzEzQTrdjtT6K_JhUk",
+        "url": "https://drive.google.com/file/d/10vEswfdHqqej8sUzEzQTrdjtT6K_JhUk/view?usp=drivesdk",
+        "title": "RANKING_VISUAL_LIGAS_IC95.png"
+      }
+    },
+    {
+      "name": "AUDITORIA_INDIVIDUAL_HISTORICA.csv",
+      "bytes": 36329208,
+      "sha256": "6abf88001dd97a58e52ce7432f401d4c8b21dc73f4672d45783f88cfa8250eaf",
+      "drive": {
+        "id": "1PDLP-BwMfKyiC5wyMVG7kBEqp8OQ2ysP",
+        "url": "https://drive.google.com/file/d/1PDLP-BwMfKyiC5wyMVG7kBEqp8OQ2ysP/view?usp=drivesdk",
+        "title": "AUDITORIA_INDIVIDUAL_HISTORICA.csv"
+      }
+    },
+    {
+      "name": "RELATORIO_ROBUSTEZ_E_LIMITACOES.md",
+      "bytes": 5810,
+      "sha256": "c992c450181cd0cb4e2cd0bbaee9d9ea774758e8b67b172ae6d38d0b1a9273b9",
+      "drive": {
+        "id": "1s6eCd7CEMaCbWLutCDu3tGCgLkE6MBpY",
+        "url": "https://docs.google.com/document/d/1s6eCd7CEMaCbWLutCDu3tGCgLkE6MBpY/edit?usp=drivesdk&ouid=116165943672446633954&rtpof=true&sd=true",
+        "title": "RELATORIO_ROBUSTEZ_E_LIMITACOES.md"
+      }
+    },
+    {
+      "name": "METODOLOGIA_REPRODUCAO_TEMPORAL.md",
+      "bytes": 6250,
+      "sha256": "4f4ee489aaca73060a4f625807aad91174945780886a4dcfa8fd447600392700",
+      "drive": {
+        "id": "1WUZQInF09QxexfXcgoMxKo-fMO1kgrcd",
+        "url": "https://docs.google.com/document/d/1WUZQInF09QxexfXcgoMxKo-fMO1kgrcd/edit?usp=drivesdk&ouid=116165943672446633954&rtpof=true&sd=true",
+        "title": "METODOLOGIA_REPRODUCAO_TEMPORAL.md"
+      }
+    },
+    {
+      "name": "F360_SUPLEMENTOS_E_REPRODUCAO.zip",
+      "bytes": 5569601,
+      "sha256": "edda8852a6e501e932428ca9bbb30cd33c1d4715136d81f28ff6430c3d2eaca2",
+      "drive": {
+        "id": "1CnAktsf_D0MEcx3VU4dAeuC1IdJre7On",
+        "url": "https://drive.google.com/file/d/1CnAktsf_D0MEcx3VU4dAeuC1IdJre7On/view?usp=drivesdk",
+        "title": "F360_SUPLEMENTOS_E_REPRODUCAO.zip"
+      }
+    },
+    {
+      "name": "RESULTADOS.json",
+      "bytes": 12939,
+      "sha256": "d00164d8da29ea1355a2fc2e007b9414c2cb9079c43c3aec81a1a02e04e02a76",
+      "drive": {
+        "id": "14q111Vy7MBGPResNd-BcmyJirmxX8oME",
+        "url": "https://drive.google.com/file/d/14q111Vy7MBGPResNd-BcmyJirmxX8oME/view?usp=drivesdk",
+        "title": "RESULTADOS.json"
+      }
+    },
+    {
+      "name": "PROTOCOLO.json",
+      "bytes": 1529,
+      "sha256": "3f2ef37f056a0cc239c6241bb0bb20080591838c11059758ab3a8f641fb57858"
+    },
+    {
+      "name": "PARIDADE_CORE_TS.json",
+      "bytes": 370,
+      "sha256": "8f55c5367cdcb87f3b399ccec142ac74d4a3a6a6b9cc78c549a39dd34aa0d77a"
+    },
+    {
+      "name": "VALIDACAO_INDEPENDENTE.json",
+      "bytes": 503,
+      "sha256": "f73a6908af9d161d0066716a5770acda3bc3a1c3b64462b5095587232464db1a"
+    },
+    {
+      "name": "WORKBOOK_VALIDACAO_FINAL.json",
+      "bytes": 438,
+      "sha256": "7adb9d6beaad330d9e67f642914459e15b375573991cd3d0ff7d523c231a8f90"
+    },
+    {
+      "name": "VALIDACAO_NATIVA_LIBREOFFICE.json",
+      "bytes": 291,
+      "sha256": "f9ed907908b3a86d6ff92a681cf487b87d5cedfd9a73f13ed369ed82e726c49f"
+    },
+    {
+      "name": "PREVISOES_RETROSPECTIVAS_CONGELADAS.csv",
+      "bytes": 26757014,
+      "sha256": "0ab613beee08cf430300cbbc383df36e6634abe8f9bfff6084f2bd95da0416c9"
+    },
+    {
+      "name": "analisar.py",
+      "bytes": 23379,
+      "sha256": "3bb5c254aedd9acbe4a5f77cc422f8f0d055db3fea6c47564f5502b7eade7b86"
+    },
+    {
+      "name": "paridade.mjs",
+      "bytes": 2814,
+      "sha256": "361e8ca55ade9f59e2d3f33e4fa0d3c779d003212d7f2ea161f8dc1c93db0f17"
+    },
+    {
+      "name": "relatorios.py",
+      "bytes": 31213,
+      "sha256": "714b4b31d5251867f1da9c7ec6665f16f2550f413cb408b6ecf965f06ba1ad05"
+    },
+    {
+      "name": "verificar.py",
+      "bytes": 3081,
+      "sha256": "940cf2b42c5d8f6767e7466a70e68e9a688fbfab2f41ae8fe41a6beba2292375"
+    },
+    {
+      "name": "workbook.mjs",
+      "bytes": 16606,
+      "sha256": "539e1dd4eceae8174dcba0074d057c55646bc9166b8a8cc14ce326dcaf4d0710"
+    },
+    {
+      "name": "montar_xlsx.py",
+      "bytes": 6789,
+      "sha256": "145ae7b7d304e6df15ba4bf347ba36f745237f7050e5d7cb6765ecfc17050361"
+    }
+  ],
+  "self_hash_excluded": true,
+  "models_changed": false,
+  "new_filters_promoted": false,
+  "training_or_optimization": false,
+  "recency_block_preserved": true,
+  "production_changed": false,
+  "personal_659_preserved": true,
+  "merge": false,
+  "deploy": false,
+  "roi": null,
+  "limitations": [
+    "Snapshot sem vintage autenticado",
+    "598 alertas de data; guardas data/titulo aplicadas",
+    "Calendarios integrais e identidades nao rehomologados",
+    "Amostras historicas curtas Turquia7 Holanda7 Dinamarca9",
+    "Comparacoes exploratorias; grades e composicao diferentes no documental recente"
+  ]
+}

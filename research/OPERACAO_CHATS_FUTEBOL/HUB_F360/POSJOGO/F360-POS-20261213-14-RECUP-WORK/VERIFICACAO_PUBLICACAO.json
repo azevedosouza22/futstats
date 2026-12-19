@@ -1,0 +1,21 @@
+{
+  "required_github_files": 9,
+  "github_hashes_match": true,
+  "required_drive_files_plus_full_base": 10,
+  "drive_sha256_match": true,
+  "frozen_studies_unchanged": true,
+  "checks": {
+    "period": 368,
+    "team_total": 552,
+    "sot": 276
+  },
+  "base": {
+    "before": 5913,
+    "new": 46,
+    "after": 5959
+  },
+  "reference_commit": "9204b92ae1f43dae3098976442b475eac4f879a9",
+  "models_changed": false,
+  "merge": false,
+  "deploy": false
+}

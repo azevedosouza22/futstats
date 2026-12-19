@@ -1,0 +1,49 @@
+﻿jogo_key,equipe,lado_alvo,mercado,periodo,ids,adversarios,valores,media_producao,desvio_padrao,n_casa,media_casa,n_fora,media_fora,valor_real,media_total_congelada,linha,resultado
+F360-13DEC-08,Willem II,mandante,Finalizações,FT,Ozt1SjI6;zwSnE0cd;Ia0df66N;86lT3JwK;Uy5xetuq,Groningen;Twente;Zwolle;PSV;Cambuur,8;2;13;4;11,7.6,4.615,2,12,3,4.667,6,31,28.5,ERRO
+F360-13DEC-08,Den Haag,visitante,Finalizações,FT,rcvoWYIs;Wtw9Lr5M;6cfT85LG;QPqNhgVI;zZ7pgK9e,Utrecht;Ajax;Sparta Rotterdam;Zwolle;Heerenveen,22;4;13;12;22,14.6,7.603,3,19,2,8,15,31,28.5,ERRO
+F360-13DEC-08,Willem II,mandante,Finalizações,1T,Ozt1SjI6;zwSnE0cd;Ia0df66N;86lT3JwK;Uy5xetuq,Groningen;Twente;Zwolle;PSV;Cambuur,6;1;7;0;6,4,3.24,2,6.5,3,2.333,2,14.8,13.5,ERRO
+F360-13DEC-08,Den Haag,visitante,Finalizações,1T,rcvoWYIs;Wtw9Lr5M;6cfT85LG;QPqNhgVI;zZ7pgK9e,Utrecht;Ajax;Sparta Rotterdam;Zwolle;Heerenveen,8;1;3;4;8,4.8,3.114,3,6.333,2,2.5,6,14.8,13.5,ERRO
+F360-13DEC-08,Willem II,mandante,Finalizações,2T,Ozt1SjI6;zwSnE0cd;Ia0df66N;86lT3JwK;Uy5xetuq,Groningen;Twente;Zwolle;PSV;Cambuur,2;1;6;4;5,3.6,2.074,2,5.5,3,2.333,4,16.2,14.5,ERRO
+F360-13DEC-08,Den Haag,visitante,Finalizações,2T,rcvoWYIs;Wtw9Lr5M;6cfT85LG;QPqNhgVI;zZ7pgK9e,Utrecht;Ajax;Sparta Rotterdam;Zwolle;Heerenveen,14;3;10;8;14,9.8,4.604,3,12.667,2,5.5,9,16.2,14.5,ERRO
+F360-13DEC-08,Willem II,mandante,Escanteios,FT,Ozt1SjI6;zwSnE0cd;Ia0df66N;86lT3JwK;Uy5xetuq,Groningen;Twente;Zwolle;PSV;Cambuur,1;0;2;1;13,3.4,5.413,2,7.5,3,0.667,0,10.4,8.5,ERRO
+F360-13DEC-08,Den Haag,visitante,Escanteios,FT,rcvoWYIs;Wtw9Lr5M;6cfT85LG;QPqNhgVI;zZ7pgK9e,Utrecht;Ajax;Sparta Rotterdam;Zwolle;Heerenveen,4;3;5;2;8,4.4,2.302,3,5.667,2,2.5,5,10.4,8.5,ERRO
+F360-13DEC-08,Willem II,mandante,Escanteios,1T,Ozt1SjI6;zwSnE0cd;Ia0df66N;86lT3JwK;Uy5xetuq,Groningen;Twente;Zwolle;PSV;Cambuur,1;0;0;0;5,1.2,2.168,2,2.5,3,0.333,0,5.4,4.5,ERRO
+F360-13DEC-08,Den Haag,visitante,Escanteios,1T,rcvoWYIs;Wtw9Lr5M;6cfT85LG;QPqNhgVI;zZ7pgK9e,Utrecht;Ajax;Sparta Rotterdam;Zwolle;Heerenveen,2;1;4;1;4,2.4,1.517,3,3.333,2,1,3,5.4,4.5,ERRO
+F360-13DEC-08,Willem II,mandante,Escanteios,2T,Ozt1SjI6;zwSnE0cd;Ia0df66N;86lT3JwK;Uy5xetuq,Groningen;Twente;Zwolle;PSV;Cambuur,0;0;2;1;8,2.2,3.347,2,5,3,0.333,0,5,3.5,ERRO
+F360-13DEC-08,Den Haag,visitante,Escanteios,2T,rcvoWYIs;Wtw9Lr5M;6cfT85LG;QPqNhgVI;zZ7pgK9e,Utrecht;Ajax;Sparta Rotterdam;Zwolle;Heerenveen,2;2;1;1;4,2,1.225,3,2.333,2,1.5,2,5,3.5,ERRO
+F360-13DEC-20,Bodo/Glimt,mandante,Finalizações,FT,Ueb0KAF7;rP7Q7XV1;bVd89Yqh;4vI2ZWRs;W485gMgf,Molde;Tromso;Viking;Valerenga;HamKam,14;9;12;26;17,15.6,6.504,2,19,3,13.333,17,33.1,29.5,ERRO
+F360-13DEC-20,Sarpsborg 08,visitante,Finalizações,FT,d2jnrE7E;d8qqefnd;4jr3b8yi;fTWpnABm;p8Yv8L8m,Lilleström;HamKam;Kristiansund;Aalesund;Rosenborg,31;13;23;34;14,23,9.566,4,25.5,1,13,8,33.1,29.5,ERRO
+F360-13DEC-20,Bodo/Glimt,mandante,Finalizações,1T,Ueb0KAF7;rP7Q7XV1;bVd89Yqh;4vI2ZWRs;W485gMgf,Molde;Tromso;Viking;Valerenga;HamKam,3;6;12;11;9,8.2,3.701,2,11.5,3,6,12,16.1,13.5,ACERTO
+F360-13DEC-20,Sarpsborg 08,visitante,Finalizações,1T,d2jnrE7E;d8qqefnd;4jr3b8yi;fTWpnABm;p8Yv8L8m,Lilleström;HamKam;Kristiansund;Aalesund;Rosenborg,22;10;11;11;7,12.2,5.718,4,12.75,1,10,2,16.1,13.5,ACERTO
+F360-13DEC-20,Bodo/Glimt,mandante,Finalizações,2T,Ueb0KAF7;rP7Q7XV1;bVd89Yqh;4vI2ZWRs;W485gMgf,Molde;Tromso;Viking;Valerenga;HamKam,11;3;0;15;8,7.4,6.025,2,7.5,3,7.333,5,17,15.5,ERRO
+F360-13DEC-20,Sarpsborg 08,visitante,Finalizações,2T,d2jnrE7E;d8qqefnd;4jr3b8yi;fTWpnABm;p8Yv8L8m,Lilleström;HamKam;Kristiansund;Aalesund;Rosenborg,9;3;12;23;7,10.8,7.563,4,12.75,1,3,6,17,15.5,ERRO
+F360-13DEC-20,Bodo/Glimt,mandante,Escanteios,FT,Ueb0KAF7;rP7Q7XV1;bVd89Yqh;4vI2ZWRs;W485gMgf,Molde;Tromso;Viking;Valerenga;HamKam,6;4;5;10;5,6,2.345,2,7.5,3,5,3,12.4,10.5,ERRO
+F360-13DEC-20,Sarpsborg 08,visitante,Escanteios,FT,d2jnrE7E;d8qqefnd;4jr3b8yi;fTWpnABm;p8Yv8L8m,Lilleström;HamKam;Kristiansund;Aalesund;Rosenborg,9;5;9;20;7,10,5.831,4,11.25,1,5,6,12.4,10.5,ERRO
+F360-13DEC-20,Bodo/Glimt,mandante,Escanteios,1T,Ueb0KAF7;rP7Q7XV1;bVd89Yqh;4vI2ZWRs;W485gMgf,Molde;Tromso;Viking;Valerenga;HamKam,1;4;3;2;2,2.4,1.14,2,2.5,3,2.333,3,5.4,3.5,ERRO
+F360-13DEC-20,Sarpsborg 08,visitante,Escanteios,1T,d2jnrE7E;d8qqefnd;4jr3b8yi;fTWpnABm;p8Yv8L8m,Lilleström;HamKam;Kristiansund;Aalesund;Rosenborg,5;1;2;11;3,4.4,3.975,4,5.25,1,1,0,5.4,3.5,ERRO
+F360-13DEC-20,Bodo/Glimt,mandante,Escanteios,2T,Ueb0KAF7;rP7Q7XV1;bVd89Yqh;4vI2ZWRs;W485gMgf,Molde;Tromso;Viking;Valerenga;HamKam,5;0;2;8;3,3.6,3.05,2,5,3,2.667,0,7,4.5,ACERTO
+F360-13DEC-20,Sarpsborg 08,visitante,Escanteios,2T,d2jnrE7E;d8qqefnd;4jr3b8yi;fTWpnABm;p8Yv8L8m,Lilleström;HamKam;Kristiansund;Aalesund;Rosenborg,4;4;7;9;4,5.6,2.302,4,6,1,4,6,7,4.5,ACERTO
+F360-13DEC-31,Parma,mandante,Finalizações,FT,tMNkSG5j;Ek6gQZI5;buLL6lMF;McStfBxA;CpQJssmm,AS Roma;Bologna;Atalanta;Udinese;Lazio,17;11;6;8;10,10.4,4.159,3,12,2,8,13,33.3,29.5,ACERTO
+F360-13DEC-31,Fiorentina,visitante,Finalizações,FT,xQYBZbDG;l2iCQrDl;YHemANS7;xU8afKWh;GEvlm3PP,Monza;Juventus;Sassuolo;Atalanta;Inter,17;22;15;26;7,17.4,7.232,2,24,3,13,21,33.3,29.5,ACERTO
+F360-13DEC-31,Parma,mandante,Finalizações,1T,tMNkSG5j;Ek6gQZI5;buLL6lMF;McStfBxA;CpQJssmm,AS Roma;Bologna;Atalanta;Udinese;Lazio,12;6;2;3;6,5.8,3.899,3,7,2,4,8,16,11.5,ACERTO
+F360-13DEC-31,Fiorentina,visitante,Finalizações,1T,xQYBZbDG;l2iCQrDl;YHemANS7;xU8afKWh;GEvlm3PP,Monza;Juventus;Sassuolo;Atalanta;Inter,6;9;8;11;3,7.4,3.05,2,10,3,5.667,4,16,11.5,ACERTO
+F360-13DEC-31,Parma,mandante,Finalizações,2T,tMNkSG5j;Ek6gQZI5;buLL6lMF;McStfBxA;CpQJssmm,AS Roma;Bologna;Atalanta;Udinese;Lazio,5;5;4;5;4,4.6,0.548,3,5,2,4,5,17.3,15.5,ACERTO
+F360-13DEC-31,Fiorentina,visitante,Finalizações,2T,xQYBZbDG;l2iCQrDl;YHemANS7;xU8afKWh;GEvlm3PP,Monza;Juventus;Sassuolo;Atalanta;Inter,11;13;7;15;4,10,4.472,2,14,3,7.333,17,17.3,15.5,ACERTO
+F360-13DEC-31,Parma,mandante,Escanteios,FT,tMNkSG5j;Ek6gQZI5;buLL6lMF;McStfBxA;CpQJssmm,AS Roma;Bologna;Atalanta;Udinese;Lazio,3;1;4;3;3,2.8,1.095,3,2.333,2,3.5,4,11.1,9.5,ERRO
+F360-13DEC-31,Fiorentina,visitante,Escanteios,FT,xQYBZbDG;l2iCQrDl;YHemANS7;xU8afKWh;GEvlm3PP,Monza;Juventus;Sassuolo;Atalanta;Inter,7;5;3;8;1,4.8,2.864,2,6.5,3,3.667,3,11.1,9.5,ERRO
+F360-13DEC-31,Parma,mandante,Escanteios,1T,tMNkSG5j;Ek6gQZI5;buLL6lMF;McStfBxA;CpQJssmm,AS Roma;Bologna;Atalanta;Udinese;Lazio,3;0;3;2;2,2,1.225,3,1.667,2,2.5,3,5.9,4.5,ERRO
+F360-13DEC-31,Fiorentina,visitante,Escanteios,1T,xQYBZbDG;l2iCQrDl;YHemANS7;xU8afKWh;GEvlm3PP,Monza;Juventus;Sassuolo;Atalanta;Inter,4;1;2;5;0,2.4,2.074,2,3,3,2,1,5.9,4.5,ERRO
+F360-13DEC-31,Parma,mandante,Escanteios,2T,tMNkSG5j;Ek6gQZI5;buLL6lMF;McStfBxA;CpQJssmm,AS Roma;Bologna;Atalanta;Udinese;Lazio,0;1;1;1;1,0.8,0.447,3,0.667,2,1,1,5.2,3.5,ERRO
+F360-13DEC-31,Fiorentina,visitante,Escanteios,2T,xQYBZbDG;l2iCQrDl;YHemANS7;xU8afKWh;GEvlm3PP,Monza;Juventus;Sassuolo;Atalanta;Inter,3;4;1;3;1,2.4,1.342,2,3.5,3,1.667,2,5.2,3.5,ERRO
+F360-14DEC-03,Juventus,mandante,Finalizações,FT,2BrDVUfo;l2iCQrDl;zu5gLmy9;I7AFjxWH;KATRuLHa,Venezia;Fiorentina;Napoli;Genoa;Lecce,12;18;18;17;8,14.6,4.45,2,15,3,14.333,13,28,24.5,ERRO
+F360-14DEC-03,Monza,visitante,Finalizações,FT,xQYBZbDG;fL9wUHJt;65OT4SjS;EXOYeX7c;0lVsxwHO,Fiorentina;Atalanta;Bologna;Napoli;Torino,13;22;6;13;7,12.2,6.38,3,16,2,6.5,5,28,24.5,ERRO
+F360-14DEC-03,Juventus,mandante,Finalizações,1T,2BrDVUfo;l2iCQrDl;zu5gLmy9;I7AFjxWH;KATRuLHa,Venezia;Fiorentina;Napoli;Genoa;Lecce,4;13;7;6;4,6.8,3.701,2,5.5,3,7.667,7,12.9,8.5,ACERTO
+F360-14DEC-03,Monza,visitante,Finalizações,1T,xQYBZbDG;fL9wUHJt;65OT4SjS;EXOYeX7c;0lVsxwHO,Fiorentina;Atalanta;Bologna;Napoli;Torino,6;15;2;9;2,6.8,5.45,3,10,2,2,2,12.9,8.5,ACERTO
+F360-14DEC-03,Juventus,mandante,Finalizações,2T,2BrDVUfo;l2iCQrDl;zu5gLmy9;I7AFjxWH;KATRuLHa,Venezia;Fiorentina;Napoli;Genoa;Lecce,8;5;11;11;4,7.8,3.271,2,9.5,3,6.667,6,15.1,14.5,ERRO
+F360-14DEC-03,Monza,visitante,Finalizações,2T,xQYBZbDG;fL9wUHJt;65OT4SjS;EXOYeX7c;0lVsxwHO,Fiorentina;Atalanta;Bologna;Napoli;Torino,7;7;4;4;5,5.4,1.517,3,6,2,4.5,3,15.1,14.5,ERRO
+F360-14DEC-03,Juventus,mandante,Escanteios,FT,2BrDVUfo;l2iCQrDl;zu5gLmy9;I7AFjxWH;KATRuLHa,Venezia;Fiorentina;Napoli;Genoa;Lecce,5;12;13;9;3,8.4,4.336,2,9,3,8,3,10.1,6.5,ERRO
+F360-14DEC-03,Monza,visitante,Escanteios,FT,xQYBZbDG;fL9wUHJt;65OT4SjS;EXOYeX7c;0lVsxwHO,Fiorentina;Atalanta;Bologna;Napoli;Torino,3;7;2;2;4,3.6,2.074,3,4,2,3,2,10.1,6.5,ERRO
+F360-14DEC-03,Juventus,mandante,Escanteios,1T,2BrDVUfo;l2iCQrDl;zu5gLmy9;I7AFjxWH;KATRuLHa,Venezia;Fiorentina;Napoli;Genoa;Lecce,4;8;7;6;1,5.2,2.775,2,5.5,3,5,1,5.7,4.5,ERRO
+F360-14DEC-03,Monza,visitante,Escanteios,1T,xQYBZbDG;fL9wUHJt;65OT4SjS;EXOYeX7c;0lVsxwHO,Fiorentina;Atalanta;Bologna;Napoli;Torino,1;6;0;2;4,2.6,2.408,3,3,2,2,0,5.7,4.5,ERRO
+F360-14DEC-03,Juventus,mandante,Escanteios,2T,2BrDVUfo;l2iCQrDl;zu5gLmy9;I7AFjxWH;KATRuLHa,Venezia;Fiorentina;Napoli;Genoa;Lecce,1;4;6;3;2,3.2,1.924,2,3.5,3,3,2,4.4,2.5,ACERTO
+F360-14DEC-03,Monza,visitante,Escanteios,2T,xQYBZbDG;fL9wUHJt;65OT4SjS;EXOYeX7c;0lVsxwHO,Fiorentina;Atalanta;Bologna;Napoli;Torino,2;1;2;0;0,1,1.0,3,1,2,1,2,4.4,2.5,ACERTO
