@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "FUTSTATS FUTEBOL F360",
-  "as_of_date_brt": "2026-12-18",
+  "as_of_date_brt": "2026-12-19",
   "repository": "azevedosouza22/futstats",
   "ref": "research/f360-hub-chats-2026-11-21",
   "hub_root": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360",
@@ -340,6 +340,15 @@
       "production_modified": false,
       "shadow_v1": false,
       "official_prospective": false
+    },
+    {
+      "registro_id": "F360-POS-20261218-19-RECUP-WORK",
+      "status": "PARCIAL_DOCUMENTAL_18_E_MAPA_PRELIMINAR_19",
+      "jogos_recuperados": 30,
+      "acertos_19": 193,
+      "erros_19": 74,
+      "adiados": 23,
+      "previsoes_18_nao_recuperadas": true
     }
   ],
   "latest_quality_experiment": "F360-EXP-20261127-ROBUSTEZ-AMOSTRA",
@@ -833,5 +842,144 @@
     },
     "merge": false,
     "deploy": false
+  },
+  "latest_operational_checkpoint": "F360-POS-20261218-19-RECUP-WORK",
+  "fechamento_18_19_20261219": {
+    "status": "PARCIAL_DOCUMENTAL;19ESTATISTICAS_COMPLETAS;18LINHAS_AUSENTES",
+    "base_inicial": 5966,
+    "incorporadas": 30,
+    "rejeitadas": [],
+    "base_final": 5996,
+    "partidas_18": 5,
+    "partidas_19": 25,
+    "valores_diretos": 720,
+    "derivados": 0,
+    "pendencias_estatisticas_19_resolvidas": 140,
+    "preliminares_individuais_sem_mapa": 127,
+    "estatisticas_18_completas": true,
+    "previsoes_18_recuperadas": false,
+    "adiados": 23,
+    "modelos_alterados": false,
+    "recencia_bloqueada": true,
+    "base_original_sha256": "a1791b8c27549a9754cb8c9baf6ff38329e5fa35a529647b6380489968bc417e",
+    "resumo": {
+      "19DEZ": {
+        "ACERTO": 193,
+        "ABSTER": 34,
+        "ERRO": 74,
+        "ADIADO": 23,
+        "avaliados": 267,
+        "taxa": 0.7228464419475655,
+        "ic95": [
+          0.6662863775863253,
+          0.7730850558646438
+        ],
+        "por_metodo": {
+          "LV4_CONVENCIONAL": {
+            "ACERTO": 179,
+            "ABSTER": 34,
+            "ERRO": 69,
+            "ADIADO": 19
+          },
+          "ELITE": {
+            "ACERTO": 14,
+            "ERRO": 5,
+            "ADIADO": 4
+          }
+        }
+      },
+      "12_17": {
+        "ACERTO": 651,
+        "ABSTER": 113,
+        "ERRO": 268,
+        "avaliados": 919,
+        "taxa": 0.7083786724700761,
+        "ic95": [
+          0.6781741899527581,
+          0.73684834326702
+        ],
+        "por_metodo": {
+          "LV4_CONVENCIONAL": {
+            "ACERTO": 565,
+            "ABSTER": 113,
+            "ERRO": 249
+          },
+          "ELITE": {
+            "ACERTO": 86,
+            "ERRO": 19
+          }
+        }
+      },
+      "12_17_MAIS_19_SEM_18": {
+        "ACERTO": 844,
+        "ABSTER": 147,
+        "ERRO": 342,
+        "ADIADO": 23,
+        "avaliados": 1186,
+        "taxa": 0.7116357504215851,
+        "ic95": [
+          0.6852037279173596,
+          0.7367012210811018
+        ],
+        "por_metodo": {
+          "LV4_CONVENCIONAL": {
+            "ACERTO": 744,
+            "ABSTER": 147,
+            "ERRO": 318,
+            "ADIADO": 19
+          },
+          "ELITE": {
+            "ACERTO": 100,
+            "ERRO": 24,
+            "ADIADO": 4
+          }
+        }
+      },
+      "TURQUIA_19": {
+        "ERRO": 22,
+        "ACERTO": 10,
+        "ABSTER": 4,
+        "avaliados": 32,
+        "taxa": 0.3125,
+        "ic95": [
+          0.17952541633609756,
+          0.48566678300955374
+        ],
+        "por_metodo": {
+          "LV4_CONVENCIONAL": {
+            "ERRO": 19,
+            "ACERTO": 9,
+            "ABSTER": 4
+          },
+          "ELITE": {
+            "ERRO": 3,
+            "ACERTO": 1
+          }
+        }
+      }
+    },
+    "drive_folder": "https://drive.google.com/drive/folders/1zGC923egxMTJuz1sKHmPFE9Kz0NPwFGt",
+    "base_drive": "https://drive.google.com/file/d/19hExi1h6chsMDPLQKef7wTl9dDE7r4FJ/view?usp=drivesdk",
+    "latest_fully_definitive_date_preserved": "2026-12-17",
+    "native_homologation": false,
+    "models_changed": false
+  },
+  "current_experimental_base_reference": {
+    "partidas": 5996,
+    "colunas": 55,
+    "sha256": "7c528352cd60010a4c38626456ff6e5ec804eb98a6dde56796b64d4d6fb4d099",
+    "drive_id": "19hExi1h6chsMDPLQKef7wTl9dDE7r4FJ",
+    "original5966_preserved": true,
+    "production_promoted": false
+  },
+  "latest_experimental_recovery_18_19dec": {
+    "before": 5966,
+    "new": 30,
+    "games": 5996,
+    "columns": 55,
+    "last_match_date": "2026-12-19",
+    "coverage_homologated": false,
+    "drive_base": "https://drive.google.com/file/d/19hExi1h6chsMDPLQKef7wTl9dDE7r4FJ/view",
+    "status": "DADOS_VALIDOS;PENDENCIAS_DOCUMENTAIS_SEPARADAS"
   }
 }
