@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "FUTSTATS FUTEBOL F360",
-  "as_of_date_brt": "2026-12-19",
+  "as_of_date_brt": "2026-12-21",
   "repository": "azevedosouza22/futstats",
   "ref": "research/f360-hub-chats-2026-11-21",
   "hub_root": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360",
@@ -349,6 +349,17 @@
       "erros_19": 74,
       "adiados": 23,
       "previsoes_18_nao_recuperadas": true
+    },
+    {
+      "registro_id": "F360-POS-20261220-RECUP-WORK",
+      "status": "LIQUIDACAO_20_COMPLETA_DOCUMENTAL_CONDICIONADA;CONCILIACAO_PRELIMINAR_INDIVIDUAL_PARCIAL",
+      "jogos": 17,
+      "acertos": 168,
+      "erros": 18,
+      "abstencoes": 18,
+      "nd_estatistico": 0,
+      "arquivo": "POSJOGO/F360-POS-20261220-RECUP-WORK/RELATORIO_FECHAMENTO_CONDICIONADO.md",
+      "official_prospective": false
     }
   ],
   "latest_quality_experiment": "F360-EXP-20261127-ROBUSTEZ-AMOSTRA",
@@ -843,7 +854,7 @@
     "merge": false,
     "deploy": false
   },
-  "latest_operational_checkpoint": "F360-POS-20261218-19-RECUP-WORK",
+  "latest_operational_checkpoint": "F360-POS-20261220-RECUP-WORK",
   "fechamento_18_19_20261219": {
     "status": "PARCIAL_DOCUMENTAL;19ESTATISTICAS_COMPLETAS;18LINHAS_AUSENTES",
     "base_inicial": 5966,
@@ -965,11 +976,11 @@
     "models_changed": false
   },
   "current_experimental_base_reference": {
-    "partidas": 5996,
+    "partidas": 6013,
     "colunas": 55,
-    "sha256": "7c528352cd60010a4c38626456ff6e5ec804eb98a6dde56796b64d4d6fb4d099",
-    "drive_id": "19hExi1h6chsMDPLQKef7wTl9dDE7r4FJ",
-    "original5966_preserved": true,
+    "sha256": "93e1832730ce95776057817fe898e5e376415eb9c43871e2159376327e93763b",
+    "drive_id": "1KUY6SyIWTkZxkyvrcLd1-rbyGC9rMLzO",
+    "original5996_preserved": true,
     "production_promoted": false
   },
   "latest_experimental_recovery_18_19dec": {
@@ -981,5 +992,188 @@
     "coverage_homologated": false,
     "drive_base": "https://drive.google.com/file/d/19hExi1h6chsMDPLQKef7wTl9dDE7r4FJ/view",
     "status": "DADOS_VALIDOS;PENDENCIAS_DOCUMENTAIS_SEPARADAS"
+  },
+  "latest_postgame_20dec": {
+    "status": "LIQUIDACAO_20_COMPLETA_DOCUMENTAL_CONDICIONADA;CONCILIACAO_PRELIMINAR_INDIVIDUAL_PARCIAL",
+    "universo_confirmado": 17,
+    "mencao19_nao_identificados": 2,
+    "matrizes_celulas": 204,
+    "sinais": 186,
+    "elite": 116,
+    "abster": 18,
+    "valores_diretos": 408,
+    "derivados": 0,
+    "pendencias_estatisticas_resolvidas": 92,
+    "pendencias_estatisticas_restantes": 0,
+    "base_inicial": 5996,
+    "incorporadas": 17,
+    "rejeitadas": 0,
+    "base_final": 6013,
+    "base_original_sha256": "7c528352cd60010a4c38626456ff6e5ec804eb98a6dde56796b64d4d6fb4d099",
+    "base_final_sha256": "93e1832730ce95776057817fe898e5e376415eb9c43871e2159376327e93763b",
+    "mapa_preliminar_individual_recuperado": false,
+    "medias_e_versao_originais_recuperadas": false,
+    "exportacao_nativa_chat": false,
+    "modelos_alterados": false,
+    "recencia_bloqueada": true,
+    "resumo": {
+      "20DEZ": {
+        "ERRO": 18,
+        "ACERTO": 168,
+        "ABSTER": 18,
+        "avaliados": 186,
+        "taxa": 0.9032258064516129,
+        "ic95": [
+          0.8522260691158055,
+          0.9379069236024791
+        ],
+        "por_metodo": {
+          "LV4_CONVENCIONAL": {
+            "ERRO": 8,
+            "ACERTO": 62
+          },
+          "ELITE": {
+            "ERRO": 10,
+            "ACERTO": 106
+          }
+        }
+      },
+      "12_19_SEM18": {
+        "ACERTO": 844,
+        "ABSTER": 147,
+        "ERRO": 342,
+        "ADIADO": 23,
+        "avaliados": 1186,
+        "taxa": 0.7116357504215851,
+        "ic95": [
+          0.6852037279173596,
+          0.7367012210811018
+        ],
+        "por_metodo": {
+          "LV4_CONVENCIONAL": {
+            "ACERTO": 744,
+            "ABSTER": 147,
+            "ERRO": 318,
+            "ADIADO": 19
+          },
+          "ELITE": {
+            "ACERTO": 100,
+            "ERRO": 24,
+            "ADIADO": 4
+          }
+        }
+      },
+      "12_20_SEM18": {
+        "ACERTO": 1012,
+        "ABSTER": 165,
+        "ERRO": 360,
+        "ADIADO": 23,
+        "avaliados": 1372,
+        "taxa": 0.7376093294460642,
+        "ic95": [
+          0.7136902768450168,
+          0.7602015337411124
+        ],
+        "por_metodo": {
+          "LV4_CONVENCIONAL": {
+            "ACERTO": 806,
+            "ABSTER": 147,
+            "ERRO": 326,
+            "ADIADO": 19
+          },
+          "ELITE": {
+            "ACERTO": 206,
+            "ERRO": 34,
+            "ADIADO": 4
+          }
+        }
+      },
+      "BRIGHTON": {
+        "ERRO": 5,
+        "ACERTO": 6,
+        "ABSTER": 1,
+        "avaliados": 11,
+        "taxa": 0.5454545454545454,
+        "ic95": [
+          0.2800915374093224,
+          0.787287283775402
+        ],
+        "por_metodo": {
+          "LV4_CONVENCIONAL": {
+            "ERRO": 1
+          },
+          "ELITE": {
+            "ERRO": 4,
+            "ACERTO": 6
+          }
+        }
+      },
+      "PRELIMINAR_COBERTURA_REVALIDADA": {
+        "ERRO": 10,
+        "ACERTO": 84,
+        "avaliados": 94,
+        "taxa": 0.8936170212765957,
+        "ic95": [
+          0.8151444897581668,
+          0.9411811097570002
+        ],
+        "por_metodo": {
+          "LV4_CONVENCIONAL": {
+            "ERRO": 6,
+            "ACERTO": 34
+          },
+          "ELITE": {
+            "ERRO": 4,
+            "ACERTO": 50
+          }
+        }
+      },
+      "92_PENDENCIAS": {
+        "ACERTO": 84,
+        "ERRO": 8,
+        "avaliados": 92,
+        "taxa": 0.9130434782608695,
+        "ic95": [
+          0.8376974325974107,
+          0.9552788110362062
+        ],
+        "por_metodo": {
+          "LV4_CONVENCIONAL": {
+            "ACERTO": 28,
+            "ERRO": 2
+          },
+          "ELITE": {
+            "ACERTO": 56,
+            "ERRO": 6
+          }
+        }
+      }
+    },
+    "path": "POSJOGO/F360-POS-20261220-RECUP-WORK/RELATORIO_FECHAMENTO_CONDICIONADO.md",
+    "drive_folder": "https://drive.google.com/drive/folders/1d6_JZZQ-1UhRkDcTDanCQ5RraJM_JBHO",
+    "scope": "LIQUIDACAO_COMPLETA;DOCUMENTAL_CONDICIONADO_SEM_EXPORTACAO_NATIVA_E_MAPA_PRELIMINAR"
+  },
+  "latest_experimental_recovery_20dec": {
+    "before": 5996,
+    "new": 17,
+    "games": 6013,
+    "columns": 55,
+    "last_match_date": "2026-12-20",
+    "coverage_homologated": false,
+    "drive_base": "https://drive.google.com/file/d/1KUY6SyIWTkZxkyvrcLd1-rbyGC9rMLzO/view",
+    "rejected": 0
+  },
+  "latest_consolidated_12_20dec": {
+    "games": 128,
+    "signals": 1372,
+    "hits": 1012,
+    "errors": 360,
+    "abster_recorded": 165,
+    "abster_concluded": 164,
+    "postponed_signals_separate": 23,
+    "excludes_18dec": true,
+    "late_simulations_excluded": true,
+    "prospective_homologated": false,
+    "path": "POSJOGO/F360-POS-20261220-RECUP-WORK/RELATORIO_FECHAMENTO_CONDICIONADO.md"
   }
 }

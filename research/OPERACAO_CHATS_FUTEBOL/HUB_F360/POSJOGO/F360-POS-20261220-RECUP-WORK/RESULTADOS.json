@@ -1,0 +1,157 @@
+{
+  "status": "LIQUIDACAO_20_COMPLETA_DOCUMENTAL_CONDICIONADA;CONCILIACAO_PRELIMINAR_INDIVIDUAL_PARCIAL",
+  "universo_confirmado": 17,
+  "mencao19_nao_identificados": 2,
+  "matrizes_celulas": 204,
+  "sinais": 186,
+  "elite": 116,
+  "abster": 18,
+  "valores_diretos": 408,
+  "derivados": 0,
+  "pendencias_estatisticas_resolvidas": 92,
+  "pendencias_estatisticas_restantes": 0,
+  "base_inicial": 5996,
+  "incorporadas": 17,
+  "rejeitadas": 0,
+  "base_final": 6013,
+  "base_original_sha256": "7c528352cd60010a4c38626456ff6e5ec804eb98a6dde56796b64d4d6fb4d099",
+  "base_final_sha256": "93e1832730ce95776057817fe898e5e376415eb9c43871e2159376327e93763b",
+  "mapa_preliminar_individual_recuperado": false,
+  "medias_e_versao_originais_recuperadas": false,
+  "exportacao_nativa_chat": false,
+  "modelos_alterados": false,
+  "recencia_bloqueada": true,
+  "resumo": {
+    "20DEZ": {
+      "ERRO": 18,
+      "ACERTO": 168,
+      "ABSTER": 18,
+      "avaliados": 186,
+      "taxa": 0.9032258064516129,
+      "ic95": [
+        0.8522260691158055,
+        0.9379069236024791
+      ],
+      "por_metodo": {
+        "LV4_CONVENCIONAL": {
+          "ERRO": 8,
+          "ACERTO": 62
+        },
+        "ELITE": {
+          "ERRO": 10,
+          "ACERTO": 106
+        }
+      }
+    },
+    "12_19_SEM18": {
+      "ACERTO": 844,
+      "ABSTER": 147,
+      "ERRO": 342,
+      "ADIADO": 23,
+      "avaliados": 1186,
+      "taxa": 0.7116357504215851,
+      "ic95": [
+        0.6852037279173596,
+        0.7367012210811018
+      ],
+      "por_metodo": {
+        "LV4_CONVENCIONAL": {
+          "ACERTO": 744,
+          "ABSTER": 147,
+          "ERRO": 318,
+          "ADIADO": 19
+        },
+        "ELITE": {
+          "ACERTO": 100,
+          "ERRO": 24,
+          "ADIADO": 4
+        }
+      }
+    },
+    "12_20_SEM18": {
+      "ACERTO": 1012,
+      "ABSTER": 165,
+      "ERRO": 360,
+      "ADIADO": 23,
+      "avaliados": 1372,
+      "taxa": 0.7376093294460642,
+      "ic95": [
+        0.7136902768450168,
+        0.7602015337411124
+      ],
+      "por_metodo": {
+        "LV4_CONVENCIONAL": {
+          "ACERTO": 806,
+          "ABSTER": 147,
+          "ERRO": 326,
+          "ADIADO": 19
+        },
+        "ELITE": {
+          "ACERTO": 206,
+          "ERRO": 34,
+          "ADIADO": 4
+        }
+      }
+    },
+    "BRIGHTON": {
+      "ERRO": 5,
+      "ACERTO": 6,
+      "ABSTER": 1,
+      "avaliados": 11,
+      "taxa": 0.5454545454545454,
+      "ic95": [
+        0.2800915374093224,
+        0.787287283775402
+      ],
+      "por_metodo": {
+        "LV4_CONVENCIONAL": {
+          "ERRO": 1
+        },
+        "ELITE": {
+          "ERRO": 4,
+          "ACERTO": 6
+        }
+      }
+    },
+    "PRELIMINAR_COBERTURA_REVALIDADA": {
+      "ERRO": 10,
+      "ACERTO": 84,
+      "avaliados": 94,
+      "taxa": 0.8936170212765957,
+      "ic95": [
+        0.8151444897581668,
+        0.9411811097570002
+      ],
+      "por_metodo": {
+        "LV4_CONVENCIONAL": {
+          "ERRO": 6,
+          "ACERTO": 34
+        },
+        "ELITE": {
+          "ERRO": 4,
+          "ACERTO": 50
+        }
+      }
+    },
+    "92_PENDENCIAS": {
+      "ACERTO": 84,
+      "ERRO": 8,
+      "avaliados": 92,
+      "taxa": 0.9130434782608695,
+      "ic95": [
+        0.8376974325974107,
+        0.9552788110362062
+      ],
+      "por_metodo": {
+        "LV4_CONVENCIONAL": {
+          "ACERTO": 28,
+          "ERRO": 2
+        },
+        "ELITE": {
+          "ACERTO": 56,
+          "ERRO": 6
+        }
+      }
+    }
+  }
+}
