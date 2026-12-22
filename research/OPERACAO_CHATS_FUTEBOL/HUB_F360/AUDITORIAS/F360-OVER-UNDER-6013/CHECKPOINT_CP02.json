@@ -1,0 +1,12 @@
+{
+  "status": "REPRODUCAO_CONGELADA_E_LIQUIDADA",
+  "jogos_elegiveis": 4822,
+  "sinais": 49574,
+  "Under": 0,
+  "sem_regra_Under": true,
+  "checks": {
+    "soma_equipes": 72156,
+    "soma_periodos": 48104,
+    "alvo_menor_finalizacoes": 36078
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "auditoria": "F360-OVER-UNDER-6013",
+  "core_commit": "6ef66d14a5d814d57dd59e552cf08983bc57d91a",
+  "research_parent": "2990211ff27add787dd0cd207a187adf11b17a8d",
+  "base_sha256": "93e1832730ce95776057817fe898e5e376415eb9c43871e2159376327e93763b",
+  "base_drive": "https://drive.google.com/file/d/1KUY6SyIWTkZxkyvrcLd1-rbyGC9rMLzO/view",
+  "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "bootstrap": 10000,
+  "seed": 20261222,
+  "bootstrap_algorithm": "Exato para taxas:multinomial de categorias de vetores(win,n)porpartida;contrastes:multinomialdeIDscomvetorescompletos;suportecomum>=5/grupo;validreplicasregistradas",
+  "pipeline": [
+    "protocolo.py somente numaexecucao nova;naoretomar sobrescrevendo",
+    "reproduzir.py",
+    "paridade.mjs",
+    "analisar.py",
+    "corrigir_cobertura.py",
+    "suplementar.py",
+    "mando.py",
+    "relatorios.py",
+    "workbook.mjs",
+    "validar.py"
+  ],
+  "fontes_git": {
+    "radarV4LabToday.ts": {
+      "sha_git": "b39e8a8a7e90b1016f3d6367a175f9838416f21c",
+      "url": "https://github.com/azevedosouza22/futstats/blob/6ef66d14/src/radarV4LabToday.ts",
+      "sha256_copia": "48b6287f00e966001914cae348e4b642c9029929b9708ffa7b18b4680be6e398"
+    },
+    "ELITE_ORIGINAL.json": {
+      "sha_git": "79d5d8c2764ea154032835f79cbb34af6ce07ea1",
+      "url": "https://github.com/azevedosouza22/futstats/blob/6ef66d14/research/radar-v4-lab/LV4_ELITE_2026-11-04_TRIAGEM_BRASILEIRAO.json",
+      "sha256_copia": "84daa9b774f6a500cdc1ff894f9917e1a96f5b7c1f9cc15fbdb156556c754851"
+    },
+    "lv4_dia.py": {
+      "sha_git": "ebecae2bbe6369f4d29dd3d6b9785665239faf80",
+      "url": "https://github.com/azevedosouza22/futstats/blob/2990211ff27add787dd0cd207a187adf11b17a8d/research/OPERACAO_CHATS_FUTEBOL/HUB_F360/PREJOGO_F360V1/scripts/lv4_dia.py",
+      "sha256_copia": "6d8c3bc042dc5dde15e491dc0e1b976411e8ef40556fd3b129f36d7aa9e66146"
+    }
+  },
+  "particao": {
+    "id": "F360-OVER-UNDER-6013",
+    "source_base_sha256": "93e1832730ce95776057817fe898e5e376415eb9c43871e2159376327e93763b",
+    "source_games": 6013,
+    "columns": 55,
+    "cutoff": "2026-12-20",
+    "lv4_source": "6ef66d14:src/radarV4LabToday.ts",
+    "research_head": "2990211ff27add787dd0cd207a187adf11b17a8d",
+    "elite_source": "6ef66d14:research/radar-v4-lab/LV4_ELITE_2026-11-04_TRIAGEM_BRASILEIRAO.json",
+    "under_implementation": "NAO_ENCONTRADA;NAO_CRIAR_REGRA",
+    "temporal_cut1": "2026-04-25",
+    "temporal_cut2": "2026-09-12",
+    "temporal_counts": {
+      "DESENVOLVIMENTO": 3620,
+      "VALIDACAO": 1213,
+      "TESTE_FINAL": 1180
+    },
+    "split": "60/20/20 por data cumulativa mais proxima;dia inteiro no mesmo bloco;sem sorteio",
+    "history": "5jogos/equipe,mesma liga-temporada,>=8IDs;data e titulo estritamente anteriores ao dia alvo",
+    "selection": "maior Over da grade original com frequencia>=70%;nenhum Under criado",
+    "elite": "n10,>=9ocorrencias,media-linha>=buffers0.8/3/1.5/2",
+    "hypotheses_predeclared": [
+      "H1:90-100% vs70-80%,somente sinais efetivos;padronizar liga×mercado×periodo×linha com suporte comum",
+      "H2:Elite vsconvencional,padronizar liga×mercado×periodo×linha×frequencia com suporte comum",
+      "H3:Underdocumental20difereOver;contrastebruto e excluindoBrighton,separado dohistorico",
+      "H4:erroUnder com excesso realizado;poucaamostra eorigemnao reproduzivel"
+    ],
+    "common_support": ">=5sinais/grupo por estrato;pesos iguais entre estratos compartilhados;comparacao observacional,nao causal",
+    "bootstrap": 10000,
+    "seed": 20261222,
+    "inference": "bootstrap por partida;Wilson95;BH sobre familia de contrastes confirmatorios;ICcluster somente>=10jogos,exploratorio<30",
+    "counterfactual": "Under na mesma linha do Over congelado,apenas complemento diagnostico;nao sinal selecionado",
+    "holdout_limit": "Partidas publicas e ja presentes em auditorias anteriores;teste reservado nesta execucao,nao holdout prospectivo inedito",
+    "operational": "sem odds/bilhetes vinculados nesta fonte;linha teorica nao implica disponibilidade na casa;ROI ND",
+    "models_changed": false,
+    "original_base_changed": false
+  },
+  "validacao": {
+    "status": "APROVADO_COM_LIMITACOES_UNDER_EXPLICITAS",
+    "base_original_preservada": true,
+    "base6013_sha256": "93e1832730ce95776057817fe898e5e376415eb9c43871e2159376327e93763b",
+    "forecast_rows": 72156,
+    "individual_rows": 73692,
+    "rankings": 10746,
+    "formula_caches": "taxa eWilson equivalentes Python",
+    "excel_error_cells": 0,
+    "paridade": {
+      "status": "APROVADO",
+      "partidas": 4822,
+      "celulas_paridade": 57864,
+      "testes_alvo_mesmo_dia_futuro": 4822,
+      "core": "corpo original analyzeV4Fixture executado sem mudanca de regras",
+      "adaptadores": "stats, researchDateBefore, resolveCalendarFixture apenas sobre IDs previamente normalizados; nao equivale a homologacao end-to-end da UI",
+      "divergencias": 0
+    },
+    "models_changed": false
+  },
+  "models_changed": false,
+  "original_base_preserved": true,
+  "publicacoes": "Drivepasta1tvyA4xwN_RUc4U8fGIdzgEqYrTC_KbOx;HUBAUDITORIAS/F360-OVER-UNDER-6013",
+  "limites": "SemUnderhistorico reproduzivel;45Underdocumentais/13partidas/1dia;testepublico retrospectivo,vintageND;ninguem promoveu filtros"
+}

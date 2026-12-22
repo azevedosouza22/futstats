@@ -1175,5 +1175,46 @@
     "late_simulations_excluded": true,
     "prospective_homologated": false,
     "path": "POSJOGO/F360-POS-20261220-RECUP-WORK/RELATORIO_FECHAMENTO_CONDICIONADO.md"
-  }
+  },
+  "latest_historical_over_under_audit": {
+    "id": "F360-AUD-OVER-UNDER-6013",
+    "path": "AUDITORIAS/F360-OVER-UNDER-6013/README.md",
+    "status": "AUDITORIA_EXECUTADA;COMPARACAO_HISTORICA_UNDER_NAO_IDENTIFICAVEL",
+    "base_preserved": 6013,
+    "base_sha256": "93e1832730ce95776057817fe898e5e376415eb9c43871e2159376327e93763b",
+    "eligible_games": 4822,
+    "ineligible_games": 1191,
+    "over_signals": 49574,
+    "over_hits": 35027,
+    "over_errors": 14547,
+    "over_rate": 0.7065598902650583,
+    "under_historical_signals": 0,
+    "under_implementation_found": false,
+    "under_documental_signals": 45,
+    "under_documental_games": 13,
+    "under_documental_dates": 1,
+    "core_commit": "6ef66d14a5d814d57dd59e552cf08983bc57d91a",
+    "native_core_parity_cells": 57864,
+    "parity_differences": 0,
+    "bootstrap_replicates": 10000,
+    "seed": 20261222,
+    "temporal_cataloged": [
+      3620,
+      1213,
+      1180
+    ],
+    "temporal_eligible": [
+      2893,
+      945,
+      984
+    ],
+    "test_prospective_unseen": false,
+    "BH_significant_contrasts": 0,
+    "formal_contrasts": 9,
+    "models_changed": false,
+    "filters_promoted": false,
+    "recency_block_preserved": true,
+    "drive_folder": "https://drive.google.com/drive/folders/1tvyA4xwN_RUc4U8fGIdzgEqYrTC_KbOx"
+  },
+  "latest_research_audit": "F360-AUD-OVER-UNDER-6013"
 }
