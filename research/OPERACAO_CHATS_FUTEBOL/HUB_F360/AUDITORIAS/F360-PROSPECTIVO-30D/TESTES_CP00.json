@@ -1,0 +1,7 @@
+{
+  "test_count": 20,
+  "exit_code": 0,
+  "result": "....................\n----------------------------------------------------------------------\nRan 20 tests in 0.521s\n\nOK\n",
+  "scope": "auditoria e integridade;nao testes de modelos",
+  "synthetic_not_cohort": true
+}

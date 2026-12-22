@@ -1,0 +1,125 @@
+{
+  "id": "F360-PROSPECTIVO-30D",
+  "fase": "CP00_EM_PUBLICACAO",
+  "coorte_status": "AGENDADA_NAO_INICIADA",
+  "inicio": "2026-12-23",
+  "fim": "2027-01-21",
+  "timezone": "America/Sao_Paulo",
+  "dias": 30,
+  "dias_acompanhados": 0,
+  "snapshots_verificados": 0,
+  "sinais": 0,
+  "acertos": 0,
+  "erros": 0,
+  "taxa_acerto": null,
+  "IC95": null,
+  "base_partidas": 6013,
+  "base_sha256": "93e1832730ce95776057817fe898e5e376415eb9c43871e2159376327e93763b",
+  "base_ultima_data": "2026-12-20",
+  "source_commit": "144e507dca08c4a2db4ba283c6b93489f2e863de",
+  "protocol_version": "1.0.0",
+  "drive_folder": {
+    "success": true,
+    "id": "1QIjac_Ns0rQpaeIwwECu0cJtDXsNz_Op",
+    "url": "https://drive.google.com/drive/folders/1QIjac_Ns0rQpaeIwwECu0cJtDXsNz_Op",
+    "title": "F360_VALIDACAO_PROSPECTIVA_30_DIAS",
+    "parent_id": null
+  },
+  "drive_subfolders": [
+    {
+      "success": true,
+      "id": "1Q52m4tl2q6iyyCCWgmJugOwrpydnVq60",
+      "url": "https://drive.google.com/drive/folders/1Q52m4tl2q6iyyCCWgmJugOwrpydnVq60",
+      "title": "00_PROTOCOLO_E_REFERENCIAS",
+      "parent_id": "1QIjac_Ns0rQpaeIwwECu0cJtDXsNz_Op"
+    },
+    {
+      "success": true,
+      "id": "1t0GEXdb58kN_fMN_5WYwBtjV41LZ5GR5",
+      "url": "https://drive.google.com/drive/folders/1t0GEXdb58kN_fMN_5WYwBtjV41LZ5GR5",
+      "title": "01_SNAPSHOTS_PREJOGO",
+      "parent_id": "1QIjac_Ns0rQpaeIwwECu0cJtDXsNz_Op"
+    },
+    {
+      "success": true,
+      "id": "1eM0JTxRgwxpeaesx7Bzmqf2Igj9L6a2C",
+      "url": "https://drive.google.com/drive/folders/1eM0JTxRgwxpeaesx7Bzmqf2Igj9L6a2C",
+      "title": "02_FECHAMENTOS_DIARIOS",
+      "parent_id": "1QIjac_Ns0rQpaeIwwECu0cJtDXsNz_Op"
+    },
+    {
+      "success": true,
+      "id": "1AChQi424h6h7m2K7hFyJjzmaIFvJ9EgQ",
+      "url": "https://drive.google.com/drive/folders/1AChQi424h6h7m2K7hFyJjzmaIFvJ9EgQ",
+      "title": "03_BASE_E_INCREMENTAIS",
+      "parent_id": "1QIjac_Ns0rQpaeIwwECu0cJtDXsNz_Op"
+    },
+    {
+      "success": true,
+      "id": "1TQC5xrGShUTC7jwdqyMks35wupO1Zg3k",
+      "url": "https://drive.google.com/drive/folders/1TQC5xrGShUTC7jwdqyMks35wupO1Zg3k",
+      "title": "04_BALANCOS_SEMANAIS",
+      "parent_id": "1QIjac_Ns0rQpaeIwwECu0cJtDXsNz_Op"
+    },
+    {
+      "success": true,
+      "id": "1n9gXEBoe_IKl2OyHmUNnwY1J4Gu4ioDP",
+      "url": "https://drive.google.com/drive/folders/1n9gXEBoe_IKl2OyHmUNnwY1J4Gu4ioDP",
+      "title": "05_AUDITORIA_OVER_UNDER",
+      "parent_id": "1QIjac_Ns0rQpaeIwwECu0cJtDXsNz_Op"
+    },
+    {
+      "success": true,
+      "id": "1-GE2uh4EBXDd-CquEACRqk7ufYzt70Tz",
+      "url": "https://drive.google.com/drive/folders/1-GE2uh4EBXDd-CquEACRqk7ufYzt70Tz",
+      "title": "06_AUDITORIA_LV4_ELITE",
+      "parent_id": "1QIjac_Ns0rQpaeIwwECu0cJtDXsNz_Op"
+    },
+    {
+      "success": true,
+      "id": "1nzLazIP91GRud_qustIuwcde8-uFxSKc",
+      "url": "https://drive.google.com/drive/folders/1nzLazIP91GRud_qustIuwcde8-uFxSKc",
+      "title": "07_LINHAS_E_ODDS_COMPROVADAS",
+      "parent_id": "1QIjac_Ns0rQpaeIwwECu0cJtDXsNz_Op"
+    },
+    {
+      "success": true,
+      "id": "1ry3d_fUjlmrBY3EQe3fNNSigBpbxiuyb",
+      "url": "https://drive.google.com/drive/folders/1ry3d_fUjlmrBY3EQe3fNNSigBpbxiuyb",
+      "title": "08_RANKINGS_E_GRAFICOS",
+      "parent_id": "1QIjac_Ns0rQpaeIwwECu0cJtDXsNz_Op"
+    },
+    {
+      "success": true,
+      "id": "1UqMkeZhIq5H0wcuWGUY0h4jaTchASCK8",
+      "url": "https://drive.google.com/drive/folders/1UqMkeZhIq5H0wcuWGUY0h4jaTchASCK8",
+      "title": "09_RELATORIO_FINAL",
+      "parent_id": "1QIjac_Ns0rQpaeIwwECu0cJtDXsNz_Op"
+    },
+    {
+      "success": true,
+      "id": "15UCAII3u6sobdLo-DCDJh0kMNVACF_df",
+      "url": "https://drive.google.com/drive/folders/15UCAII3u6sobdLo-DCDJh0kMNVACF_df",
+      "title": "10_MANIFESTOS_E_EVIDENCIAS",
+      "parent_id": "1QIjac_Ns0rQpaeIwwECu0cJtDXsNz_Op"
+    }
+  ],
+  "programacao": {
+    "status": "AGUARDANDO_CRIACAO_VERIFICACAO",
+    "pretendida": "Vigilancia horaria ate21/01; fechamento/pendencias diario22-28/01",
+    "nao_garante_execucao": "Agendamento ativo confirma tentativas futuras; cada execucao e publicacao devem ter comprovantes. Falhas e fontes ausentes sao registradas."
+  },
+  "dependencias": [
+    "Agenda oficial atualizada",
+    "Emissao da matriz pelo processo vigente",
+    "Acesso aos documentos originais antes do jogo",
+    "Acesso Flashscore para24valores e evidencia",
+    "Conectores Git/Drive e rotina com permissoes em cada execucao"
+  ],
+  "recency_lock": true,
+  "operational_approval": false,
+  "model_changes": false,
+  "merge": false,
+  "deploy": false,
+  "final_deliverables_status": "NAO_PRODUZIDOS;DEPENDENTES_DOS30DIAS_E_DADOS"
+}

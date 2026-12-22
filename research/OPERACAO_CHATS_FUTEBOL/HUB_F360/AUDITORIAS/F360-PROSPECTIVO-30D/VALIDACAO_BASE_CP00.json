@@ -1,0 +1,27 @@
+{
+  "rows": 6013,
+  "columns": 55,
+  "sha256": "93e1832730ce95776057817fe898e5e376415eb9c43871e2159376327e93763b",
+  "last_date": "2026-12-20",
+  "leagues": [
+    "Argentina",
+    "Brasileirão",
+    "Bundesliga",
+    "Eliteserien",
+    "Eredivisie",
+    "La Liga",
+    "Liga Europa",
+    "Liga Portugal",
+    "Ligue 1",
+    "MLS",
+    "Premier League",
+    "Saudi Pro League",
+    "Serie A italiana",
+    "Superliga Dinamarca",
+    "Süper Lig"
+  ],
+  "checked_at": "2026-12-22T11:29:12.213036-03:00",
+  "discovery": "HUB e indice atuais, busca metadata e listagem da pasta fechamento20; nenhum incremento posterior integrado identificado no ramo; buscaDrive nao prova exaustao de arquivos nao indexados",
+  "original_preserved": true,
+  "new_rows": 0
+}
