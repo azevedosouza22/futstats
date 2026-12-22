@@ -2,12 +2,18 @@
   {
     "id": "CP00",
     "descricao": "Infraestrutura e congelamento",
-    "status": "EM_PUBLICACAO",
+    "status": "CONCLUIDO",
     "quantidades": {
       "dias_acompanhados": 0,
       "sinais": 0
     },
-    "evidencia": null
+    "evidencia": [
+      "COMPROVANTE_CONGELAMENTO_PROTOCOLO.json",
+      "PUBLICACOES_CP00_VERIFICADAS.json",
+      "ROTINA_AGENDADA.json",
+      "TESTES_CP00.json",
+      "TESTE_BOOTSTRAP_SINTETICO_CP00.json"
+    ]
   },
   {
     "id": "CP01",

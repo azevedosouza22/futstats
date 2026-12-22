@@ -1,0 +1,76 @@
+{
+  "status": "APROVADO",
+  "scope": "teste do calculo estatistico com80partidas ficticias;nao dados F360",
+  "cohort_observations_added": 0,
+  "replicas": 10000,
+  "seed": 20261223,
+  "known_effect": 0.4,
+  "contrasts": [
+    {
+      "contraste": "H1_OU_AJUSTADO",
+      "status": "ESTIMADO",
+      "diferenca": 0.4,
+      "ic95_inf": 0.2151344590368981,
+      "ic95_sup": 0.5773870319655202,
+      "p": 9.999000099990002e-05,
+      "p_BH_input": 9.999000099990002e-05,
+      "replicas_validas": 10000,
+      "partidas_grupo0": 40,
+      "partidas_grupo1": 40,
+      "estratos": 1,
+      "familia_BH": 5,
+      "q_BH": 0.00024997500249975
+    },
+    {
+      "contraste": "H2_ELITE_CONV_AJUSTADO",
+      "status": "N/D_SUPORTE_INSUFICIENTE",
+      "partidas_grupo0": 0,
+      "partidas_grupo1": 0,
+      "p_BH_input": 1.0,
+      "p": null,
+      "diferenca": null,
+      "ic95_inf": null,
+      "ic95_sup": null,
+      "q_BH": null
+    },
+    {
+      "contraste": "H3_FREQUENCIA_AJUSTADO",
+      "status": "N/D_SUPORTE_INSUFICIENTE",
+      "partidas_grupo0": 0,
+      "partidas_grupo1": 0,
+      "p_BH_input": 1.0,
+      "p": null,
+      "diferenca": null,
+      "ic95_inf": null,
+      "ic95_sup": null,
+      "q_BH": null
+    },
+    {
+      "contraste": "H4_OU_BRUTO",
+      "status": "ESTIMADO",
+      "diferenca": 0.4,
+      "ic95_inf": 0.2151344590368981,
+      "ic95_sup": 0.5773870319655202,
+      "p": 9.999000099990002e-05,
+      "p_BH_input": 9.999000099990002e-05,
+      "replicas_validas": 10000,
+      "partidas_grupo0": 40,
+      "partidas_grupo1": 40,
+      "estratos": 1,
+      "familia_BH": 5,
+      "q_BH": 0.00024997500249975
+    },
+    {
+      "contraste": "H5_ELITE_CONV_BRUTO",
+      "status": "N/D_SUPORTE_INSUFICIENTE",
+      "partidas_grupo0": 80,
+      "partidas_grupo1": 0,
+      "p_BH_input": 1.0,
+      "p": null,
+      "diferenca": null,
+      "ic95_inf": null,
+      "ic95_sup": null,
+      "q_BH": null
+    }
+  ]
+}

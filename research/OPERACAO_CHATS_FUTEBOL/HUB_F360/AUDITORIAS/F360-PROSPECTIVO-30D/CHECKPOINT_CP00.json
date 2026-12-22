@@ -1,0 +1,19 @@
+{
+  "id": "CP00",
+  "status": "CONCLUIDO",
+  "coorte_status": "AGENDADA_NAO_INICIADA",
+  "inicio": "2026-12-23",
+  "fim": "2027-01-21",
+  "days_observed": 0,
+  "signals": 0,
+  "base_rows": 6013,
+  "base_changed": false,
+  "model_changes": false,
+  "schedule_enabled_verified": true,
+  "protocol_published_at": "2026-12-22T14:34:20Z",
+  "first_protocol_commit": "53c0c8c2d388d6fc0e9a12bf4ab0729edb316f98",
+  "under_selector": "NAO_RECUPERADO;SEM_SUBSTITUTO",
+  "merge": false,
+  "deploy": false,
+  "recency_lock": true
+}

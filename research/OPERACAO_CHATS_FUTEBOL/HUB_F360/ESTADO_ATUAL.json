@@ -1252,5 +1252,34 @@
     "recency_lock": true,
     "merge": false,
     "deploy": false
+  },
+  "latest_prospective_validation": {
+    "id": "F360-PROSPECTIVO-30D",
+    "path": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/",
+    "checkpoint": "CP00_CONCLUIDO",
+    "coorte_status": "AGENDADA_NAO_INICIADA",
+    "inicio": "2026-12-23",
+    "fim": "2027-01-21",
+    "dias": 30,
+    "timezone": "America/Sao_Paulo",
+    "dias_acompanhados": 0,
+    "snapshots": 0,
+    "sinais": 0,
+    "taxa": null,
+    "base_referencia": 6013,
+    "base_sha256": "93e1832730ce95776057817fe898e5e376415eb9c43871e2159376327e93763b",
+    "protocolo_primeiro_commit": "53c0c8c2d388d6fc0e9a12bf4ab0729edb316f98",
+    "protocol_published_at": "2026-12-22T14:34:20Z",
+    "drive_folder": "https://drive.google.com/drive/folders/1QIjac_Ns0rQpaeIwwECu0cJtDXsNz_Op",
+    "schedule": "ATIVA_CONFIRMADA;HOURLY_COHORT+7DAILY_TAIL",
+    "automation_ids": [
+      "Automation_9154141c333c8191bbcc8c217bddd459",
+      "Automation_c30cb53c3d088191981bea93e9d28a90"
+    ],
+    "under_selector_recovered": false,
+    "recency_lock": true,
+    "model_changes": false,
+    "merge": false,
+    "deploy": false
   }
 }

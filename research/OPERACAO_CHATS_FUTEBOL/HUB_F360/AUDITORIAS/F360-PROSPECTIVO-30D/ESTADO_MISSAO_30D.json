@@ -1,6 +1,6 @@
 {
   "id": "F360-PROSPECTIVO-30D",
-  "fase": "CP00_EM_PUBLICACAO",
+  "fase": "CP00_CONCLUIDO",
   "coorte_status": "AGENDADA_NAO_INICIADA",
   "inicio": "2026-12-23",
   "fim": "2027-01-21",
@@ -105,9 +105,26 @@
     }
   ],
   "programacao": {
-    "status": "AGUARDANDO_CRIACAO_VERIFICACAO",
-    "pretendida": "Vigilancia horaria ate21/01; fechamento/pendencias diario22-28/01",
-    "nao_garante_execucao": "Agendamento ativo confirma tentativas futuras; cada execucao e publicacao devem ter comprovantes. Falhas e fontes ausentes sao registradas."
+    "status": "ATIVA_CONFIRMADA_CRIACAO_E_LEITURA",
+    "rotinas": [
+      {
+        "id": "Automation_9154141c333c8191bbcc8c217bddd459",
+        "title": "F360 prospectivo — acompanhar coorte",
+        "schedule": "BEGIN:VEVENT\nDTSTART;TZID=America/Sao_Paulo:20261222T120000\nRRULE:FREQ=HOURLY;UNTIL=20270122T025959Z\nEND:VEVENT",
+        "timing_mode": "condition_watch",
+        "is_enabled": true,
+        "next_run_time": "2026-12-22T12:00:00-03:00"
+      },
+      {
+        "id": "Automation_c30cb53c3d088191981bea93e9d28a90",
+        "title": "F360 prospectivo — fechar pendências",
+        "schedule": "BEGIN:VEVENT\nDTSTART;TZID=America/Sao_Paulo:20270122T080000\nRRULE:FREQ=DAILY;COUNT=7\nEND:VEVENT",
+        "timing_mode": "flexible_schedule",
+        "is_enabled": true,
+        "next_run_time": "2027-01-22T08:00:00-03:00"
+      }
+    ],
+    "limite": "Sem execucoes ainda;nao garante fontes ou sucesso futuro;matriz original e dependencia externa"
   },
   "dependencias": [
     "Agenda oficial atualizada",
@@ -121,5 +138,10 @@
   "model_changes": false,
   "merge": false,
   "deploy": false,
-  "final_deliverables_status": "NAO_PRODUZIDOS;DEPENDENTES_DOS30DIAS_E_DADOS"
+  "final_deliverables_status": "NAO_PRODUZIDOS;DEPENDENTES_DOS30DIAS_E_DADOS",
+  "comprovante_congelamento": "COMPROVANTE_CONGELAMENTO_PROTOCOLO.json",
+  "protocolo_primeiro_commit": "53c0c8c2d388d6fc0e9a12bf4ab0729edb316f98",
+  "baseline_protected_blobs": 54,
+  "tests_passed": 20,
+  "additional_bootstrap_test_passed": true
 }
