@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "FUTSTATS FUTEBOL F360",
-  "as_of_date_brt": "2026-12-21",
+  "as_of_date_brt": "2026-12-22",
   "repository": "azevedosouza22/futstats",
   "ref": "research/f360-hub-chats-2026-11-21",
   "hub_root": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360",
@@ -1216,5 +1216,41 @@
     "recency_block_preserved": true,
     "drive_folder": "https://drive.google.com/drive/folders/1tvyA4xwN_RUc4U8fGIdzgEqYrTC_KbOx"
   },
-  "latest_research_audit": "F360-AUD-OVER-UNDER-6013"
+  "latest_research_audit": "F360-RECUPERACAO-UNDER-6013",
+  "latest_under_protocol_recovery": {
+    "id": "F360-RECUPERACAO-UNDER-6013",
+    "path": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-RECUPERACAO-UNDER-6013/",
+    "status": "C. PROTOCOLO ORIGINAL NÃO RECUPERADO — REPRODUÇÃO BLOQUEADA",
+    "scope": "Seletor Under LV4/Elite que justificaria os 45 sinais de 20/12; não nega outros protocolos Under.",
+    "date_brt": "2026-12-22",
+    "reference_commit": "a2e3171c0f16b8813c9b0ce0257d16d9bfcbef37",
+    "sources": 129,
+    "branches_catalogued": 103,
+    "documental_signals": 45,
+    "documental_games": 13,
+    "documental_hits": 35,
+    "documental_errors": 10,
+    "candidate_counts_match": 32,
+    "candidate_counts_diverge": 13,
+    "exact_selector_reproductions": 0,
+    "historical_under_eligibility": null,
+    "historical_under_generated_signals": 0,
+    "historical_under_rate": null,
+    "known_other_under_protocols": [
+      "RadarV2V3",
+      "Etapa58_63_descriptive",
+      "DailyPatternSignals_PR92",
+      "F360v1",
+      "F360v1.2-F"
+    ],
+    "no_protocol_substitution": true,
+    "drive_folder": "https://drive.google.com/drive/folders/1vawUNDfEwm2aKj7P4_484yYwrMLm_26J",
+    "deliverables_verified": 20,
+    "supplementary_verified": 2,
+    "models_changed": false,
+    "base_changed": false,
+    "recency_lock": true,
+    "merge": false,
+    "deploy": false
+  }
 }
