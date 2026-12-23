@@ -1287,12 +1287,10 @@
     "deploy": false
   },
   "prospectivo_ultima_execucao": {
-    "run_id": "PREPARACAO_20261222T231023_BRT_v1",
-    "status": "PREPARACAO_PARCIAL",
-    "evidencia": "EXECUCOES/PREPARACAO_20261222T231023_BRT_v1/RELATORIO_PREPARACAO.json",
-    "snapshots_novos": 0,
+    "run_id": "CICLO_20261223T021024_BRT_v1",
+    "status": "ACOMPANHAMENTO_INICIADO_PARCIAL",
     "dias_contados": 0,
-    "pendencias_abertas": 2
+    "evidencia": "EXECUCOES/CICLO_20261223T021024_BRT_v1/RECIBO.json"
   },
   "latest_postgame_21dec": {
     "status": "ESTATISTICAS_COMPLETAS;DOCUMENTAL_CONDICIONADO_COM_LACUNAS_MATERIAIS",
