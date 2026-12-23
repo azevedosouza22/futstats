@@ -52,7 +52,8 @@
     "03/12: estudo 17A13E12ND6ABSTER Elite6A1E1ND; congelado16A14E12ND6ABSTER12FORAAGENDA; v12F16A11E10ND9FORAAGENDA. Al Riyadh x Al-Ittihad fora da agenda SAFF; conferir 4 jogos e divergência de SOT Al Hilal nas abas Flashscore. Sem homologação, importação ou treino.",
     "04/12: estudo33A12E46ND5ABSTER Elite8A1E4ND; original30A14E45ND7ABSTER; v12F12A7E34ND; PAPER Sporting under1.5 gols1T @1.69 ERRO, -1u ROI simulado -100%. Conferir estatísticas 1T/2T e divergências de Bayern/Toulouse/Telstar por ID Flashscore, sem homologação ou importação.",
     "06/12: estudo 106A39E167ND36ABSTER, Elite24A4E21ND; congelado68A25E92ND67ABSTER12ADIADO; v12F60A29E65ND7ADIADO; conferir estatísticas e recência, sem importação ou homologação.",
-    "P0 CP19 07/12: CP18 recuperada 5879/55col validada estruturalmente; fila inicial 99 candidatos, nao exaustiva; completar 14 calendarios e leitura visual 24 valores por jogo antes de integrar."
+    "P0 CP19 07/12: CP18 recuperada 5879/55col validada estruturalmente; fila inicial 99 candidatos, nao exaustiva; completar 14 calendarios e leitura visual 24 valores por jogo antes de integrar.",
+    "21DEZ: estatísticas168diretas completas;65A13E6ABSTER. Exportação nativa/mapa38/médias-versão-base pré/fuso de bilhetes/provedor27 permanecem pendentes. Não homologar como prospectivo; coorte congelada preservada."
   ],
   "safety": {
     "protected": [
@@ -854,7 +855,7 @@
     "merge": false,
     "deploy": false
   },
-  "latest_operational_checkpoint": "F360-POS-20261220-RECUP-WORK",
+  "latest_operational_checkpoint": "F360-POS-20261221-RECUP-WORK",
   "fechamento_18_19_20261219": {
     "status": "PARCIAL_DOCUMENTAL;19ESTATISTICAS_COMPLETAS;18LINHAS_AUSENTES",
     "base_inicial": 5966,
@@ -976,12 +977,15 @@
     "models_changed": false
   },
   "current_experimental_base_reference": {
-    "partidas": 6013,
+    "partidas": 6020,
     "colunas": 55,
-    "sha256": "93e1832730ce95776057817fe898e5e376415eb9c43871e2159376327e93763b",
-    "drive_id": "1KUY6SyIWTkZxkyvrcLd1-rbyGC9rMLzO",
+    "sha256": "1d7f31b33012756bdf5e1f0d49d7b19b25a7ed431bf203c4e7e9a36de6c926c2",
+    "drive_id": "1kiyUux3IKmqpunyHqu1VDd_7r4wWlrtg",
     "original5996_preserved": true,
-    "production_promoted": false
+    "production_promoted": false,
+    "previous6013_sha256": "93e1832730ce95776057817fe898e5e376415eb9c43871e2159376327e93763b",
+    "previous6013_preserved": true,
+    "last_match_date": "2026-12-21"
   },
   "latest_experimental_recovery_18_19dec": {
     "before": 5966,
@@ -1289,5 +1293,69 @@
     "snapshots_novos": 0,
     "dias_contados": 0,
     "pendencias_abertas": 2
+  },
+  "latest_postgame_21dec": {
+    "status": "ESTATISTICAS_COMPLETAS;DOCUMENTAL_CONDICIONADO_COM_LACUNAS_MATERIAIS",
+    "path": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/POSJOGO/F360-POS-20261221-RECUP-WORK/README.md",
+    "games": 7,
+    "cells": 84,
+    "signals": 78,
+    "hits": 65,
+    "errors": 13,
+    "abster": 6,
+    "statistics_direct": 168,
+    "statistical_pending": 0,
+    "preliminary_individual_map_recovered": false,
+    "native_chat_export": false,
+    "under_class": "C",
+    "drive_folder": "https://drive.google.com/drive/folders/1JmPFSmm9anu_nT1UrP_9dfEXIubZwtn4",
+    "base_after": 6020,
+    "financial": {
+      "tickets": 18,
+      "wins": 14,
+      "losses": 3,
+      "pushes": 1,
+      "staked_brl": "86.00",
+      "payout_brl": "147.47",
+      "profit_brl": "61.47",
+      "roi": 0.7147674418604651,
+      "proven_f360_links": 0,
+      "originals_private": true
+    },
+    "prospective": false,
+    "checkpoint": "CP10_DRIVE_VERIFICADO_GIT_EM_PUBLICACAO",
+    "models_changed": false
+  },
+  "latest_experimental_recovery_21dec": {
+    "before": 6013,
+    "new": 7,
+    "games": 6020,
+    "columns": 55,
+    "last_match_date": "2026-12-21",
+    "coverage_homologated": false,
+    "drive_base": "https://drive.google.com/file/d/1kiyUux3IKmqpunyHqu1VDd_7r4wWlrtg/view?usp=drivesdk",
+    "old_prefix_preserved": true,
+    "ids_unique": 6020,
+    "rejected": [
+      "Ham-Kam × Kongsvinger; ID/24valores/escopo não homologados"
+    ],
+    "original_unsorted_date_transitions": 96
+  },
+  "latest_consolidated_12_21dec": {
+    "signals": 1450,
+    "hits": 1077,
+    "errors": 373,
+    "rate": 0.7427586206896551,
+    "elite_hits": 246,
+    "elite_errors": 41,
+    "conventional_hits": 831,
+    "conventional_errors": 332,
+    "abster_concluded": 170,
+    "excludes_18dec": true,
+    "late_simulations_excluded": true,
+    "saudi_19dec_versions_supplement_only": true,
+    "prospective": false,
+    "status": "DOCUMENTAL_CONDICIONADO",
+    "path": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/POSJOGO/F360-POS-20261221-RECUP-WORK/README.md"
   }
 }
