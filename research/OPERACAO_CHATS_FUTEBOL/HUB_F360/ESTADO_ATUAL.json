@@ -1281,5 +1281,13 @@
     "model_changes": false,
     "merge": false,
     "deploy": false
+  },
+  "prospectivo_ultima_execucao": {
+    "run_id": "PREPARACAO_20261222T231023_BRT_v1",
+    "status": "PREPARACAO_PARCIAL",
+    "evidencia": "EXECUCOES/PREPARACAO_20261222T231023_BRT_v1/RELATORIO_PREPARACAO.json",
+    "snapshots_novos": 0,
+    "dias_contados": 0,
+    "pendencias_abertas": 2
   }
 }

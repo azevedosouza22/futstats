@@ -143,5 +143,13 @@
   "protocolo_primeiro_commit": "53c0c8c2d388d6fc0e9a12bf4ab0729edb316f98",
   "baseline_protected_blobs": 54,
   "tests_passed": 20,
-  "additional_bootstrap_test_passed": true
+  "additional_bootstrap_test_passed": true,
+  "ultima_execucao": {
+    "run_id": "PREPARACAO_20261222T231023_BRT_v1",
+    "status": "PREPARACAO_PARCIAL",
+    "evidencia": "EXECUCOES/PREPARACAO_20261222T231023_BRT_v1/RELATORIO_PREPARACAO.json",
+    "snapshots_novos": 0,
+    "dias_contados": 0,
+    "pendencias_abertas": 2
+  }
 }
