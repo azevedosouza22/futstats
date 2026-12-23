@@ -1,4 +1,4 @@
-id,status,descricao,impacto
+﻿id,status,descricao,impacto
 DOC01,PENDENTE DOCUMENTAL,Exportação nativa da conversa21/12 e prova autenticada do horário; matrizes recuperadas por extratos,Não homologar prospectiva nem fechamento documental integral
 DOC02,PENDENTE DOCUMENTAL,Mapa individual dos38 sinais preliminares não recuperado,Todos78 reapurados; impossível provar quais38 ou contar divergências individuais contra preliminar
 DOC03,N/D,"Médias, versão do motor, hash da base pré-jogo e histórico por equipe indisponíveis nos extratos",Defasagem e causas dos erros não identificáveis

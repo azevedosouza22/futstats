@@ -1,4 +1,4 @@
-segmentacao,segmento,bilhetes,partidas,ganhas,perdidas,devolvidas,apostado,retorno,lucro,roi
+﻿segmentacao,segmento,bilhetes,partidas,ganhas,perdidas,devolvidas,apostado,retorno,lucro,roi
 periodo,FT90,6,4,3,2,1,26.00,32.49,6.49,0.24961538461538463
 periodo,1T,12,5,11,1,0,60.00,114.98,54.98,0.9163333333333333
 mercado,Vencedor,1,1,1,0,0,5.00,9.00,4.00,0.8

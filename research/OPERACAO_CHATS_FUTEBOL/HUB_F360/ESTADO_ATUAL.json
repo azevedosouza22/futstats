@@ -1323,8 +1323,11 @@
       "originals_private": true
     },
     "prospective": false,
-    "checkpoint": "CP10_DRIVE_VERIFICADO_GIT_EM_PUBLICACAO",
-    "models_changed": false
+    "checkpoint": "CP11_CONCLUIDO_COM_LIMITACOES_DOCUMENTAIS",
+    "models_changed": false,
+    "commit_publicacao_dados": "e7c718c3721049efb626fa935f97fdcc9ced4f9f",
+    "files_verified_drive": 31,
+    "checkpoint_drive": "https://drive.google.com/file/d/1ycf7GRAT_75n79OkUjWMFfTxArG8lN8Y/view?usp=drivesdk"
   },
   "latest_experimental_recovery_21dec": {
     "before": 6013,
