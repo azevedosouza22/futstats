@@ -124,7 +124,7 @@
         "next_run_time": "2027-01-22T08:00:00-03:00"
       }
     ],
-    "limite": "Sem execucoes ainda;nao garante fontes ou sucesso futuro;matriz original e dependencia externa"
+    "limite": "Execucoes documentadas nos recibos; agendamento nao garante fontes ou sucesso; matrizes originais sao dependencia externa"
   },
   "dependencias": [
     "Agenda oficial atualizada",
@@ -163,5 +163,12 @@
     "id": "AGENDA_COMPLEMENTO_20261223T081034_v1",
     "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/AGENDA_COMPLEMENTO_20261223T081034_v1/RECIBO.json",
     "drive": "https://drive.google.com/file/d/1-icslekHKClHUSEa-9NzZUrWw87AStc6/view?usp=drivesdk"
+  },
+  "dias_calendario_registrados": 1,
+  "dias_com_lacuna": 1,
+  "ultimo_fechamento": {
+    "dia": "2026-12-23",
+    "status": "PARCIAL_LACUNA_CONFIRMACAO_AGENDA",
+    "arquivo": "FECHAMENTOS/20261223/v1/RELATORIO.json"
   }
 }

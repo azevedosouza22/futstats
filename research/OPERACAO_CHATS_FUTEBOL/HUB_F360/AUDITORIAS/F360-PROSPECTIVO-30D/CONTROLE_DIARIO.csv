@@ -1,5 +1,5 @@
 ﻿dia,data_brt,status,agenda_verificada,fonte_agenda,partidas_agenda,partidas_com_snapshot,snapshots,sinais_emitidos,acertos,erros,ABSTER,ND,VOID,ADIADO,pendente_estatistico,pendente_documental,simulacao_tardia,taxa_acerto,ic95_inf,ic95_sup,cobertura_selecao,cobertura_apuracao,base_inicial,inclusoes,base_final,ultima_data_base,commit,observacao
-1,2026-12-23,AGUARDANDO_DATA_NAO_VERIFICADO,,,,,,,,,,,,,,,,,,,,,,,,,,Sem resultados: data futura; nao equivale a dia sem jogos
+1,2026-12-23,PARCIAL_LACUNA_CONFIRMACAO_AGENDA,NAO,FECHAMENTOS/20261223/v1/FONTES_BUSCA.json,N/D,0,0,0,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,6020,0,6020,2026-12-21,N/D,Lacuna de confirmacao integral15ligas; nao eSEM_JOGOS;0sinais verificados; semABSTERinferido
 2,2026-12-24,AGUARDANDO_DATA_NAO_VERIFICADO,,,,,,,,,,,,,,,,,,,,,,,,,,Sem resultados: data futura; nao equivale a dia sem jogos
 3,2026-12-25,AGUARDANDO_DATA_NAO_VERIFICADO,,,,,,,,,,,,,,,,,,,,,,,,,,Sem resultados: data futura; nao equivale a dia sem jogos
 4,2026-12-26,AGUARDANDO_DATA_NAO_VERIFICADO,,,,,,,,,,,,,,,,,,,,,,,,,,Sem resultados: data futura; nao equivale a dia sem jogos
