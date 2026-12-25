@@ -1365,8 +1365,8 @@
     "drive": "https://drive.google.com/file/d/1-icslekHKClHUSEa-9NzZUrWw87AStc6/view?usp=drivesdk"
   },
   "prospectivo_ultimo_fechamento": {
-    "dia": "2026-12-23",
+    "dia": "2026-12-24",
     "status": "PARCIAL_LACUNA_CONFIRMACAO_AGENDA",
-    "arquivo": "FECHAMENTOS/20261223/v1/RELATORIO.json"
+    "arquivo": "FECHAMENTOS/20261224/v1/RELATORIO.json"
   }
 }
