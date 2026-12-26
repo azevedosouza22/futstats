@@ -164,11 +164,11 @@
     "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/AGENDA_COMPLEMENTO_20261223T081034_v1/RECIBO.json",
     "drive": "https://drive.google.com/file/d/1-icslekHKClHUSEa-9NzZUrWw87AStc6/view?usp=drivesdk"
   },
-  "dias_calendario_registrados": 2,
-  "dias_com_lacuna": 2,
+  "dias_calendario_registrados": 3,
+  "dias_com_lacuna": 3,
   "ultimo_fechamento": {
-    "dia": "2026-12-24",
+    "dia": "2026-12-25",
     "status": "PARCIAL_LACUNA_CONFIRMACAO_AGENDA",
-    "arquivo": "FECHAMENTOS/20261224/v1/RELATORIO.json"
+    "arquivo": "FECHAMENTOS/20261225/v1/RELATORIO.json"
   }
 }
