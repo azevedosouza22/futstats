@@ -1,0 +1,40 @@
+{
+  "run_id": "PRAZO_20261226T151024_BRT_v1",
+  "iniciado_em": "2026-12-26T15:10:24-03:00",
+  "ref_lida": "a9bb2417583063ddb5ae2a5614d7fe37bca9ad10",
+  "coorte": {
+    "inicio": "2026-12-23",
+    "fim": "2027-01-21",
+    "timezone": "America/Sao_Paulo"
+  },
+  "status": "PENDENTE_DOCUMENTAL_PRAZO_ORIGINAL_ULTRAPASSADO",
+  "partida": {
+    "mandante": "Hull City",
+    "visitante": "Liverpool",
+    "liga": "Premier League",
+    "id_oficial": "2645360",
+    "id_flashscore": null,
+    "inicio_previsto_original_brt": "2026-12-26T14:30:00-03:00",
+    "inicio_efetivo_brt": null,
+    "prazo_original_ultrapassado": true,
+    "fonte": "https://www.premierleague.com/en/matches/premier-league/2026-27/matchweek-17",
+    "limite": "Agenda oficial indexada confirma horario previsto; nao comprova inicio efetivo"
+  },
+  "matriz_original_acessivel": false,
+  "fonte_versao_matriz": "N/D",
+  "abster_inferido": false,
+  "simulacao_tardia_produzida": false,
+  "coorte_primaria": false,
+  "novos_snapshots": 0,
+  "sinais": 0,
+  "jogos_apurados": 0,
+  "novas_integracoes": 0,
+  "dias_contados": 0,
+  "cobertura_agenda": "PARCIAL_15_LIGAS_NAO_CONFIRMADAS_INTEGRALMENTE",
+  "pendencias_abertas": 8,
+  "recency_lock": true,
+  "base_inicial_sha256": "93e1832730ce95776057817fe898e5e376415eb9c43871e2159376327e93763b",
+  "base_posterior": "6020 ja reconciliada documentalmente; 7 jogos21dez fora da coorte; sem nova integracao",
+  "retomada": "F360 PROSPECTIVO 30D — RETOMAR ULTIMO CHECKPOINT. Reler ref/estado e fontes Git/Drive; priorizar matriz original Newcastle–Man City antes de26/12/2026 17h BRT e jogos27/12. Resolver IDs/inicio efetivo e lacunas das15ligas; preservar pendencias; nao reconstruir previsoes retroativas.",
+  "execucao": "Ciclo documental executado; agendamento nao equivale a execucao concluida da missao30D"
+}
