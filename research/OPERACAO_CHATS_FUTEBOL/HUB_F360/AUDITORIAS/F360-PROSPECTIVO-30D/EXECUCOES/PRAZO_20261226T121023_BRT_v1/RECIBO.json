@@ -1,0 +1,66 @@
+{
+  "id": "PRAZO_20261226T121023_BRT_v1",
+  "consultado_em": "2026-12-26T12:10:23-03:00",
+  "ref_origem": "f9f4b56fce047efda5ff792e4c9891ec2a19308d",
+  "status": "PENDENTE DOCUMENTAL",
+  "partidas": [
+    {
+      "mandante": "Everton",
+      "visitante": "Sunderland",
+      "id_flashscore": null,
+      "inicio_previsto_original": "2026-12-26T12:00:00-03:00",
+      "inicio_efetivo": null,
+      "matriz_original_localizada": false,
+      "prazo_previsto_ultrapassado": true,
+      "status": "PENDENTE DOCUMENTAL",
+      "inclusao_principal": false
+    },
+    {
+      "mandante": "Fulham",
+      "visitante": "Brighton",
+      "id_flashscore": null,
+      "inicio_previsto_original": "2026-12-26T12:00:00-03:00",
+      "inicio_efetivo": null,
+      "matriz_original_localizada": false,
+      "prazo_previsto_ultrapassado": true,
+      "status": "PENDENTE DOCUMENTAL",
+      "inclusao_principal": false
+    },
+    {
+      "mandante": "Ipswich",
+      "visitante": "Brentford",
+      "id_flashscore": null,
+      "inicio_previsto_original": "2026-12-26T12:00:00-03:00",
+      "inicio_efetivo": null,
+      "matriz_original_localizada": false,
+      "prazo_previsto_ultrapassado": true,
+      "status": "PENDENTE DOCUMENTAL",
+      "inclusao_principal": false
+    },
+    {
+      "mandante": "Spurs",
+      "visitante": "AFC Bournemouth",
+      "id_flashscore": null,
+      "inicio_previsto_original": "2026-12-26T12:00:00-03:00",
+      "inicio_efetivo": null,
+      "matriz_original_localizada": false,
+      "prazo_previsto_ultrapassado": true,
+      "status": "PENDENTE DOCUMENTAL",
+      "inclusao_principal": false
+    }
+  ],
+  "fonte_oficial": "https://www.premierleague.com/en/matches/premier-league/2026-27",
+  "snapshots_verificados": 0,
+  "sinais": 0,
+  "ABSTER_inferido": false,
+  "simulacao_tardia_criada": false,
+  "inclusoes": 0,
+  "base_alterada": false,
+  "limite": "Agenda indexada nao comprova inicio efetivo. Busca sem matriz nao prova inexistencia de emissao externa. Sem reconstrucao de previsoes; cobertura15ligas parcial.",
+  "proximos_prazos_brt": [
+    "2026-12-26T14:30:00-03:00",
+    "2026-12-26T17:00:00-03:00"
+  ],
+  "retomada": "F360 PROSPECTIVO30D — RETOMAR ref atual; buscar originais Hull–Liverpool e Newcastle–ManCity antes dos prazos originais; confirmar inicio efetivo e IDs; preservar lacunas e base6020 fora da coorte; sem backfill.",
+  "recency_lock": true
+}
