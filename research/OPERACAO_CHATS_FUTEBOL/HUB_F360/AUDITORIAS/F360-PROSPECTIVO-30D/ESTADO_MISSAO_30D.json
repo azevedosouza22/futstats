@@ -145,10 +145,10 @@
   "tests_passed": 20,
   "additional_bootstrap_test_passed": true,
   "ultima_execucao": {
-    "run_id": "CICLO_20261223T021024_BRT_v1",
-    "status": "ACOMPANHAMENTO_INICIADO_PARCIAL",
+    "run_id": "PRAZO_20261226T101027_BRT_v1",
+    "status": "PENDENTE_DOCUMENTAL_PRAZO_ORIGINAL_ULTRAPASSADO",
     "dias_contados": 0,
-    "evidencia": "EXECUCOES/CICLO_20261223T021024_BRT_v1/RECIBO.json"
+    "evidencia": "EXECUCOES/PRAZO_20261226T101027_BRT_v1/RECIBO.json"
   },
   "base_posterior_disponivel": {
     "partidas": 6020,

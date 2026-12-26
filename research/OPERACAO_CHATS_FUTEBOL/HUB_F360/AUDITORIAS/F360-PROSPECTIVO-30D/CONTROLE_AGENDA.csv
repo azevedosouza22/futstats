@@ -1,5 +1,5 @@
 ﻿id_partida,liga,temporada,mandante,visitante,inicio_previsto_brt,inicio_efetivo_brt,fonte_oficial,consultado_em,status_partida,situacao_analise,motivo_nao_analisado
-N/D,Premier League,2026/27,Aston Villa,Leeds,2026-12-26T09:30:00-03:00,N/D,https://www.premierleague.com/en/news/4713230,2026-12-22T23:10:23-03:00,AGENDADO,PENDENTE DOCUMENTAL,Matriz original e ID Flashscore nao localizados
+N/D,Premier League,2026/27,Aston Villa,Leeds,2026-12-26T09:30:00-03:00,N/D,https://www.premierleague.com/en/news/4713230,2026-12-22T23:10:23-03:00,AGENDADO,PENDENTE DOCUMENTAL,Prazo original09h30BRT ultrapassado sem matriz acessivel; inicio efetivo N/D; IDoficial2645355; IDFlashscore pendente
 N/D,Premier League,2026/27,Everton,Sunderland,2026-12-26T12:00:00-03:00,N/D,https://www.premierleague.com/en/news/4713230,2026-12-22T23:10:23-03:00,AGENDADO,PENDENTE DOCUMENTAL,Matriz original e ID Flashscore nao localizados
 N/D,Premier League,2026/27,Fulham,Brighton,2026-12-26T12:00:00-03:00,N/D,https://www.premierleague.com/en/news/4713230,2026-12-22T23:10:23-03:00,AGENDADO,PENDENTE DOCUMENTAL,Matriz original e ID Flashscore nao localizados
 N/D,Premier League,2026/27,Ipswich,Brentford,2026-12-26T12:00:00-03:00,N/D,https://www.premierleague.com/en/news/4713230,2026-12-22T23:10:23-03:00,AGENDADO,PENDENTE DOCUMENTAL,Matriz original e ID Flashscore nao localizados
