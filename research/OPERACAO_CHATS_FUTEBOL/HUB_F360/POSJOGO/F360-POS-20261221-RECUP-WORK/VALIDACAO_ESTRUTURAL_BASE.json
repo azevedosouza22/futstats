@@ -1,0 +1,44 @@
+{
+  "base_anterior_partidas": 6013,
+  "inconsistencias_herdadas_campos": {},
+  "quebras_ordem_fisica": 96,
+  "exemplos_quebras": [
+    {
+      "anterior": "vo2HLBqC",
+      "data_anterior": "2026-11-07",
+      "seguinte": "42fbSmRj",
+      "data_seguinte": "2026-01-28"
+    },
+    {
+      "anterior": "YkfgAv9b",
+      "data_anterior": "2026-11-06",
+      "seguinte": "GtYJcyBd",
+      "data_seguinte": "2025-08-22"
+    },
+    {
+      "anterior": "nXgNPCaU",
+      "data_anterior": "2026-11-08",
+      "seguinte": "SjCD439O",
+      "data_seguinte": "2026-03-14"
+    },
+    {
+      "anterior": "l2WUIcv3",
+      "data_anterior": "2026-11-09",
+      "seguinte": "SUhP8bX7",
+      "data_seguinte": "2025-08-15"
+    },
+    {
+      "anterior": "xts7rDX9",
+      "data_anterior": "2026-11-08",
+      "seguinte": "8YtPbMdc",
+      "data_seguinte": "2026-09-17"
+    }
+  ],
+  "datas_validas": true,
+  "ordem_fisica_preservada": "Prefixo original não ordenado, preservado; não implica vazamento de previsão nesta auditoria de liquidação",
+  "incremental": "7 linhas ordenadas por horário21/12,24valores cada,sem inconsistência",
+  "duplicidades_id_base_final": 0,
+  "duplicidades_chave_composta_base_final": 0,
+  "base_final": 6020,
+  "colunas": 55
+}

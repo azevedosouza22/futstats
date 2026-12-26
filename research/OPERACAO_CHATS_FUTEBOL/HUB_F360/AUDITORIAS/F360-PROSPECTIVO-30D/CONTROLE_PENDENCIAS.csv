@@ -1,0 +1,8 @@
+﻿pendencia_id,data_registro,id_partida,id_sinal,tipo,descricao,fonte,status,resolvido_em,evidencia_resolucao
+PREP-20261222-ORIGINAIS,2026-12-22,N/D,N/D,PENDENTE DOCUMENTAL,Matrizes originais futuras nao localizadas; sem inferir ABSTER,Git e Drive,ABERTA,,
+PREP-20261222-AGENDA,2026-12-22,N/D,N/D,PENDENTE DOCUMENTAL,Agenda15ligas parcial; conflitos e IDs a resolver,Fontes oficiais,ABERTA,,
+PRAZO-20261226-AVL-LEE,2026-12-26,N/D,N/D,PENDENTE DOCUMENTAL,Prazo original09h30BRT ultrapassado sem matriz original acessivel; inicio efetivo N/D; semABSTERinferido,Git_Drive_PL2645355,ABERTA,,
+PRAZO-20261226-12H-1,2026-12-26,N/D,N/D,PENDENTE DOCUMENTAL,Everton–Sunderland prazo12h ultrapassado sem matriz acessivel; inicio efetivo N/D; semABSTERinferido,Git_Drive_PL,ABERTA,,
+PRAZO-20261226-12H-2,2026-12-26,N/D,N/D,PENDENTE DOCUMENTAL,Fulham–Brighton prazo12h ultrapassado sem matriz acessivel; inicio efetivo N/D; semABSTERinferido,Git_Drive_PL,ABERTA,,
+PRAZO-20261226-12H-3,2026-12-26,N/D,N/D,PENDENTE DOCUMENTAL,Ipswich–Brentford prazo12h ultrapassado sem matriz acessivel; inicio efetivo N/D; semABSTERinferido,Git_Drive_PL,ABERTA,,
+PRAZO-20261226-12H-4,2026-12-26,N/D,N/D,PENDENTE DOCUMENTAL,Spurs–AFC Bournemouth prazo12h ultrapassado sem matriz acessivel; inicio efetivo N/D; semABSTERinferido,Git_Drive_PL,ABERTA,,

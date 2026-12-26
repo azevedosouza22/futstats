@@ -1,0 +1,174 @@
+{
+  "id": "F360-PROSPECTIVO-30D",
+  "fase": "CP00_CONCLUIDO",
+  "coorte_status": "EM_ANDAMENTO_COBERTURA_PARCIAL",
+  "inicio": "2026-12-23",
+  "fim": "2027-01-21",
+  "timezone": "America/Sao_Paulo",
+  "dias": 30,
+  "dias_acompanhados": 0,
+  "snapshots_verificados": 0,
+  "sinais": 0,
+  "acertos": 0,
+  "erros": 0,
+  "taxa_acerto": null,
+  "IC95": null,
+  "base_partidas": 6013,
+  "base_sha256": "93e1832730ce95776057817fe898e5e376415eb9c43871e2159376327e93763b",
+  "base_ultima_data": "2026-12-20",
+  "source_commit": "144e507dca08c4a2db4ba283c6b93489f2e863de",
+  "protocol_version": "1.0.0",
+  "drive_folder": {
+    "success": true,
+    "id": "1QIjac_Ns0rQpaeIwwECu0cJtDXsNz_Op",
+    "url": "https://drive.google.com/drive/folders/1QIjac_Ns0rQpaeIwwECu0cJtDXsNz_Op",
+    "title": "F360_VALIDACAO_PROSPECTIVA_30_DIAS",
+    "parent_id": null
+  },
+  "drive_subfolders": [
+    {
+      "success": true,
+      "id": "1Q52m4tl2q6iyyCCWgmJugOwrpydnVq60",
+      "url": "https://drive.google.com/drive/folders/1Q52m4tl2q6iyyCCWgmJugOwrpydnVq60",
+      "title": "00_PROTOCOLO_E_REFERENCIAS",
+      "parent_id": "1QIjac_Ns0rQpaeIwwECu0cJtDXsNz_Op"
+    },
+    {
+      "success": true,
+      "id": "1t0GEXdb58kN_fMN_5WYwBtjV41LZ5GR5",
+      "url": "https://drive.google.com/drive/folders/1t0GEXdb58kN_fMN_5WYwBtjV41LZ5GR5",
+      "title": "01_SNAPSHOTS_PREJOGO",
+      "parent_id": "1QIjac_Ns0rQpaeIwwECu0cJtDXsNz_Op"
+    },
+    {
+      "success": true,
+      "id": "1eM0JTxRgwxpeaesx7Bzmqf2Igj9L6a2C",
+      "url": "https://drive.google.com/drive/folders/1eM0JTxRgwxpeaesx7Bzmqf2Igj9L6a2C",
+      "title": "02_FECHAMENTOS_DIARIOS",
+      "parent_id": "1QIjac_Ns0rQpaeIwwECu0cJtDXsNz_Op"
+    },
+    {
+      "success": true,
+      "id": "1AChQi424h6h7m2K7hFyJjzmaIFvJ9EgQ",
+      "url": "https://drive.google.com/drive/folders/1AChQi424h6h7m2K7hFyJjzmaIFvJ9EgQ",
+      "title": "03_BASE_E_INCREMENTAIS",
+      "parent_id": "1QIjac_Ns0rQpaeIwwECu0cJtDXsNz_Op"
+    },
+    {
+      "success": true,
+      "id": "1TQC5xrGShUTC7jwdqyMks35wupO1Zg3k",
+      "url": "https://drive.google.com/drive/folders/1TQC5xrGShUTC7jwdqyMks35wupO1Zg3k",
+      "title": "04_BALANCOS_SEMANAIS",
+      "parent_id": "1QIjac_Ns0rQpaeIwwECu0cJtDXsNz_Op"
+    },
+    {
+      "success": true,
+      "id": "1n9gXEBoe_IKl2OyHmUNnwY1J4Gu4ioDP",
+      "url": "https://drive.google.com/drive/folders/1n9gXEBoe_IKl2OyHmUNnwY1J4Gu4ioDP",
+      "title": "05_AUDITORIA_OVER_UNDER",
+      "parent_id": "1QIjac_Ns0rQpaeIwwECu0cJtDXsNz_Op"
+    },
+    {
+      "success": true,
+      "id": "1-GE2uh4EBXDd-CquEACRqk7ufYzt70Tz",
+      "url": "https://drive.google.com/drive/folders/1-GE2uh4EBXDd-CquEACRqk7ufYzt70Tz",
+      "title": "06_AUDITORIA_LV4_ELITE",
+      "parent_id": "1QIjac_Ns0rQpaeIwwECu0cJtDXsNz_Op"
+    },
+    {
+      "success": true,
+      "id": "1nzLazIP91GRud_qustIuwcde8-uFxSKc",
+      "url": "https://drive.google.com/drive/folders/1nzLazIP91GRud_qustIuwcde8-uFxSKc",
+      "title": "07_LINHAS_E_ODDS_COMPROVADAS",
+      "parent_id": "1QIjac_Ns0rQpaeIwwECu0cJtDXsNz_Op"
+    },
+    {
+      "success": true,
+      "id": "1ry3d_fUjlmrBY3EQe3fNNSigBpbxiuyb",
+      "url": "https://drive.google.com/drive/folders/1ry3d_fUjlmrBY3EQe3fNNSigBpbxiuyb",
+      "title": "08_RANKINGS_E_GRAFICOS",
+      "parent_id": "1QIjac_Ns0rQpaeIwwECu0cJtDXsNz_Op"
+    },
+    {
+      "success": true,
+      "id": "1UqMkeZhIq5H0wcuWGUY0h4jaTchASCK8",
+      "url": "https://drive.google.com/drive/folders/1UqMkeZhIq5H0wcuWGUY0h4jaTchASCK8",
+      "title": "09_RELATORIO_FINAL",
+      "parent_id": "1QIjac_Ns0rQpaeIwwECu0cJtDXsNz_Op"
+    },
+    {
+      "success": true,
+      "id": "15UCAII3u6sobdLo-DCDJh0kMNVACF_df",
+      "url": "https://drive.google.com/drive/folders/15UCAII3u6sobdLo-DCDJh0kMNVACF_df",
+      "title": "10_MANIFESTOS_E_EVIDENCIAS",
+      "parent_id": "1QIjac_Ns0rQpaeIwwECu0cJtDXsNz_Op"
+    }
+  ],
+  "programacao": {
+    "status": "ATIVA_CONFIRMADA_CRIACAO_E_LEITURA",
+    "rotinas": [
+      {
+        "id": "Automation_9154141c333c8191bbcc8c217bddd459",
+        "title": "F360 prospectivo — acompanhar coorte",
+        "schedule": "BEGIN:VEVENT\nDTSTART;TZID=America/Sao_Paulo:20261222T120000\nRRULE:FREQ=HOURLY;UNTIL=20270122T025959Z\nEND:VEVENT",
+        "timing_mode": "condition_watch",
+        "is_enabled": true,
+        "next_run_time": "2026-12-22T12:00:00-03:00"
+      },
+      {
+        "id": "Automation_c30cb53c3d088191981bea93e9d28a90",
+        "title": "F360 prospectivo — fechar pendências",
+        "schedule": "BEGIN:VEVENT\nDTSTART;TZID=America/Sao_Paulo:20270122T080000\nRRULE:FREQ=DAILY;COUNT=7\nEND:VEVENT",
+        "timing_mode": "flexible_schedule",
+        "is_enabled": true,
+        "next_run_time": "2027-01-22T08:00:00-03:00"
+      }
+    ],
+    "limite": "Execucoes documentadas nos recibos; agendamento nao garante fontes ou sucesso; matrizes originais sao dependencia externa"
+  },
+  "dependencias": [
+    "Agenda oficial atualizada",
+    "Emissao da matriz pelo processo vigente",
+    "Acesso aos documentos originais antes do jogo",
+    "Acesso Flashscore para24valores e evidencia",
+    "Conectores Git/Drive e rotina com permissoes em cada execucao"
+  ],
+  "recency_lock": true,
+  "operational_approval": false,
+  "model_changes": false,
+  "merge": false,
+  "deploy": false,
+  "final_deliverables_status": "NAO_PRODUZIDOS;DEPENDENTES_DOS30DIAS_E_DADOS",
+  "comprovante_congelamento": "COMPROVANTE_CONGELAMENTO_PROTOCOLO.json",
+  "protocolo_primeiro_commit": "53c0c8c2d388d6fc0e9a12bf4ab0729edb316f98",
+  "baseline_protected_blobs": 54,
+  "tests_passed": 20,
+  "additional_bootstrap_test_passed": true,
+  "ultima_execucao": {
+    "run_id": "PRAZO_20261226T121023_BRT_v1",
+    "status": "PENDENTE_DOCUMENTAL_PRAZO_ORIGINAL_ULTRAPASSADO",
+    "dias_contados": 0,
+    "evidencia": "EXECUCOES/PRAZO_20261226T121023_BRT_v1/RECIBO.json"
+  },
+  "base_posterior_disponivel": {
+    "partidas": 6020,
+    "sha256": "1d7f31b33012756bdf5e1f0d49d7b19b25a7ed431bf203c4e7e9a36de6c926c2",
+    "origem": "POSJOGO/F360-POS-20261221-RECUP-WORK",
+    "novas": 7,
+    "data_jogos": "2026-12-21",
+    "fora_coorte": true,
+    "validacao": "Relatorio estrutural publicado declara prefixo preservado e55colunas; hash Drive conferido; sem recoleta nem nova integracao"
+  },
+  "ultimo_complemento_agenda": {
+    "id": "AGENDA_COMPLEMENTO_20261223T081034_v1",
+    "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/AGENDA_COMPLEMENTO_20261223T081034_v1/RECIBO.json",
+    "drive": "https://drive.google.com/file/d/1-icslekHKClHUSEa-9NzZUrWw87AStc6/view?usp=drivesdk"
+  },
+  "dias_calendario_registrados": 3,
+  "dias_com_lacuna": 3,
+  "ultimo_fechamento": {
+    "dia": "2026-12-25",
+    "status": "PARCIAL_LACUNA_CONFIRMACAO_AGENDA",
+    "arquivo": "FECHAMENTOS/20261225/v1/RELATORIO.json"
+  }
+}

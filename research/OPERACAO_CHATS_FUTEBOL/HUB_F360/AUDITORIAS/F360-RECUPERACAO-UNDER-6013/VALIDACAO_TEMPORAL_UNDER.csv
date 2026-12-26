@@ -1,0 +1,4 @@
+bloco,data_inicial,data_final,status,partidas_elegiveis_under,sinais_reproduzidos_under,observacao
+DESENVOLVIMENTO,inicio,2026-04-25,N/D_REPRODUCAO_UNDER_BLOQUEADA,N/D,0,CortesOverpreservadosapenasreferencia;naoassumirelegibilidade4822paraUnder
+VALIDACAO,2026-04-26,2026-09-12,N/D_REPRODUCAO_UNDER_BLOQUEADA,N/D,0,CortesOverpreservadosapenasreferencia;naoassumirelegibilidade4822paraUnder
+TESTE_FINAL,2026-09-13,2026-12-20,N/D_REPRODUCAO_UNDER_BLOQUEADA,N/D,0,CortesOverpreservadosapenasreferencia;naoassumirelegibilidade4822paraUnder

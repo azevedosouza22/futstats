@@ -1,0 +1,1372 @@
+{
+  "schema_version": "1.0.0",
+  "project": "FUTSTATS FUTEBOL F360",
+  "as_of_date_brt": "2026-12-22",
+  "repository": "azevedosouza22/futstats",
+  "ref": "research/f360-hub-chats-2026-11-21",
+  "hub_root": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360",
+  "deployment": "research_draft_docs_only",
+  "main_modified": false,
+  "automatic_chat_sync": false,
+  "control_issue": 29,
+  "reference_prs": [
+    {
+      "pr": 103,
+      "type": "PREJOGO_EXPERIMENTAL_RADAR_V4",
+      "event_date": "2026-10-30",
+      "verified": "PR_DRAFT"
+    }
+  ],
+  "latest_verified_postgame_imported_to_hub": "F360-POS-20261216-17-RECUP-WORK",
+  "latest_approved_strategy_version": null,
+  "approved_strategy_changes": 0,
+  "pending": [
+    "P0 ESCOPO CORRIGIDO: antes da nova importação auditar TODAS as 11 ligas correntes contra calendário completo de FINAL até 22/11, cruzando catálogo 6123, índice 5620, 68 registros datados até corte fora do índice e 41 pós-jogos auditados. Coleta completa por liga; 12 jogos BR são subconjunto.",
+    "Coleta/Work: P0 atualizar Brasileirão 2026 em copia experimental; reconciliar 12 jogos auditados 18-22/11, lacunas rodadas 35-36, e normalizar alias RB Bragantino/Red Bull Bragantino sem alterar origem.",
+    "Coleta/Work: P1 auditar La Liga 2026/27 e 2025/26 371/380; MLS 2026 separar All-Stars e playoffs; Argentina 2026 revisar 145 alertas de data; Serie A 2026/27 revisar Fiorentina/Juventus; Ligue1 recencia.",
+    "Coleta/Work: 22/11 liquidado em F360-POS-20261122-FINAL-COND: 84 acertos, 35 erros, 0 N/D, 13 ABSTER; seis Elite BR bloqueados, Argentina/MLS exploratórios. Prova nativa/congelamento autenticado insuficientes; manter documental condicionada.",
+    "Coleta/Work: 21/11 concluído em F360-POS-20261121-FINAL-COND: 134 acertos, 43 erros, 0 N/D e 27 abstenções; prova nativa/congelamento autenticado insuficientes. Manter documental condicionada e fora da Shadow V1.",
+    "Coleta/Work: prova nativa de congelamento/execução dos lotes 19/20 continua insuficiente. IDs/células reconciliados em F360-EXP-QUALIDADE-20261121; manter classificação documental.",
+    "Coleta: distinguir apostas reais comprovadas de sinais SDD; odds e ROI permanecem N/D nos fechamentos indexados.",
+    "Work: qualidade e replay 19/20 concluídos; teste temporal de melhoria continua bloqueado até candidato, coorte independente e protocolo fixados. Não promover filtros ou Shadow V1 retroativa.",
+    "F360 Análise: ler POSJOGO/ESTRATEGIAS antes de novos sinais; emitir PREJOGO prospectivo congelado com timestamp e fonte.",
+    "Validar ciclo completo PREJOGO -> POSJOGO -> EXPERIMENTO para pelo menos um ID fonte; etapa experimental ainda pendente.",
+    "Coleta/Work: conferir 12 sinais excluidos de Corinthians x Mirassol em 30/10 ; 21/11 liquidado integralmente com classe documental condicionada; nao homologar retrospectivamente.",
+    "F360 Análise 22/11: estudo preservado, 132 células e 119 linhas auditadas em F360-POS-20261122-FINAL-COND; seis Elite brasileiros bloqueados e zero entradas autorizadas.",
+    "F360 Análise 23/11: 8 jogos, 96 indicadores, 73 linhas históricas (63 OBSERVAR, 10 DESCARTAR por recência incompleta), 23 ABSTER, 10 Elite provisórios; nenhuma seleção com odds ou Shadow V1; Coleta validar IDs/estatísticas; Work avaliar paridade temporal.",
+    "Work CP01: cópia experimental 5671 IDs validada estruturalmente; 41 pós-jogos e 10 conflitos já reconciliados reaproveitados. Calendários das 11 temporadas não homologados: navegador visual indisponível nesta sessão. Restam 42 candidatos catalogados e lacunas externas adicionais; não declarar temporadas atualizadas.",
+    "Work CP02 substitui apenas a agregação do CP01: 5671 IDs estruturais;40 candidatos catalogados restantes +22 candidatos externos semID (listas não exaustivas). Estoril-Marítimo adiado04/01/2027. Calendários/novas estatísticas completas bloqueados por falta de navegador visual; não homologar cobertura ou usar partidos pós-corte. CP01 texto22/42 corrigido porIDs para23/41 antes de excluir Estoril; originais preservados.",
+    "Work CP03 substitui CP02 somente na agregação: 5671→5675 IDs, quatro novos registros documentais com valores por tempo calculados e rastreados; zero novas coletas visuais ou partidas com 24 valores todos observados. Cinco P0 parciais/31 N/D; Rio Ave-Braga 8fKrMxtJ SOT visitante 3 versus 2; Orlando-Cincinnati 24 valores sem ID Flashscore comprovado. Restam 36 candidatos catalogados, 21 externos CP02 sem ID e sete adicionais, listas não exaustivas; nenhuma liga atualizada. Próximo: 6NbvG9uK, 8fKrMxtJ e identidade Orlando; calendários integrais das 11 temporadas pendentes.",
+    "CP16 supersede somente agregação CP01–CP15: 5732 IDs; cinco CP04 recuperados sem recoleta e 52 novas coletas; 243 IDs de novembro das 11 ligas confrontados, zero ausências nesse recorte. Temporadas integrais e qualidade histórica prévia não homologadas. Dados experimentais, sem liberação automática LV4 e sem promoção de modelos.",
+    "F360 POSJOGO 23/11 final documental: 8 jogos, 96 celulas; OBSERVAR 53A/10E (84,13%); Elite documental 9A/1E; 10 DESCARTAR ultrapassaram linha mas excluidas; 23 ABSTER. Odds/bilhetes/ROI N/D; fora de prospectiva oficial, Shadow V1 e apostas comprovadas.",
+    "F360 Análise 24/11: Chapecoense x Palmeiras calculado na base CP16 5732, 12 linhas LV4 (1 Elite provisório), 12 OBSERVAR e 0 SELECIONAR; nove Champions League ABSTER porque UCL 2026/27 não consta na base; Coleta vincular resultado por OzJP5JI5, Work auditar paridade nativa e efeito de escalação.",
+    "F360 POSJOGO 24/11 PRELIMINAR: Chapecoense 3-0 Palmeiras; 12/12 linhas OBSERVAR ultrapassadas, 6 confirmadas FT/gols e 6 apenas provisórias via relato indexado do intervalo + FT-1T, aguardando 3 abas Flashscore. 1 Elite gol FT acertou; 9 Champions ABSTER. Sem odds, bilhetes, ROI ou homologação.",
+    "F360 26/11: Sao Paulo x Remo (Flashscore tlP20OtQ) 20h BRT, base CP16 5732, 10 historicos completos (2 aliases auditados 48/48), 12 celulas: 11 OBSERVAR 1 ABSTER e 1 Elite documental no gol 1T Over0.5 9/10; 36 jogos UEFA EL e Conference ABSTER. Sem odds, SELECIONAR 0, sem TS nativo/Shadow V1. Coleta fechar por ID apos o jogo; Work conferir paridade.",
+    "Coleta F360 26/11: São Paulo x Remo por tlP20OtQ (20h BRT); Saudi Al Faysaly x Al Diriyah (14h30 BRT) verificar conflito SPL upcoming versus FotMob PP antes de qualquer POSJOGO; 24 celulas com 23 sinais historicos (4 Elite), 1 ABSTER BR gols 2T; 36 UEFA ABSTER. Nenhuma odd ou aposta executada comprovada; sem homologacao TS.",
+    "F360 26/11 PRELIMINAR: Brasil São Paulo 3-1 Remo, 11 OBSERVAR 3A/8E, 1 ABSTER; Saudi Al Faysaly 2-2 Diriyah 12 OBSERVAR_CONDICIONADO 12A/0E com 2T derivado, fornecedor/ID Flashscore ainda a homologar. Total 15A/8E entre 23 linhas, 4 Elite documentais 4A. Bilhete Stake simples vencedor 1 unidade odd1.82 retorno1.82, lucro0.82; múltipla 2 seleções derrotada sem valor; ROI do dia N/D. Confirmar estatisticas por FT/1T/2T Flashscore e resultado Saudi antes de integrar bases; sem treino.",
+    "26NOV FINAL supersede PREL apenas na agregação:14A/9E/1ABSTER;Elite4/4. Saudi Is9GaRcs realização confirmada e finalizações1T12, linhaO12.5 ERRO.48valores diretos integrados CP17=5734. Sem pendência de coleta nesses2jogos; classes documentais das previsões preservadas.",
+    "Aprendizagem27NOV: protocolo antes da execução, backtest temporal617jogos;H123 +0.9433pp com81.7323% cobertura;recência isolada piorou. Manter experimental; exigir coorte prospectiva e dados vintage antes de promoção. Nenhuma alteração LV4/Elite.",
+    "F360v1 29/11 PAPER PRELIMINAR: Drive 27 jogos,14 APROVADA PAPER liquidadas 6 acertos/8 erros, simulado -3.40u ROI -24.29%;50 OBSERVAR,19 acertos/26 erros/5 ND escanteios 1T;376 ABSTER+157 sem odds; apostar real NAO COMPROVADO, nenhum sinal homologado nativo. Validar 5 ND no Flashscore e revisitar outros valores; sem treinar/promover.",
+    "01/12: original congelado 9A/1E/2ABSTER Elite3A; adendo 10A/1E/1ABSTER; v1.2-F 6A/4E sem odds; conferir 24 valores diretamente Flashscore, divergência 13/14 shots visitante; recuperar dois jogos de 28/11. Sem homologação/treino.",
+    "02/12 estudo 83A32E102ND23ABSTER Elite14A4E9ND; original 69A31E95ND21ABSTER12FORADATA; v12F63A22E70ND10FORADATA. Conferir 20 jogos Flashscore FT/1T/2T, reconciliar fontes, recuperar rodadas anteriores; Tottenham-Fulham 03/12. Nenhuma homologação, importação ou treino.",
+    "03/12: estudo 17A13E12ND6ABSTER Elite6A1E1ND; congelado16A14E12ND6ABSTER12FORAAGENDA; v12F16A11E10ND9FORAAGENDA. Al Riyadh x Al-Ittihad fora da agenda SAFF; conferir 4 jogos e divergência de SOT Al Hilal nas abas Flashscore. Sem homologação, importação ou treino.",
+    "04/12: estudo33A12E46ND5ABSTER Elite8A1E4ND; original30A14E45ND7ABSTER; v12F12A7E34ND; PAPER Sporting under1.5 gols1T @1.69 ERRO, -1u ROI simulado -100%. Conferir estatísticas 1T/2T e divergências de Bayern/Toulouse/Telstar por ID Flashscore, sem homologação ou importação.",
+    "06/12: estudo 106A39E167ND36ABSTER, Elite24A4E21ND; congelado68A25E92ND67ABSTER12ADIADO; v12F60A29E65ND7ADIADO; conferir estatísticas e recência, sem importação ou homologação.",
+    "P0 CP19 07/12: CP18 recuperada 5879/55col validada estruturalmente; fila inicial 99 candidatos, nao exaustiva; completar 14 calendarios e leitura visual 24 valores por jogo antes de integrar.",
+    "21DEZ: estatísticas168diretas completas;65A13E6ABSTER. Exportação nativa/mapa38/médias-versão-base pré/fuso de bilhetes/provedor27 permanecem pendentes. Não homologar como prospectivo; coorte congelada preservada."
+  ],
+  "safety": {
+    "protected": [
+      "659 partidas pessoais",
+      "Radar V2/V3",
+      "V4 experimental e snapshots",
+      "produção/app"
+    ],
+    "allow_merge": false
+  },
+  "integration_pr": {
+    "number": 104,
+    "url": "https://github.com/azevedosouza22/futstats/pull/104",
+    "draft": true,
+    "merged": false
+  },
+  "reconciliation_issue": {
+    "number": 105,
+    "url": "https://github.com/azevedosouza22/futstats/issues/105",
+    "status": "aberta"
+  },
+  "latest_documental_postgame_imported_to_hub": "F360-POS-20261126-FINAL-COND",
+  "postgame_records": [
+    {
+      "registro_id": "F360-POS-20261118",
+      "prejogo_id": "F360-PRE-20261118-PILOTO",
+      "status": "PILOTO_COM_SNAPSHOTS_ANTERIORES",
+      "jogos": 3,
+      "acertos": 21,
+      "erros": 13,
+      "abstencoes": 2,
+      "nd": 0,
+      "arquivo": "REGISTROS/POSJOGO_2026-11-18.md",
+      "shadow_v1": false
+    },
+    {
+      "registro_id": "F360-POS-20261119-COND",
+      "prejogo_id": "F360-PRE-20261119-COND",
+      "status": "DOCUMENTAL_CONDICIONADA",
+      "jogos": 3,
+      "acertos": 18,
+      "erros": 3,
+      "sem_linha": 13,
+      "abstencoes": 2,
+      "nd": 0,
+      "arquivo": "REGISTROS/POSJOGO_2026-11-19.md",
+      "shadow_v1": false
+    },
+    {
+      "registro_id": "F360-POS-20261120-COND",
+      "prejogo_id": "F360-PRE-20261120-COND",
+      "status": "DOCUMENTAL_CONDICIONADA",
+      "jogos": 7,
+      "acertos": 61,
+      "erros": 18,
+      "abstencoes": 5,
+      "nd": 0,
+      "arquivo": "REGISTROS/POSJOGO_2026-11-20.md",
+      "shadow_v1": false
+    },
+    {
+      "registro_id": "F360-POS-V4-20261030-AUDIT09",
+      "prejogo_id": "F360-PRE-V4-20261030",
+      "status": "RECONCILIADO_PARCIAL_9_DE_10",
+      "jogos": 9,
+      "acertos": 71,
+      "erros": 22,
+      "abstencoes": 15,
+      "nd": 0,
+      "arquivo": "POSJOGO/F360-POS-V4-20261030-AUDIT09.md",
+      "shadow_v1": false
+    },
+    {
+      "registro_id": "F360-POS-20261121-PREL",
+      "prejogo_id": null,
+      "prejogo_reference": "F360-REF-ANALISE-20261121",
+      "status": "DOCUMENTAL_CONDICIONADA_PARCIAL",
+      "jogos": 17,
+      "celulas": 204,
+      "sinais_com_linha": 177,
+      "acertos_confirmados": 26,
+      "erros_confirmados": 12,
+      "nd": 139,
+      "abstencoes": 27,
+      "arquivo": "REGISTROS/POSJOGO_2026-11-21_PRELIMINAR.md",
+      "shadow_v1": false
+    },
+    {
+      "registro_id": "F360-POS-20261121-FINAL-COND",
+      "prejogo_id": null,
+      "prejogo_reference": "F360-REF-ANALISE-20261121",
+      "supersedes_for_aggregation": "F360-POS-20261121-PREL",
+      "status": "DOCUMENTAL_CONDICIONADA_LIQUIDADA",
+      "jogos": 17,
+      "celulas": 204,
+      "sinais_com_linha": 177,
+      "acertos": 134,
+      "erros": 43,
+      "nd": 0,
+      "abstencoes": 27,
+      "elite_documental": {
+        "n": 20,
+        "acertos": 16,
+        "erros": 4,
+        "brasileiros_bloqueados": 5,
+        "mls_playoffs": 3
+      },
+      "arquivo": "REGISTROS/POSJOGO_2026-11-21_FINAL.md",
+      "drive_folder": "https://drive.google.com/drive/folders/1tKsn10wjlHuYfd9RfeGzELUoBJ4K7Btk",
+      "shadow_v1": false,
+      "official_prospective": false
+    },
+    {
+      "registro_id": "F360-POS-20261122-PREL-COND",
+      "prejogo_id": null,
+      "prejogo_reference": "F360-ESTUDO-20261122",
+      "status": "DOCUMENTAL_CONDICIONADA_PARCIAL",
+      "jogos": 11,
+      "celulas": 132,
+      "sinais_com_linha": 119,
+      "acertos_confirmados_apenas_gols": 17,
+      "erros_confirmados_apenas_gols": 10,
+      "nd": 92,
+      "abstencoes": 13,
+      "elite_documental": {
+        "n": 21,
+        "acertos_confirmados_gols": 7,
+        "erros_confirmados_gols": 5,
+        "nd": 9,
+        "brasileiros_bloqueados": 6
+      },
+      "arquivo": "REGISTROS/POSJOGO_2026-11-22_PRELIMINAR.md",
+      "shadow_v1": false,
+      "official_prospective": false
+    },
+    {
+      "registro_id": "F360-POS-20261122-FINAL-COND",
+      "prejogo_id": null,
+      "prejogo_reference": "F360-ESTUDO-20261122",
+      "supersedes_for_aggregation": "F360-POS-20261122-PREL-COND",
+      "status": "DOCUMENTAL_CONDICIONADA_LIQUIDADA",
+      "jogos": 11,
+      "celulas": 132,
+      "sinais_com_linha": 119,
+      "acertos": 84,
+      "erros": 35,
+      "nd": 0,
+      "abstencoes": 13,
+      "elite_documental": {
+        "n": 21,
+        "acertos": 12,
+        "erros": 9,
+        "brasileiros_bloqueados": 6,
+        "argentina_playoff": 1,
+        "mls_playoffs": 4
+      },
+      "arquivo": "REGISTROS/POSJOGO_2026-11-22_FINAL.md",
+      "drive_folder": "https://drive.google.com/drive/folders/1cUa09ULs3ONueJW-j9M1XSoit0QPPeRz",
+      "shadow_v1": false,
+      "official_prospective": false
+    },
+    {
+      "registro_id": "F360-POS-20261123-FINAL-COND",
+      "prejogo_id": null,
+      "prejogo_reference": "F360-ESTUDO-20261123",
+      "status": "DOCUMENTAL_CONDICIONADA_LIQUIDADA",
+      "jogos": 8,
+      "celulas": 96,
+      "sinais_observar": 63,
+      "acertos_observar": 53,
+      "erros_observar": 10,
+      "descartados": 10,
+      "descartados_atingiram_linha": 10,
+      "abstencoes": 23,
+      "nd_resultado": 0,
+      "elite_documental": {
+        "n": 10,
+        "acertos": 9,
+        "erros": 1
+      },
+      "odds_verificadas": 0,
+      "apostas_executadas_comprovadas": 0,
+      "roi": "N/D",
+      "arquivo": "POSJOGO/F360-POS-20261123-FINAL-COND/RELATORIO_FINAL.md",
+      "auditoria": "POSJOGO/F360-POS-20261123-FINAL-COND/AUDITORIA_96.csv",
+      "resultados_base": "BASE_EXPERIMENTAL_CP16_5732_55COL.csv",
+      "percentual_observar": "84.13%",
+      "observacao": "10 descartadas ultrapassaram suas linhas em retrospectiva, fora da taxa OBSERVAR; FT90 da Argentina derivado 1T+2T e separado de prorrogacao",
+      "shadow_v1": false,
+      "official_prospective": false
+    },
+    {
+      "registro_id": "F360-POS-20261124-PRELIMINAR",
+      "status": "DOCUMENTAL_CONDICIONADA_PARCIAL_NAO_HOMOLOGADO",
+      "prejogo_reference": "F360-PRE-20261124-CHA-PAL",
+      "data_brt": "2026-11-24",
+      "jogos": 1,
+      "celulas": 12,
+      "acertos_confirmados": 6,
+      "acertos_provisorios": 6,
+      "erros_confirmados": 0,
+      "erros_provisorios": 0,
+      "elite_documental": {
+        "n": 1,
+        "acertos_confirmados": 1
+      },
+      "champions_abstencoes_jogos": 9,
+      "apostas_comprovadas": 0,
+      "roi": "N/D",
+      "arquivo": "POSJOGO/F360-POS-20261124-PRELIMINAR/RELATORIO_PRELIMINAR.md",
+      "fonte_periodos": "BOLETIM_INTERVALO_INDEXADO_MAIS_DERIVACAO_FT_MENOS_1T",
+      "flashscore_periods_verified": false,
+      "shadow_v1": false,
+      "official_prospective": false
+    },
+    {
+      "registro_id": "F360-POS-20261126-PREL-COND",
+      "status": "AUDITORIA_DOCUMENTAL_PRELIMINAR_NAO_HOMOLOGADA",
+      "data_brt": "2026-11-26",
+      "prejogo_references": [
+        "F360-PRE-20261126-SPFC-REMO",
+        "F360-PRE-20261126-ALFAYSALY-DIRIYAH"
+      ],
+      "jogos": 2,
+      "celulas": 24,
+      "sinais_observar": 23,
+      "acertos": 15,
+      "erros": 8,
+      "abstencoes": 1,
+      "elite_documental": {
+        "n": 4,
+        "acertos": 4,
+        "erros": 0
+      },
+      "european_games_abstained": 36,
+      "bet_slip_evidence": {
+        "bet_win_count": 1,
+        "bet_win_line": "São Paulo × Remo Gols 1T Over 0,5",
+        "stake_units": 1,
+        "odds": 1.82,
+        "payout_units": 1.82,
+        "net_units": 0.82,
+        "multiple_2_leg_lost": true,
+        "multiple_amount": "N/D"
+      },
+      "roi_day": "N/D",
+      "id_brasil": "tlP20OtQ",
+      "id_saudi": "N/D",
+      "data_quality": "FONTES_EXTERNAS_COM_DERIVACAO_2T_E_DIVERGENCIAS_MENORES; FLASHScore_24CAMPOS_A_CONFIRMAR",
+      "arquivo": "POSJOGO/F360-POS-20261126-PREL-COND/RELATORIO_PRELIMINAR.md",
+      "auditoria": "POSJOGO/F360-POS-20261126-PREL-COND/AUDITORIA_24_PRELIMINAR.csv",
+      "shadow_v1": false,
+      "official_prospective": false
+    },
+    {
+      "registro_id": "F360-POS-20261129-F360V1-PAPER-PARCIAL",
+      "status": "DOCUMENTAL_PRELIMINAR_FONTES_EXTERNAS",
+      "asof_date_brt": "2026-11-29",
+      "prejogo_source": "F360v1_29NOV2026_FINAL_27jogos.xlsx",
+      "prejogo_source_drive": "https://docs.google.com/spreadsheets/d/1xfp5y-OXPTWOGVb3Ul1-UtadhFyy3XiG/edit",
+      "jogos_planejados": 27,
+      "linhas_com_odds": 440,
+      "aprovadas_paper": {
+        "n": 14,
+        "acertos": 6,
+        "erros": 8,
+        "nd": 0,
+        "roi_simulado_pct": -24.29,
+        "unidades_saldo": -3.4
+      },
+      "observar": {
+        "n": 50,
+        "acertos": 19,
+        "erros": 26,
+        "nd": 5
+      },
+      "abster_prejogo": 376,
+      "sem_odds": 157,
+      "apostas_reais_comprovadas": 0,
+      "roi_real": "N/D",
+      "flashscore_24valores_verificados": false,
+      "elite_distinta": "N/D",
+      "arquivo": "POSJOGO/F360-POS-20261129-F360V1-PAPER-PARCIAL/RELATORIO_PRELIMINAR.md",
+      "auditoria": "POSJOGO/F360-POS-20261129-F360V1-PAPER-PARCIAL/AUDITORIA_64_SINAIS.csv",
+      "production_modified": false,
+      "shadow_v1": false,
+      "official_prospective": false
+    },
+    {
+      "registro_id": "F360-POS-20261218-19-RECUP-WORK",
+      "status": "PARCIAL_DOCUMENTAL_18_E_MAPA_PRELIMINAR_19",
+      "jogos_recuperados": 30,
+      "acertos_19": 193,
+      "erros_19": 74,
+      "adiados": 23,
+      "previsoes_18_nao_recuperadas": true
+    },
+    {
+      "registro_id": "F360-POS-20261220-RECUP-WORK",
+      "status": "LIQUIDACAO_20_COMPLETA_DOCUMENTAL_CONDICIONADA;CONCILIACAO_PRELIMINAR_INDIVIDUAL_PARCIAL",
+      "jogos": 17,
+      "acertos": 168,
+      "erros": 18,
+      "abstencoes": 18,
+      "nd_estatistico": 0,
+      "arquivo": "POSJOGO/F360-POS-20261220-RECUP-WORK/RELATORIO_FECHAMENTO_CONDICIONADO.md",
+      "official_prospective": false
+    }
+  ],
+  "latest_quality_experiment": "F360-EXP-20261127-ROBUSTEZ-AMOSTRA",
+  "work_continuity": {
+    "adopted": true,
+    "role": "Coleta extensa autorizada, reconciliação, qualidade e experimentação temporal",
+    "last_record": "F360-CTRL-WORK-20261121",
+    "reviewed_shared_postgames": [
+      "F360-POS-20261118",
+      "F360-POS-20261119-COND",
+      "F360-POS-20261120-COND",
+      "F360-POS-V4-20261030-AUDIT09"
+    ],
+    "reconciled_19_20": {
+      "celulas": 120,
+      "jogos": 10,
+      "sinais": 100,
+      "replay_divergencias": 0,
+      "predictive_temporal_test_executed": false,
+      "official_prospective_eligible_in_this_subset": 0
+    },
+    "next_owner": "Work + Coleta",
+    "next_action": "Recuperar snapshot nativo elegível e especificar candidato/coorte/corte/aceite antes do experimento preditivo.",
+    "latest_postgame": "F360-POS-20261123-FINAL-COND"
+  },
+  "latest_analysis_study": "F360-CTRL-RESUMO-20261126",
+  "analysis_study_status": "DOCUMENTAL_CONDICIONADA_2_JOGOS_4_ELITE",
+  "analysis_study_path": "PREJOGO_ESTUDOS/F360-RESUMO-20261126-CONSOLIDADO.md",
+  "latest_data_freshness_audit": {
+    "registro_id": "F360-CTRL-RECENCIA-LIGAS-20261123",
+    "as_of_date_brt": "2026-11-23",
+    "source_index_eligible": 5620,
+    "max_date_source_index": "2026-11-09",
+    "audited_games_outside_cutoff_18to22": 41,
+    "top_priority": "Brasileirão 2026",
+    "path": "AUDITORIAS/F360_AUDITORIA_RECENCIA_LIGAS_2026-11-23.md",
+    "no_model_change": true
+  },
+  "latest_brasileirao_recovery": {
+    "registro_id": "F360-BR-RECUP-12-20261123",
+    "as_of_date_brt": "2026-11-23",
+    "status": "STAGING_DOCUMENTAL_NAO_INTEGRADO",
+    "existing_index_brasileirao_2026": 336,
+    "latest_index_date": "2026-11-06",
+    "recovered_games": 12,
+    "with_flashscore_id_reported": 10,
+    "missing_flashscore_id": 2,
+    "statistical_values": 288,
+    "verified_24_of_24_games": 12,
+    "sum_checks_passed": "96/96",
+    "shots_on_target_checks_passed": "72/72",
+    "collisions_with_source_index": 0,
+    "path": "COLETAS/BRASILEIRAO_2026/BR_2026_RECUPERACAO_12_20261123.csv",
+    "report_path": "COLETAS/BRASILEIRAO_2026/RELATORIO_RECUPERACAO_12_20261123.md",
+    "production_write": false
+  },
+  "latest_full_catalog_audit": {
+    "registro_id": "F360-CTRL-REVISÃO-INTEGRAL-23LIGAS-20261123",
+    "as_of_date_brt": "2026-11-23",
+    "status": "AUDITORIA_DE_INVENTARIO_CONCLUIDA_CALENDARIOS_EXAUSTIVOS_PENDENTES",
+    "scope": "23 liga-temporada catalogadas, 11 temporadas em andamento com conferência de calendário necessária",
+    "catalog_ids": 6123,
+    "index_complete_ids": 5620,
+    "catalog_differential_ids": 503,
+    "dated_by_2026_11_22_outside_index": 68,
+    "old_future_status_aged": 37,
+    "catalog_future_after_cut": 435,
+    "source_report": "AUDITORIAS/F360_AUDITORIA_INTEGRAL_23_GRUPOS_2026-11-23.md",
+    "candidate_ledger": "AUDITORIAS/F360_FILA_68_CATALOGO_ATE_22NOV2026.csv",
+    "work_mission": "CONTROLES/F360_WORK_MISSAO_AUDITORIA_TOTAL_ATUALIZACAO_20261123.md",
+    "former_brasileirao_12_scope": "EXEMPLO_DE_SUBCONJUNTO_NAO_SUFFICIENTE_PARA_ATUALIZACAO",
+    "not_done": "Consulta exaustiva de todos os calendarios e atualizacao de jogos faltantes",
+    "allow_production_write": false
+  },
+  "latest_experimental_data_update": {
+    "registro_id": "F360-COLETA-20261127-CP17",
+    "experimental_before": 5732,
+    "experimental": 5734,
+    "new_ids": [
+      "tlP20OtQ",
+      "Is9GaRcs"
+    ],
+    "direct_values": 48,
+    "derived_values": 0,
+    "duplicate_ids": 0,
+    "columns": 55,
+    "previous_snapshot": "F360-COLETA-FLASHSCORE-20261124-CP16",
+    "cp16_preserved": true,
+    "drive_base": "https://drive.google.com/file/d/1dRG83vy3xeBrN8pihDthvq5tD30ajBlr/view?usp=drivesdk",
+    "drive_folder": "https://drive.google.com/drive/folders/1Wwagc3bTuK44QmpXumgc0JyJ3VCrhC-4",
+    "sha256": "5288c3a2fcb6eb36547631152683fa7fed15c8d03009cbc49e3f0d845f7f928c",
+    "full_11_calendars_verified": false,
+    "model_changed": false,
+    "production_modified": false,
+    "merge": false,
+    "deploy": false,
+    "report_path": "POSJOGO/F360-POS-20261126-FINAL-COND/RELATORIO_FINAL.md"
+  },
+  "latest_preliminary_postgame_imported_to_hub": "F360-POS-20261206-PREL-COND",
+  "analysis_prejogo_records": [
+    "F360-PRE-20261126-SPFC-REMO",
+    "F360-PRE-20261126-ALFAYSALY-DIRIYAH"
+  ],
+  "latest_postgame_26nov": {
+    "id": "F360-POS-20261126-FINAL-COND",
+    "status": "RESULTADOS_FLASHScore_DIRETOS_PREVISOES_DOCUMENTAIS",
+    "acertos": 14,
+    "erros": 9,
+    "abster": 1,
+    "elite": {
+      "acertos": 4,
+      "erros": 0
+    },
+    "convencional": {
+      "acertos": 10,
+      "erros": 9
+    },
+    "supersedes_for_aggregation": "F360-POS-20261126-PREL-COND",
+    "path": "POSJOGO/F360-POS-20261126-FINAL-COND/RELATORIO_FINAL.md",
+    "source_ids": [
+      "tlP20OtQ",
+      "Is9GaRcs"
+    ],
+    "direct_values": 48,
+    "derived_values": 0,
+    "stake_day_roi": null,
+    "stake_simple_profit": 0.82
+  },
+  "latest_learning_experiment": {
+    "id": "F360-EXP-20261127-ROBUSTEZ-AMOSTRA",
+    "status": "RETROSPECTIVO_TEMPORAL_DOCUMENTAL_SEM_PROMOCAO",
+    "protocol_commit": "c337aa91d44ef30ee2b00f3a974a5a65b5a80fb1",
+    "validation_games": 617,
+    "baseline_signals": 6777,
+    "baseline_accuracy": 71.5066,
+    "candidate_signals": 5539,
+    "candidate_accuracy": 72.4499,
+    "coverage_pct": 81.7323,
+    "delta_pp": 0.9433,
+    "lost_hits": 833,
+    "avoided_errors": 405,
+    "path": "EXPERIMENTOS/F360-EXP-20261127-ROBUSTEZ-AMOSTRA/RELATORIO_APRENDIZAGEM.md",
+    "native_TS": false,
+    "vintage_verified": false,
+    "promoted": false
+  },
+  "latest_postgame_01dec": {
+    "id": "F360-POS-20261201-PREL-COND",
+    "status": "DOCUMENTAL_PRELIMINAR_NAO_HOMOLOGADO",
+    "original": {
+      "acertos": 9,
+      "erros": 1,
+      "abster": 2,
+      "elite_acertos": 3,
+      "elite_erros": 0
+    },
+    "adendo": {
+      "acertos": 10,
+      "erros": 1,
+      "abster": 1
+    },
+    "v12f": {
+      "acertos": 6,
+      "erros": 4,
+      "paper_aprovado_comprovado": 0
+    },
+    "path": "POSJOGO/F360-POS-20261201-PREL-COND/RELATORIO_PRELIMINAR.md",
+    "source_id_indicated": "4vX7BnAT",
+    "flashscore_direct": false,
+    "roi": null
+  },
+  "latest_postgame_02dec": {
+    "id": "F360-POS-20261202-PREL-COND",
+    "status": "DOCUMENTAL_PRELIMINAR_BLOQUEADO_RECENCIA",
+    "study": {
+      "games": 20,
+      "acertos": 83,
+      "erros": 32,
+      "nd": 102,
+      "abster": 23,
+      "elite": {
+        "acertos": 14,
+        "erros": 4,
+        "nd": 9
+      }
+    },
+    "original": {
+      "games_on_date": 18,
+      "acertos": 69,
+      "erros": 31,
+      "nd": 95,
+      "abster": 21,
+      "fora_data": 12
+    },
+    "v12f": {
+      "acertos": 63,
+      "erros": 22,
+      "nd": 70,
+      "fora_data": 10
+    },
+    "roi": null,
+    "flashscore_direct": false,
+    "path": "POSJOGO/F360-POS-20261202-PREL-COND/RELATORIO_PRELIMINAR.md"
+  },
+  "latest_postgame_03dec": {
+    "id": "F360-POS-20261203-PREL-COND",
+    "status": "DOCUMENTAL_PRELIMINAR_CONDICIONADO",
+    "study": {
+      "games": 4,
+      "acertos": 17,
+      "erros": 13,
+      "nd": 12,
+      "abster": 6,
+      "elite": {
+        "acertos": 6,
+        "erros": 1,
+        "nd": 1
+      }
+    },
+    "original": {
+      "acertos": 16,
+      "erros": 14,
+      "nd": 12,
+      "abster": 6,
+      "fora_agenda": 12
+    },
+    "v12f": {
+      "acertos": 16,
+      "erros": 11,
+      "nd": 10,
+      "fora_agenda": 9
+    },
+    "roi": null,
+    "flashscore_direct": false,
+    "path": "POSJOGO/F360-POS-20261203-PREL-COND/RELATORIO_PRELIMINAR.md"
+  },
+  "latest_postgame_04dec": {
+    "id": "F360-POS-20261204-PREL-COND",
+    "status": "DOCUMENTAL_PRELIMINAR_BLOQUEADO_RECENCIA",
+    "study": {
+      "games": 8,
+      "acertos": 33,
+      "erros": 12,
+      "nd": 46,
+      "abster": 5,
+      "elite": {
+        "acertos": 8,
+        "erros": 1,
+        "nd": 4
+      }
+    },
+    "original": {
+      "games": 8,
+      "acertos": 30,
+      "erros": 14,
+      "nd": 45,
+      "abster": 7
+    },
+    "v12f": {
+      "acertos": 12,
+      "erros": 7,
+      "nd": 34
+    },
+    "paper": {
+      "acertos": 0,
+      "erros": 1,
+      "stake_units": 1,
+      "retorno_units": 0,
+      "net_units": -1,
+      "roi_pct": -100,
+      "odd": 1.69,
+      "mercado": "Sporting x Marítimo Under 1.5 gols 1T"
+    },
+    "roi_real": null,
+    "flashscore_direct": false,
+    "path": "POSJOGO/F360-POS-20261204-PREL-COND/RELATORIO_PRELIMINAR.md"
+  },
+  "latest_postgame_06dec": {
+    "id": "F360-POS-20261206-PREL-COND",
+    "status": "DOCUMENTAL_PRELIMINAR_BLOQUEADO_RECENCIA",
+    "study": {
+      "games": 29,
+      "acertos": 106,
+      "erros": 39,
+      "nd": 167,
+      "abster": 36,
+      "elite": {
+        "acertos": 24,
+        "erros": 4,
+        "nd": 21
+      }
+    },
+    "original": {
+      "games": 22,
+      "acertos": 68,
+      "erros": 25,
+      "nd": 92,
+      "abster": 67,
+      "adiado": 12
+    },
+    "v12f": {
+      "acertos": 60,
+      "erros": 29,
+      "nd": 65,
+      "adiado": 7
+    },
+    "paper": {
+      "approved_found": 0
+    },
+    "roi_real": null,
+    "flashscore_direct": false,
+    "path": "POSJOGO/F360-POS-20261206-PREL-COND/RELATORIO_PRELIMINAR.md"
+  },
+  "latest_cp18_structural_revalidation": {
+    "date": "2026-12-07",
+    "games": 5879,
+    "unique_ids": 5879,
+    "columns": 55,
+    "duplicate_ids": 0,
+    "missing_stat_rows": 0,
+    "invalid_sums": 0,
+    "invalid_period_sums": 0,
+    "invalid_sot": 0,
+    "drive_base": "https://drive.google.com/file/d/1Bn_ujuBTLO92YLb5EpftJVUsdIoopOlP/view",
+    "last_match_date": "2026-11-29",
+    "coverage_homologated": false
+  },
+  "cp19_staging": {
+    "status": "NAO_INTEGRADO",
+    "cutoff": "2026-12-06",
+    "candidate_count": 99,
+    "documented_portugal_scores": 17,
+    "added": 0,
+    "path": "COLETAS/ATUALIZACAO_20261207_CP19_STAGING/RELATORIO_STAGING.md"
+  },
+  "latest_postgame_12dec": {
+    "registro_id": "F360-POS-20261212-RECUP-WORK",
+    "status": "CONCLUIDO_DOCUMENTAL",
+    "base_origem": 5879,
+    "base_total": 5913,
+    "novos": 34,
+    "jogos_recuperados": 34,
+    "valores_individuais": 816,
+    "counts": {
+      "ERRO": 100,
+      "ACERTO": 254,
+      "ABSTER": 54
+    },
+    "pendentes_estatisticos": 0,
+    "prospectiva_homologada": false,
+    "path": "POSJOGO/F360-POS-20261212-RECUP-WORK/RELATORIO_FINAL.md"
+  },
+  "latest_experimental_recovery_12dec": {
+    "games": 5913,
+    "new": 34,
+    "source_cp18": 5879,
+    "coverage_homologated": false,
+    "last_match_date": "2026-12-12",
+    "drive_folder": "https://drive.google.com/drive/folders/1-JMKYBDbJrTSNsVuUcAtufjtMjpL3zVh",
+    "drive_base": "https://drive.google.com/file/d/1NbChtVYZZzK0-PLrgy8QWGkXw73acfQD/view?usp=drivesdk"
+  },
+  "latest_postgame_13_14dec": {
+    "id": "F360-POS-20261213-14-RECUP-WORK",
+    "status": "CONCLUIDO_DOCUMENTAL",
+    "games": 46,
+    "cells": 552,
+    "signals": 505,
+    "hits": 353,
+    "errors": 152,
+    "abster": 47,
+    "nd": 0,
+    "elite_hits": 51,
+    "elite_errors": 14,
+    "path": "POSJOGO/F360-POS-20261213-14-RECUP-WORK/RELATORIO_CONSOLIDADO_13_14_DEZ.md",
+    "native_ts": false
+  },
+  "latest_experimental_recovery_13_14dec": {
+    "games": 5959,
+    "before": 5913,
+    "new": 46,
+    "max_date": "2026-12-14",
+    "columns": 55,
+    "coverage_homologated": false,
+    "drive_folder": "https://drive.google.com/drive/folders/1-PNo9HUPxOGnFqz6hg0RjwAI0hCimr9S",
+    "drive_base": "https://drive.google.com/file/d/1eR8gXtKeYxRL5ujFX5XLxAolpxYbYyoO/view?usp=drivesdk"
+  },
+  "latest_postgame_15dec": {
+    "id": "F360-POS-20261215-RECUP-WORK",
+    "status": "CONCLUIDO_DOCUMENTAL",
+    "games": 2,
+    "signals": 23,
+    "hits": 20,
+    "errors": 3,
+    "abster": 1,
+    "elite_hits": 2,
+    "elite_errors": 0,
+    "nd": 0,
+    "native_ts": false,
+    "path": "POSJOGO/F360-POS-20261215-RECUP-WORK/RELATORIO_FINAL_20261215.md"
+  },
+  "latest_experimental_recovery_15dec": {
+    "before": 5959,
+    "new": 2,
+    "games": 5961,
+    "columns": 55,
+    "last_match_date": "2026-12-15",
+    "coverage_homologated": false,
+    "drive_folder": "https://drive.google.com/drive/folders/1sHUIsnRJKmfrs-zRQ9er08o_Oyfr_lHc",
+    "drive_base": "https://drive.google.com/file/d/16RhhH6smvQScKDnjB-nZ70au7e3du2Ge/view?usp=drivesdk"
+  },
+  "latest_consolidated_12_15dec": {
+    "games": 82,
+    "signals": 882,
+    "hits": 627,
+    "errors": 255,
+    "abster": 102,
+    "elite_hits": 84,
+    "elite_errors": 18,
+    "path": "POSJOGO/F360-POS-20261215-RECUP-WORK/RELATORIO_CONSOLIDADO_12_15_DEZ.md"
+  },
+  "latest_postgame_16_17dec": {
+    "id": "F360-POS-20261216-17-RECUP-WORK",
+    "status": "CONCLUIDO_DOCUMENTAL_SIMULACAO_SEGREGADA",
+    "regular_games": 4,
+    "regular_signals": 37,
+    "regular_hits": 24,
+    "regular_errors": 13,
+    "abster": 11,
+    "nd": 0,
+    "late_simulation": {
+      "games": 1,
+      "signals": 12,
+      "hits": 5,
+      "errors": 7,
+      "excluded": true
+    },
+    "path": "POSJOGO/F360-POS-20261216-17-RECUP-WORK/RELATORIO_FINAL_20261217.md",
+    "native_TS": false
+  },
+  "latest_experimental_recovery_16_17dec": {
+    "before": 5961,
+    "new": 5,
+    "games": 5966,
+    "columns": 55,
+    "last_match_date": "2026-12-17",
+    "coverage_homologated": false,
+    "drive_base": "https://drive.google.com/file/d/1SpY0qx_oILkCFIISNZDjMXRILZzyVzku/view?usp=drivesdk",
+    "drive_folder": "https://drive.google.com/drive/folders/1haVRO6wJMunKrmfxUAYirNRWkbVLPGnG"
+  },
+  "latest_consolidated_12_17dec": {
+    "games": 86,
+    "signals": 919,
+    "hits": 651,
+    "errors": 268,
+    "abster": 113,
+    "late_simulation_excluded": 12,
+    "path": "POSJOGO/F360-POS-20261216-17-RECUP-WORK/RELATORIO_CONSOLIDADO_12_17_DEZ.md"
+  },
+  "latest_historical_league_audit": {
+    "id": "F360-AUD-HIST-LIGAS-20261218",
+    "status": "RETROSPECTIVO_ANALITICO_COM_LIMITACOES",
+    "as_of_date_brt": "2026-12-18",
+    "path": "AUDITORIAS/F360-AUD-HIST-LIGAS-20261218/README.md",
+    "base_preserved": 5966,
+    "eligible_games": 4775,
+    "reproduced_signals": 49062,
+    "hits": 34630,
+    "errors": 14432,
+    "abster": 8238,
+    "nd_ineligible_cells": 14292,
+    "result_pending": 0,
+    "leagues_cataloged": 15,
+    "leagues_evaluated": 14,
+    "league_season_groups": 24,
+    "documented_season_groups": 23,
+    "core_TS_parity_cells": 57300,
+    "core_TS_differences": 0,
+    "native_end_to_end": false,
+    "vintage_verified": false,
+    "models_changed": false,
+    "filters_promoted": false,
+    "recency_block_preserved": true,
+    "drive_folder": "https://drive.google.com/drive/folders/1XA85Ao1i4BdudXU7sPuZ3vXvO4w5VkrX",
+    "pdf": "https://drive.google.com/file/d/1G2c3iAf3IgaOK2YI2YubUfDCnr2Fc2N5/view?usp=drivesdk",
+    "xlsx": "https://docs.google.com/spreadsheets/d/11KaY0GiXwozmiJlv-Bos1jGv8A20DHId/edit?usp=drivesdk&ouid=116165943672446633954&rtpof=true&sd=true",
+    "recent_documental_preserved": {
+      "games": 86,
+      "signals": 919,
+      "hits": 651,
+      "errors": 268
+    },
+    "merge": false,
+    "deploy": false
+  },
+  "latest_operational_checkpoint": "F360-POS-20261221-RECUP-WORK",
+  "fechamento_18_19_20261219": {
+    "status": "PARCIAL_DOCUMENTAL;19ESTATISTICAS_COMPLETAS;18LINHAS_AUSENTES",
+    "base_inicial": 5966,
+    "incorporadas": 30,
+    "rejeitadas": [],
+    "base_final": 5996,
+    "partidas_18": 5,
+    "partidas_19": 25,
+    "valores_diretos": 720,
+    "derivados": 0,
+    "pendencias_estatisticas_19_resolvidas": 140,
+    "preliminares_individuais_sem_mapa": 127,
+    "estatisticas_18_completas": true,
+    "previsoes_18_recuperadas": false,
+    "adiados": 23,
+    "modelos_alterados": false,
+    "recencia_bloqueada": true,
+    "base_original_sha256": "a1791b8c27549a9754cb8c9baf6ff38329e5fa35a529647b6380489968bc417e",
+    "resumo": {
+      "19DEZ": {
+        "ACERTO": 193,
+        "ABSTER": 34,
+        "ERRO": 74,
+        "ADIADO": 23,
+        "avaliados": 267,
+        "taxa": 0.7228464419475655,
+        "ic95": [
+          0.6662863775863253,
+          0.7730850558646438
+        ],
+        "por_metodo": {
+          "LV4_CONVENCIONAL": {
+            "ACERTO": 179,
+            "ABSTER": 34,
+            "ERRO": 69,
+            "ADIADO": 19
+          },
+          "ELITE": {
+            "ACERTO": 14,
+            "ERRO": 5,
+            "ADIADO": 4
+          }
+        }
+      },
+      "12_17": {
+        "ACERTO": 651,
+        "ABSTER": 113,
+        "ERRO": 268,
+        "avaliados": 919,
+        "taxa": 0.7083786724700761,
+        "ic95": [
+          0.6781741899527581,
+          0.73684834326702
+        ],
+        "por_metodo": {
+          "LV4_CONVENCIONAL": {
+            "ACERTO": 565,
+            "ABSTER": 113,
+            "ERRO": 249
+          },
+          "ELITE": {
+            "ACERTO": 86,
+            "ERRO": 19
+          }
+        }
+      },
+      "12_17_MAIS_19_SEM_18": {
+        "ACERTO": 844,
+        "ABSTER": 147,
+        "ERRO": 342,
+        "ADIADO": 23,
+        "avaliados": 1186,
+        "taxa": 0.7116357504215851,
+        "ic95": [
+          0.6852037279173596,
+          0.7367012210811018
+        ],
+        "por_metodo": {
+          "LV4_CONVENCIONAL": {
+            "ACERTO": 744,
+            "ABSTER": 147,
+            "ERRO": 318,
+            "ADIADO": 19
+          },
+          "ELITE": {
+            "ACERTO": 100,
+            "ERRO": 24,
+            "ADIADO": 4
+          }
+        }
+      },
+      "TURQUIA_19": {
+        "ERRO": 22,
+        "ACERTO": 10,
+        "ABSTER": 4,
+        "avaliados": 32,
+        "taxa": 0.3125,
+        "ic95": [
+          0.17952541633609756,
+          0.48566678300955374
+        ],
+        "por_metodo": {
+          "LV4_CONVENCIONAL": {
+            "ERRO": 19,
+            "ACERTO": 9,
+            "ABSTER": 4
+          },
+          "ELITE": {
+            "ERRO": 3,
+            "ACERTO": 1
+          }
+        }
+      }
+    },
+    "drive_folder": "https://drive.google.com/drive/folders/1zGC923egxMTJuz1sKHmPFE9Kz0NPwFGt",
+    "base_drive": "https://drive.google.com/file/d/19hExi1h6chsMDPLQKef7wTl9dDE7r4FJ/view?usp=drivesdk",
+    "latest_fully_definitive_date_preserved": "2026-12-17",
+    "native_homologation": false,
+    "models_changed": false
+  },
+  "current_experimental_base_reference": {
+    "partidas": 6020,
+    "colunas": 55,
+    "sha256": "1d7f31b33012756bdf5e1f0d49d7b19b25a7ed431bf203c4e7e9a36de6c926c2",
+    "drive_id": "1kiyUux3IKmqpunyHqu1VDd_7r4wWlrtg",
+    "original5996_preserved": true,
+    "production_promoted": false,
+    "previous6013_sha256": "93e1832730ce95776057817fe898e5e376415eb9c43871e2159376327e93763b",
+    "previous6013_preserved": true,
+    "last_match_date": "2026-12-21"
+  },
+  "latest_experimental_recovery_18_19dec": {
+    "before": 5966,
+    "new": 30,
+    "games": 5996,
+    "columns": 55,
+    "last_match_date": "2026-12-19",
+    "coverage_homologated": false,
+    "drive_base": "https://drive.google.com/file/d/19hExi1h6chsMDPLQKef7wTl9dDE7r4FJ/view",
+    "status": "DADOS_VALIDOS;PENDENCIAS_DOCUMENTAIS_SEPARADAS"
+  },
+  "latest_postgame_20dec": {
+    "status": "LIQUIDACAO_20_COMPLETA_DOCUMENTAL_CONDICIONADA;CONCILIACAO_PRELIMINAR_INDIVIDUAL_PARCIAL",
+    "universo_confirmado": 17,
+    "mencao19_nao_identificados": 2,
+    "matrizes_celulas": 204,
+    "sinais": 186,
+    "elite": 116,
+    "abster": 18,
+    "valores_diretos": 408,
+    "derivados": 0,
+    "pendencias_estatisticas_resolvidas": 92,
+    "pendencias_estatisticas_restantes": 0,
+    "base_inicial": 5996,
+    "incorporadas": 17,
+    "rejeitadas": 0,
+    "base_final": 6013,
+    "base_original_sha256": "7c528352cd60010a4c38626456ff6e5ec804eb98a6dde56796b64d4d6fb4d099",
+    "base_final_sha256": "93e1832730ce95776057817fe898e5e376415eb9c43871e2159376327e93763b",
+    "mapa_preliminar_individual_recuperado": false,
+    "medias_e_versao_originais_recuperadas": false,
+    "exportacao_nativa_chat": false,
+    "modelos_alterados": false,
+    "recencia_bloqueada": true,
+    "resumo": {
+      "20DEZ": {
+        "ERRO": 18,
+        "ACERTO": 168,
+        "ABSTER": 18,
+        "avaliados": 186,
+        "taxa": 0.9032258064516129,
+        "ic95": [
+          0.8522260691158055,
+          0.9379069236024791
+        ],
+        "por_metodo": {
+          "LV4_CONVENCIONAL": {
+            "ERRO": 8,
+            "ACERTO": 62
+          },
+          "ELITE": {
+            "ERRO": 10,
+            "ACERTO": 106
+          }
+        }
+      },
+      "12_19_SEM18": {
+        "ACERTO": 844,
+        "ABSTER": 147,
+        "ERRO": 342,
+        "ADIADO": 23,
+        "avaliados": 1186,
+        "taxa": 0.7116357504215851,
+        "ic95": [
+          0.6852037279173596,
+          0.7367012210811018
+        ],
+        "por_metodo": {
+          "LV4_CONVENCIONAL": {
+            "ACERTO": 744,
+            "ABSTER": 147,
+            "ERRO": 318,
+            "ADIADO": 19
+          },
+          "ELITE": {
+            "ACERTO": 100,
+            "ERRO": 24,
+            "ADIADO": 4
+          }
+        }
+      },
+      "12_20_SEM18": {
+        "ACERTO": 1012,
+        "ABSTER": 165,
+        "ERRO": 360,
+        "ADIADO": 23,
+        "avaliados": 1372,
+        "taxa": 0.7376093294460642,
+        "ic95": [
+          0.7136902768450168,
+          0.7602015337411124
+        ],
+        "por_metodo": {
+          "LV4_CONVENCIONAL": {
+            "ACERTO": 806,
+            "ABSTER": 147,
+            "ERRO": 326,
+            "ADIADO": 19
+          },
+          "ELITE": {
+            "ACERTO": 206,
+            "ERRO": 34,
+            "ADIADO": 4
+          }
+        }
+      },
+      "BRIGHTON": {
+        "ERRO": 5,
+        "ACERTO": 6,
+        "ABSTER": 1,
+        "avaliados": 11,
+        "taxa": 0.5454545454545454,
+        "ic95": [
+          0.2800915374093224,
+          0.787287283775402
+        ],
+        "por_metodo": {
+          "LV4_CONVENCIONAL": {
+            "ERRO": 1
+          },
+          "ELITE": {
+            "ERRO": 4,
+            "ACERTO": 6
+          }
+        }
+      },
+      "PRELIMINAR_COBERTURA_REVALIDADA": {
+        "ERRO": 10,
+        "ACERTO": 84,
+        "avaliados": 94,
+        "taxa": 0.8936170212765957,
+        "ic95": [
+          0.8151444897581668,
+          0.9411811097570002
+        ],
+        "por_metodo": {
+          "LV4_CONVENCIONAL": {
+            "ERRO": 6,
+            "ACERTO": 34
+          },
+          "ELITE": {
+            "ERRO": 4,
+            "ACERTO": 50
+          }
+        }
+      },
+      "92_PENDENCIAS": {
+        "ACERTO": 84,
+        "ERRO": 8,
+        "avaliados": 92,
+        "taxa": 0.9130434782608695,
+        "ic95": [
+          0.8376974325974107,
+          0.9552788110362062
+        ],
+        "por_metodo": {
+          "LV4_CONVENCIONAL": {
+            "ACERTO": 28,
+            "ERRO": 2
+          },
+          "ELITE": {
+            "ACERTO": 56,
+            "ERRO": 6
+          }
+        }
+      }
+    },
+    "path": "POSJOGO/F360-POS-20261220-RECUP-WORK/RELATORIO_FECHAMENTO_CONDICIONADO.md",
+    "drive_folder": "https://drive.google.com/drive/folders/1d6_JZZQ-1UhRkDcTDanCQ5RraJM_JBHO",
+    "scope": "LIQUIDACAO_COMPLETA;DOCUMENTAL_CONDICIONADO_SEM_EXPORTACAO_NATIVA_E_MAPA_PRELIMINAR"
+  },
+  "latest_experimental_recovery_20dec": {
+    "before": 5996,
+    "new": 17,
+    "games": 6013,
+    "columns": 55,
+    "last_match_date": "2026-12-20",
+    "coverage_homologated": false,
+    "drive_base": "https://drive.google.com/file/d/1KUY6SyIWTkZxkyvrcLd1-rbyGC9rMLzO/view",
+    "rejected": 0
+  },
+  "latest_consolidated_12_20dec": {
+    "games": 128,
+    "signals": 1372,
+    "hits": 1012,
+    "errors": 360,
+    "abster_recorded": 165,
+    "abster_concluded": 164,
+    "postponed_signals_separate": 23,
+    "excludes_18dec": true,
+    "late_simulations_excluded": true,
+    "prospective_homologated": false,
+    "path": "POSJOGO/F360-POS-20261220-RECUP-WORK/RELATORIO_FECHAMENTO_CONDICIONADO.md"
+  },
+  "latest_historical_over_under_audit": {
+    "id": "F360-AUD-OVER-UNDER-6013",
+    "path": "AUDITORIAS/F360-OVER-UNDER-6013/README.md",
+    "status": "AUDITORIA_EXECUTADA;COMPARACAO_HISTORICA_UNDER_NAO_IDENTIFICAVEL",
+    "base_preserved": 6013,
+    "base_sha256": "93e1832730ce95776057817fe898e5e376415eb9c43871e2159376327e93763b",
+    "eligible_games": 4822,
+    "ineligible_games": 1191,
+    "over_signals": 49574,
+    "over_hits": 35027,
+    "over_errors": 14547,
+    "over_rate": 0.7065598902650583,
+    "under_historical_signals": 0,
+    "under_implementation_found": false,
+    "under_documental_signals": 45,
+    "under_documental_games": 13,
+    "under_documental_dates": 1,
+    "core_commit": "6ef66d14a5d814d57dd59e552cf08983bc57d91a",
+    "native_core_parity_cells": 57864,
+    "parity_differences": 0,
+    "bootstrap_replicates": 10000,
+    "seed": 20261222,
+    "temporal_cataloged": [
+      3620,
+      1213,
+      1180
+    ],
+    "temporal_eligible": [
+      2893,
+      945,
+      984
+    ],
+    "test_prospective_unseen": false,
+    "BH_significant_contrasts": 0,
+    "formal_contrasts": 9,
+    "models_changed": false,
+    "filters_promoted": false,
+    "recency_block_preserved": true,
+    "drive_folder": "https://drive.google.com/drive/folders/1tvyA4xwN_RUc4U8fGIdzgEqYrTC_KbOx"
+  },
+  "latest_research_audit": "F360-RECUPERACAO-UNDER-6013",
+  "latest_under_protocol_recovery": {
+    "id": "F360-RECUPERACAO-UNDER-6013",
+    "path": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-RECUPERACAO-UNDER-6013/",
+    "status": "C. PROTOCOLO ORIGINAL NÃO RECUPERADO — REPRODUÇÃO BLOQUEADA",
+    "scope": "Seletor Under LV4/Elite que justificaria os 45 sinais de 20/12; não nega outros protocolos Under.",
+    "date_brt": "2026-12-22",
+    "reference_commit": "a2e3171c0f16b8813c9b0ce0257d16d9bfcbef37",
+    "sources": 129,
+    "branches_catalogued": 103,
+    "documental_signals": 45,
+    "documental_games": 13,
+    "documental_hits": 35,
+    "documental_errors": 10,
+    "candidate_counts_match": 32,
+    "candidate_counts_diverge": 13,
+    "exact_selector_reproductions": 0,
+    "historical_under_eligibility": null,
+    "historical_under_generated_signals": 0,
+    "historical_under_rate": null,
+    "known_other_under_protocols": [
+      "RadarV2V3",
+      "Etapa58_63_descriptive",
+      "DailyPatternSignals_PR92",
+      "F360v1",
+      "F360v1.2-F"
+    ],
+    "no_protocol_substitution": true,
+    "drive_folder": "https://drive.google.com/drive/folders/1vawUNDfEwm2aKj7P4_484yYwrMLm_26J",
+    "deliverables_verified": 20,
+    "supplementary_verified": 2,
+    "models_changed": false,
+    "base_changed": false,
+    "recency_lock": true,
+    "merge": false,
+    "deploy": false
+  },
+  "latest_prospective_validation": {
+    "id": "F360-PROSPECTIVO-30D",
+    "path": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/",
+    "checkpoint": "CP00_CONCLUIDO",
+    "coorte_status": "AGENDADA_NAO_INICIADA",
+    "inicio": "2026-12-23",
+    "fim": "2027-01-21",
+    "dias": 30,
+    "timezone": "America/Sao_Paulo",
+    "dias_acompanhados": 0,
+    "snapshots": 0,
+    "sinais": 0,
+    "taxa": null,
+    "base_referencia": 6013,
+    "base_sha256": "93e1832730ce95776057817fe898e5e376415eb9c43871e2159376327e93763b",
+    "protocolo_primeiro_commit": "53c0c8c2d388d6fc0e9a12bf4ab0729edb316f98",
+    "protocol_published_at": "2026-12-22T14:34:20Z",
+    "drive_folder": "https://drive.google.com/drive/folders/1QIjac_Ns0rQpaeIwwECu0cJtDXsNz_Op",
+    "schedule": "ATIVA_CONFIRMADA;HOURLY_COHORT+7DAILY_TAIL",
+    "automation_ids": [
+      "Automation_9154141c333c8191bbcc8c217bddd459",
+      "Automation_c30cb53c3d088191981bea93e9d28a90"
+    ],
+    "under_selector_recovered": false,
+    "recency_lock": true,
+    "model_changes": false,
+    "merge": false,
+    "deploy": false
+  },
+  "prospectivo_ultima_execucao": {
+    "run_id": "PRAZO_20261226T121023_BRT_v1",
+    "status": "PENDENTE_DOCUMENTAL_PRAZO_ORIGINAL_ULTRAPASSADO",
+    "dias_contados": 0,
+    "evidencia": "EXECUCOES/PRAZO_20261226T121023_BRT_v1/RECIBO.json"
+  },
+  "latest_postgame_21dec": {
+    "status": "ESTATISTICAS_COMPLETAS;DOCUMENTAL_CONDICIONADO_COM_LACUNAS_MATERIAIS",
+    "path": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/POSJOGO/F360-POS-20261221-RECUP-WORK/README.md",
+    "games": 7,
+    "cells": 84,
+    "signals": 78,
+    "hits": 65,
+    "errors": 13,
+    "abster": 6,
+    "statistics_direct": 168,
+    "statistical_pending": 0,
+    "preliminary_individual_map_recovered": false,
+    "native_chat_export": false,
+    "under_class": "C",
+    "drive_folder": "https://drive.google.com/drive/folders/1JmPFSmm9anu_nT1UrP_9dfEXIubZwtn4",
+    "base_after": 6020,
+    "financial": {
+      "tickets": 18,
+      "wins": 14,
+      "losses": 3,
+      "pushes": 1,
+      "staked_brl": "86.00",
+      "payout_brl": "147.47",
+      "profit_brl": "61.47",
+      "roi": 0.7147674418604651,
+      "proven_f360_links": 0,
+      "originals_private": true
+    },
+    "prospective": false,
+    "checkpoint": "CP11_CONCLUIDO_COM_LIMITACOES_DOCUMENTAIS",
+    "models_changed": false,
+    "commit_publicacao_dados": "e7c718c3721049efb626fa935f97fdcc9ced4f9f",
+    "files_verified_drive": 31,
+    "checkpoint_drive": "https://drive.google.com/file/d/1ycf7GRAT_75n79OkUjWMFfTxArG8lN8Y/view?usp=drivesdk"
+  },
+  "latest_experimental_recovery_21dec": {
+    "before": 6013,
+    "new": 7,
+    "games": 6020,
+    "columns": 55,
+    "last_match_date": "2026-12-21",
+    "coverage_homologated": false,
+    "drive_base": "https://drive.google.com/file/d/1kiyUux3IKmqpunyHqu1VDd_7r4wWlrtg/view?usp=drivesdk",
+    "old_prefix_preserved": true,
+    "ids_unique": 6020,
+    "rejected": [
+      "Ham-Kam × Kongsvinger; ID/24valores/escopo não homologados"
+    ],
+    "original_unsorted_date_transitions": 96
+  },
+  "latest_consolidated_12_21dec": {
+    "signals": 1450,
+    "hits": 1077,
+    "errors": 373,
+    "rate": 0.7427586206896551,
+    "elite_hits": 246,
+    "elite_errors": 41,
+    "conventional_hits": 831,
+    "conventional_errors": 332,
+    "abster_concluded": 170,
+    "excludes_18dec": true,
+    "late_simulations_excluded": true,
+    "saudi_19dec_versions_supplement_only": true,
+    "prospective": false,
+    "status": "DOCUMENTAL_CONDICIONADO",
+    "path": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/POSJOGO/F360-POS-20261221-RECUP-WORK/README.md"
+  },
+  "prospectivo_ultimo_complemento_agenda": {
+    "id": "AGENDA_COMPLEMENTO_20261223T081034_v1",
+    "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/AGENDA_COMPLEMENTO_20261223T081034_v1/RECIBO.json",
+    "drive": "https://drive.google.com/file/d/1-icslekHKClHUSEa-9NzZUrWw87AStc6/view?usp=drivesdk"
+  },
+  "prospectivo_ultimo_fechamento": {
+    "dia": "2026-12-25",
+    "status": "PARCIAL_LACUNA_CONFIRMACAO_AGENDA",
+    "arquivo": "FECHAMENTOS/20261225/v1/RELATORIO.json"
+  }
+}

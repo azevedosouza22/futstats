@@ -1,0 +1,46 @@
+{
+  "CP01": {
+    "status": "CONCLUIDO_COM_LIMITACAO_DOCUMENTAL",
+    "atualizado_utc": "2026-12-23T02:10:15.410698+00:00"
+  },
+  "CP02": {
+    "status": "CONCLUIDO",
+    "atualizado_utc": "2026-12-23T02:10:15.410698+00:00"
+  },
+  "CP03": {
+    "status": "CONCLUIDO_COM_LIMITACAO_DOCUMENTAL",
+    "atualizado_utc": "2026-12-23T02:10:15.410698+00:00"
+  },
+  "CP04": {
+    "status": "CONCLUIDO_COM_LIMITACAO_DOCUMENTAL",
+    "atualizado_utc": "2026-12-23T02:10:15.410698+00:00"
+  },
+  "CP05": {
+    "status": "CONCLUIDO",
+    "atualizado_utc": "2026-12-23T02:10:15.410698+00:00"
+  },
+  "CP06": {
+    "status": "CONCLUIDO",
+    "atualizado_utc": "2026-12-23T02:10:15.410698+00:00"
+  },
+  "CP07": {
+    "status": "CONCLUIDO",
+    "atualizado_utc": "2026-12-23T02:10:15.410698+00:00"
+  },
+  "CP08": {
+    "status": "CONCLUIDO",
+    "atualizado_utc": "2026-12-23T02:10:15.410698+00:00"
+  },
+  "CP09": {
+    "status": "CONCLUIDO_COM_LIMITACAO_DOCUMENTAL",
+    "atualizado_utc": "2026-12-23T02:10:15.410698+00:00"
+  },
+  "CP10": {
+    "status": "AGUARDANDO_PUBLICACAO_E_VERIFICACAO",
+    "atualizado_utc": "2026-12-23T02:10:15.410698+00:00"
+  },
+  "CP11": {
+    "status": "AGUARDANDO_PUBLICACAO_E_VERIFICACAO",
+    "atualizado_utc": "2026-12-23T02:10:15.410698+00:00"
+  }
+}

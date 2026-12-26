@@ -1,0 +1,34 @@
+{
+  "run_id": "CICLO_20261223T021024_BRT_v1",
+  "ref": "d54d6fce59d572006061685c7dce2aa4a12f3f98",
+  "status": "ACOMPANHAMENTO_INICIADO_PARCIAL",
+  "inicio": "2026-12-23",
+  "fim": "2027-01-21",
+  "dia23": "EM_ANDAMENTO_AGENDA_PARCIAL",
+  "dias_concluidos": 0,
+  "snapshots": 0,
+  "sinais": 0,
+  "incorporacoes_neste_ciclo": 0,
+  "base_inicial_preservada": 6013,
+  "base_posterior_reconciliada_documentalmente": {
+    "partidas": 6020,
+    "sha256": "1d7f31b33012756bdf5e1f0d49d7b19b25a7ed431bf203c4e7e9a36de6c926c2",
+    "origem": "POSJOGO/F360-POS-20261221-RECUP-WORK",
+    "novas": 7,
+    "data_jogos": "2026-12-21",
+    "fora_coorte": true,
+    "validacao": "Relatorio estrutural publicado declara prefixo preservado e55colunas; hash Drive conferido; sem recoleta nem nova integracao"
+  },
+  "agenda": "Consultas de atualizacao nos dominios oficiais das15ligas; reutilizar fontes do recibo PREPARACAO_20261222T231023_BRT_v1; nenhuma agenda integral confirmada neste ciclo. CopaTurquia23/12 e competicao distinta. Nao fechar dia por ausencia em busca.",
+  "emissoes": "Nenhuma matriz futura na arvoreGit atual ou buscaDrive20261223; PENDENTE DOCUMENTAL. Ausencia nao e ABSTER.",
+  "taxa": null,
+  "wilson": null,
+  "ic_cluster": null,
+  "pendencias": [
+    "Completar agenda oficial23–27/12 e IDs Flashscore",
+    "Recuperar matrizes originais12celulas antes do prazo original e efetivo"
+  ],
+  "retomada": "F360 PROSPECTIVO30D — RETOMAR ultimo checkpoint; ler ref e este recibo, preservar base6013 e reconciliar6020; recuperar apenas novidades de agenda e emissoes originais; nao reconstruir previsoes; nao contar dia23antes do fechamento oficial.",
+  "recency_lock": true,
+  "model_changes": false
+}

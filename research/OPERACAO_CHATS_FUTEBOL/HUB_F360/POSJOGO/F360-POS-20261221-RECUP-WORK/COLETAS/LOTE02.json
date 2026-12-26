@@ -1,0 +1,140 @@
+{
+  "periods": [
+    "FT90",
+    "1T",
+    "2T"
+  ],
+  "source": "Flashscore visual abas SUMARIO e ESTATISTICAS JOGO/1T/2T; DIRETO",
+  "games": [
+    {
+      "id": "6PC1D8Bs",
+      "home": "Al-Ittihad",
+      "away": "Al Shabab",
+      "league": "Saudi Pro League",
+      "date": "2026-12-21",
+      "time_brt": "14:00",
+      "gols": [
+        [
+          4,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "finalizacoes": [
+        [
+          17,
+          17
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          8,
+          7
+        ]
+      ],
+      "alvo": [
+        [
+          10,
+          5
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          6,
+          2
+        ]
+      ],
+      "escanteios": [
+        [
+          4,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "source": "https://www.flashscore.com.br/jogo/futebol/al-ittihad-QmsyAjWh/al-shabab-Gzqmz0ya/"
+    },
+    {
+      "id": "Obl3Y6om",
+      "home": "Rio Ave",
+      "away": "Benfica",
+      "league": "Liga Portugal",
+      "date": "2026-12-21",
+      "time_brt": "15:45",
+      "gols": [
+        [
+          2,
+          5
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "finalizacoes": [
+        [
+          8,
+          15
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          2,
+          6
+        ]
+      ],
+      "alvo": [
+        [
+          3,
+          9
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "escanteios": [
+        [
+          4,
+          4
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "source": "https://www.flashscore.com.br/jogo/futebol/benfica-zBkyuyRI/rio-ave-jPzXLi4l/?mid=Obl3Y6om"
+    }
+  ]
+}

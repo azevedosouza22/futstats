@@ -1,0 +1,204 @@
+{
+  "chosen_on_12dec": "BASELINE",
+  "rule_selection": "max taxa12dez, cobertura minima50%, desempate maiorn; grade fixa exploratoria",
+  "temporal_status": "RETROSPECTIVO_DOCUMENTAL_NAO_PREREGISTRADO;13validacao14confirmacao_pequena;nao_libera_producao",
+  "replay_cells": 552,
+  "replay_missing_cells": 0,
+  "replay_sample_n_below10_cells": 12,
+  "replay_mean_mismatches": 0,
+  "replay_frequency_mismatches": 0,
+  "future_leaks": 0,
+  "recency": [
+    {
+      "grupo": "ATE_21_DIAS",
+      "n": 148,
+      "acertos": 99,
+      "erros": 49,
+      "taxa_pct": 66.8919,
+      "jogos": 13
+    },
+    {
+      "grupo": "MAIS_21_DIAS",
+      "n": 357,
+      "acertos": 254,
+      "erros": 103,
+      "taxa_pct": 71.1485,
+      "jogos": 33
+    },
+    {
+      "grupo": "N_HIST_MENOR_10",
+      "n": 12,
+      "acertos": 11,
+      "erros": 1,
+      "taxa_pct": 91.6667,
+      "jogos": 1
+    }
+  ],
+  "experiments": [
+    {
+      "data": "2026-12-12",
+      "candidato": "BASELINE",
+      "n": 354,
+      "acertos": 254,
+      "erros": 100,
+      "taxa_pct": 71.7514,
+      "cobertura_pct": 100.0,
+      "acertos_perdidos": 0,
+      "erros_evitados": 0
+    },
+    {
+      "data": "2026-12-12",
+      "candidato": "FREQ_8_10",
+      "n": 146,
+      "acertos": 112,
+      "erros": 34,
+      "taxa_pct": 76.7123,
+      "cobertura_pct": 41.2429,
+      "acertos_perdidos": 142,
+      "erros_evitados": 66
+    },
+    {
+      "data": "2026-12-12",
+      "candidato": "FREQ_9_10",
+      "n": 45,
+      "acertos": 36,
+      "erros": 9,
+      "taxa_pct": 80.0,
+      "cobertura_pct": 12.7119,
+      "acertos_perdidos": 218,
+      "erros_evitados": 91
+    },
+    {
+      "data": "2026-12-12",
+      "candidato": "MARGEM_REL_10PCT",
+      "n": 319,
+      "acertos": 228,
+      "erros": 91,
+      "taxa_pct": 71.4734,
+      "cobertura_pct": 90.113,
+      "acertos_perdidos": 26,
+      "erros_evitados": 9
+    },
+    {
+      "data": "2026-12-12",
+      "candidato": "FREQ8_MARGEM10",
+      "n": 143,
+      "acertos": 111,
+      "erros": 32,
+      "taxa_pct": 77.6224,
+      "cobertura_pct": 40.3955,
+      "acertos_perdidos": 143,
+      "erros_evitados": 68
+    },
+    {
+      "data": "2026-12-13",
+      "candidato": "BASELINE",
+      "n": 445,
+      "acertos": 305,
+      "erros": 140,
+      "taxa_pct": 68.5393,
+      "cobertura_pct": 100.0,
+      "acertos_perdidos": 0,
+      "erros_evitados": 0
+    },
+    {
+      "data": "2026-12-13",
+      "candidato": "FREQ_8_10",
+      "n": 192,
+      "acertos": 145,
+      "erros": 47,
+      "taxa_pct": 75.5208,
+      "cobertura_pct": 43.1461,
+      "acertos_perdidos": 160,
+      "erros_evitados": 93
+    },
+    {
+      "data": "2026-12-13",
+      "candidato": "FREQ_9_10",
+      "n": 76,
+      "acertos": 55,
+      "erros": 21,
+      "taxa_pct": 72.3684,
+      "cobertura_pct": 17.0787,
+      "acertos_perdidos": 250,
+      "erros_evitados": 119
+    },
+    {
+      "data": "2026-12-13",
+      "candidato": "MARGEM_REL_10PCT",
+      "n": 392,
+      "acertos": 277,
+      "erros": 115,
+      "taxa_pct": 70.6633,
+      "cobertura_pct": 88.0899,
+      "acertos_perdidos": 28,
+      "erros_evitados": 25
+    },
+    {
+      "data": "2026-12-13",
+      "candidato": "FREQ8_MARGEM10",
+      "n": 188,
+      "acertos": 143,
+      "erros": 45,
+      "taxa_pct": 76.0638,
+      "cobertura_pct": 42.2472,
+      "acertos_perdidos": 162,
+      "erros_evitados": 95
+    },
+    {
+      "data": "2026-12-14",
+      "candidato": "BASELINE",
+      "n": 60,
+      "acertos": 48,
+      "erros": 12,
+      "taxa_pct": 80.0,
+      "cobertura_pct": 100.0,
+      "acertos_perdidos": 0,
+      "erros_evitados": 0
+    },
+    {
+      "data": "2026-12-14",
+      "candidato": "FREQ_8_10",
+      "n": 25,
+      "acertos": 20,
+      "erros": 5,
+      "taxa_pct": 80.0,
+      "cobertura_pct": 41.6667,
+      "acertos_perdidos": 28,
+      "erros_evitados": 7
+    },
+    {
+      "data": "2026-12-14",
+      "candidato": "FREQ_9_10",
+      "n": 11,
+      "acertos": 9,
+      "erros": 2,
+      "taxa_pct": 81.8182,
+      "cobertura_pct": 18.3333,
+      "acertos_perdidos": 39,
+      "erros_evitados": 10
+    },
+    {
+      "data": "2026-12-14",
+      "candidato": "MARGEM_REL_10PCT",
+      "n": 55,
+      "acertos": 44,
+      "erros": 11,
+      "taxa_pct": 80.0,
+      "cobertura_pct": 91.6667,
+      "acertos_perdidos": 4,
+      "erros_evitados": 1
+    },
+    {
+      "data": "2026-12-14",
+      "candidato": "FREQ8_MARGEM10",
+      "n": 24,
+      "acertos": 20,
+      "erros": 4,
+      "taxa_pct": 83.3333,
+      "cobertura_pct": 40.0,
+      "acertos_perdidos": 28,
+      "erros_evitados": 8
+    }
+  ]
+}

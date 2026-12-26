@@ -1,0 +1,8 @@
+{
+  "status": "DRIVE_PUBLICADO_E_VERIFICADO;GITHUB_PENDENTE",
+  "checkpoints": "CP01aCP10 preservados noZIP",
+  "base_preservada": true,
+  "regraUnder": "NAO_ENCONTRADA;ND_EXPLICITO",
+  "arquivos_verificados": 23,
+  "drive_folder": "https://drive.google.com/drive/folders/1tvyA4xwN_RUc4U8fGIdzgEqYrTC_KbOx"
+}

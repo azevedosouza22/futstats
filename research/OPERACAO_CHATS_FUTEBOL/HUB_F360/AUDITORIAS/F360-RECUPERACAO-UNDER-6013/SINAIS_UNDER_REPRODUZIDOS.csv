@@ -1,0 +1,2 @@
+tipo_registro,status,quantidade_sinais_reproduzidos,partidas_historicas_elegiveis,acertos,erros,taxa,observacao
+INDISPONIBILIDADE;NAO_SINAL,BLOQUEADO_SEM_PROTOCOLO_ORIGINAL_LV4_UNDER,0,N/D_REGRA_AUSENTE,N/D,N/D,N/D,45 linhas fornecidas conciliadas documentalmente;nao geram algoritmohistorico

@@ -1,0 +1,17 @@
+[
+  {
+    "file": "COMPARATIVO_OVER_UNDER.xlsx",
+    "tolerated_rounding_and_date_format_diffs": 43,
+    "unresolved": 0
+  },
+  {
+    "file": "AUDITORIA_BRIGHTON_IPSWICH.xlsx",
+    "tolerated_rounding_and_date_format_diffs": 95,
+    "unresolved": 0
+  },
+  {
+    "file": "AUDITORIA_HISTORICA_UNDER.xlsx",
+    "tolerated_rounding_and_date_format_diffs": 52,
+    "unresolved": 0
+  }
+]

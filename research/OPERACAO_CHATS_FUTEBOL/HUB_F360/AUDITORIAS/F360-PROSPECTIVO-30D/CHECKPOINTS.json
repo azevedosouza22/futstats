@@ -1,0 +1,108 @@
+[
+  {
+    "id": "CP00",
+    "descricao": "Infraestrutura e congelamento",
+    "status": "CONCLUIDO",
+    "quantidades": {
+      "dias_acompanhados": 0,
+      "sinais": 0
+    },
+    "evidencia": [
+      "COMPROVANTE_CONGELAMENTO_PROTOCOLO.json",
+      "PUBLICACOES_CP00_VERIFICADAS.json",
+      "ROTINA_AGENDADA.json",
+      "TESTES_CP00.json",
+      "TESTE_BOOTSTRAP_SINTETICO_CP00.json"
+    ]
+  },
+  {
+    "id": "CP01",
+    "descricao": "Inicio da coorte",
+    "status": "AGUARDANDO",
+    "quantidades": {
+      "dias_acompanhados": 0,
+      "sinais": 0
+    },
+    "evidencia": null
+  },
+  {
+    "id": "CP02",
+    "descricao": "7 dias",
+    "status": "AGUARDANDO",
+    "quantidades": {
+      "dias_acompanhados": 0,
+      "sinais": 0
+    },
+    "evidencia": null
+  },
+  {
+    "id": "CP03",
+    "descricao": "14 dias",
+    "status": "AGUARDANDO",
+    "quantidades": {
+      "dias_acompanhados": 0,
+      "sinais": 0
+    },
+    "evidencia": null
+  },
+  {
+    "id": "CP04",
+    "descricao": "21 dias",
+    "status": "AGUARDANDO",
+    "quantidades": {
+      "dias_acompanhados": 0,
+      "sinais": 0
+    },
+    "evidencia": null
+  },
+  {
+    "id": "CP05",
+    "descricao": "28 dias",
+    "status": "AGUARDANDO",
+    "quantidades": {
+      "dias_acompanhados": 0,
+      "sinais": 0
+    },
+    "evidencia": null
+  },
+  {
+    "id": "CP06",
+    "descricao": "30 dias",
+    "status": "AGUARDANDO",
+    "quantidades": {
+      "dias_acompanhados": 0,
+      "sinais": 0
+    },
+    "evidencia": null
+  },
+  {
+    "id": "CP07",
+    "descricao": "Resolucao de pendencias",
+    "status": "AGUARDANDO",
+    "quantidades": {
+      "dias_acompanhados": 0,
+      "sinais": 0
+    },
+    "evidencia": null
+  },
+  {
+    "id": "CP08",
+    "descricao": "Auditoria e robustez",
+    "status": "AGUARDANDO",
+    "quantidades": {
+      "dias_acompanhados": 0,
+      "sinais": 0
+    },
+    "evidencia": null
+  },
+  {
+    "id": "CP09",
+    "descricao": "Publicacao final",
+    "status": "AGUARDANDO",
+    "quantidades": {
+      "dias_acompanhados": 0,
+      "sinais": 0
+    },
+    "evidencia": null
+  }
+]

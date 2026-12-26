@@ -1,0 +1,135 @@
+{
+  "run_id": "PREPARACAO_20261222T231023_BRT_v1",
+  "iniciado_em": "2026-12-22T23:10:23-03:00",
+  "fase": "PRE_COORTE_CP00",
+  "status": "PARCIAL_PENDENTE_DOCUMENTAL",
+  "source_ref": "80b03926261d3ca980a21fba59cb032f89b6a077",
+  "coorte": {
+    "inicio": "2026-12-23",
+    "fim": "2027-01-21",
+    "dias_acompanhados": 0
+  },
+  "base": {
+    "rows": 6013,
+    "sha256": "93e1832730ce95776057817fe898e5e376415eb9c43871e2159376327e93763b",
+    "incorporacoes": 0,
+    "reconciliacao": "HUB/indice e arvore atuais sem incremento posterior; busca Drive encontrou pasta fechamento21 criada22/12 23h BRT com apenas subpasta evidencias; nao comprova incremento/base nova"
+  },
+  "resultados": {
+    "snapshots_novos": 0,
+    "sinais": 0,
+    "apuracoes": 0,
+    "ABSTER_inferidos": 0,
+    "taxa": null,
+    "wilson": null,
+    "ic_cluster": null,
+    "ranking": "N/D"
+  },
+  "emissoes": {
+    "status": "PENDENTE DOCUMENTAL",
+    "git": "arvore completa da ref; nenhum original futuro da coorte localizado",
+    "drive": "01_SNAPSHOTS_PREJOGO contem somente ledger e indice iniciais; busca20261223 vazia",
+    "limite": "Busca nao prova inexistencia em chats privados ou documentos nao indexados; nenhuma previsao gerada",
+    "origem": null,
+    "codigo": null,
+    "versao": null,
+    "recencia": null
+  },
+  "agenda": {
+    "status": "PARCIAL_NAO_HOMOLOGADA",
+    "universo": 15,
+    "horizonte_prioritario": "23–27/12/2026 BRT",
+    "ids_flashscore": "N/D; pendentes",
+    "observacoes": [
+      [
+        "Argentina",
+        "Calendario LPF indexado: inicio2027 em24/01; abertura direta falhou; revalidar remarcados",
+        "turn672869560search0"
+      ],
+      [
+        "Brasileirão",
+        "Calendario CBF indexado aponta fim2026 antes da coorte; confirmar remarcacoes; nao fechar dia",
+        "turn672869560search8"
+      ],
+      [
+        "Bundesliga",
+        "Pausa apos18–20/12; retorno08/012027",
+        "turn821335763search0"
+      ],
+      [
+        "Eliteserien",
+        "Agenda mais recente indica rodada30 em13/12; calendario anterior diverge06/12; preservar divergencia",
+        "turn806366561search3"
+      ],
+      [
+        "Eredivisie",
+        "Pausa apos20/12; retorno08/012027 KNVB",
+        "turn821335763search7"
+      ],
+      [
+        "La Liga",
+        "Pagina indexada J17 tem titulo J17 mas texto J16; datas19–21/12; proxima rodada precisa fonte integral",
+        "turn723279021search3"
+      ],
+      [
+        "Liga Europa",
+        "Rodada7 em21/01/2027; sem rodada regular23–27/12",
+        "turn806366561search0"
+      ],
+      [
+        "Liga Portugal",
+        "Calendario indexado inicia J16 em27/12; abertura direta omite corpo; conferir horario integral",
+        "turn723279021search6"
+      ],
+      [
+        "Ligue 1",
+        "Calendario J15 retorna02/01/2027; sem rodada regular23–27/12",
+        "turn821335763search5"
+      ],
+      [
+        "MLS",
+        "Calendario oficial encerra MLS Cup18/12; sem rodada regular23–27/12",
+        "turn672869560search2"
+      ],
+      [
+        "Premier League",
+        "10 jogos26–27/12 recuperados de fonte oficial; IDs e matrizes pendentes",
+        "turn723279021search1"
+      ],
+      [
+        "Saudi Pro League",
+        "PDF oficial: J17 de31/12 a02/01; Supercopa23/12 e competicao distinta e fora do universo",
+        "turn723279021search7"
+      ],
+      [
+        "Serie A italiana",
+        "Ultimo jogo2026 em20/12; retorno02/01; comunicado Lega",
+        "turn821335763search3"
+      ],
+      [
+        "Superliga Dinamarca",
+        "Datoplan oficial sem marcacao S em23–27/12; extracao PDF parcial; revalidar calendario corrente",
+        "turn806366561search7"
+      ],
+      [
+        "Süper Lig",
+        "TFF pagina indexada cita retorno15/01 mas calendario PDF aponta10/01; conflito exige resolucao",
+        "turn373240363search0"
+      ]
+    ],
+    "fechamento_dia": false,
+    "sem_jogos_confirmado": false
+  },
+  "pendencias": [
+    "Recuperar emissoes ORIGINAIS antes do prazo dos proximos jogos; nao substituir motor",
+    "Completar agenda oficial e remarcacoes nas15ligas; resolver conflitos/indexacao/aberturas incompletas",
+    "Vincular IDs Flashscore e inicio previsto original; inicio efetivo somente apos realizacao",
+    "Conferir pasta fechamento21/manifestos se houver novos arquivos; nao integrar material incompleto"
+  ],
+  "retomada": "F360 PROSPECTIVO 30D — RETOMAR CP00/ULTIMO CHECKPOINT; ler ref atual e este recibo; buscar somente novas fontes/versoes; priorizar agenda23–27/12 e emissoes originais; preservar janela23/12–21/01; nao gerar previsoes.",
+  "recency_lock": true,
+  "operational_approval": false,
+  "model_changes": false,
+  "merge": false,
+  "deploy": false
+}

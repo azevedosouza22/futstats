@@ -1,0 +1,443 @@
+[
+ {
+  "registro": "F360-PRE-20261130-ESPANYOL-GETAFE",
+  "mercado": "Gols",
+  "periodo": "FT",
+  "linha": 1.5,
+  "odd_acima": 1.4,
+  "odd_abaixo": 2.8,
+  "snapshot_brt": "2026-11-30T11:48-03:00"
+ },
+ {
+  "registro": "F360-PRE-20261130-ESPANYOL-GETAFE",
+  "mercado": "Gols",
+  "periodo": "FT",
+  "linha": 2.5,
+  "odd_acima": 2.25,
+  "odd_abaixo": 1.6,
+  "snapshot_brt": "2026-11-30T11:48-03:00"
+ },
+ {
+  "registro": "F360-PRE-20261130-ESPANYOL-GETAFE",
+  "mercado": "Gols",
+  "periodo": "FT",
+  "linha": 3.5,
+  "odd_acima": 4.0,
+  "odd_abaixo": 1.22,
+  "snapshot_brt": "2026-11-30T11:48-03:00"
+ },
+ {
+  "registro": "F360-PRE-20261130-ESPANYOL-GETAFE",
+  "mercado": "Gols",
+  "periodo": "1T",
+  "linha": 0.5,
+  "odd_acima": 1.5,
+  "odd_abaixo": 2.55,
+  "snapshot_brt": "2026-11-30T11:48-03:00"
+ },
+ {
+  "registro": "F360-PRE-20261130-ESPANYOL-GETAFE",
+  "mercado": "Gols",
+  "periodo": "1T",
+  "linha": 1.5,
+  "odd_acima": 3.25,
+  "odd_abaixo": 1.31,
+  "snapshot_brt": "2026-11-30T11:48-03:00"
+ },
+ {
+  "registro": "F360-PRE-20261130-ESPANYOL-GETAFE",
+  "mercado": "Gols",
+  "periodo": "2T",
+  "linha": 1.5,
+  "odd_acima": 2.55,
+  "odd_abaixo": 1.5,
+  "snapshot_brt": "2026-11-30T11:48-03:00"
+ },
+ {
+  "registro": "F360-PRE-20261130-ESPANYOL-GETAFE",
+  "mercado": "Escanteios",
+  "periodo": "FT",
+  "linha": 8.5,
+  "odd_acima": 1.63,
+  "odd_abaixo": 2.14,
+  "snapshot_brt": "2026-11-30T11:48-03:00"
+ },
+ {
+  "registro": "F360-PRE-20261130-ESPANYOL-GETAFE",
+  "mercado": "Escanteios",
+  "periodo": "FT",
+  "linha": 9.5,
+  "odd_acima": 2.01,
+  "odd_abaixo": 1.69,
+  "snapshot_brt": "2026-11-30T11:48-03:00"
+ },
+ {
+  "registro": "F360-PRE-20261130-ESPANYOL-GETAFE",
+  "mercado": "Escanteios",
+  "periodo": "FT",
+  "linha": 10.5,
+  "odd_acima": 2.6,
+  "odd_abaixo": 1.43,
+  "snapshot_brt": "2026-11-30T11:48-03:00"
+ },
+ {
+  "registro": "F360-PRE-20261130-ESPANYOL-GETAFE",
+  "mercado": "Escanteios",
+  "periodo": "1T",
+  "linha": 4.5,
+  "odd_acima": 2.01,
+  "odd_abaixo": 1.66,
+  "snapshot_brt": "2026-11-30T11:48-03:00"
+ },
+ {
+  "registro": "F360-PRE-20261130-ODENSE-NORDSJAELL",
+  "mercado": "Gols",
+  "periodo": "FT",
+  "linha": 2.5,
+  "odd_acima": 1.5,
+  "odd_abaixo": 2.48,
+  "snapshot_brt": "2026-11-30T11:00-03:00"
+ },
+ {
+  "registro": "F360-PRE-20261130-ODENSE-NORDSJAELL",
+  "mercado": "Gols",
+  "periodo": "FT",
+  "linha": 3.5,
+  "odd_acima": 2.23,
+  "odd_abaixo": 1.61,
+  "snapshot_brt": "2026-11-30T11:00-03:00"
+ },
+ {
+  "registro": "F360-PRE-20261130-ODENSE-NORDSJAELL",
+  "mercado": "Gols",
+  "periodo": "1T",
+  "linha": 1.5,
+  "odd_acima": 2.17,
+  "odd_abaixo": 1.61,
+  "snapshot_brt": "2026-11-30T11:00-03:00"
+ },
+ {
+  "registro": "F360-PRE-20261130-ODENSE-NORDSJAELL",
+  "mercado": "Gols",
+  "periodo": "2T",
+  "linha": 1.5,
+  "odd_acima": 1.73,
+  "odd_abaixo": 1.99,
+  "snapshot_brt": "2026-11-30T11:00-03:00"
+ },
+ {
+  "registro": "F360-PRE-20261130-ODENSE-NORDSJAELL",
+  "mercado": "Escanteios",
+  "periodo": "FT",
+  "linha": 8.5,
+  "odd_acima": 1.43,
+  "odd_abaixo": 2.65,
+  "snapshot_brt": "2026-11-30T11:00-03:00"
+ },
+ {
+  "registro": "F360-PRE-20261130-ODENSE-NORDSJAELL",
+  "mercado": "Escanteios",
+  "periodo": "FT",
+  "linha": 9.5,
+  "odd_acima": 1.71,
+  "odd_abaixo": 1.98,
+  "snapshot_brt": "2026-11-30T11:00-03:00"
+ },
+ {
+  "registro": "F360-PRE-20261130-ODENSE-NORDSJAELL",
+  "mercado": "Escanteios",
+  "periodo": "FT",
+  "linha": 10.5,
+  "odd_acima": 2.12,
+  "odd_abaixo": 1.62,
+  "snapshot_brt": "2026-11-30T11:00-03:00"
+ },
+ {
+  "registro": "F360-PRE-20261130-ODENSE-NORDSJAELL",
+  "mercado": "Escanteios",
+  "periodo": "1T",
+  "linha": 3.5,
+  "odd_acima": 1.39,
+  "odd_abaixo": 2.7,
+  "snapshot_brt": "2026-11-30T11:00-03:00"
+ },
+ {
+  "registro": "F360-PRE-20261130-ODENSE-NORDSJAELL",
+  "mercado": "Escanteios",
+  "periodo": "1T",
+  "linha": 4.5,
+  "odd_acima": 1.81,
+  "odd_abaixo": 1.86,
+  "snapshot_brt": "2026-11-30T11:00-03:00"
+ },
+ {
+  "registro": "F360-PRE-20261130-ODENSE-NORDSJAELL",
+  "mercado": "Escanteios",
+  "periodo": "1T",
+  "linha": 5.5,
+  "odd_acima": 2.5,
+  "odd_abaixo": 1.44,
+  "snapshot_brt": "2026-11-30T11:00-03:00"
+ },
+ {
+  "registro": "F360-PRE-20261130-BESIKTAS-GALATASARA",
+  "mercado": "Gols",
+  "periodo": "FT",
+  "linha": 2.5,
+  "odd_acima": 1.61,
+  "odd_abaixo": 2.23,
+  "snapshot_brt": "2026-11-30T10:58-03:00"
+ },
+ {
+  "registro": "F360-PRE-20261130-BESIKTAS-GALATASARA",
+  "mercado": "Gols",
+  "periodo": "FT",
+  "linha": 3.5,
+  "odd_acima": 2.48,
+  "odd_abaixo": 1.5,
+  "snapshot_brt": "2026-11-30T10:58-03:00"
+ },
+ {
+  "registro": "F360-PRE-20261130-BESIKTAS-GALATASARA",
+  "mercado": "Gols",
+  "periodo": "1T",
+  "linha": 0.5,
+  "odd_acima": 1.3,
+  "odd_abaixo": 3.4,
+  "snapshot_brt": "2026-11-30T10:58-03:00"
+ },
+ {
+  "registro": "F360-PRE-20261130-BESIKTAS-GALATASARA",
+  "mercado": "Gols",
+  "periodo": "1T",
+  "linha": 1.5,
+  "odd_acima": 2.34,
+  "odd_abaixo": 1.53,
+  "snapshot_brt": "2026-11-30T10:58-03:00"
+ },
+ {
+  "registro": "F360-PRE-20261130-BESIKTAS-GALATASARA",
+  "mercado": "Gols",
+  "periodo": "2T",
+  "linha": 1.5,
+  "odd_acima": 1.84,
+  "odd_abaixo": 1.86,
+  "snapshot_brt": "2026-11-30T10:58-03:00"
+ },
+ {
+  "registro": "F360-PRE-20261130-BESIKTAS-GALATASARA",
+  "mercado": "Escanteios",
+  "periodo": "FT",
+  "linha": 8.5,
+  "odd_acima": 1.44,
+  "odd_abaixo": 2.6,
+  "snapshot_brt": "2026-11-30T10:58-03:00"
+ },
+ {
+  "registro": "F360-PRE-20261130-BESIKTAS-GALATASARA",
+  "mercado": "Escanteios",
+  "periodo": "FT",
+  "linha": 9.5,
+  "odd_acima": 1.72,
+  "odd_abaixo": 1.97,
+  "snapshot_brt": "2026-11-30T10:58-03:00"
+ },
+ {
+  "registro": "F360-PRE-20261130-BESIKTAS-GALATASARA",
+  "mercado": "Escanteios",
+  "periodo": "FT",
+  "linha": 10.5,
+  "odd_acima": 2.12,
+  "odd_abaixo": 1.62,
+  "snapshot_brt": "2026-11-30T10:58-03:00"
+ },
+ {
+  "registro": "F360-PRE-20261130-BESIKTAS-GALATASARA",
+  "mercado": "Escanteios",
+  "periodo": "1T",
+  "linha": 3.5,
+  "odd_acima": 1.39,
+  "odd_abaixo": 2.7,
+  "snapshot_brt": "2026-11-30T10:58-03:00"
+ },
+ {
+  "registro": "F360-PRE-20261130-BESIKTAS-GALATASARA",
+  "mercado": "Escanteios",
+  "periodo": "1T",
+  "linha": 4.5,
+  "odd_acima": 1.81,
+  "odd_abaixo": 1.86,
+  "snapshot_brt": "2026-11-30T10:58-03:00"
+ },
+ {
+  "registro": "F360-PRE-20261130-BESIKTAS-GALATASARA",
+  "mercado": "Escanteios",
+  "periodo": "1T",
+  "linha": 5.5,
+  "odd_acima": 2.55,
+  "odd_abaixo": 1.44,
+  "snapshot_brt": "2026-11-30T10:58-03:00"
+ },
+ {
+  "registro": "F360-PRE-20261130-LECCE-ATALANTA",
+  "mercado": "Gols",
+  "periodo": "FT",
+  "linha": 2.5,
+  "odd_acima": 1.51,
+  "odd_abaixo": 2.45,
+  "snapshot_brt": "2026-11-30T10:56-03:00"
+ },
+ {
+  "registro": "F360-PRE-20261130-LECCE-ATALANTA",
+  "mercado": "Gols",
+  "periodo": "FT",
+  "linha": 3.5,
+  "odd_acima": 2.24,
+  "odd_abaixo": 1.61,
+  "snapshot_brt": "2026-11-30T10:56-03:00"
+ },
+ {
+  "registro": "F360-PRE-20261130-LECCE-ATALANTA",
+  "mercado": "Gols",
+  "periodo": "1T",
+  "linha": 1.5,
+  "odd_acima": 2.19,
+  "odd_abaixo": 1.63,
+  "snapshot_brt": "2026-11-30T10:56-03:00"
+ },
+ {
+  "registro": "F360-PRE-20261130-LECCE-ATALANTA",
+  "mercado": "Gols",
+  "periodo": "2T",
+  "linha": 1.5,
+  "odd_acima": 1.76,
+  "odd_abaixo": 2.0,
+  "snapshot_brt": "2026-11-30T10:56-03:00"
+ },
+ {
+  "registro": "F360-PRE-20261130-LECCE-ATALANTA",
+  "mercado": "Escanteios",
+  "periodo": "FT",
+  "linha": 8.5,
+  "odd_acima": 1.43,
+  "odd_abaixo": 2.65,
+  "snapshot_brt": "2026-11-30T10:56-03:00"
+ },
+ {
+  "registro": "F360-PRE-20261130-LECCE-ATALANTA",
+  "mercado": "Escanteios",
+  "periodo": "FT",
+  "linha": 9.5,
+  "odd_acima": 1.71,
+  "odd_abaixo": 1.98,
+  "snapshot_brt": "2026-11-30T10:56-03:00"
+ },
+ {
+  "registro": "F360-PRE-20261130-LECCE-ATALANTA",
+  "mercado": "Escanteios",
+  "periodo": "FT",
+  "linha": 10.5,
+  "odd_acima": 2.11,
+  "odd_abaixo": 1.62,
+  "snapshot_brt": "2026-11-30T10:56-03:00"
+ },
+ {
+  "registro": "F360-PRE-20261130-LECCE-ATALANTA",
+  "mercado": "Escanteios",
+  "periodo": "1T",
+  "linha": 4.5,
+  "odd_acima": 1.79,
+  "odd_abaixo": 1.85,
+  "snapshot_brt": "2026-11-30T10:56-03:00"
+ },
+ {
+  "registro": "F360-PRE-20261130-CAGLIARI-MILAN",
+  "mercado": "Gols",
+  "periodo": "FT",
+  "linha": 1.5,
+  "odd_acima": 1.27,
+  "odd_abaixo": 3.5,
+  "snapshot_brt": "2026-11-30T10:54-03:00"
+ },
+ {
+  "registro": "F360-PRE-20261130-CAGLIARI-MILAN",
+  "mercado": "Gols",
+  "periodo": "FT",
+  "linha": 2.5,
+  "odd_acima": 1.87,
+  "odd_abaixo": 1.87,
+  "snapshot_brt": "2026-11-30T10:54-03:00"
+ },
+ {
+  "registro": "F360-PRE-20261130-CAGLIARI-MILAN",
+  "mercado": "Gols",
+  "periodo": "FT",
+  "linha": 3.5,
+  "odd_acima": 3.1,
+  "odd_abaixo": 1.34,
+  "snapshot_brt": "2026-11-30T10:54-03:00"
+ },
+ {
+  "registro": "F360-PRE-20261130-CAGLIARI-MILAN",
+  "mercado": "Gols",
+  "periodo": "1T",
+  "linha": 0.5,
+  "odd_acima": 1.38,
+  "odd_abaixo": 3.0,
+  "snapshot_brt": "2026-11-30T10:54-03:00"
+ },
+ {
+  "registro": "F360-PRE-20261130-CAGLIARI-MILAN",
+  "mercado": "Gols",
+  "periodo": "1T",
+  "linha": 1.5,
+  "odd_acima": 2.7,
+  "odd_abaixo": 1.42,
+  "snapshot_brt": "2026-11-30T10:54-03:00"
+ },
+ {
+  "registro": "F360-PRE-20261130-CAGLIARI-MILAN",
+  "mercado": "Gols",
+  "periodo": "2T",
+  "linha": 1.5,
+  "odd_acima": 2.16,
+  "odd_abaixo": 1.66,
+  "snapshot_brt": "2026-11-30T10:54-03:00"
+ },
+ {
+  "registro": "F360-PRE-20261130-CAGLIARI-MILAN",
+  "mercado": "Escanteios",
+  "periodo": "FT",
+  "linha": 8.5,
+  "odd_acima": 1.65,
+  "odd_abaixo": 2.11,
+  "snapshot_brt": "2026-11-30T10:54-03:00"
+ },
+ {
+  "registro": "F360-PRE-20261130-CAGLIARI-MILAN",
+  "mercado": "Escanteios",
+  "periodo": "FT",
+  "linha": 9.5,
+  "odd_acima": 2.04,
+  "odd_abaixo": 1.67,
+  "snapshot_brt": "2026-11-30T10:54-03:00"
+ },
+ {
+  "registro": "F360-PRE-20261130-CAGLIARI-MILAN",
+  "mercado": "Escanteios",
+  "periodo": "FT",
+  "linha": 10.5,
+  "odd_acima": 2.6,
+  "odd_abaixo": 1.41,
+  "snapshot_brt": "2026-11-30T10:54-03:00"
+ },
+ {
+  "registro": "F360-PRE-20261130-CAGLIARI-MILAN",
+  "mercado": "Escanteios",
+  "periodo": "1T",
+  "linha": 4.5,
+  "odd_acima": 2.03,
+  "odd_abaixo": 1.64,
+  "snapshot_brt": "2026-11-30T10:54-03:00"
+ }
+]

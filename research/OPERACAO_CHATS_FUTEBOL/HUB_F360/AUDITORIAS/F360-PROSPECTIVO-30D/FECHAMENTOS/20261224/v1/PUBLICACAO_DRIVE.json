@@ -1,0 +1,41 @@
+{
+  "upload": {
+    "accepted_input": "file_uri",
+    "success": true,
+    "id": "15TQKO6qk54DPDbnfl4Agmlc6cY8E_Fkz",
+    "title": "F360_FECHAMENTO_20261224_PARCIAL_v1.zip",
+    "file_name": "F360_FECHAMENTO_20261224_PARCIAL_v1.zip",
+    "mime_type": "application/zip",
+    "url": "https://drive.google.com/file/d/15TQKO6qk54DPDbnfl4Agmlc6cY8E_Fkz/view?usp=drivesdk",
+    "parent_id": "1eM0JTxRgwxpeaesx7Bzmqf2Igj9L6a2C",
+    "structuredContent": {
+      "accepted_input": "file_uri",
+      "success": true,
+      "id": "15TQKO6qk54DPDbnfl4Agmlc6cY8E_Fkz",
+      "title": "F360_FECHAMENTO_20261224_PARCIAL_v1.zip",
+      "file_name": "F360_FECHAMENTO_20261224_PARCIAL_v1.zip",
+      "mime_type": "application/zip",
+      "url": "https://drive.google.com/file/d/15TQKO6qk54DPDbnfl4Agmlc6cY8E_Fkz/view?usp=drivesdk",
+      "parent_id": "1eM0JTxRgwxpeaesx7Bzmqf2Igj9L6a2C"
+    }
+  },
+  "metadata": {
+    "id": "15TQKO6qk54DPDbnfl4Agmlc6cY8E_Fkz",
+    "title": "F360_FECHAMENTO_20261224_PARCIAL_v1.zip",
+    "mime_type": null,
+    "size": "33667",
+    "url": null,
+    "file_or_folder": null,
+    "created_time": "2026-12-25T23:12:07.648Z",
+    "modified_time": null,
+    "parent_ids": null,
+    "drive_id": null,
+    "current_user_can_share": null,
+    "has_augmented_permissions": null,
+    "shared": null,
+    "permissions": null,
+    "source_visibility_status": "access_not_verified",
+    "sha256_checksum": "fde3a07c72a055936a79afb24c90281796fb9947df4dc2f95bd5029e9e59d604"
+  },
+  "verified": true
+}

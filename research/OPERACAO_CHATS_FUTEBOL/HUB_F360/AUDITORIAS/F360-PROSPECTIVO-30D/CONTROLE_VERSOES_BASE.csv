@@ -1,0 +1,2 @@
+﻿versao,data_publicacao,partidas_antes,incluidas,rejeitadas,partidas_depois,ultima_data,sha256_antes,sha256_depois,drive_url,git_manifest,vintage_disponibilidade_historica
+CP00_BASE6013,2026-12-21T23:43:01.699Z,6013,0,0,6013,2026-12-20,93e1832730ce95776057817fe898e5e376415eb9c43871e2159376327e93763b,93e1832730ce95776057817fe898e5e376415eb9c43871e2159376327e93763b,https://drive.google.com/file/d/1KUY6SyIWTkZxkyvrcLd1-rbyGC9rMLzO/view?usp=drivesdk,REFERENCIA_CP00,Snapshot recuperado agora; sem prova de vintage para backtest

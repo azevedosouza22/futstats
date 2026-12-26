@@ -1,0 +1,1852 @@
+[
+{
+"registro": "F360-PRE-20261205-RACINGSANT-ACORUNA",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 10.5,
+"odd_acima": 1.81,
+"odd_abaixo": 1.86,
+"snapshot_brt": "2026-12-05T09:12-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-RACINGSANT-ACORUNA",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 11.5,
+"odd_acima": 2.29,
+"odd_abaixo": 1.55,
+"snapshot_brt": "2026-12-05T09:12-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-RACINGSANT-ACORUNA",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 9.5,
+"odd_acima": 1.51,
+"odd_abaixo": 2.34,
+"snapshot_brt": "2026-12-05T09:12-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-RACINGSANT-ACORUNA",
+"mercado": "Escanteios",
+"periodo": "1T",
+"linha": 4.5,
+"odd_acima": 1.63,
+"odd_abaixo": 2.05,
+"snapshot_brt": "2026-12-05T09:12-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-RACINGSANT-ACORUNA",
+"mercado": "Gols",
+"periodo": "1T",
+"linha": 1.5,
+"odd_acima": 2.18,
+"odd_abaixo": 1.64,
+"snapshot_brt": "2026-12-05T09:12-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-RACINGSANT-ACORUNA",
+"mercado": "Gols",
+"periodo": "2T",
+"linha": 1.5,
+"odd_acima": 1.74,
+"odd_abaixo": 2.03,
+"snapshot_brt": "2026-12-05T09:12-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-CHELSEA-LIVERPOOL",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 10.5,
+"odd_acima": 2.06,
+"odd_abaixo": 1.68,
+"snapshot_brt": "2026-12-05T09:05-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-CHELSEA-LIVERPOOL",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 11.5,
+"odd_acima": 2.65,
+"odd_abaixo": 1.43,
+"snapshot_brt": "2026-12-05T09:05-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-CHELSEA-LIVERPOOL",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 9.5,
+"odd_acima": 1.67,
+"odd_abaixo": 2.07,
+"snapshot_brt": "2026-12-05T09:05-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-CHELSEA-LIVERPOOL",
+"mercado": "Escanteios",
+"periodo": "1T",
+"linha": 4.5,
+"odd_acima": 1.75,
+"odd_abaixo": 1.89,
+"snapshot_brt": "2026-12-05T09:05-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-CHELSEA-LIVERPOOL",
+"mercado": "Gols",
+"periodo": "1T",
+"linha": 0.5,
+"odd_acima": 1.26,
+"odd_abaixo": 3.9,
+"snapshot_brt": "2026-12-05T09:05-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-CHELSEA-LIVERPOOL",
+"mercado": "Gols",
+"periodo": "1T",
+"linha": 1.5,
+"odd_acima": 2.16,
+"odd_abaixo": 1.65,
+"snapshot_brt": "2026-12-05T09:05-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-CHELSEA-LIVERPOOL",
+"mercado": "Gols",
+"periodo": "2T",
+"linha": 1.5,
+"odd_acima": 1.73,
+"odd_abaixo": 2.04,
+"snapshot_brt": "2026-12-05T09:05-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-MONZA-COMO",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 10.5,
+"odd_acima": 2.6,
+"odd_abaixo": 1.42,
+"snapshot_brt": "2026-12-05T09:13-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-MONZA-COMO",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 8.5,
+"odd_acima": 1.64,
+"odd_abaixo": 2.12,
+"snapshot_brt": "2026-12-05T09:13-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-MONZA-COMO",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 9.5,
+"odd_acima": 2.03,
+"odd_abaixo": 1.67,
+"snapshot_brt": "2026-12-05T09:13-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-MONZA-COMO",
+"mercado": "Escanteios",
+"periodo": "1T",
+"linha": 4.5,
+"odd_acima": 2.03,
+"odd_abaixo": 1.65,
+"snapshot_brt": "2026-12-05T09:13-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-MONZA-COMO",
+"mercado": "Gols",
+"periodo": "1T",
+"linha": 1.5,
+"odd_acima": 2.13,
+"odd_abaixo": 1.66,
+"snapshot_brt": "2026-12-05T09:13-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-MONZA-COMO",
+"mercado": "Gols",
+"periodo": "2T",
+"linha": 1.5,
+"odd_acima": 1.75,
+"odd_abaixo": 2.02,
+"snapshot_brt": "2026-12-05T09:13-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-AUGSBURG-KOLN",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 10.5,
+"odd_acima": 2.03,
+"odd_abaixo": 1.67,
+"snapshot_brt": "2026-12-05T09:13-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-AUGSBURG-KOLN",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 11.5,
+"odd_acima": 2.65,
+"odd_abaixo": 1.43,
+"snapshot_brt": "2026-12-05T09:13-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-AUGSBURG-KOLN",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 9.5,
+"odd_acima": 1.66,
+"odd_abaixo": 2.06,
+"snapshot_brt": "2026-12-05T09:13-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-AUGSBURG-KOLN",
+"mercado": "Escanteios",
+"periodo": "1T",
+"linha": 4.5,
+"odd_acima": 1.75,
+"odd_abaixo": 1.89,
+"snapshot_brt": "2026-12-05T09:13-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-AUGSBURG-KOLN",
+"mercado": "Gols",
+"periodo": "1T",
+"linha": 1.5,
+"odd_acima": 2.07,
+"odd_abaixo": 1.7,
+"snapshot_brt": "2026-12-05T09:13-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-AUGSBURG-KOLN",
+"mercado": "Gols",
+"periodo": "2T",
+"linha": 1.5,
+"odd_acima": 1.67,
+"odd_abaixo": 2.13,
+"snapshot_brt": "2026-12-05T09:13-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-FREIBURG-HOFFENHEIM",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 10.5,
+"odd_acima": 2.39,
+"odd_abaixo": 1.49,
+"snapshot_brt": "2026-12-05T09:14-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-FREIBURG-HOFFENHEIM",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 8.5,
+"odd_acima": 1.55,
+"odd_abaixo": 2.3,
+"snapshot_brt": "2026-12-05T09:14-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-FREIBURG-HOFFENHEIM",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 9.5,
+"odd_acima": 1.89,
+"odd_abaixo": 1.78,
+"snapshot_brt": "2026-12-05T09:14-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-FREIBURG-HOFFENHEIM",
+"mercado": "Escanteios",
+"periodo": "1T",
+"linha": 4.5,
+"odd_acima": 1.93,
+"odd_abaixo": 1.72,
+"snapshot_brt": "2026-12-05T09:14-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-FREIBURG-HOFFENHEIM",
+"mercado": "Gols",
+"periodo": "1T",
+"linha": 1.5,
+"odd_acima": 2.18,
+"odd_abaixo": 1.63,
+"snapshot_brt": "2026-12-05T09:14-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-FREIBURG-HOFFENHEIM",
+"mercado": "Gols",
+"periodo": "2T",
+"linha": 1.5,
+"odd_acima": 1.75,
+"odd_abaixo": 2.01,
+"snapshot_brt": "2026-12-05T09:14-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-LEVERKUSEN-MONCHENGLA",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 10.5,
+"odd_acima": 1.99,
+"odd_abaixo": 1.7,
+"snapshot_brt": "2026-12-05T09:14-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-LEVERKUSEN-MONCHENGLA",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 11.5,
+"odd_acima": 2.6,
+"odd_abaixo": 1.44,
+"snapshot_brt": "2026-12-05T09:14-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-LEVERKUSEN-MONCHENGLA",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 9.5,
+"odd_acima": 1.63,
+"odd_abaixo": 2.1,
+"snapshot_brt": "2026-12-05T09:14-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-LEVERKUSEN-MONCHENGLA",
+"mercado": "Escanteios",
+"periodo": "1T",
+"linha": 4.5,
+"odd_acima": 1.73,
+"odd_abaixo": 1.91,
+"snapshot_brt": "2026-12-05T09:14-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-LEVERKUSEN-MONCHENGLA",
+"mercado": "Gols",
+"periodo": "1T",
+"linha": 1.5,
+"odd_acima": 1.82,
+"odd_abaixo": 1.92,
+"snapshot_brt": "2026-12-05T09:14-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-LEVERKUSEN-MONCHENGLA",
+"mercado": "Gols",
+"periodo": "2T",
+"linha": 1.5,
+"odd_acima": 1.52,
+"odd_abaixo": 2.42,
+"snapshot_brt": "2026-12-05T09:14-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-LEVERKUSEN-MONCHENGLA",
+"mercado": "Gols",
+"periodo": "2T",
+"linha": 2.5,
+"odd_acima": 2.55,
+"odd_abaixo": 1.47,
+"snapshot_brt": "2026-12-05T09:14-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-RBLEIPZIG-MAINZ",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 10.5,
+"odd_acima": 1.96,
+"odd_abaixo": 1.72,
+"snapshot_brt": "2026-12-05T09:15-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-RBLEIPZIG-MAINZ",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 11.5,
+"odd_acima": 2.55,
+"odd_abaixo": 1.46,
+"snapshot_brt": "2026-12-05T09:15-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-RBLEIPZIG-MAINZ",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 9.5,
+"odd_acima": 1.61,
+"odd_abaixo": 2.13,
+"snapshot_brt": "2026-12-05T09:15-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-RBLEIPZIG-MAINZ",
+"mercado": "Escanteios",
+"periodo": "1T",
+"linha": 4.5,
+"odd_acima": 1.72,
+"odd_abaixo": 1.93,
+"snapshot_brt": "2026-12-05T09:15-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-RBLEIPZIG-MAINZ",
+"mercado": "Gols",
+"periodo": "1T",
+"linha": 1.5,
+"odd_acima": 1.93,
+"odd_abaixo": 1.81,
+"snapshot_brt": "2026-12-05T09:15-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-RBLEIPZIG-MAINZ",
+"mercado": "Gols",
+"periodo": "2T",
+"linha": 1.5,
+"odd_acima": 1.59,
+"odd_abaixo": 2.27,
+"snapshot_brt": "2026-12-05T09:15-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-UNIONBERLI-HAMBURGERS",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 10.5,
+"odd_acima": 2.35,
+"odd_abaixo": 1.51,
+"snapshot_brt": "2026-12-05T09:15-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-UNIONBERLI-HAMBURGERS",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 8.5,
+"odd_acima": 1.53,
+"odd_abaixo": 2.34,
+"snapshot_brt": "2026-12-05T09:15-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-UNIONBERLI-HAMBURGERS",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 9.5,
+"odd_acima": 1.86,
+"odd_abaixo": 1.81,
+"snapshot_brt": "2026-12-05T09:15-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-UNIONBERLI-HAMBURGERS",
+"mercado": "Escanteios",
+"periodo": "1T",
+"linha": 4.5,
+"odd_acima": 1.91,
+"odd_abaixo": 1.74,
+"snapshot_brt": "2026-12-05T09:15-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-UNIONBERLI-HAMBURGERS",
+"mercado": "Gols",
+"periodo": "1T",
+"linha": 0.5,
+"odd_acima": 1.36,
+"odd_abaixo": 3.1,
+"snapshot_brt": "2026-12-05T09:15-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-UNIONBERLI-HAMBURGERS",
+"mercado": "Gols",
+"periodo": "1T",
+"linha": 1.5,
+"odd_acima": 2.6,
+"odd_abaixo": 1.46,
+"snapshot_brt": "2026-12-05T09:15-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-UNIONBERLI-HAMBURGERS",
+"mercado": "Gols",
+"periodo": "2T",
+"linha": 1.5,
+"odd_acima": 2.03,
+"odd_abaixo": 1.74,
+"snapshot_brt": "2026-12-05T09:15-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-ASTONVILLA-CRYSTALPAL",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 10.5,
+"odd_acima": 2.09,
+"odd_abaixo": 1.64,
+"snapshot_brt": "2026-12-05T09:17-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-ASTONVILLA-CRYSTALPAL",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 8.5,
+"odd_acima": 1.42,
+"odd_abaixo": 2.7,
+"snapshot_brt": "2026-12-05T09:17-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-ASTONVILLA-CRYSTALPAL",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 9.5,
+"odd_acima": 1.69,
+"odd_abaixo": 2.0,
+"snapshot_brt": "2026-12-05T09:17-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-ASTONVILLA-CRYSTALPAL",
+"mercado": "Escanteios",
+"periodo": "1T",
+"linha": 4.5,
+"odd_acima": 1.78,
+"odd_abaixo": 1.86,
+"snapshot_brt": "2026-12-05T09:17-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-ASTONVILLA-CRYSTALPAL",
+"mercado": "Gols",
+"periodo": "1T",
+"linha": 1.5,
+"odd_acima": 2.3,
+"odd_abaixo": 1.58,
+"snapshot_brt": "2026-12-05T09:17-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-ASTONVILLA-CRYSTALPAL",
+"mercado": "Gols",
+"periodo": "2T",
+"linha": 1.5,
+"odd_acima": 1.86,
+"odd_abaixo": 1.89,
+"snapshot_brt": "2026-12-05T09:17-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-BOURNEMOUT-HULL",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 10.5,
+"odd_acima": 1.92,
+"odd_abaixo": 1.76,
+"snapshot_brt": "2026-12-05T09:17-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-BOURNEMOUT-HULL",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 11.5,
+"odd_acima": 2.47,
+"odd_abaixo": 1.48,
+"snapshot_brt": "2026-12-05T09:17-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-BOURNEMOUT-HULL",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 9.5,
+"odd_acima": 1.58,
+"odd_abaixo": 2.19,
+"snapshot_brt": "2026-12-05T09:17-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-BOURNEMOUT-HULL",
+"mercado": "Escanteios",
+"periodo": "1T",
+"linha": 4.5,
+"odd_acima": 1.69,
+"odd_abaixo": 1.96,
+"snapshot_brt": "2026-12-05T09:17-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-BOURNEMOUT-HULL",
+"mercado": "Gols",
+"periodo": "1T",
+"linha": 1.5,
+"odd_acima": 2.38,
+"odd_abaixo": 1.54,
+"snapshot_brt": "2026-12-05T09:17-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-BOURNEMOUT-HULL",
+"mercado": "Gols",
+"periodo": "2T",
+"linha": 1.5,
+"odd_acima": 1.96,
+"odd_abaixo": 1.8,
+"snapshot_brt": "2026-12-05T09:17-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-LEEDS-IPSWICH",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 10.5,
+"odd_acima": 2.33,
+"odd_abaixo": 1.51,
+"snapshot_brt": "2026-12-05T09:18-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-LEEDS-IPSWICH",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 8.5,
+"odd_acima": 1.52,
+"odd_abaixo": 2.36,
+"snapshot_brt": "2026-12-05T09:18-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-LEEDS-IPSWICH",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 9.5,
+"odd_acima": 1.85,
+"odd_abaixo": 1.82,
+"snapshot_brt": "2026-12-05T09:18-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-LEEDS-IPSWICH",
+"mercado": "Escanteios",
+"periodo": "1T",
+"linha": 4.5,
+"odd_acima": 1.9,
+"odd_abaixo": 1.74,
+"snapshot_brt": "2026-12-05T09:18-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-LEEDS-IPSWICH",
+"mercado": "Gols",
+"periodo": "1T",
+"linha": 1.5,
+"odd_acima": 2.41,
+"odd_abaixo": 1.53,
+"snapshot_brt": "2026-12-05T09:18-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-LEEDS-IPSWICH",
+"mercado": "Gols",
+"periodo": "2T",
+"linha": 1.5,
+"odd_acima": 1.97,
+"odd_abaixo": 1.79,
+"snapshot_brt": "2026-12-05T09:18-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-MANCHESTER-COVENTRY",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 10.5,
+"odd_acima": 2.2,
+"odd_abaixo": 1.57,
+"snapshot_brt": "2026-12-05T09:18-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-MANCHESTER-COVENTRY",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 8.5,
+"odd_acima": 1.47,
+"odd_abaixo": 2.5,
+"snapshot_brt": "2026-12-05T09:18-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-MANCHESTER-COVENTRY",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 9.5,
+"odd_acima": 1.77,
+"odd_abaixo": 1.91,
+"snapshot_brt": "2026-12-05T09:18-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-MANCHESTER-COVENTRY",
+"mercado": "Escanteios",
+"periodo": "1T",
+"linha": 4.5,
+"odd_acima": 1.84,
+"odd_abaixo": 1.8,
+"snapshot_brt": "2026-12-05T09:18-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-MANCHESTER-COVENTRY",
+"mercado": "Gols",
+"periodo": "1T",
+"linha": 1.5,
+"odd_acima": 2.08,
+"odd_abaixo": 1.69,
+"snapshot_brt": "2026-12-05T09:18-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-MANCHESTER-COVENTRY",
+"mercado": "Gols",
+"periodo": "2T",
+"linha": 1.5,
+"odd_acima": 1.7,
+"odd_abaixo": 2.08,
+"snapshot_brt": "2026-12-05T09:18-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-RAYOVALLEC-LEVANTE",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 10.5,
+"odd_acima": 2.12,
+"odd_abaixo": 1.62,
+"snapshot_brt": "2026-12-05T09:18-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-RAYOVALLEC-LEVANTE",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 8.5,
+"odd_acima": 1.43,
+"odd_abaixo": 2.65,
+"snapshot_brt": "2026-12-05T09:18-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-RAYOVALLEC-LEVANTE",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 9.5,
+"odd_acima": 1.71,
+"odd_abaixo": 1.98,
+"snapshot_brt": "2026-12-05T09:18-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-RAYOVALLEC-LEVANTE",
+"mercado": "Escanteios",
+"periodo": "1T",
+"linha": 4.5,
+"odd_acima": 1.79,
+"odd_abaixo": 1.84,
+"snapshot_brt": "2026-12-05T09:18-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-RAYOVALLEC-LEVANTE",
+"mercado": "Gols",
+"periodo": "1T",
+"linha": 1.5,
+"odd_acima": 2.35,
+"odd_abaixo": 1.55,
+"snapshot_brt": "2026-12-05T09:18-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-RAYOVALLEC-LEVANTE",
+"mercado": "Gols",
+"periodo": "2T",
+"linha": 1.5,
+"odd_acima": 1.88,
+"odd_abaixo": 1.87,
+"snapshot_brt": "2026-12-05T09:18-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-NACIONAL-BENFICA",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 10.5,
+"odd_acima": 1.82,
+"odd_abaixo": 1.85,
+"snapshot_brt": "2026-12-05T09:19-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-NACIONAL-BENFICA",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 11.5,
+"odd_acima": 2.31,
+"odd_abaixo": 1.54,
+"snapshot_brt": "2026-12-05T09:19-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-NACIONAL-BENFICA",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 9.5,
+"odd_acima": 1.52,
+"odd_abaixo": 2.32,
+"snapshot_brt": "2026-12-05T09:19-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-NACIONAL-BENFICA",
+"mercado": "Escanteios",
+"periodo": "1T",
+"linha": 3.5,
+"odd_acima": 1.31,
+"odd_abaixo": 3.05,
+"snapshot_brt": "2026-12-05T09:19-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-NACIONAL-BENFICA",
+"mercado": "Gols",
+"periodo": "1T",
+"linha": 1.5,
+"odd_acima": 1.87,
+"odd_abaixo": 1.84,
+"snapshot_brt": "2026-12-05T09:19-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-NACIONAL-BENFICA",
+"mercado": "Gols",
+"periodo": "2T",
+"linha": 1.5,
+"odd_acima": 1.58,
+"odd_abaixo": 2.24,
+"snapshot_brt": "2026-12-05T09:19-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-NACIONAL-BENFICA",
+"mercado": "Gols",
+"periodo": "2T",
+"linha": 2.5,
+"odd_acima": 2.75,
+"odd_abaixo": 1.4,
+"snapshot_brt": "2026-12-05T09:19-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-LILLE-AUXERRE",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 10.5,
+"odd_acima": 2.27,
+"odd_abaixo": 1.54,
+"snapshot_brt": "2026-12-05T09:19-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-LILLE-AUXERRE",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 8.5,
+"odd_acima": 1.5,
+"odd_abaixo": 2.43,
+"snapshot_brt": "2026-12-05T09:19-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-LILLE-AUXERRE",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 9.5,
+"odd_acima": 1.81,
+"odd_abaixo": 1.86,
+"snapshot_brt": "2026-12-05T09:19-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-LILLE-AUXERRE",
+"mercado": "Escanteios",
+"periodo": "1T",
+"linha": 4.5,
+"odd_acima": 1.87,
+"odd_abaixo": 1.77,
+"snapshot_brt": "2026-12-05T09:19-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-LILLE-AUXERRE",
+"mercado": "Gols",
+"periodo": "1T",
+"linha": 1.5,
+"odd_acima": 2.46,
+"odd_abaixo": 1.51,
+"snapshot_brt": "2026-12-05T09:19-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-LILLE-AUXERRE",
+"mercado": "Gols",
+"periodo": "2T",
+"linha": 1.5,
+"odd_acima": 2.02,
+"odd_abaixo": 1.75,
+"snapshot_brt": "2026-12-05T09:19-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-FRANKFURT-BREMEN",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 10.5,
+"odd_acima": 2.08,
+"odd_abaixo": 1.64,
+"snapshot_brt": "2026-12-05T09:35-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-FRANKFURT-BREMEN",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 8.5,
+"odd_acima": 1.42,
+"odd_abaixo": 2.7,
+"snapshot_brt": "2026-12-05T09:35-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-FRANKFURT-BREMEN",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 9.5,
+"odd_acima": 1.69,
+"odd_abaixo": 2.01,
+"snapshot_brt": "2026-12-05T09:35-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-FRANKFURT-BREMEN",
+"mercado": "Escanteios",
+"periodo": "1T",
+"linha": 4.5,
+"odd_acima": 1.77,
+"odd_abaixo": 1.86,
+"snapshot_brt": "2026-12-05T09:35-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-FRANKFURT-BREMEN",
+"mercado": "Gols",
+"periodo": "1T",
+"linha": 1.5,
+"odd_acima": 2.06,
+"odd_abaixo": 1.71,
+"snapshot_brt": "2026-12-05T09:35-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-FRANKFURT-BREMEN",
+"mercado": "Gols",
+"periodo": "2T",
+"linha": 1.5,
+"odd_acima": 1.66,
+"odd_abaixo": 2.14,
+"snapshot_brt": "2026-12-05T09:35-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-FROSINONE-INTER",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 10.5,
+"odd_acima": 1.82,
+"odd_abaixo": 1.85,
+"snapshot_brt": "2026-12-05T09:35-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-FROSINONE-INTER",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 11.5,
+"odd_acima": 2.31,
+"odd_abaixo": 1.55,
+"snapshot_brt": "2026-12-05T09:35-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-FROSINONE-INTER",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 9.5,
+"odd_acima": 1.52,
+"odd_abaixo": 2.32,
+"snapshot_brt": "2026-12-05T09:35-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-FROSINONE-INTER",
+"mercado": "Escanteios",
+"periodo": "1T",
+"linha": 4.5,
+"odd_acima": 1.64,
+"odd_abaixo": 2.04,
+"snapshot_brt": "2026-12-05T09:35-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-FROSINONE-INTER",
+"mercado": "Gols",
+"periodo": "1T",
+"linha": 1.5,
+"odd_acima": 1.75,
+"odd_abaixo": 2.01,
+"snapshot_brt": "2026-12-05T09:35-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-FROSINONE-INTER",
+"mercado": "Gols",
+"periodo": "2T",
+"linha": 1.5,
+"odd_acima": 1.46,
+"odd_abaixo": 2.6,
+"snapshot_brt": "2026-12-05T09:35-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-FROSINONE-INTER",
+"mercado": "Gols",
+"periodo": "2T",
+"linha": 2.5,
+"odd_acima": 2.39,
+"odd_abaixo": 1.53,
+"snapshot_brt": "2026-12-05T09:35-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-NOTTINGHAM-BRIGHTON",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 10.5,
+"odd_acima": 2.36,
+"odd_abaixo": 1.5,
+"snapshot_brt": "2026-12-05T09:36-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-NOTTINGHAM-BRIGHTON",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 8.5,
+"odd_acima": 1.54,
+"odd_abaixo": 2.33,
+"snapshot_brt": "2026-12-05T09:36-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-NOTTINGHAM-BRIGHTON",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 9.5,
+"odd_acima": 1.87,
+"odd_abaixo": 1.8,
+"snapshot_brt": "2026-12-05T09:36-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-NOTTINGHAM-BRIGHTON",
+"mercado": "Escanteios",
+"periodo": "1T",
+"linha": 4.5,
+"odd_acima": 1.91,
+"odd_abaixo": 1.73,
+"snapshot_brt": "2026-12-05T09:36-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-NOTTINGHAM-BRIGHTON",
+"mercado": "Gols",
+"periodo": "1T",
+"linha": 0.5,
+"odd_acima": 1.41,
+"odd_abaixo": 2.85,
+"snapshot_brt": "2026-12-05T09:36-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-NOTTINGHAM-BRIGHTON",
+"mercado": "Gols",
+"periodo": "1T",
+"linha": 1.5,
+"odd_acima": 2.8,
+"odd_abaixo": 1.4,
+"snapshot_brt": "2026-12-05T09:36-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-NOTTINGHAM-BRIGHTON",
+"mercado": "Gols",
+"periodo": "2T",
+"linha": 1.5,
+"odd_acima": 2.2,
+"odd_abaixo": 1.64,
+"snapshot_brt": "2026-12-05T09:36-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-SPARTAROTT-NIJMEGEN",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 10.5,
+"odd_acima": 1.84,
+"odd_abaixo": 1.83,
+"snapshot_brt": "2026-12-05T09:38-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-SPARTAROTT-NIJMEGEN",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 11.5,
+"odd_acima": 2.33,
+"odd_abaixo": 1.54,
+"snapshot_brt": "2026-12-05T09:38-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-SPARTAROTT-NIJMEGEN",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 9.5,
+"odd_acima": 1.53,
+"odd_abaixo": 2.3,
+"snapshot_brt": "2026-12-05T09:38-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-SPARTAROTT-NIJMEGEN",
+"mercado": "Escanteios",
+"periodo": "1T",
+"linha": 3.5,
+"odd_acima": 1.31,
+"odd_abaixo": 3.05,
+"snapshot_brt": "2026-12-05T09:38-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-SPARTAROTT-NIJMEGEN",
+"mercado": "Escanteios",
+"periodo": "1T",
+"linha": 4.5,
+"odd_acima": 1.66,
+"odd_abaixo": 2.05,
+"snapshot_brt": "2026-12-05T09:38-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-SPARTAROTT-NIJMEGEN",
+"mercado": "Escanteios",
+"periodo": "1T",
+"linha": 5.5,
+"odd_acima": 2.25,
+"odd_abaixo": 1.55,
+"snapshot_brt": "2026-12-05T09:38-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-SPARTAROTT-NIJMEGEN",
+"mercado": "Gols",
+"periodo": "1T",
+"linha": 1.5,
+"odd_acima": 1.92,
+"odd_abaixo": 1.79,
+"snapshot_brt": "2026-12-05T09:38-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-SPARTAROTT-NIJMEGEN",
+"mercado": "Gols",
+"periodo": "2T",
+"linha": 1.5,
+"odd_acima": 1.56,
+"odd_abaixo": 2.28,
+"snapshot_brt": "2026-12-05T09:38-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-SPARTAROTT-NIJMEGEN",
+"mercado": "Gols",
+"periodo": "2T",
+"linha": 2.5,
+"odd_acima": 2.7,
+"odd_abaixo": 1.41,
+"snapshot_brt": "2026-12-05T09:38-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-SANTACLARA-PORTO",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 7.5,
+"odd_acima": 1.41,
+"odd_abaixo": 2.65,
+"snapshot_brt": "2026-12-05T09:39-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-SANTACLARA-PORTO",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 8.5,
+"odd_acima": 1.69,
+"odd_abaixo": 2.03,
+"snapshot_brt": "2026-12-05T09:39-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-SANTACLARA-PORTO",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 9.5,
+"odd_acima": 2.12,
+"odd_abaixo": 1.62,
+"snapshot_brt": "2026-12-05T09:39-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-SANTACLARA-PORTO",
+"mercado": "Escanteios",
+"periodo": "1T",
+"linha": 3.5,
+"odd_acima": 1.54,
+"odd_abaixo": 2.27,
+"snapshot_brt": "2026-12-05T09:39-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-SANTACLARA-PORTO",
+"mercado": "Escanteios",
+"periodo": "1T",
+"linha": 4.5,
+"odd_acima": 2.11,
+"odd_abaixo": 1.62,
+"snapshot_brt": "2026-12-05T09:39-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-SANTACLARA-PORTO",
+"mercado": "Escanteios",
+"periodo": "1T",
+"linha": 5.5,
+"odd_acima": 3.05,
+"odd_abaixo": 1.31,
+"snapshot_brt": "2026-12-05T09:39-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-SANTACLARA-PORTO",
+"mercado": "Gols",
+"periodo": "1T",
+"linha": 0.5,
+"odd_acima": 1.35,
+"odd_abaixo": 3.05,
+"snapshot_brt": "2026-12-05T09:39-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-SANTACLARA-PORTO",
+"mercado": "Gols",
+"periodo": "1T",
+"linha": 1.5,
+"odd_acima": 2.65,
+"odd_abaixo": 1.43,
+"snapshot_brt": "2026-12-05T09:39-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-SANTACLARA-PORTO",
+"mercado": "Gols",
+"periodo": "2T",
+"linha": 1.5,
+"odd_acima": 2.14,
+"odd_abaixo": 1.63,
+"snapshot_brt": "2026-12-05T09:39-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-MONACO-ANGERS",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 10.5,
+"odd_acima": 2.24,
+"odd_abaixo": 1.55,
+"snapshot_brt": "2026-12-05T09:41-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-MONACO-ANGERS",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 8.5,
+"odd_acima": 1.48,
+"odd_abaixo": 2.47,
+"snapshot_brt": "2026-12-05T09:41-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-MONACO-ANGERS",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 9.5,
+"odd_acima": 1.79,
+"odd_abaixo": 1.88,
+"snapshot_brt": "2026-12-05T09:41-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-MONACO-ANGERS",
+"mercado": "Escanteios",
+"periodo": "1T",
+"linha": 4.5,
+"odd_acima": 1.86,
+"odd_abaixo": 1.78,
+"snapshot_brt": "2026-12-05T09:41-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-MONACO-ANGERS",
+"mercado": "Gols",
+"periodo": "1T",
+"linha": 1.5,
+"odd_acima": 2.19,
+"odd_abaixo": 1.63,
+"snapshot_brt": "2026-12-05T09:41-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-MONACO-ANGERS",
+"mercado": "Gols",
+"periodo": "2T",
+"linha": 1.5,
+"odd_acima": 1.83,
+"odd_abaixo": 1.92,
+"snapshot_brt": "2026-12-05T09:41-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-NAPOLI-LECCE",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 10.5,
+"odd_acima": 2.06,
+"odd_abaixo": 1.65,
+"snapshot_brt": "2026-12-05T09:42-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-NAPOLI-LECCE",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 8.5,
+"odd_acima": 1.41,
+"odd_abaixo": 2.7,
+"snapshot_brt": "2026-12-05T09:42-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-NAPOLI-LECCE",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 9.5,
+"odd_acima": 1.67,
+"odd_abaixo": 2.03,
+"snapshot_brt": "2026-12-05T09:42-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-NAPOLI-LECCE",
+"mercado": "Escanteios",
+"periodo": "1T",
+"linha": 4.5,
+"odd_acima": 1.77,
+"odd_abaixo": 1.87,
+"snapshot_brt": "2026-12-05T09:42-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-NAPOLI-LECCE",
+"mercado": "Gols",
+"periodo": "1T",
+"linha": 1.5,
+"odd_acima": 2.03,
+"odd_abaixo": 1.73,
+"snapshot_brt": "2026-12-05T09:42-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-NAPOLI-LECCE",
+"mercado": "Gols",
+"periodo": "2T",
+"linha": 1.5,
+"odd_acima": 1.69,
+"odd_abaixo": 2.1,
+"snapshot_brt": "2026-12-05T09:42-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-PARISFC-LEMANS",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 7.5,
+"odd_acima": 1.45,
+"odd_abaixo": 2.5,
+"snapshot_brt": "2026-12-05T09:42-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-PARISFC-LEMANS",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 8.5,
+"odd_acima": 1.76,
+"odd_abaixo": 1.95,
+"snapshot_brt": "2026-12-05T09:42-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-PARISFC-LEMANS",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 9.5,
+"odd_acima": 2.22,
+"odd_abaixo": 1.56,
+"snapshot_brt": "2026-12-05T09:42-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-PARISFC-LEMANS",
+"mercado": "Escanteios",
+"periodo": "1T",
+"linha": 4.5,
+"odd_acima": 2.15,
+"odd_abaixo": 1.57,
+"snapshot_brt": "2026-12-05T09:42-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-PARISFC-LEMANS",
+"mercado": "Gols",
+"periodo": "1T",
+"linha": 1.5,
+"odd_acima": 2.3,
+"odd_abaixo": 1.57,
+"snapshot_brt": "2026-12-05T09:42-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-PARISFC-LEMANS",
+"mercado": "Gols",
+"periodo": "2T",
+"linha": 1.5,
+"odd_acima": 1.88,
+"odd_abaixo": 1.87,
+"snapshot_brt": "2026-12-05T09:42-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-STRASBOURG-LORIENT",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 7.5,
+"odd_acima": 1.45,
+"odd_abaixo": 2.5,
+"snapshot_brt": "2026-12-05T09:43-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-STRASBOURG-LORIENT",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 8.5,
+"odd_acima": 1.75,
+"odd_abaixo": 1.95,
+"snapshot_brt": "2026-12-05T09:43-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-STRASBOURG-LORIENT",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 9.5,
+"odd_acima": 2.21,
+"odd_abaixo": 1.57,
+"snapshot_brt": "2026-12-05T09:43-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-STRASBOURG-LORIENT",
+"mercado": "Escanteios",
+"periodo": "1T",
+"linha": 4.5,
+"odd_acima": 2.14,
+"odd_abaixo": 1.58,
+"snapshot_brt": "2026-12-05T09:43-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-STRASBOURG-LORIENT",
+"mercado": "Gols",
+"periodo": "1T",
+"linha": 0.5,
+"odd_acima": 1.42,
+"odd_abaixo": 2.85,
+"snapshot_brt": "2026-12-05T09:43-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-STRASBOURG-LORIENT",
+"mercado": "Gols",
+"periodo": "1T",
+"linha": 1.5,
+"odd_acima": 2.85,
+"odd_abaixo": 1.39,
+"snapshot_brt": "2026-12-05T09:43-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-STRASBOURG-LORIENT",
+"mercado": "Gols",
+"periodo": "2T",
+"linha": 1.5,
+"odd_acima": 2.23,
+"odd_abaixo": 1.62,
+"snapshot_brt": "2026-12-05T09:43-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-BARCELONA-CELTADEVIG",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 10.5,
+"odd_acima": 2.29,
+"odd_abaixo": 1.53,
+"snapshot_brt": "2026-12-05T09:43-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-BARCELONA-CELTADEVIG",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 8.5,
+"odd_acima": 1.51,
+"odd_abaixo": 2.41,
+"snapshot_brt": "2026-12-05T09:43-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-BARCELONA-CELTADEVIG",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 9.5,
+"odd_acima": 1.82,
+"odd_abaixo": 1.84,
+"snapshot_brt": "2026-12-05T09:43-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-BARCELONA-CELTADEVIG",
+"mercado": "Escanteios",
+"periodo": "1T",
+"linha": 4.5,
+"odd_acima": 1.88,
+"odd_abaixo": 1.76,
+"snapshot_brt": "2026-12-05T09:43-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-BARCELONA-CELTADEVIG",
+"mercado": "Gols",
+"periodo": "1T",
+"linha": 1.5,
+"odd_acima": 1.9,
+"odd_abaixo": 1.84,
+"snapshot_brt": "2026-12-05T09:43-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-BARCELONA-CELTADEVIG",
+"mercado": "Gols",
+"periodo": "2T",
+"linha": 1.5,
+"odd_acima": 1.61,
+"odd_abaixo": 2.23,
+"snapshot_brt": "2026-12-05T09:43-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-BRENTFORD-MANCHESTER",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 10.5,
+"odd_acima": 2.1,
+"odd_abaixo": 1.63,
+"snapshot_brt": "2026-12-05T09:44-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-BRENTFORD-MANCHESTER",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 8.5,
+"odd_acima": 1.43,
+"odd_abaixo": 2.65,
+"snapshot_brt": "2026-12-05T09:44-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-BRENTFORD-MANCHESTER",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 9.5,
+"odd_acima": 1.7,
+"odd_abaixo": 1.99,
+"snapshot_brt": "2026-12-05T09:44-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-BRENTFORD-MANCHESTER",
+"mercado": "Escanteios",
+"periodo": "1T",
+"linha": 4.5,
+"odd_acima": 1.79,
+"odd_abaixo": 1.85,
+"snapshot_brt": "2026-12-05T09:44-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-BRENTFORD-MANCHESTER",
+"mercado": "Gols",
+"periodo": "1T",
+"linha": 1.5,
+"odd_acima": 2.13,
+"odd_abaixo": 1.66,
+"snapshot_brt": "2026-12-05T09:44-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-BRENTFORD-MANCHESTER",
+"mercado": "Gols",
+"periodo": "2T",
+"linha": 1.5,
+"odd_acima": 1.71,
+"odd_abaixo": 2.07,
+"snapshot_brt": "2026-12-05T09:44-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-SITTARD-ZWOLLE",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 10.5,
+"odd_acima": 1.97,
+"odd_abaixo": 1.69,
+"snapshot_brt": "2026-12-05T09:44-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-SITTARD-ZWOLLE",
+"mercado": "Escanteios",
+"periodo": "1T",
+"linha": 4.5,
+"odd_acima": 1.73,
+"odd_abaixo": 1.92,
+"snapshot_brt": "2026-12-05T09:44-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-SITTARD-ZWOLLE",
+"mercado": "Gols",
+"periodo": "1T",
+"linha": 0.5,
+"odd_acima": 1.31,
+"odd_abaixo": 3.3,
+"snapshot_brt": "2026-12-05T09:44-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-SITTARD-ZWOLLE",
+"mercado": "Gols",
+"periodo": "1T",
+"linha": 1.5,
+"odd_acima": 2.4,
+"odd_abaixo": 1.51,
+"snapshot_brt": "2026-12-05T09:44-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-SITTARD-ZWOLLE",
+"mercado": "Gols",
+"periodo": "2T",
+"linha": 1.5,
+"odd_acima": 1.89,
+"odd_abaixo": 1.82,
+"snapshot_brt": "2026-12-05T09:44-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-BRAGA-AROUCA",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 9.5,
+"odd_acima": 1.96,
+"odd_abaixo": 1.7,
+"snapshot_brt": "2026-12-05T09:45-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-BRAGA-AROUCA",
+"mercado": "Escanteios",
+"periodo": "1T",
+"linha": 4.5,
+"odd_acima": 1.99,
+"odd_abaixo": 1.67,
+"snapshot_brt": "2026-12-05T09:45-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-BRAGA-AROUCA",
+"mercado": "Gols",
+"periodo": "1T",
+"linha": 0.5,
+"odd_acima": 1.36,
+"odd_abaixo": 3.05,
+"snapshot_brt": "2026-12-05T09:45-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-BRAGA-AROUCA",
+"mercado": "Gols",
+"periodo": "1T",
+"linha": 1.5,
+"odd_acima": 2.65,
+"odd_abaixo": 1.42,
+"snapshot_brt": "2026-12-05T09:45-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-BRAGA-AROUCA",
+"mercado": "Gols",
+"periodo": "2T",
+"linha": 1.5,
+"odd_acima": 2.14,
+"odd_abaixo": 1.63,
+"snapshot_brt": "2026-12-05T09:45-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-VILLARREAL-REALSOCIED",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 10.5,
+"odd_acima": 1.81,
+"odd_abaixo": 1.86,
+"snapshot_brt": "2026-12-05T09:45-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-VILLARREAL-REALSOCIED",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 11.5,
+"odd_acima": 2.29,
+"odd_abaixo": 1.56,
+"snapshot_brt": "2026-12-05T09:45-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-VILLARREAL-REALSOCIED",
+"mercado": "Escanteios",
+"periodo": "FT",
+"linha": 9.5,
+"odd_acima": 1.51,
+"odd_abaixo": 2.34,
+"snapshot_brt": "2026-12-05T09:45-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-VILLARREAL-REALSOCIED",
+"mercado": "Escanteios",
+"periodo": "1T",
+"linha": 4.5,
+"odd_acima": 1.63,
+"odd_abaixo": 2.06,
+"snapshot_brt": "2026-12-05T09:45-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-VILLARREAL-REALSOCIED",
+"mercado": "Gols",
+"periodo": "1T",
+"linha": 1.5,
+"odd_acima": 2.0,
+"odd_abaixo": 1.76,
+"snapshot_brt": "2026-12-05T09:45-03:00",
+"fonte": "Stake via Chrome"
+},
+{
+"registro": "F360-PRE-20261205-VILLARREAL-REALSOCIED",
+"mercado": "Gols",
+"periodo": "2T",
+"linha": 1.5,
+"odd_acima": 1.62,
+"odd_abaixo": 2.22,
+"snapshot_brt": "2026-12-05T09:45-03:00",
+"fonte": "Stake via Chrome"
+}
+]

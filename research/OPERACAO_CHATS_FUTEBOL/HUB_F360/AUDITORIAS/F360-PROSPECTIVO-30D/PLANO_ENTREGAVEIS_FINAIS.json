@@ -1,0 +1,43 @@
+{
+  "status": "PLANO_NAO_E_ENTREGA_FINAL",
+  "files": [
+    "RELATORIO_EXECUTIVO_PROSPECTIVO_30D.pdf",
+    "AUDITORIA_PROSPECTIVA_COMPLETA.xlsx",
+    "SINAIS_CONGELADOS_30D.csv",
+    "AUDITORIA_INDIVIDUAL_POSJOGO.csv",
+    "RANKING_GERAL_IC95.csv",
+    "RANKING_OVER_UNDER.csv",
+    "RANKING_LV4_ELITE.csv",
+    "RANKING_POR_LIGA.csv",
+    "RANKING_MERCADO_PERIODO.csv",
+    "RANKING_LINHA_FREQUENCIA.csv",
+    "ANALISE_ROBUSTEZ_E_IC95.csv",
+    "DIAGNOSTICO_ERROS_POR_LIGA.pdf",
+    "MAPAS_DE_CALOR.pdf",
+    "GRAFICOS_EVOLUCAO_30D.pdf",
+    "COMPARATIVO_HISTORICO_PROSPECTIVO.xlsx",
+    "CONTROLE_DISPONIBILIDADE_LINHAS.csv",
+    "BASE_EXPERIMENTAL_ATUALIZADA_55COL.csv",
+    "RELATORIO_APRENDIZAGEM.md",
+    "LIMITACOES_E_PENDENCIAS.md",
+    "MANIFESTO_SHA256.txt"
+  ],
+  "sheets": [
+    "Resumo",
+    "Individuais",
+    "Ligas",
+    "Mercados",
+    "Periodos",
+    "Lados",
+    "Metodos",
+    "Linhas",
+    "Frequencias",
+    "Recencia",
+    "Cobertura",
+    "Disponibilidade",
+    "Robustez",
+    "Semanas",
+    "Limites"
+  ],
+  "final_requires": "30 dias contabilizados, evidencias temporais, fechamento individual, materialidade de pendencias explicitada e publicacoes verificadas"
+}

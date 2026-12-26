@@ -1,0 +1,84 @@
+{
+  "mission": "F360-RECUPERACAO-UNDER-6013",
+  "date_brt": "2026-12-22",
+  "reference_commit": "a2e3171c0f16b8813c9b0ce0257d16d9bfcbef37",
+  "acceptance": "C. PROTOCOLO ORIGINAL NÃO RECUPERADO — REPRODUÇÃO BLOQUEADA",
+  "scope": "Seletor Under LV4/Elite que justificaria os 45 sinais de 20/12; não nega outros protocolos Under.",
+  "base": {
+    "rows": 6013,
+    "columns": 55,
+    "sha256": "93e1832730ce95776057817fe898e5e376415eb9c43871e2159376327e93763b",
+    "drive_id": "1KUY6SyIWTkZxkyvrcLd1-rbyGC9rMLzO",
+    "mutated": false
+  },
+  "frozen_over": {
+    "signals": 49574,
+    "hits": 35027,
+    "errors": 14547,
+    "eligible": 4822,
+    "sha_audit": "58383d0536267d275e88a1174be28d4573ec4fa67b47366ce1bd7f004e48d25a",
+    "sha_frozen": "f8d9930653863dd900de39db8692dbbe2252b9b982431a9a313eae04be17352e",
+    "mutated": false
+  },
+  "documental": {
+    "partidas": 13,
+    "datas": 1,
+    "acertos": 35,
+    "erros": 10,
+    "taxa": 0.7777777777777778,
+    "ic95": [
+      0.6373070782524372,
+      0.8745531446737361
+    ],
+    "por_metodo": {
+      "ELITE": {
+        "acertos": 18,
+        "erros": 6,
+        "sinais": 24
+      },
+      "LV4_CONVENCIONAL": {
+        "acertos": 17,
+        "erros": 4,
+        "sinais": 21
+      }
+    }
+  },
+  "selection_reproductions_exact": 0,
+  "counts_matching_candidate_window": 32,
+  "counts_diverging": 13,
+  "under_historical_eligibility": null,
+  "under_historical_signals_generated": 0,
+  "under_historical_rate": null,
+  "candidate_window": "Only descriptive verification: last5/team, union IDs, same league-season, strictly earlier date; snapshot6013 not original proof",
+  "not_performed": [
+    "newUnderSelector",
+    "walkforwardUnder",
+    "newUnderTemporalTests",
+    "newUnderBootstrap",
+    "parameterOptimization"
+  ],
+  "reused_statistics": {
+    "bootstrap_attempts": 10000,
+    "seed": 20261222,
+    "unit": "match",
+    "BH_family": 9,
+    "note": "Previously published contrasts; no new Under historical result"
+  },
+  "libraries": {
+    "python": "numpy, reportlab, matplotlib, PyMuPDF; read-only openpyxl verification",
+    "xlsx": "@oai/artifact-tool JS"
+  },
+  "protected": [
+    "base6013",
+    "LV4",
+    "Elite",
+    "Radar",
+    "Android",
+    "production",
+    "personal659",
+    "originalPredictions"
+  ],
+  "recency_lock": true,
+  "merge": false,
+  "deploy": false
+}

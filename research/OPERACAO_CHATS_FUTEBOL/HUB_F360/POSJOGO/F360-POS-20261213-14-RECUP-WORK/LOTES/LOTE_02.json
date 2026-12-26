@@ -1,0 +1,222 @@
+[
+  {
+    "id": "jHSjtJWH",
+    "league": "Inglaterra",
+    "home": "Sunderland",
+    "away": "Nottingham",
+    "date": "13.12.2026 11:00",
+    "values": [
+      [
+        2,
+        2,
+        13,
+        13,
+        3,
+        5,
+        3,
+        2
+      ],
+      [
+        1,
+        1,
+        4,
+        6,
+        2,
+        3,
+        1,
+        2
+      ],
+      [
+        1,
+        1,
+        9,
+        7,
+        1,
+        2,
+        2,
+        0
+      ]
+    ],
+    "url": "https://www.flashscore.com.br/jogo/futebol/nottingham-UsushcZr/sunderland-WSzc94ws/?mid=jHSjtJWH",
+    "status": "ENCERRADO",
+    "extra": false,
+    "title_date": "2026-12-13",
+    "at": "2026-12-15T09:26:31.452Z"
+  },
+  {
+    "id": "4O8BPDqL",
+    "league": "Espanha",
+    "home": "Espanyol",
+    "away": "Celta de Vigo",
+    "date": "14.12.2026 17:00",
+    "values": [
+      [
+        1,
+        1,
+        21,
+        13,
+        6,
+        4,
+        11,
+        7
+      ],
+      [
+        1,
+        0,
+        11,
+        6,
+        4,
+        1,
+        6,
+        5
+      ],
+      [
+        0,
+        1,
+        10,
+        7,
+        2,
+        3,
+        5,
+        2
+      ]
+    ],
+    "url": "https://www.flashscore.com.br/jogo/futebol/celta-vigo-8pvUZFhf/espanyol-QFfPdh1J/?mid=4O8BPDqL",
+    "status": "ENCERRADO",
+    "extra": false,
+    "title_date": "2026-12-14",
+    "at": "2026-12-15T09:26:31.452Z"
+  },
+  {
+    "id": "fydcG967",
+    "league": "Espanha",
+    "home": "Real Madrid",
+    "away": "Osasuna",
+    "date": "13.12.2026 17:00",
+    "values": [
+      [
+        5,
+        0,
+        30,
+        7,
+        10,
+        0,
+        10,
+        0
+      ],
+      [
+        1,
+        0,
+        15,
+        3,
+        4,
+        0,
+        9,
+        0
+      ],
+      [
+        4,
+        0,
+        15,
+        4,
+        6,
+        0,
+        1,
+        0
+      ]
+    ],
+    "url": "https://www.flashscore.com.br/jogo/futebol/osasuna-ETdxjU8a/real-madrid-W8mj7MDD/?mid=fydcG967",
+    "status": "ENCERRADO",
+    "extra": false,
+    "title_date": "2026-12-13",
+    "at": "2026-12-15T09:26:31.452Z"
+  },
+  {
+    "id": "nVrqvDbE",
+    "league": "Espanha",
+    "home": "Real Sociedad",
+    "away": "Getafe",
+    "date": "13.12.2026 14:30",
+    "values": [
+      [
+        2,
+        0,
+        13,
+        12,
+        5,
+        3,
+        10,
+        3
+      ],
+      [
+        1,
+        0,
+        8,
+        4,
+        3,
+        1,
+        8,
+        0
+      ],
+      [
+        1,
+        0,
+        5,
+        8,
+        2,
+        2,
+        2,
+        3
+      ]
+    ],
+    "url": "https://www.flashscore.com.br/jogo/futebol/getafe-dboeiWOt/real-sociedad-jNvak2f3/?mid=nVrqvDbE",
+    "status": "ENCERRADO",
+    "extra": false,
+    "title_date": "2026-12-13",
+    "at": "2026-12-15T09:26:31.452Z"
+  },
+  {
+    "id": "SOQJJNe2",
+    "league": "Espanha",
+    "home": "A Coruna",
+    "away": "Ath. Bilbao",
+    "date": "13.12.2026 12:15",
+    "values": [
+      [
+        1,
+        1,
+        4,
+        25,
+        1,
+        4,
+        2,
+        8
+      ],
+      [
+        1,
+        0,
+        3,
+        13,
+        1,
+        3,
+        1,
+        3
+      ],
+      [
+        0,
+        1,
+        1,
+        12,
+        0,
+        1,
+        1,
+        5
+      ]
+    ],
+    "url": "https://www.flashscore.com.br/jogo/futebol/a-coruna-Q51ZzMS6/ath-bilbao-IP5zl0cJ/?mid=SOQJJNe2",
+    "status": "ENCERRADO",
+    "extra": false,
+    "title_date": "2026-12-13",
+    "at": "2026-12-15T09:26:31.452Z"
+  }
+]
