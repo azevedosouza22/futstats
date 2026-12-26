@@ -1287,10 +1287,10 @@
     "deploy": false
   },
   "prospectivo_ultima_execucao": {
-    "run_id": "PRAZO_20261226T151024_BRT_v1",
-    "status": "PENDENTE_DOCUMENTAL_PRAZO_ORIGINAL_ULTRAPASSADO",
+    "run_id": "CONSULTA_20261226T161025_BRT_v1",
+    "status": "ATUALIZACAO_DOCUMENTAL_FONTE_INDEXADA",
     "dias_contados": 0,
-    "evidencia": "EXECUCOES/PRAZO_20261226T151024_BRT_v1/RECIBO.json"
+    "evidencia": "EXECUCOES/CONSULTA_20261226T161025_BRT_v1/RECIBO.json"
   },
   "latest_postgame_21dec": {
     "status": "ESTATISTICAS_COMPLETAS;DOCUMENTAL_CONDICIONADO_COM_LACUNAS_MATERIAIS",
