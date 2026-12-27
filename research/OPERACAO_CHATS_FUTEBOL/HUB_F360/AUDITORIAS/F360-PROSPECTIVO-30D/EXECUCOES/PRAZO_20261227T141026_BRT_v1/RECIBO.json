@@ -1,0 +1,31 @@
+{
+  "run_id": "PRAZO_20261227T141026_BRT_v1",
+  "iniciado_em": "2026-12-27T14:10:26-03:00",
+  "ref_lida": "6b300f2448f0aeff5e62997033333e1bcd10a8dc",
+  "status": "PENDENTE_DOCUMENTAL_PRAZO_ORIGINAL_ULTRAPASSADO",
+  "partida": {
+    "mandante": "Manchester United",
+    "visitante": "Nottingham Forest",
+    "id_oficial": "2645362",
+    "id_flashscore": null,
+    "inicio_previsto_original_brt": "2026-12-27T13:30:00-03:00",
+    "inicio_efetivo_brt": null,
+    "fonte": "https://www.premierleague.com/en/news/4713230"
+  },
+  "matriz_original_acessivel": false,
+  "fonte_versao_matriz": "N/D",
+  "prospectivo_verificado": false,
+  "abster_inferido": false,
+  "simulacao_tardia_produzida": false,
+  "novos_snapshots": 0,
+  "sinais": 0,
+  "jogos_apurados": 0,
+  "integracoes": 0,
+  "pendencias_abertas": 12,
+  "dias_contados": 0,
+  "recency_lock": true,
+  "cobertura15ligas": "PARCIAL; buscas nao confirmam ausencia de jogos nas ligas sem agenda integral",
+  "base": "6013 congelada;6020 anteriormente reconciliada documentalmente fora da coorte; sem nova integracao",
+  "retomada": "F360 PROSPECTIVO30D — RETOMAR ref/estado atuais. Priorizar matriz original Palace–Arsenal27dez16hBRT; preparar Portugal28dez. Resolver IDs/inicio efetivo e cobertura15ligas. Preservar4dias com lacunas; sem previsoes reconstruidas.",
+  "limites": "Agenda oficial comprova horario previsto; nao inicio efetivo. Matchpage sem dados de jogo no corpo recuperado. Sem snapshots verificados para lote posjogo. Rankings/Wilson/IC N/D."
+}
