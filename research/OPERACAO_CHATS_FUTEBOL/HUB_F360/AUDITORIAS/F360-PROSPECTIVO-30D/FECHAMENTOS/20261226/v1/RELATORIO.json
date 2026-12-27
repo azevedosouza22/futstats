@@ -1,0 +1,56 @@
+{
+  "id": "FECHAMENTO_20261226_PARCIAL_v1",
+  "emitido_em": "2026-12-27T00:10:24-03:00",
+  "ref_origem": "eb027c1fa9da554cf1e709155a65e5055dc7fa47",
+  "dia": "2026-12-26",
+  "coorte_inicio": "2026-12-23",
+  "coorte_fim": "2027-01-21",
+  "status": "PARCIAL_LACUNA_CONFIRMACAO_AGENDA",
+  "agenda_verificada": false,
+  "sem_jogos_confirmado": false,
+  "partidas_agenda": null,
+  "snapshots_verificados": 0,
+  "sinais_emitidos_verificados": 0,
+  "apuracoes": 0,
+  "incorporacoes": 0,
+  "taxa_acerto": null,
+  "wilson": null,
+  "ic_por_partida": null,
+  "cobertura_selecao": null,
+  "cobertura_apuracao": null,
+  "ranking": "N/D_SEM_SINAIS_VERIFICADOS",
+  "dias_calendario_registrados": 4,
+  "dias_acompanhamento_completo": 0,
+  "lacunas": 4,
+  "base_inicial_preservada": {
+    "partidas": 6013,
+    "sha256": "93e1832730ce95776057817fe898e5e376415eb9c43871e2159376327e93763b"
+  },
+  "base_posterior_documental": {
+    "partidas": 6020,
+    "sha256": "1d7f31b33012756bdf5e1f0d49d7b19b25a7ed431bf203c4e7e9a36de6c926c2",
+    "origem": "POSJOGO/F360-POS-20261221-RECUP-WORK",
+    "jogos_fora_coorte": true,
+    "nova_integracao": false
+  },
+  "limites": [
+    "Agenda26dez integral15ligas nao comprovada;7jogosPL previstos documentados; inicio efetivo N/D. Dia registrado com lacuna; nao SEM_JOGOS.",
+    "Nenhuma matriz original localizada Git/Drive;7prazos originais PL ultrapassados documentados. Ausencia nao equivaleABSTER.",
+    "Relatos/resultados indexados sao preservados nas fontes; nao comprovam24valores Flashscore nem inicio efetivo. Sem snapshot verificado nao ha lote posjogo elegivel.",
+    "Base6013 preservada;6020 ja reconciliada documentalmente com7jogos21dez fora da coorte. Nenhuma nova integracao."
+  ],
+  "evidencias_anteriores": [
+    "EXECUCOES/PRAZO_20261226T101027_BRT_v1/RECIBO.json",
+    "EXECUCOES/PRAZO_20261226T121023_BRT_v1/RECIBO.json",
+    "EXECUCOES/PRAZO_20261226T151024_BRT_v1/RECIBO.json",
+    "EXECUCOES/CONSULTA_20261226T161025_BRT_v1/RECIBO.json",
+    "EXECUCOES/PRAZO_20261226T171032_BRT_v1/RECIBO.json"
+  ],
+  "retomada": "F360 PROSPECTIVO30D — RETOMAR ref atual. Preservar lacunas23–26dez sem deslocar janela. Priorizar originais27dez: Coventry–Chelsea11hBRT; SantaClara–Estrela12h30; ManUtd–Forest13h30; Palace–Arsenal16h. Resolver cobertura15ligas e IDs/inicio efetivo; sem backfill.",
+  "recency_lock": true,
+  "model_changes": false,
+  "merge": false,
+  "deploy": false,
+  "partidas_agenda_minimo_documentado": 7,
+  "pendencias_abertas": 9
+}

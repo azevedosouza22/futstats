@@ -145,10 +145,10 @@
   "tests_passed": 20,
   "additional_bootstrap_test_passed": true,
   "ultima_execucao": {
-    "run_id": "PRAZO_20261226T171032_BRT_v1",
-    "status": "PENDENTE_DOCUMENTAL_PRAZO_ORIGINAL_ULTRAPASSADO",
-    "dias_contados": 0,
-    "evidencia": "EXECUCOES/PRAZO_20261226T171032_BRT_v1/RECIBO.json"
+    "run_id": "FECHAMENTO_20261226_PARCIAL_v1",
+    "status": "PARCIAL_LACUNA_CONFIRMACAO_AGENDA",
+    "dias_contados": 1,
+    "evidencia": "FECHAMENTOS/20261226/v1/RELATORIO.json"
   },
   "base_posterior_disponivel": {
     "partidas": 6020,
@@ -164,11 +164,11 @@
     "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/AGENDA_COMPLEMENTO_20261223T081034_v1/RECIBO.json",
     "drive": "https://drive.google.com/file/d/1-icslekHKClHUSEa-9NzZUrWw87AStc6/view?usp=drivesdk"
   },
-  "dias_calendario_registrados": 3,
-  "dias_com_lacuna": 3,
+  "dias_calendario_registrados": 4,
+  "dias_com_lacuna": 4,
   "ultimo_fechamento": {
-    "dia": "2026-12-25",
+    "dia": "2026-12-26",
     "status": "PARCIAL_LACUNA_CONFIRMACAO_AGENDA",
-    "arquivo": "FECHAMENTOS/20261225/v1/RELATORIO.json"
+    "arquivo": "FECHAMENTOS/20261226/v1/RELATORIO.json"
   }
 }
