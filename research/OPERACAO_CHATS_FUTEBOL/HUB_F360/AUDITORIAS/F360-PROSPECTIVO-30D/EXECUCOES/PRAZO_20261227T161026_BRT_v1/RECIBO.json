@@ -1,0 +1,30 @@
+{
+  "run_id": "PRAZO_20261227T161026_BRT_v1",
+  "iniciado_em": "2026-12-27T16:10:26-03:00",
+  "ref_lida": "ff83853ad703947dcad71bdea70510c3fb2f857d",
+  "status": "PENDENTE_DOCUMENTAL_PRAZO_ORIGINAL_ULTRAPASSADO",
+  "partida": {
+    "mandante": "Crystal Palace",
+    "visitante": "Arsenal",
+    "id_oficial": "2645357",
+    "id_flashscore": null,
+    "inicio_previsto_original_brt": "2026-12-27T16:00:00-03:00",
+    "inicio_efetivo_brt": null
+  },
+  "matriz_original_acessivel": false,
+  "fonte_versao_matriz": "N/D",
+  "prospectivo_verificado": false,
+  "abster_inferido": false,
+  "simulacao_tardia_produzida": false,
+  "novos_snapshots": 0,
+  "sinais": 0,
+  "jogos_apurados": 0,
+  "integracoes": 0,
+  "pendencias_abertas": 13,
+  "dias_contados": 0,
+  "recency_lock": true,
+  "cobertura15ligas": "PARCIAL; ausencia em busca nao confirma dia sem jogos",
+  "metricas": "Rankings/Wilson/IC N/D; sem snapshots verificados para lote posjogo",
+  "base": "6013 preservada;6020 reconciliada documentalmente fora da coorte; sem nova integracao",
+  "retomada": "F360 PROSPECTIVO30D — RETOMAR ref/estado atuais. Preparar originais Portugal28dez: Maritimo–Braga15hBRT;GilVicente–Arouca15h45;Porto–Nacional17h45. Resolver agenda15ligas e IDs/inicio efetivo; fechar27dez apos virada sem ocultar lacunas."
+}

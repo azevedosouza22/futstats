@@ -1,0 +1,28 @@
+{
+  "consultado_em": "2026-12-27T16:10:26-03:00",
+  "drive": [
+    {
+      "results": []
+    },
+    {
+      "results": []
+    }
+  ],
+  "oficial": {
+    "url": "https://www.premierleague.com/en/match/2645357/crystal-palace-vs-arsenal/info",
+    "excerto": "Kickoff Sun 27 December 2026, 19:00",
+    "conversao": "19hGMT =16hBRT; horario previsto nao prova inicio efetivo",
+    "agenda": "https://www.premierleague.com/en/news/4713230"
+  },
+  "portugal_proximos": {
+    "fonte": "https://www.ligaportugal.pt/noticias/29486/media-kits-16.a-jornada-liga-portugal-betclic",
+    "data": "2026-12-28",
+    "previstos_brt": [
+      "Maritimo–Braga15h",
+      "GilVicente–Arouca15h45",
+      "Porto–Nacional17h45"
+    ],
+    "limite": "Preparacao; matrizes e IDs Flashscore nao localizados; nao congelados"
+  },
+  "cobertura": "Buscas oficiais nas15ligas retornaram cobertura parcial; calendarios integrais nao homologados. Sem inferir SEM_JOGOS."
+}
