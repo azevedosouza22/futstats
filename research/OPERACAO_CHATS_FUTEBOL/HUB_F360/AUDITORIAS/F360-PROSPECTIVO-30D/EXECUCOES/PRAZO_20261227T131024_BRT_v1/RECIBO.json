@@ -1,0 +1,31 @@
+{
+  "run_id": "PRAZO_20261227T131024_BRT_v1",
+  "iniciado_em": "2026-12-27T13:10:24-03:00",
+  "ref_lida": "562c7f64c7f6352db58bbc274f88f7b96ec1d67e",
+  "status": "PENDENTE_DOCUMENTAL_PRAZO_ORIGINAL_ULTRAPASSADO",
+  "partida": {
+    "mandante": "Santa Clara",
+    "visitante": "Estrela Amadora",
+    "id_oficial": "11607",
+    "id_flashscore": null,
+    "inicio_previsto_original_brt": "2026-12-27T12:30:00-03:00",
+    "inicio_efetivo_brt": null,
+    "fonte": "https://www.ligaportugal.pt/match/20262027/ligaportugalbetclic/16/7"
+  },
+  "matriz_original_acessivel": false,
+  "fonte_versao_matriz": "N/D",
+  "prospectivo_verificado": false,
+  "abster_inferido": false,
+  "simulacao_tardia_produzida": false,
+  "novos_snapshots": 0,
+  "sinais": 0,
+  "jogos_apurados": 0,
+  "integracoes": 0,
+  "pendencias_abertas": 11,
+  "dias_contados": 0,
+  "recency_lock": true,
+  "cobertura15ligas": "PARCIAL; ausencia em busca nao confirma ausencia de jogos",
+  "base": "6013 congelada;6020 anteriormente reconciliada documentalmente fora da coorte; sem nova integracao",
+  "retomada": "F360 PROSPECTIVO30D — RETOMAR ref/estado atuais. Priorizar originais United–Forest27dez13h30BRT e Palace–Arsenal16h. Resolver IDs/inicio efetivo e cobertura15ligas. Preservar4dias com lacunas; sem backfill ou previsoes reconstruidas.",
+  "limites": "Agenda oficial indexada comprova horario previsto; nao inicio efetivo. Sem snapshots verificados para lote posjogo. Rankings/Wilson/IC N/D."
+}
