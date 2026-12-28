@@ -1,0 +1,35 @@
+{
+  "consultado_em": "2026-12-28T00:10:23-03:00",
+  "drive": [
+    {
+      "results": []
+    },
+    {
+      "results": []
+    }
+  ],
+  "fontes": [
+    "https://www.premierleague.com/en/news/4713230",
+    "https://www.premierleague.com/en/matches/goals/2026-27",
+    "https://www.ligaportugal.pt/news/29486/media-kits-16.a-jornada-liga-portugal-betclic",
+    "https://www.saff.com.sa/calendar.php?calendar_date=2026-12-27"
+  ],
+  "universo": [
+    "Argentina",
+    "Brasileirão",
+    "Bundesliga",
+    "Eliteserien",
+    "Eredivisie",
+    "La Liga",
+    "Liga Europa",
+    "Liga Portugal",
+    "Ligue 1",
+    "MLS",
+    "Premier League",
+    "Saudi Pro League",
+    "Serie A italiana",
+    "Superliga Dinamarca",
+    "Süper Lig"
+  ],
+  "limites": "Buscas oficiais cobertura parcial; PL indexada defasada ainda CoventryHT. Torneios sauditas foraSPL excluidos. Sem confirmar agenda integral ou inicio efetivo; ausencia em busca nao eSEM_JOGOS."
+}
