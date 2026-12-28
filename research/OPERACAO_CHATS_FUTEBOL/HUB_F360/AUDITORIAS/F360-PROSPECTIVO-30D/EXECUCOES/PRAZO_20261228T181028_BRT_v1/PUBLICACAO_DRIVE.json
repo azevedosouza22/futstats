@@ -1,0 +1,42 @@
+{
+  "drive": {
+    "accepted_input": "file_uri",
+    "success": true,
+    "id": "1WaqaOeW7kr6_hzKX2HqQFw1B2sO_lqv1",
+    "title": "F360_PRAZO_20261228T181028_BRT_v1.zip",
+    "file_name": "F360_PRAZO_20261228T181028_BRT_v1.zip",
+    "mime_type": "application/zip",
+    "url": "https://drive.google.com/file/d/1WaqaOeW7kr6_hzKX2HqQFw1B2sO_lqv1/view?usp=drivesdk",
+    "parent_id": "15UCAII3u6sobdLo-DCDJh0kMNVACF_df",
+    "structuredContent": {
+      "accepted_input": "file_uri",
+      "success": true,
+      "id": "1WaqaOeW7kr6_hzKX2HqQFw1B2sO_lqv1",
+      "title": "F360_PRAZO_20261228T181028_BRT_v1.zip",
+      "file_name": "F360_PRAZO_20261228T181028_BRT_v1.zip",
+      "mime_type": "application/zip",
+      "url": "https://drive.google.com/file/d/1WaqaOeW7kr6_hzKX2HqQFw1B2sO_lqv1/view?usp=drivesdk",
+      "parent_id": "15UCAII3u6sobdLo-DCDJh0kMNVACF_df"
+    }
+  },
+  "metadata": {
+    "id": "1WaqaOeW7kr6_hzKX2HqQFw1B2sO_lqv1",
+    "title": "F360_PRAZO_20261228T181028_BRT_v1.zip",
+    "mime_type": null,
+    "size": null,
+    "url": null,
+    "file_or_folder": null,
+    "created_time": "2026-12-28T21:11:55.431Z",
+    "modified_time": null,
+    "parent_ids": null,
+    "drive_id": null,
+    "current_user_can_share": null,
+    "has_augmented_permissions": null,
+    "shared": null,
+    "permissions": null,
+    "source_visibility_status": "access_not_verified",
+    "sha256_checksum": "5bca7e3808851350e39bf654798fc78b6f9d3d457160637f7f45632460eafd38"
+  },
+  "sha256_verificado": true,
+  "previsao": false
+}
