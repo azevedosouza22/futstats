@@ -1,0 +1,30 @@
+{
+  "run_id": "PRAZO_20261228T151023_BRT_v1",
+  "iniciado_em": "2026-12-28T15:10:23-03:00",
+  "ref_lida": "bf159aaf12829097fce932cabf34e014b5b155d7",
+  "status": "PENDENTE_DOCUMENTAL_PRAZO_ORIGINAL_ULTRAPASSADO",
+  "partida": {
+    "mandante": "Maritimo",
+    "visitante": "SC Braga",
+    "id_oficial": "11604",
+    "id_flashscore": null,
+    "inicio_previsto_original_brt": "2026-12-28T15:00:00-03:00",
+    "inicio_efetivo_brt": null
+  },
+  "matriz_original_acessivel": false,
+  "fonte_versao_matriz": "N/D",
+  "prospectivo_verificado": false,
+  "abster_inferido": false,
+  "simulacao_tardia_produzida": false,
+  "novos_snapshots": 0,
+  "sinais": 0,
+  "jogos_apurados": 0,
+  "integracoes": 0,
+  "pendencias_abertas": 14,
+  "dias_contados": 0,
+  "recency_lock": true,
+  "cobertura15ligas": "PARCIAL; ausencia em busca nao confirma dia sem jogos",
+  "metricas": "Rankings/Wilson/IC N/D; sem snapshots verificados para lote posjogo",
+  "base": "6013 preservada;6020 reconciliada documentalmente fora da coorte; sem nova integracao",
+  "retomada": "F360 PROSPECTIVO30D — RETOMAR ref/estado atuais. Priorizar originais GilVicente–Arouca28dez15h45BRT e Porto–Nacional17h45BRT. Resolver agenda15ligas e IDs/inicio efetivo; preservar5dias com lacunas e0completos."
+}
