@@ -1289,10 +1289,10 @@
     "dias_com_lacuna": 6
   },
   "prospectivo_ultima_execucao": {
-    "run_id": "FECHAMENTO_20261228_PARCIAL_v1",
-    "status": "PARCIAL_LACUNA_CONFIRMACAO_AGENDA",
+    "run_id": "PRAZO_20261229T161024_BRT_v1",
+    "status": "PENDENTE_DOCUMENTAL_PRAZO_ORIGINAL_ULTRAPASSADO",
     "dias_contados": 0,
-    "evidencia": "FECHAMENTOS/20261228/v1/RELATORIO.json"
+    "evidencia": "EXECUCOES/PRAZO_20261229T161024_BRT_v1/RECIBO.json"
   },
   "latest_postgame_21dec": {
     "status": "ESTATISTICAS_COMPLETAS;DOCUMENTAL_CONDICIONADO_COM_LACUNAS_MATERIAIS",
