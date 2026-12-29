@@ -1,0 +1,27 @@
+{
+  "run_id": "PRAZO_20261229T171030_BRT_v1",
+  "iniciado_em": "2026-12-29T17:10:30-03:00",
+  "ref_lida": "b28ce184bcdee2e6fe9eed9ea3bca53469b4be90",
+  "status": "PENDENTE_DOCUMENTAL_PRAZO_ORIGINAL_ULTRAPASSADO",
+  "partidas": [
+    "Hull–Leeds",
+    "Spurs–Brighton"
+  ],
+  "inicio_previsto_original": "2026-12-29T16:30:00-03:00",
+  "inicio_efetivo": null,
+  "id_flashscore": null,
+  "matriz_original_localizada": false,
+  "snapshots_verificados": 0,
+  "sinais": 0,
+  "apuracoes": 0,
+  "inclusoes": 0,
+  "pendencias_abertas": 19,
+  "dias_contados": 0,
+  "dias_calendario_registrados": 6,
+  "dias_com_lacuna": 6,
+  "abster": null,
+  "base_congelada": 6013,
+  "base_reconciliada": 6020,
+  "recency_lock": true,
+  "retomada": "F360 PROSPECTIVO30D — RETOMAR ref/estado atuais; buscar originais Everton–ManCity17h15 e Benfica–Sporting17h45BRT. Resolver IDs/inicio efetivo e agenda15ligas; nao reconstruir previsoes retroativas."
+}
