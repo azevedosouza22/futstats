@@ -145,24 +145,26 @@
   "tests_passed": 20,
   "additional_bootstrap_test_passed": true,
   "ultima_execucao": {
-    "run_id": "PRAZO_20261229T181024_BRT_v1",
-    "status": "PENDENTE_DOCUMENTAL_PRAZO_ORIGINAL_ULTRAPASSADO",
+    "run_id": "AGENDA_COMPLEMENTO_20261229T231028_BRT_v1",
+    "status": "AGENDA_PARCIAL_11_FUTUROS_19_IDS_SEM_SNAPSHOT",
     "dias_contados": 0,
-    "evidencia": "EXECUCOES/PRAZO_20261229T181024_BRT_v1/RECIBO.json"
+    "evidencia": "EXECUCOES/AGENDA_COMPLEMENTO_20261229T231028_BRT_v1/RECIBO.json"
   },
   "base_posterior_disponivel": {
-    "partidas": 6020,
-    "sha256": "1d7f31b33012756bdf5e1f0d49d7b19b25a7ed431bf203c4e7e9a36de6c926c2",
-    "origem": "POSJOGO/F360-POS-20261221-RECUP-WORK",
-    "novas": 7,
-    "data_jogos": "2026-12-21",
+    "partidas": 6023,
+    "sha256": "4d0528cd15c5edfade2953cb2a238ca69d9c286209d9c4a80544aa66c5561471",
+    "anterior_sha256": "1d7f31b33012756bdf5e1f0d49d7b19b25a7ed431bf203c4e7e9a36de6c926c2",
+    "origem": "POSJOGO/F360-POS-20261228-RECUP-WORK",
+    "novas": 3,
+    "data_jogos": "2026-12-28",
     "fora_coorte": true,
-    "validacao": "Relatorio estrutural publicado declara prefixo preservado e55colunas; hash Drive conferido; sem recoleta nem nova integracao"
+    "validacao": "6.013 congelada, 6.020 anterior, 6.023 documental com prefixo exato. Egito à parte. Sem nova integração na coorte.",
+    "drive": "https://drive.google.com/file/d/1enSwhcenRb2yKxKxoRJQSiOS-2VG9YQY/view?usp=drivesdk"
   },
   "ultimo_complemento_agenda": {
-    "id": "AGENDA_COMPLEMENTO_20261223T081034_v1",
-    "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/AGENDA_COMPLEMENTO_20261223T081034_v1/RECIBO.json",
-    "drive": "https://drive.google.com/file/d/1-icslekHKClHUSEa-9NzZUrWw87AStc6/view?usp=drivesdk"
+    "id": "AGENDA_COMPLEMENTO_20261229T231028_BRT_v1",
+    "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/AGENDA_COMPLEMENTO_20261229T231028_BRT_v1/RECIBO.json",
+    "recibo_drive": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/AGENDA_COMPLEMENTO_20261229T231028_BRT_v1/PUBLICACAO_DRIVE.json"
   },
   "dias_calendario_registrados": 6,
   "dias_com_lacuna": 6,

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "FUTSTATS FUTEBOL F360",
-  "as_of_date_brt": "2026-12-22",
+  "as_of_date_brt": "2026-12-29",
   "repository": "azevedosouza22/futstats",
   "ref": "research/f360-hub-chats-2026-11-21",
   "hub_root": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360",
@@ -75,7 +75,7 @@
     "url": "https://github.com/azevedosouza22/futstats/issues/105",
     "status": "aberta"
   },
-  "latest_documental_postgame_imported_to_hub": "F360-POS-20261126-FINAL-COND",
+  "latest_documental_postgame_imported_to_hub": "F360-POS-20261228-RECUP-WORK",
   "postgame_records": [
     {
       "registro_id": "F360-POS-20261118",
@@ -361,6 +361,18 @@
       "nd_estatistico": 0,
       "arquivo": "POSJOGO/F360-POS-20261220-RECUP-WORK/RELATORIO_FECHAMENTO_CONDICIONADO.md",
       "official_prospective": false
+    },
+    {
+      "registro_id": "F360-POS-20261228-RECUP-WORK",
+      "status": "DOCUMENTAL_CONDICIONADO",
+      "jogos": 7,
+      "acertos": 33,
+      "erros": 10,
+      "abstencoes": 41,
+      "nd_estatistico": 0,
+      "arquivo": "POSJOGO/F360-POS-20261228-RECUP-WORK/README.md",
+      "official_prospective": false,
+      "egito_segregado": true
     }
   ],
   "latest_quality_experiment": "F360-EXP-20261127-ROBUSTEZ-AMOSTRA",
@@ -977,15 +989,17 @@
     "models_changed": false
   },
   "current_experimental_base_reference": {
-    "partidas": 6020,
+    "partidas": 6023,
     "colunas": 55,
-    "sha256": "1d7f31b33012756bdf5e1f0d49d7b19b25a7ed431bf203c4e7e9a36de6c926c2",
-    "drive_id": "1kiyUux3IKmqpunyHqu1VDd_7r4wWlrtg",
+    "sha256": "4d0528cd15c5edfade2953cb2a238ca69d9c286209d9c4a80544aa66c5561471",
+    "drive_id": "1enSwhcenRb2yKxKxoRJQSiOS-2VG9YQY",
     "original5996_preserved": true,
     "production_promoted": false,
     "previous6013_sha256": "93e1832730ce95776057817fe898e5e376415eb9c43871e2159376327e93763b",
     "previous6013_preserved": true,
-    "last_match_date": "2026-12-21"
+    "last_match_date": "2026-12-28",
+    "previous6020_sha256": "1d7f31b33012756bdf5e1f0d49d7b19b25a7ed431bf203c4e7e9a36de6c926c2",
+    "previous6020_preserved": true
   },
   "latest_experimental_recovery_18_19dec": {
     "before": 5966,
@@ -1289,10 +1303,10 @@
     "dias_com_lacuna": 6
   },
   "prospectivo_ultima_execucao": {
-    "run_id": "PRAZO_20261229T181024_BRT_v1",
-    "status": "PENDENTE_DOCUMENTAL_PRAZO_ORIGINAL_ULTRAPASSADO",
+    "run_id": "AGENDA_COMPLEMENTO_20261229T231028_BRT_v1",
+    "status": "AGENDA_PARCIAL_11_FUTUROS_19_IDS_SEM_SNAPSHOT",
     "dias_contados": 0,
-    "evidencia": "EXECUCOES/PRAZO_20261229T181024_BRT_v1/RECIBO.json"
+    "evidencia": "EXECUCOES/AGENDA_COMPLEMENTO_20261229T231028_BRT_v1/RECIBO.json"
   },
   "latest_postgame_21dec": {
     "status": "ESTATISTICAS_COMPLETAS;DOCUMENTAL_CONDICIONADO_COM_LACUNAS_MATERIAIS",
@@ -1362,13 +1376,75 @@
     "path": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/POSJOGO/F360-POS-20261221-RECUP-WORK/README.md"
   },
   "prospectivo_ultimo_complemento_agenda": {
-    "id": "AGENDA_COMPLEMENTO_20261223T081034_v1",
-    "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/AGENDA_COMPLEMENTO_20261223T081034_v1/RECIBO.json",
-    "drive": "https://drive.google.com/file/d/1-icslekHKClHUSEa-9NzZUrWw87AStc6/view?usp=drivesdk"
+    "id": "AGENDA_COMPLEMENTO_20261229T231028_BRT_v1",
+    "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/AGENDA_COMPLEMENTO_20261229T231028_BRT_v1/RECIBO.json",
+    "recibo_drive": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/AGENDA_COMPLEMENTO_20261229T231028_BRT_v1/PUBLICACAO_DRIVE.json",
+    "drive": "https://drive.google.com/file/d/12yCZslDRoOGWRZARGjAtPa9kyoXxHXkS/view?usp=drivesdk",
+    "ids_anteriores": 19,
+    "ids_proximos": 11,
+    "pendencias_abertas": 21
   },
   "prospectivo_ultimo_fechamento": {
     "dia": "2026-12-28",
     "status": "PARCIAL_LACUNA_CONFIRMACAO_AGENDA",
     "arquivo": "FECHAMENTOS/20261228/v1/RELATORIO.json"
+  },
+  "latest_postgame_28dec": {
+    "status": "ESTATISTICAS_COMPLETAS_DOCUMENTAL_CONDICIONADO",
+    "path": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/POSJOGO/F360-POS-20261228-RECUP-WORK/README.md",
+    "games": 7,
+    "cells": 84,
+    "signals": 43,
+    "hits": 33,
+    "errors": 10,
+    "abster": 41,
+    "statistics_direct": 168,
+    "statistical_pending": 0,
+    "preliminary_individual_map_recovered": false,
+    "preliminary_revalidated": 39,
+    "previously_pending_settled": 4,
+    "native_chat_export": false,
+    "recovered_extracts": 7,
+    "under_class": "C",
+    "elite": {
+      "hits": 20,
+      "errors": 7
+    },
+    "conventional": {
+      "hits": 13,
+      "errors": 3
+    },
+    "portugal": {
+      "games": 3,
+      "hits": 26,
+      "errors": 7
+    },
+    "egypt_segregated": {
+      "games": 4,
+      "hits": 7,
+      "errors": 3,
+      "in_main_ranking": false
+    },
+    "drive_folder": "https://drive.google.com/drive/folders/1i8qREmfrBWDPcX5uL-ot2moL01zbC277",
+    "base_after": 6023,
+    "files_verified_drive": 18,
+    "drive_receipt": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/POSJOGO/F360-POS-20261228-RECUP-WORK/PUBLICACOES_DRIVE.json",
+    "prospective": false,
+    "prospective_pending_through_28": 16,
+    "models_changed": false,
+    "recency_lock": true
+  },
+  "latest_experimental_recovery_28dec": {
+    "before": 6020,
+    "new": 3,
+    "games": 6023,
+    "columns": 55,
+    "last_match_date": "2026-12-28",
+    "coverage_homologated": false,
+    "drive_base": "https://drive.google.com/file/d/1enSwhcenRb2yKxKxoRJQSiOS-2VG9YQY/view?usp=drivesdk",
+    "old_prefix_preserved": true,
+    "ids_unique": 6023,
+    "original_unsorted_date_transitions": 96,
+    "egypt_separate": 4
   }
 }

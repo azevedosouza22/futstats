@@ -1,0 +1,240 @@
+﻿grupo,dimensao,segmento,partidas,jogos_avaliados,celulas,sinais,acertos,erros,abster,nd,void,taxa,ic95_inf,ic95_sup,erro,selecao,apuracao,ic95_agrupado,media_por_jogo,sem_um_min,sem_um_max
+Portugal,Total,Portugal,3,3,36,33,26,7,3,0,0,0.7878787878787878,0.6224835500784931,0.8932397846697919,0.21212121212121213,0.9166666666666666,1.0,N/D (<10 jogos),0.7863636363636364,0.7272727272727273,0.8260869565217391
+Portugal,Liga,Liga Portugal,3,3,36,33,26,7,3,0,0,0.7878787878787878,0.6224835500784931,0.8932397846697919,0.21212121212121213,0.9166666666666666,1.0,N/D (<10 jogos),0.7863636363636364,0.7272727272727273,0.8260869565217391
+Portugal,Confronto,Marítimo × Braga,1,1,12,11,10,1,1,0,0,0.9090909090909091,0.6226415635484045,0.9837678271141154,0.09090909090909091,0.9166666666666666,1.0,N/D (<10 jogos),0.9090909090909091,,
+Portugal,Confronto,Gil Vicente × Arouca,1,1,12,12,9,3,0,0,0,0.75,0.4676946650664344,0.9110583316059453,0.25,1.0,1.0,N/D (<10 jogos),0.75,,
+Portugal,Confronto,Porto × Nacional,1,1,12,10,7,3,2,0,0,0.7,0.39677814746114537,0.8922087325936989,0.3,0.8333333333333334,1.0,N/D (<10 jogos),0.7,,
+Portugal,Mercado,Escanteios,3,3,9,9,8,1,0,0,0,0.8888888888888888,0.5650002944233441,0.9801091123614551,0.1111111111111111,1.0,1.0,N/D (<10 jogos),0.8888888888888888,0.8333333333333334,1.0
+Portugal,Mercado,Chutes no gol,3,3,9,8,7,1,1,0,0,0.875,0.5291118177871466,0.9775825085499432,0.125,0.8888888888888888,1.0,N/D (<10 jogos),0.8333333333333334,0.8,1.0
+Portugal,Mercado,Gols,3,3,9,7,5,2,2,0,0,0.7142857142857143,0.3589344518326194,0.9177810759959433,0.2857142857142857,0.7777777777777778,1.0,N/D (<10 jogos),0.7222222222222222,0.6,0.8
+Portugal,Mercado,Finalizações,3,3,9,9,6,3,0,0,0,0.6666666666666666,0.3542021355803963,0.879416181613089,0.3333333333333333,1.0,1.0,N/D (<10 jogos),0.6666666666666666,0.6666666666666666,0.6666666666666666
+Portugal,Período,2T,3,3,12,12,11,1,0,0,0,0.9166666666666666,0.6461200888588832,0.9851349055950829,0.08333333333333333,1.0,1.0,N/D (<10 jogos),0.9166666666666666,0.875,1.0
+Portugal,Período,1T,3,3,12,10,9,1,2,0,0,0.9,0.5958499732047616,0.982123786904927,0.1,0.8333333333333334,1.0,N/D (<10 jogos),0.9166666666666666,0.8571428571428571,1.0
+Portugal,Período,FT,3,3,12,11,6,5,1,0,0,0.5454545454545454,0.280091537409322,0.7872872837754024,0.45454545454545453,0.9166666666666666,1.0,N/D (<10 jogos),0.5277777777777778,0.42857142857142855,0.625
+Portugal,Método,LV4 convencional,3,3,10,10,8,2,0,0,0,0.8,0.49016247153664183,0.9433178485456247,0.2,,1.0,N/D (<10 jogos),0.8666666666666667,0.7142857142857143,1.0
+Portugal,Método,Elite,3,3,23,23,18,5,0,0,0,0.782608695652174,0.5809651698373599,0.9033602197341379,0.21739130434782608,,1.0,N/D (<10 jogos),0.7916666666666666,0.7333333333333333,0.8461538461538461
+Portugal,Método,Sem atribuição (ABSTER),2,0,3,0,0,0,3,0,0,,,,,,,N/D (<10 jogos),,,
+Portugal,Lado,Over,3,3,16,16,14,2,0,0,0,0.875,0.6397717273424132,0.9650225122567596,0.125,,1.0,N/D (<10 jogos),0.9047619047619048,0.7777777777777778,1.0
+Portugal,Lado,Under,3,3,17,17,12,5,0,0,0,0.7058823529411765,0.46866889933460165,0.8672001038970477,0.29411764705882354,,1.0,N/D (<10 jogos),0.7055555555555555,0.6923076923076923,0.7142857142857143
+Portugal,Lado,Sem atribuição (ABSTER),2,0,3,0,0,0,3,0,0,,,,,,,N/D (<10 jogos),,,
+Portugal,Frequência,100%,3,3,8,8,8,0,0,0,0,1.0,0.6755924351161198,1,0.0,,1.0,N/D (<10 jogos),1,1.0,1.0
+Portugal,Frequência,80%,3,3,7,7,6,1,0,0,0,0.8571428571428571,0.48687217072568123,0.9743203756552564,0.14285714285714285,,1.0,N/D (<10 jogos),0.9166666666666666,0.8,1.0
+Portugal,Frequência,90%,3,3,15,15,10,5,0,0,0,0.6666666666666666,0.41713547738519774,0.8482367556028526,0.3333333333333333,,1.0,N/D (<10 jogos),0.6388888888888888,0.6363636363636364,0.6923076923076923
+Portugal,Frequência,70%,3,3,3,3,2,1,0,0,0,0.6666666666666666,0.20765960080204776,0.9385080552796039,0.3333333333333333,,1.0,N/D (<10 jogos),0.6666666666666666,0.5,1.0
+Portugal,Frequência,Sem atribuição (ABSTER),2,0,3,0,0,0,3,0,0,,,,,,,N/D (<10 jogos),,,
+Portugal,Linha,"Under 5,5",3,3,4,4,4,0,0,0,0,1.0,0.5101091635454027,1,0.0,,1.0,N/D (<10 jogos),1,1.0,1.0
+Portugal,Linha,"Over 6,5",2,2,3,3,3,0,0,0,0,1.0,0.4385029682449546,1,0.0,,1.0,N/D (<10 jogos),1,1.0,1.0
+Portugal,Linha,"Over 0,5",2,2,2,2,2,0,0,0,0,1.0,0.3423802275066532,1,0.0,,1.0,N/D (<10 jogos),1,1.0,1.0
+Portugal,Linha,"Under 15,5",2,2,2,2,2,0,0,0,0,1.0,0.3423802275066532,1,0.0,,1.0,N/D (<10 jogos),1,1.0,1.0
+Portugal,Linha,"Under 17,5",2,2,2,2,2,0,0,0,0,1.0,0.3423802275066532,1,0.0,,1.0,N/D (<10 jogos),1,1.0,1.0
+Portugal,Linha,"Over 1,5",1,1,1,1,1,0,0,0,0,1.0,0.20654931437723745,1,0.0,,1.0,N/D (<10 jogos),1,,
+Portugal,Linha,"Over 8,5",1,1,1,1,1,0,0,0,0,1.0,0.20654931437723745,1,0.0,,1.0,N/D (<10 jogos),1,,
+Portugal,Linha,"Over 9,5",1,1,1,1,1,0,0,0,0,1.0,0.20654931437723745,1,0.0,,1.0,N/D (<10 jogos),1,,
+Portugal,Linha,"Under 10,5",1,1,1,1,1,0,0,0,0,1.0,0.20654931437723745,1,0.0,,1.0,N/D (<10 jogos),1,,
+Portugal,Linha,"Under 2,5",1,1,1,1,1,0,0,0,0,1.0,0.20654931437723745,1,0.0,,1.0,N/D (<10 jogos),1,,
+Portugal,Linha,"Under 6,5",1,1,1,1,1,0,0,0,0,1.0,0.20654931437723745,1,0.0,,1.0,N/D (<10 jogos),1,,
+Portugal,Linha,"Over 2,5",3,3,7,7,6,1,0,0,0,0.8571428571428571,0.48687217072568123,0.9743203756552564,0.14285714285714285,,1.0,N/D (<10 jogos),0.8888888888888888,0.8,1.0
+Portugal,Linha,"Under 3,5",2,2,2,2,1,1,0,0,0,0.5,0.09453120573423074,0.9054687942657693,0.5,,1.0,N/D (<10 jogos),0.5,0.0,1.0
+Portugal,Linha,"Under 29,5",2,2,2,2,0,2,0,0,0,0.0,0,0.6576197724933468,1.0,,1.0,N/D (<10 jogos),0,0.0,0.0
+Portugal,Linha,"Over 20,5",1,1,1,1,0,1,0,0,0,0.0,0,0.7934506856227626,1.0,,1.0,N/D (<10 jogos),0,,
+Portugal,Linha,"Under 1,5",1,1,1,1,0,1,0,0,0,0.0,0,0.7934506856227626,1.0,,1.0,N/D (<10 jogos),0,,
+Portugal,Linha,"Under 11,5",1,1,1,1,0,1,0,0,0,0.0,0,0.7934506856227626,1.0,,1.0,N/D (<10 jogos),0,,
+Portugal,Linha,Sem atribuição (ABSTER),2,0,3,0,0,0,3,0,0,,,,,,,N/D (<10 jogos),,,
+Portugal,Mercado e período,Chutes no gol / 1T,3,3,3,3,3,0,0,0,0,1.0,0.4385029682449546,1,0.0,1.0,1.0,N/D (<10 jogos),1,1.0,1.0
+Portugal,Mercado e período,Escanteios / 1T,3,3,3,3,3,0,0,0,0,1.0,0.4385029682449546,1,0.0,1.0,1.0,N/D (<10 jogos),1,1.0,1.0
+Portugal,Mercado e período,Escanteios / 2T,3,3,3,3,3,0,0,0,0,1.0,0.4385029682449546,1,0.0,1.0,1.0,N/D (<10 jogos),1,1.0,1.0
+Portugal,Mercado e período,Finalizações / 1T,3,3,3,3,3,0,0,0,0,1.0,0.4385029682449546,1,0.0,1.0,1.0,N/D (<10 jogos),1,1.0,1.0
+Portugal,Mercado e período,Finalizações / 2T,3,3,3,3,3,0,0,0,0,1.0,0.4385029682449546,1,0.0,1.0,1.0,N/D (<10 jogos),1,1.0,1.0
+Portugal,Mercado e período,Gols / 2T,3,3,3,3,3,0,0,0,0,1.0,0.4385029682449546,1,0.0,1.0,1.0,N/D (<10 jogos),1,1.0,1.0
+Portugal,Mercado e período,Chutes no gol / FT,3,2,3,2,2,0,1,0,0,1.0,0.3423802275066532,1,0.0,0.6666666666666666,1.0,N/D (<10 jogos),1,1.0,1.0
+Portugal,Mercado e período,Chutes no gol / 2T,3,3,3,3,2,1,0,0,0,0.6666666666666666,0.20765960080204776,0.9385080552796039,0.3333333333333333,1.0,1.0,N/D (<10 jogos),0.6666666666666666,0.5,1.0
+Portugal,Mercado e período,Escanteios / FT,3,3,3,3,2,1,0,0,0,0.6666666666666666,0.20765960080204776,0.9385080552796039,0.3333333333333333,1.0,1.0,N/D (<10 jogos),0.6666666666666666,0.5,1.0
+Portugal,Mercado e período,Gols / FT,3,3,3,3,2,1,0,0,0,0.6666666666666666,0.20765960080204776,0.9385080552796039,0.3333333333333333,1.0,1.0,N/D (<10 jogos),0.6666666666666666,0.5,1.0
+Portugal,Mercado e período,Finalizações / FT,3,3,3,3,0,3,0,0,0,0.0,0,0.5614970317550454,1.0,1.0,1.0,N/D (<10 jogos),0,0.0,0.0
+Portugal,Mercado e período,Gols / 1T,3,1,3,1,0,1,2,0,0,0.0,0,0.7934506856227626,1.0,0.3333333333333333,1.0,N/D (<10 jogos),0,,
+Portugal,"Mercado, período e linha","Chutes no gol / 1T / Under 5,5",3,3,3,3,3,0,0,0,0,1.0,0.4385029682449546,1,0.0,,1.0,N/D (<10 jogos),1,1.0,1.0
+Portugal,"Mercado, período e linha","Escanteios / 2T / Over 2,5",3,3,3,3,3,0,0,0,0,1.0,0.4385029682449546,1,0.0,,1.0,N/D (<10 jogos),1,1.0,1.0
+Portugal,"Mercado, período e linha","Escanteios / 1T / Over 2,5",2,2,2,2,2,0,0,0,0,1.0,0.3423802275066532,1,0.0,,1.0,N/D (<10 jogos),1,1.0,1.0
+Portugal,"Mercado, período e linha","Escanteios / FT / Over 6,5",2,2,2,2,2,0,0,0,0,1.0,0.3423802275066532,1,0.0,,1.0,N/D (<10 jogos),1,1.0,1.0
+Portugal,"Mercado, período e linha","Finalizações / 1T / Under 15,5",2,2,2,2,2,0,0,0,0,1.0,0.3423802275066532,1,0.0,,1.0,N/D (<10 jogos),1,1.0,1.0
+Portugal,"Mercado, período e linha","Finalizações / 2T / Under 17,5",2,2,2,2,2,0,0,0,0,1.0,0.3423802275066532,1,0.0,,1.0,N/D (<10 jogos),1,1.0,1.0
+Portugal,"Mercado, período e linha","Gols / 2T / Over 0,5",2,2,2,2,2,0,0,0,0,1.0,0.3423802275066532,1,0.0,,1.0,N/D (<10 jogos),1,1.0,1.0
+Portugal,"Mercado, período e linha","Chutes no gol / 2T / Under 6,5",1,1,1,1,1,0,0,0,0,1.0,0.20654931437723745,1,0.0,,1.0,N/D (<10 jogos),1,,
+Portugal,"Mercado, período e linha","Chutes no gol / FT / Over 6,5",1,1,1,1,1,0,0,0,0,1.0,0.20654931437723745,1,0.0,,1.0,N/D (<10 jogos),1,,
+Portugal,"Mercado, período e linha","Chutes no gol / FT / Under 10,5",1,1,1,1,1,0,0,0,0,1.0,0.20654931437723745,1,0.0,,1.0,N/D (<10 jogos),1,,
+Portugal,"Mercado, período e linha","Escanteios / 1T / Under 5,5",1,1,1,1,1,0,0,0,0,1.0,0.20654931437723745,1,0.0,,1.0,N/D (<10 jogos),1,,
+Portugal,"Mercado, período e linha","Finalizações / 1T / Over 8,5",1,1,1,1,1,0,0,0,0,1.0,0.20654931437723745,1,0.0,,1.0,N/D (<10 jogos),1,,
+Portugal,"Mercado, período e linha","Finalizações / 2T / Over 9,5",1,1,1,1,1,0,0,0,0,1.0,0.20654931437723745,1,0.0,,1.0,N/D (<10 jogos),1,,
+Portugal,"Mercado, período e linha","Gols / 2T / Under 2,5",1,1,1,1,1,0,0,0,0,1.0,0.20654931437723745,1,0.0,,1.0,N/D (<10 jogos),1,,
+Portugal,"Mercado, período e linha","Gols / FT / Over 1,5",1,1,1,1,1,0,0,0,0,1.0,0.20654931437723745,1,0.0,,1.0,N/D (<10 jogos),1,,
+Portugal,"Mercado, período e linha","Chutes no gol / 2T / Over 2,5",2,2,2,2,1,1,0,0,0,0.5,0.09453120573423074,0.9054687942657693,0.5,,1.0,N/D (<10 jogos),0.5,0.0,1.0
+Portugal,"Mercado, período e linha","Gols / FT / Under 3,5",2,2,2,2,1,1,0,0,0,0.5,0.09453120573423074,0.9054687942657693,0.5,,1.0,N/D (<10 jogos),0.5,0.0,1.0
+Portugal,"Mercado, período e linha","Finalizações / FT / Under 29,5",2,2,2,2,0,2,0,0,0,0.0,0,0.6576197724933468,1.0,,1.0,N/D (<10 jogos),0,0.0,0.0
+Portugal,"Mercado, período e linha","Escanteios / FT / Under 11,5",1,1,1,1,0,1,0,0,0,0.0,0,0.7934506856227626,1.0,,1.0,N/D (<10 jogos),0,,
+Portugal,"Mercado, período e linha","Finalizações / FT / Over 20,5",1,1,1,1,0,1,0,0,0,0.0,0,0.7934506856227626,1.0,,1.0,N/D (<10 jogos),0,,
+Portugal,"Mercado, período e linha","Gols / 1T / Under 1,5",1,1,1,1,0,1,0,0,0,0.0,0,0.7934506856227626,1.0,,1.0,N/D (<10 jogos),0,,
+Portugal,"Mercado, período e linha",Chutes no gol / FT / ABSTER,1,0,1,0,0,0,1,0,0,,,,,,,N/D (<10 jogos),,,
+Portugal,"Mercado, período e linha",Gols / 1T / ABSTER,2,0,2,0,0,0,2,0,0,,,,,,,N/D (<10 jogos),,,
+Portugal,Método e lado,Elite / Over,3,3,9,9,8,1,0,0,0,0.8888888888888888,0.5650002944233441,0.9801091123614551,0.1111111111111111,,1.0,N/D (<10 jogos),0.8888888888888888,0.75,1.0
+Portugal,Método e lado,LV4 convencional / Over,3,3,7,7,6,1,0,0,0,0.8571428571428571,0.48687217072568123,0.9743203756552564,0.14285714285714285,,1.0,N/D (<10 jogos),0.9166666666666666,0.8,1.0
+Portugal,Método e lado,Elite / Under,3,3,14,14,10,4,0,0,0,0.7142857142857143,0.4535091567010683,0.8827862135542308,0.2857142857142857,,1.0,N/D (<10 jogos),0.7777777777777778,0.6666666666666666,0.8
+Portugal,Método e lado,LV4 convencional / Under,3,3,3,3,2,1,0,0,0,0.6666666666666666,0.20765960080204776,0.9385080552796039,0.3333333333333333,,1.0,N/D (<10 jogos),0.6666666666666666,0.5,1.0
+Portugal,Método e lado,Sem atribuição (ABSTER),2,0,3,0,0,0,3,0,0,,,,,,,N/D (<10 jogos),,,
+Egito experimental,Total,Egito experimental,4,4,48,10,7,3,38,0,0,0.7,0.39677814746114537,0.8922087325936989,0.3,0.20833333333333334,1.0,N/D (<10 jogos),0.7083333333333334,0.5714285714285714,0.8571428571428571
+Egito experimental,Liga,Premier League do Egito,4,4,48,10,7,3,38,0,0,0.7,0.39677814746114537,0.8922087325936989,0.3,0.20833333333333334,1.0,N/D (<10 jogos),0.7083333333333334,0.5714285714285714,0.8571428571428571
+Egito experimental,Confronto,Arab Contractors × Abu Qir Semad,1,1,12,3,3,0,9,0,0,1.0,0.4385029682449546,1,0.0,0.25,1.0,N/D (<10 jogos),1,,
+Egito experimental,Confronto,Al Ahly × Al Ittihad Alexandria,1,1,12,2,2,0,10,0,0,1.0,0.3423802275066532,1,0.0,0.16666666666666666,1.0,N/D (<10 jogos),1,,
+Egito experimental,Confronto,Al Qanah × Petrojet,1,1,12,2,1,1,10,0,0,0.5,0.09453120573423074,0.9054687942657693,0.5,0.16666666666666666,1.0,N/D (<10 jogos),0.5,,
+Egito experimental,Confronto,El Gounah × Ghazl El Mahallah,1,1,12,3,1,2,9,0,0,0.3333333333333333,0.06149194472039626,0.7923403991979523,0.6666666666666666,0.25,1.0,N/D (<10 jogos),0.3333333333333333,,
+Egito experimental,Mercado,Gols,4,4,12,10,7,3,2,0,0,0.7,0.39677814746114537,0.8922087325936989,0.3,0.8333333333333334,1.0,N/D (<10 jogos),0.7083333333333334,0.5714285714285714,0.8571428571428571
+Egito experimental,Mercado,Chutes no gol,4,0,12,0,0,0,12,0,0,,,,,0.0,,N/D (<10 jogos),,,
+Egito experimental,Mercado,Escanteios,4,0,12,0,0,0,12,0,0,,,,,0.0,,N/D (<10 jogos),,,
+Egito experimental,Mercado,Finalizações,4,0,12,0,0,0,12,0,0,,,,,0.0,,N/D (<10 jogos),,,
+Egito experimental,Período,1T,4,2,16,2,2,0,14,0,0,1.0,0.3423802275066532,1,0.0,0.125,1.0,N/D (<10 jogos),1,1.0,1.0
+Egito experimental,Período,2T,4,4,16,4,3,1,12,0,0,0.75,0.300641842582402,0.9544127391902995,0.25,0.25,1.0,N/D (<10 jogos),0.75,0.6666666666666666,1.0
+Egito experimental,Período,FT,4,4,16,4,2,2,12,0,0,0.5,0.15003898915214958,0.8499610108478504,0.5,0.25,1.0,N/D (<10 jogos),0.5,0.3333333333333333,0.6666666666666666
+Egito experimental,Método,LV4 convencional,4,4,6,6,5,1,0,0,0,0.8333333333333334,0.4364971778135299,0.9699466302516934,0.16666666666666666,,1.0,N/D (<10 jogos),0.875,0.75,1.0
+Egito experimental,Método,Elite,2,2,4,4,2,2,0,0,0,0.5,0.15003898915214958,0.8499610108478504,0.5,,1.0,N/D (<10 jogos),0.5,0.0,1.0
+Egito experimental,Método,Sem atribuição (ABSTER),4,0,38,0,0,0,38,0,0,,,,,,,N/D (<10 jogos),,,
+Egito experimental,Lado,Under,3,3,5,5,5,0,0,0,0,1.0,0.5655175352168254,1,0.0,,1.0,N/D (<10 jogos),1,1.0,1.0
+Egito experimental,Lado,Over,3,3,5,5,2,3,0,0,0,0.4,0.11762077423264794,0.769275718723987,0.6,,1.0,N/D (<10 jogos),0.4444444444444444,0.25,0.5
+Egito experimental,Lado,Sem atribuição (ABSTER),4,0,38,0,0,0,38,0,0,,,,,,,N/D (<10 jogos),,,
+Egito experimental,Frequência,100%,1,1,1,1,1,0,0,0,0,1.0,0.20654931437723745,1,0.0,,1.0,N/D (<10 jogos),1,,
+Egito experimental,Frequência,80%,4,4,6,6,5,1,0,0,0,0.8333333333333334,0.4364971778135299,0.9699466302516934,0.16666666666666666,,1.0,N/D (<10 jogos),0.875,0.75,1.0
+Egito experimental,Frequência,90%,2,2,3,3,1,2,0,0,0,0.3333333333333333,0.06149194472039626,0.7923403991979523,0.6666666666666666,,1.0,N/D (<10 jogos),0.5,0.0,1.0
+Egito experimental,Frequência,70%,0,0,0,0,0,0,0,0,0,,,,,,,N/D (<10 jogos),,,
+Egito experimental,Frequência,Sem atribuição (ABSTER),4,0,38,0,0,0,38,0,0,,,,,,,N/D (<10 jogos),,,
+Egito experimental,Linha,"Under 2,5",3,3,3,3,3,0,0,0,0,1.0,0.4385029682449546,1,0.0,,1.0,N/D (<10 jogos),1,1.0,1.0
+Egito experimental,Linha,"Under 1,5",1,1,1,1,1,0,0,0,0,1.0,0.20654931437723745,1,0.0,,1.0,N/D (<10 jogos),1,,
+Egito experimental,Linha,"Under 3,5",1,1,1,1,1,0,0,0,0,1.0,0.20654931437723745,1,0.0,,1.0,N/D (<10 jogos),1,,
+Egito experimental,Linha,"Over 0,5",1,1,2,2,1,1,0,0,0,0.5,0.09453120573423074,0.9054687942657693,0.5,,1.0,N/D (<10 jogos),0.5,,
+Egito experimental,Linha,"Over 1,5",3,3,3,3,1,2,0,0,0,0.3333333333333333,0.06149194472039626,0.7923403991979523,0.6666666666666666,,1.0,N/D (<10 jogos),0.3333333333333333,0.0,0.5
+Egito experimental,Linha,Sem atribuição (ABSTER),4,0,38,0,0,0,38,0,0,,,,,,,N/D (<10 jogos),,,
+Egito experimental,Mercado e período,Gols / 1T,4,2,4,2,2,0,2,0,0,1.0,0.3423802275066532,1,0.0,0.5,1.0,N/D (<10 jogos),1,1.0,1.0
+Egito experimental,Mercado e período,Gols / 2T,4,4,4,4,3,1,0,0,0,0.75,0.300641842582402,0.9544127391902995,0.25,1.0,1.0,N/D (<10 jogos),0.75,0.6666666666666666,1.0
+Egito experimental,Mercado e período,Gols / FT,4,4,4,4,2,2,0,0,0,0.5,0.15003898915214958,0.8499610108478504,0.5,1.0,1.0,N/D (<10 jogos),0.5,0.3333333333333333,0.6666666666666666
+Egito experimental,Mercado e período,Chutes no gol / 1T,4,0,4,0,0,0,4,0,0,,,,,0.0,,N/D (<10 jogos),,,
+Egito experimental,Mercado e período,Chutes no gol / 2T,4,0,4,0,0,0,4,0,0,,,,,0.0,,N/D (<10 jogos),,,
+Egito experimental,Mercado e período,Chutes no gol / FT,4,0,4,0,0,0,4,0,0,,,,,0.0,,N/D (<10 jogos),,,
+Egito experimental,Mercado e período,Escanteios / 1T,4,0,4,0,0,0,4,0,0,,,,,0.0,,N/D (<10 jogos),,,
+Egito experimental,Mercado e período,Escanteios / 2T,4,0,4,0,0,0,4,0,0,,,,,0.0,,N/D (<10 jogos),,,
+Egito experimental,Mercado e período,Escanteios / FT,4,0,4,0,0,0,4,0,0,,,,,0.0,,N/D (<10 jogos),,,
+Egito experimental,Mercado e período,Finalizações / 1T,4,0,4,0,0,0,4,0,0,,,,,0.0,,N/D (<10 jogos),,,
+Egito experimental,Mercado e período,Finalizações / 2T,4,0,4,0,0,0,4,0,0,,,,,0.0,,N/D (<10 jogos),,,
+Egito experimental,Mercado e período,Finalizações / FT,4,0,4,0,0,0,4,0,0,,,,,0.0,,N/D (<10 jogos),,,
+Egito experimental,"Mercado, período e linha","Gols / 2T / Under 2,5",3,3,3,3,3,0,0,0,0,1.0,0.4385029682449546,1,0.0,,1.0,N/D (<10 jogos),1,1.0,1.0
+Egito experimental,"Mercado, período e linha","Gols / 1T / Over 0,5",1,1,1,1,1,0,0,0,0,1.0,0.20654931437723745,1,0.0,,1.0,N/D (<10 jogos),1,,
+Egito experimental,"Mercado, período e linha","Gols / 1T / Under 1,5",1,1,1,1,1,0,0,0,0,1.0,0.20654931437723745,1,0.0,,1.0,N/D (<10 jogos),1,,
+Egito experimental,"Mercado, período e linha","Gols / FT / Under 3,5",1,1,1,1,1,0,0,0,0,1.0,0.20654931437723745,1,0.0,,1.0,N/D (<10 jogos),1,,
+Egito experimental,"Mercado, período e linha","Gols / FT / Over 1,5",3,3,3,3,1,2,0,0,0,0.3333333333333333,0.06149194472039626,0.7923403991979523,0.6666666666666666,,1.0,N/D (<10 jogos),0.3333333333333333,0.0,0.5
+Egito experimental,"Mercado, período e linha","Gols / 2T / Over 0,5",1,1,1,1,0,1,0,0,0,0.0,0,0.7934506856227626,1.0,,1.0,N/D (<10 jogos),0,,
+Egito experimental,"Mercado, período e linha",Chutes no gol / 1T / ABSTER,4,0,4,0,0,0,4,0,0,,,,,,,N/D (<10 jogos),,,
+Egito experimental,"Mercado, período e linha",Chutes no gol / 2T / ABSTER,4,0,4,0,0,0,4,0,0,,,,,,,N/D (<10 jogos),,,
+Egito experimental,"Mercado, período e linha",Chutes no gol / FT / ABSTER,4,0,4,0,0,0,4,0,0,,,,,,,N/D (<10 jogos),,,
+Egito experimental,"Mercado, período e linha",Escanteios / 1T / ABSTER,4,0,4,0,0,0,4,0,0,,,,,,,N/D (<10 jogos),,,
+Egito experimental,"Mercado, período e linha",Escanteios / 2T / ABSTER,4,0,4,0,0,0,4,0,0,,,,,,,N/D (<10 jogos),,,
+Egito experimental,"Mercado, período e linha",Escanteios / FT / ABSTER,4,0,4,0,0,0,4,0,0,,,,,,,N/D (<10 jogos),,,
+Egito experimental,"Mercado, período e linha",Finalizações / 1T / ABSTER,4,0,4,0,0,0,4,0,0,,,,,,,N/D (<10 jogos),,,
+Egito experimental,"Mercado, período e linha",Finalizações / 2T / ABSTER,4,0,4,0,0,0,4,0,0,,,,,,,N/D (<10 jogos),,,
+Egito experimental,"Mercado, período e linha",Finalizações / FT / ABSTER,4,0,4,0,0,0,4,0,0,,,,,,,N/D (<10 jogos),,,
+Egito experimental,"Mercado, período e linha",Gols / 1T / ABSTER,2,0,2,0,0,0,2,0,0,,,,,,,N/D (<10 jogos),,,
+Egito experimental,Método e lado,LV4 convencional / Under,3,3,3,3,3,0,0,0,0,1.0,0.4385029682449546,1,0.0,,1.0,N/D (<10 jogos),1,1.0,1.0
+Egito experimental,Método e lado,Elite / Under,1,1,2,2,2,0,0,0,0,1.0,0.3423802275066532,1,0.0,,1.0,N/D (<10 jogos),1,,
+Egito experimental,Método e lado,LV4 convencional / Over,3,3,3,3,2,1,0,0,0,0.6666666666666666,0.20765960080204776,0.9385080552796039,0.3333333333333333,,1.0,N/D (<10 jogos),0.6666666666666666,0.5,1.0
+Egito experimental,Método e lado,Elite / Over,1,1,2,2,0,2,0,0,0,0.0,0,0.6576197724933468,1.0,,1.0,N/D (<10 jogos),0,,
+Egito experimental,Método e lado,Sem atribuição (ABSTER),4,0,38,0,0,0,38,0,0,,,,,,,N/D (<10 jogos),,,
+Conjunto descritivo,Total,Conjunto descritivo,7,7,84,43,33,10,41,0,0,0.7674418604651163,0.6225547970219101,0.8684632152061551,0.23255813953488372,0.5119047619047619,1.0,N/D (<10 jogos),0.7417748917748918,0.71875,0.8
+Conjunto descritivo,Liga,Liga Portugal,3,3,36,33,26,7,3,0,0,0.7878787878787878,0.6224835500784931,0.8932397846697919,0.21212121212121213,0.9166666666666666,1.0,N/D (<10 jogos),0.7863636363636364,0.7272727272727273,0.8260869565217391
+Conjunto descritivo,Liga,Premier League do Egito,4,4,48,10,7,3,38,0,0,0.7,0.39677814746114537,0.8922087325936989,0.3,0.20833333333333334,1.0,N/D (<10 jogos),0.7083333333333334,0.5714285714285714,0.8571428571428571
+Conjunto descritivo,Confronto,Arab Contractors × Abu Qir Semad,1,1,12,3,3,0,9,0,0,1.0,0.4385029682449546,1,0.0,0.25,1.0,N/D (<10 jogos),1,,
+Conjunto descritivo,Confronto,Al Ahly × Al Ittihad Alexandria,1,1,12,2,2,0,10,0,0,1.0,0.3423802275066532,1,0.0,0.16666666666666666,1.0,N/D (<10 jogos),1,,
+Conjunto descritivo,Confronto,Marítimo × Braga,1,1,12,11,10,1,1,0,0,0.9090909090909091,0.6226415635484045,0.9837678271141154,0.09090909090909091,0.9166666666666666,1.0,N/D (<10 jogos),0.9090909090909091,,
+Conjunto descritivo,Confronto,Gil Vicente × Arouca,1,1,12,12,9,3,0,0,0,0.75,0.4676946650664344,0.9110583316059453,0.25,1.0,1.0,N/D (<10 jogos),0.75,,
+Conjunto descritivo,Confronto,Porto × Nacional,1,1,12,10,7,3,2,0,0,0.7,0.39677814746114537,0.8922087325936989,0.3,0.8333333333333334,1.0,N/D (<10 jogos),0.7,,
+Conjunto descritivo,Confronto,Al Qanah × Petrojet,1,1,12,2,1,1,10,0,0,0.5,0.09453120573423074,0.9054687942657693,0.5,0.16666666666666666,1.0,N/D (<10 jogos),0.5,,
+Conjunto descritivo,Confronto,El Gounah × Ghazl El Mahallah,1,1,12,3,1,2,9,0,0,0.3333333333333333,0.06149194472039626,0.7923403991979523,0.6666666666666666,0.25,1.0,N/D (<10 jogos),0.3333333333333333,,
+Conjunto descritivo,Mercado,Escanteios,7,3,21,9,8,1,12,0,0,0.8888888888888888,0.5650002944233441,0.9801091123614551,0.1111111111111111,0.42857142857142855,1.0,N/D (<10 jogos),0.8888888888888888,0.8333333333333334,1.0
+Conjunto descritivo,Mercado,Chutes no gol,7,3,21,8,7,1,13,0,0,0.875,0.5291118177871466,0.9775825085499432,0.125,0.38095238095238093,1.0,N/D (<10 jogos),0.8333333333333334,0.8,1.0
+Conjunto descritivo,Mercado,Gols,7,7,21,17,12,5,4,0,0,0.7058823529411765,0.46866889933460165,0.8672001038970477,0.29411764705882354,0.8095238095238095,1.0,N/D (<10 jogos),0.7142857142857143,0.6428571428571429,0.7857142857142857
+Conjunto descritivo,Mercado,Finalizações,7,3,21,9,6,3,12,0,0,0.6666666666666666,0.3542021355803963,0.879416181613089,0.3333333333333333,0.42857142857142855,1.0,N/D (<10 jogos),0.6666666666666666,0.6666666666666666,0.6666666666666666
+Conjunto descritivo,Período,1T,7,5,28,12,11,1,16,0,0,0.9166666666666666,0.6461200888588832,0.9851349055950829,0.08333333333333333,0.42857142857142855,1.0,N/D (<10 jogos),0.95,0.8888888888888888,1.0
+Conjunto descritivo,Período,2T,7,7,28,16,14,2,12,0,0,0.875,0.6397717273424132,0.9650225122567596,0.125,0.5714285714285714,1.0,N/D (<10 jogos),0.8214285714285714,0.8333333333333334,0.9333333333333333
+Conjunto descritivo,Período,FT,7,7,28,15,8,7,13,0,0,0.5333333333333333,0.30116980025498397,0.7519046463426261,0.4666666666666667,0.5357142857142857,1.0,N/D (<10 jogos),0.5119047619047619,0.45454545454545453,0.5833333333333334
+Conjunto descritivo,Método,LV4 convencional,7,7,16,16,13,3,0,0,0,0.8125,0.5699111903802587,0.9340840092857186,0.1875,,1.0,N/D (<10 jogos),0.8714285714285714,0.7692307692307693,0.9090909090909091
+Conjunto descritivo,Método,Elite,5,5,27,27,20,7,0,0,0,0.7407407407407407,0.5532142868544692,0.8682962543809281,0.25925925925925924,,1.0,N/D (<10 jogos),0.675,0.6842105263157895,0.8
+Conjunto descritivo,Método,Sem atribuição (ABSTER),6,0,41,0,0,0,41,0,0,,,,,,,N/D (<10 jogos),,,
+Conjunto descritivo,Lado,Under,6,6,22,22,17,5,0,0,0,0.7727272727272727,0.5656004682477829,0.898769600147515,0.22727272727272727,,1.0,N/D (<10 jogos),0.8527777777777777,0.7368421052631579,0.8333333333333334
+Conjunto descritivo,Lado,Over,6,6,21,21,16,5,0,0,0,0.7619047619047619,0.5490882631704925,0.8937198697736353,0.23809523809523808,,1.0,N/D (<10 jogos),0.6746031746031746,0.6428571428571429,0.8333333333333334
+Conjunto descritivo,Lado,Sem atribuição (ABSTER),6,0,41,0,0,0,41,0,0,,,,,,,N/D (<10 jogos),,,
+Conjunto descritivo,Frequência,100%,4,4,9,9,9,0,0,0,0,1.0,0.7008549515804562,1,0.0,,1.0,N/D (<10 jogos),1,1.0,1.0
+Conjunto descritivo,Frequência,80%,7,7,13,13,11,2,0,0,0,0.8461538461538461,0.5776536898051747,0.9567418216419188,0.15384615384615385,,1.0,N/D (<10 jogos),0.8928571428571429,0.8181818181818182,0.9090909090909091
+Conjunto descritivo,Frequência,70%,3,3,3,3,2,1,0,0,0,0.6666666666666666,0.20765960080204776,0.9385080552796039,0.3333333333333333,,1.0,N/D (<10 jogos),0.6666666666666666,0.5,1.0
+Conjunto descritivo,Frequência,90%,5,5,18,18,11,7,0,0,0,0.6111111111111112,0.38619041602237913,0.7969475342783637,0.3888888888888889,,1.0,N/D (<10 jogos),0.5833333333333334,0.5555555555555556,0.6875
+Conjunto descritivo,Frequência,Sem atribuição (ABSTER),6,0,41,0,0,0,41,0,0,,,,,,,N/D (<10 jogos),,,
+Conjunto descritivo,Linha,"Under 2,5",4,4,4,4,4,0,0,0,0,1.0,0.5101091635454027,1,0.0,,1.0,N/D (<10 jogos),1,1.0,1.0
+Conjunto descritivo,Linha,"Under 5,5",3,3,4,4,4,0,0,0,0,1.0,0.5101091635454027,1,0.0,,1.0,N/D (<10 jogos),1,1.0,1.0
+Conjunto descritivo,Linha,"Over 6,5",2,2,3,3,3,0,0,0,0,1.0,0.4385029682449546,1,0.0,,1.0,N/D (<10 jogos),1,1.0,1.0
+Conjunto descritivo,Linha,"Under 15,5",2,2,2,2,2,0,0,0,0,1.0,0.3423802275066532,1,0.0,,1.0,N/D (<10 jogos),1,1.0,1.0
+Conjunto descritivo,Linha,"Under 17,5",2,2,2,2,2,0,0,0,0,1.0,0.3423802275066532,1,0.0,,1.0,N/D (<10 jogos),1,1.0,1.0
+Conjunto descritivo,Linha,"Over 8,5",1,1,1,1,1,0,0,0,0,1.0,0.20654931437723745,1,0.0,,1.0,N/D (<10 jogos),1,,
+Conjunto descritivo,Linha,"Over 9,5",1,1,1,1,1,0,0,0,0,1.0,0.20654931437723745,1,0.0,,1.0,N/D (<10 jogos),1,,
+Conjunto descritivo,Linha,"Under 10,5",1,1,1,1,1,0,0,0,0,1.0,0.20654931437723745,1,0.0,,1.0,N/D (<10 jogos),1,,
+Conjunto descritivo,Linha,"Under 6,5",1,1,1,1,1,0,0,0,0,1.0,0.20654931437723745,1,0.0,,1.0,N/D (<10 jogos),1,,
+Conjunto descritivo,Linha,"Over 2,5",3,3,7,7,6,1,0,0,0,0.8571428571428571,0.48687217072568123,0.9743203756552564,0.14285714285714285,,1.0,N/D (<10 jogos),0.8888888888888888,0.8,1.0
+Conjunto descritivo,Linha,"Over 0,5",3,3,4,4,3,1,0,0,0,0.75,0.300641842582402,0.9544127391902995,0.25,,1.0,N/D (<10 jogos),0.8333333333333334,0.6666666666666666,1.0
+Conjunto descritivo,Linha,"Under 3,5",3,3,3,3,2,1,0,0,0,0.6666666666666666,0.20765960080204776,0.9385080552796039,0.3333333333333333,,1.0,N/D (<10 jogos),0.6666666666666666,0.5,1.0
+Conjunto descritivo,Linha,"Over 1,5",4,4,4,4,2,2,0,0,0,0.5,0.15003898915214958,0.8499610108478504,0.5,,1.0,N/D (<10 jogos),0.5,0.3333333333333333,0.6666666666666666
+Conjunto descritivo,Linha,"Under 1,5",2,2,2,2,1,1,0,0,0,0.5,0.09453120573423074,0.9054687942657693,0.5,,1.0,N/D (<10 jogos),0.5,0.0,1.0
+Conjunto descritivo,Linha,"Under 29,5",2,2,2,2,0,2,0,0,0,0.0,0,0.6576197724933468,1.0,,1.0,N/D (<10 jogos),0,0.0,0.0
+Conjunto descritivo,Linha,"Over 20,5",1,1,1,1,0,1,0,0,0,0.0,0,0.7934506856227626,1.0,,1.0,N/D (<10 jogos),0,,
+Conjunto descritivo,Linha,"Under 11,5",1,1,1,1,0,1,0,0,0,0.0,0,0.7934506856227626,1.0,,1.0,N/D (<10 jogos),0,,
+Conjunto descritivo,Linha,Sem atribuição (ABSTER),6,0,41,0,0,0,41,0,0,,,,,,,N/D (<10 jogos),,,
+Conjunto descritivo,Mercado e período,Chutes no gol / 1T,7,3,7,3,3,0,4,0,0,1.0,0.4385029682449546,1,0.0,0.42857142857142855,1.0,N/D (<10 jogos),1,1.0,1.0
+Conjunto descritivo,Mercado e período,Escanteios / 1T,7,3,7,3,3,0,4,0,0,1.0,0.4385029682449546,1,0.0,0.42857142857142855,1.0,N/D (<10 jogos),1,1.0,1.0
+Conjunto descritivo,Mercado e período,Escanteios / 2T,7,3,7,3,3,0,4,0,0,1.0,0.4385029682449546,1,0.0,0.42857142857142855,1.0,N/D (<10 jogos),1,1.0,1.0
+Conjunto descritivo,Mercado e período,Finalizações / 1T,7,3,7,3,3,0,4,0,0,1.0,0.4385029682449546,1,0.0,0.42857142857142855,1.0,N/D (<10 jogos),1,1.0,1.0
+Conjunto descritivo,Mercado e período,Finalizações / 2T,7,3,7,3,3,0,4,0,0,1.0,0.4385029682449546,1,0.0,0.42857142857142855,1.0,N/D (<10 jogos),1,1.0,1.0
+Conjunto descritivo,Mercado e período,Chutes no gol / FT,7,2,7,2,2,0,5,0,0,1.0,0.3423802275066532,1,0.0,0.2857142857142857,1.0,N/D (<10 jogos),1,1.0,1.0
+Conjunto descritivo,Mercado e período,Gols / 2T,7,7,7,7,6,1,0,0,0,0.8571428571428571,0.48687217072568123,0.9743203756552564,0.14285714285714285,1.0,1.0,N/D (<10 jogos),0.8571428571428571,0.8333333333333334,1.0
+Conjunto descritivo,Mercado e período,Chutes no gol / 2T,7,3,7,3,2,1,4,0,0,0.6666666666666666,0.20765960080204776,0.9385080552796039,0.3333333333333333,0.42857142857142855,1.0,N/D (<10 jogos),0.6666666666666666,0.5,1.0
+Conjunto descritivo,Mercado e período,Escanteios / FT,7,3,7,3,2,1,4,0,0,0.6666666666666666,0.20765960080204776,0.9385080552796039,0.3333333333333333,0.42857142857142855,1.0,N/D (<10 jogos),0.6666666666666666,0.5,1.0
+Conjunto descritivo,Mercado e período,Gols / 1T,7,3,7,3,2,1,4,0,0,0.6666666666666666,0.20765960080204776,0.9385080552796039,0.3333333333333333,0.42857142857142855,1.0,N/D (<10 jogos),0.6666666666666666,0.5,1.0
+Conjunto descritivo,Mercado e período,Gols / FT,7,7,7,7,4,3,0,0,0,0.5714285714285714,0.25045836452765724,0.8417801447485302,0.42857142857142855,1.0,1.0,N/D (<10 jogos),0.5714285714285714,0.5,0.6666666666666666
+Conjunto descritivo,Mercado e período,Finalizações / FT,7,3,7,3,0,3,4,0,0,0.0,0,0.5614970317550454,1.0,0.42857142857142855,1.0,N/D (<10 jogos),0,0.0,0.0
+Conjunto descritivo,"Mercado, período e linha","Gols / 2T / Under 2,5",4,4,4,4,4,0,0,0,0,1.0,0.5101091635454027,1,0.0,,1.0,N/D (<10 jogos),1,1.0,1.0
+Conjunto descritivo,"Mercado, período e linha","Chutes no gol / 1T / Under 5,5",3,3,3,3,3,0,0,0,0,1.0,0.4385029682449546,1,0.0,,1.0,N/D (<10 jogos),1,1.0,1.0
+Conjunto descritivo,"Mercado, período e linha","Escanteios / 2T / Over 2,5",3,3,3,3,3,0,0,0,0,1.0,0.4385029682449546,1,0.0,,1.0,N/D (<10 jogos),1,1.0,1.0
+Conjunto descritivo,"Mercado, período e linha","Escanteios / 1T / Over 2,5",2,2,2,2,2,0,0,0,0,1.0,0.3423802275066532,1,0.0,,1.0,N/D (<10 jogos),1,1.0,1.0
+Conjunto descritivo,"Mercado, período e linha","Escanteios / FT / Over 6,5",2,2,2,2,2,0,0,0,0,1.0,0.3423802275066532,1,0.0,,1.0,N/D (<10 jogos),1,1.0,1.0
+Conjunto descritivo,"Mercado, período e linha","Finalizações / 1T / Under 15,5",2,2,2,2,2,0,0,0,0,1.0,0.3423802275066532,1,0.0,,1.0,N/D (<10 jogos),1,1.0,1.0
+Conjunto descritivo,"Mercado, período e linha","Finalizações / 2T / Under 17,5",2,2,2,2,2,0,0,0,0,1.0,0.3423802275066532,1,0.0,,1.0,N/D (<10 jogos),1,1.0,1.0
+Conjunto descritivo,"Mercado, período e linha","Chutes no gol / 2T / Under 6,5",1,1,1,1,1,0,0,0,0,1.0,0.20654931437723745,1,0.0,,1.0,N/D (<10 jogos),1,,
+Conjunto descritivo,"Mercado, período e linha","Chutes no gol / FT / Over 6,5",1,1,1,1,1,0,0,0,0,1.0,0.20654931437723745,1,0.0,,1.0,N/D (<10 jogos),1,,
+Conjunto descritivo,"Mercado, período e linha","Chutes no gol / FT / Under 10,5",1,1,1,1,1,0,0,0,0,1.0,0.20654931437723745,1,0.0,,1.0,N/D (<10 jogos),1,,
+Conjunto descritivo,"Mercado, período e linha","Escanteios / 1T / Under 5,5",1,1,1,1,1,0,0,0,0,1.0,0.20654931437723745,1,0.0,,1.0,N/D (<10 jogos),1,,
+Conjunto descritivo,"Mercado, período e linha","Finalizações / 1T / Over 8,5",1,1,1,1,1,0,0,0,0,1.0,0.20654931437723745,1,0.0,,1.0,N/D (<10 jogos),1,,
+Conjunto descritivo,"Mercado, período e linha","Finalizações / 2T / Over 9,5",1,1,1,1,1,0,0,0,0,1.0,0.20654931437723745,1,0.0,,1.0,N/D (<10 jogos),1,,
+Conjunto descritivo,"Mercado, período e linha","Gols / 1T / Over 0,5",1,1,1,1,1,0,0,0,0,1.0,0.20654931437723745,1,0.0,,1.0,N/D (<10 jogos),1,,
+Conjunto descritivo,"Mercado, período e linha","Gols / 2T / Over 0,5",3,3,3,3,2,1,0,0,0,0.6666666666666666,0.20765960080204776,0.9385080552796039,0.3333333333333333,,1.0,N/D (<10 jogos),0.6666666666666666,0.5,1.0
+Conjunto descritivo,"Mercado, período e linha","Gols / FT / Under 3,5",3,3,3,3,2,1,0,0,0,0.6666666666666666,0.20765960080204776,0.9385080552796039,0.3333333333333333,,1.0,N/D (<10 jogos),0.6666666666666666,0.5,1.0
+Conjunto descritivo,"Mercado, período e linha","Gols / FT / Over 1,5",4,4,4,4,2,2,0,0,0,0.5,0.15003898915214958,0.8499610108478504,0.5,,1.0,N/D (<10 jogos),0.5,0.3333333333333333,0.6666666666666666
+Conjunto descritivo,"Mercado, período e linha","Chutes no gol / 2T / Over 2,5",2,2,2,2,1,1,0,0,0,0.5,0.09453120573423074,0.9054687942657693,0.5,,1.0,N/D (<10 jogos),0.5,0.0,1.0
+Conjunto descritivo,"Mercado, período e linha","Gols / 1T / Under 1,5",2,2,2,2,1,1,0,0,0,0.5,0.09453120573423074,0.9054687942657693,0.5,,1.0,N/D (<10 jogos),0.5,0.0,1.0
+Conjunto descritivo,"Mercado, período e linha","Finalizações / FT / Under 29,5",2,2,2,2,0,2,0,0,0,0.0,0,0.6576197724933468,1.0,,1.0,N/D (<10 jogos),0,0.0,0.0
+Conjunto descritivo,"Mercado, período e linha","Escanteios / FT / Under 11,5",1,1,1,1,0,1,0,0,0,0.0,0,0.7934506856227626,1.0,,1.0,N/D (<10 jogos),0,,
+Conjunto descritivo,"Mercado, período e linha","Finalizações / FT / Over 20,5",1,1,1,1,0,1,0,0,0,0.0,0,0.7934506856227626,1.0,,1.0,N/D (<10 jogos),0,,
+Conjunto descritivo,"Mercado, período e linha",Chutes no gol / 1T / ABSTER,4,0,4,0,0,0,4,0,0,,,,,,,N/D (<10 jogos),,,
+Conjunto descritivo,"Mercado, período e linha",Chutes no gol / 2T / ABSTER,4,0,4,0,0,0,4,0,0,,,,,,,N/D (<10 jogos),,,
+Conjunto descritivo,"Mercado, período e linha",Chutes no gol / FT / ABSTER,5,0,5,0,0,0,5,0,0,,,,,,,N/D (<10 jogos),,,
+Conjunto descritivo,"Mercado, período e linha",Escanteios / 1T / ABSTER,4,0,4,0,0,0,4,0,0,,,,,,,N/D (<10 jogos),,,
+Conjunto descritivo,"Mercado, período e linha",Escanteios / 2T / ABSTER,4,0,4,0,0,0,4,0,0,,,,,,,N/D (<10 jogos),,,
+Conjunto descritivo,"Mercado, período e linha",Escanteios / FT / ABSTER,4,0,4,0,0,0,4,0,0,,,,,,,N/D (<10 jogos),,,
+Conjunto descritivo,"Mercado, período e linha",Finalizações / 1T / ABSTER,4,0,4,0,0,0,4,0,0,,,,,,,N/D (<10 jogos),,,
+Conjunto descritivo,"Mercado, período e linha",Finalizações / 2T / ABSTER,4,0,4,0,0,0,4,0,0,,,,,,,N/D (<10 jogos),,,
+Conjunto descritivo,"Mercado, período e linha",Finalizações / FT / ABSTER,4,0,4,0,0,0,4,0,0,,,,,,,N/D (<10 jogos),,,
+Conjunto descritivo,"Mercado, período e linha",Gols / 1T / ABSTER,4,0,4,0,0,0,4,0,0,,,,,,,N/D (<10 jogos),,,
+Conjunto descritivo,Método e lado,LV4 convencional / Under,6,6,6,6,5,1,0,0,0,0.8333333333333334,0.4364971778135299,0.9699466302516934,0.16666666666666666,,1.0,N/D (<10 jogos),0.8333333333333334,0.8,1.0
+Conjunto descritivo,Método e lado,LV4 convencional / Over,6,6,10,10,8,2,0,0,0,0.8,0.49016247153664183,0.9433178485456247,0.2,,1.0,N/D (<10 jogos),0.7916666666666666,0.75,0.8888888888888888
+Conjunto descritivo,Método e lado,Elite / Under,4,4,16,16,12,4,0,0,0,0.75,0.5050168346449122,0.8981793250878696,0.25,,1.0,N/D (<10 jogos),0.8333333333333333,0.7142857142857143,0.8571428571428571
+Conjunto descritivo,Método e lado,Elite / Over,4,4,11,11,8,3,0,0,0,0.7272727272727273,0.434354698823871,0.9025394070997511,0.2727272727272727,,1.0,N/D (<10 jogos),0.6666666666666666,0.5,0.8888888888888888
+Conjunto descritivo,Método e lado,Sem atribuição (ABSTER),6,0,41,0,0,0,41,0,0,,,,,,,N/D (<10 jogos),,,

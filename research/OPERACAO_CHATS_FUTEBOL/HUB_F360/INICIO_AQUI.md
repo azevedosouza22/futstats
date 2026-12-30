@@ -7,6 +7,12 @@
 3. Consultar o último fechamento auditado por mercado e período ANTES de qualquer nova análise; **não** presumir que uma conversa anterior gravou arquivos.
 4. Gravar saídas no GitHub em ramo experimental/PR DRAFT, vinculando IDs de previsões e resultados e atualizando o índice.
 
+## Atualização documental de 29/12/2026
+
+- [Fechamento de 28/12](POSJOGO/F360-POS-20261228-RECUP-WORK/README.md) com 168 valores, 33 acertos, 10 erros e 41 abstenções. Portugal tem 26 acertos em 33. O Egito permanece experimental, com 7 em 10.
+- [Extratos recuperados](PREJOGO/F360-EXTRATOS-20261228/README.md) sem homologação pré-jogo. A base documental chegou a 6.023 partidas. A referência congelada da coorte segue com 6.013.
+- [Controle de agenda](AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/AGENDA_COMPLEMENTO_20261229T231028_BRT_v1/RECIBO.json) com 21 pendências acumuladas até o controle de 29/12 e 11 partidas futuras aguardando originais. [Próximos horários](AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/AGENDA_COMPLEMENTO_20261229T231028_BRT_v1/PROXIMOS_30_31.csv). Nenhuma inclusão prospectiva. Verificar sempre o estado e índice mais recentes.
+
 ## Distribuição dos três chats
 | Chat | Função principal | Saída versionada |
 |---|---|---|
@@ -31,6 +37,6 @@ Pré-jogo **congelado** → jogo concluído → auditoria por mercado/1ºT/2ºT/
 ## Ponto de partida verificado
 - [Controle Mestre #29](https://github.com/azevedosouza22/futstats/issues/29) continua sendo referência de continuidade do projeto.
 - [PR DRAFT #103](https://github.com/azevedosouza22/futstats/pull/103) documenta arquivo pré-jogo congelado de 30/10 e Radar V4 experimental. **Não** equivale à promoção de V4.
-- Este HUB é **apenas documentação de conexão**, e ainda não reconciliou fechamentos recentes.
+- Este HUB documenta a continuidade. Consultar cada fechamento e suas limitações antes de consolidar resultados.
 
 Para migrar para um chat novo, basta informar repositório, ref `research/f360-hub-chats-2026-11-21` e caminho `research/OPERACAO_CHATS_FUTEBOL/HUB_F360/INICIO_AQUI.md`.

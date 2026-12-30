@@ -1,0 +1,8 @@
+﻿confronto,pre_acertos,pre_erros,pre_pendentes,revalidados_acertos,revalidados_erros,delta_acertos,delta_erros,partidas,jogos_avaliados,celulas,sinais,acertos,erros,abster,nd,void,taxa,ic95_inf,ic95_sup,erro,selecao,apuracao,ic95_agrupado,media_por_jogo,sem_um_min,sem_um_max
+Marítimo × Braga,10,1,0,10,1,0,0,1,1,12,11,10,1,1,0,0,0.9090909090909091,0.6226415635484045,0.9837678271141154,0.09090909090909091,0.9166666666666666,1.0,N/D (<10 jogos),0.9090909090909091,,
+Gil Vicente × Arouca,9,3,0,9,3,0,0,1,1,12,12,9,3,0,0,0,0.75,0.4676946650664344,0.9110583316059453,0.25,1.0,1.0,N/D (<10 jogos),0.75,,
+Porto × Nacional,4,2,4,4,2,0,0,1,1,12,10,7,3,2,0,0,0.7,0.39677814746114537,0.8922087325936989,0.3,0.8333333333333334,1.0,N/D (<10 jogos),0.7,,
+Arab Contractors × Abu Qir Semad,3,0,0,3,0,0,0,1,1,12,3,3,0,9,0,0,1.0,0.4385029682449546,1,0.0,0.25,1.0,N/D (<10 jogos),1,,
+El Gounah × Ghazl El Mahallah,1,2,0,1,2,0,0,1,1,12,3,1,2,9,0,0,0.3333333333333333,0.06149194472039626,0.7923403991979523,0.6666666666666666,0.25,1.0,N/D (<10 jogos),0.3333333333333333,,
+Al Ahly × Al Ittihad Alexandria,2,0,0,2,0,0,0,1,1,12,2,2,0,10,0,0,1.0,0.3423802275066532,1,0.0,0.16666666666666666,1.0,N/D (<10 jogos),1,,
+Al Qanah × Petrojet,1,1,0,1,1,0,0,1,1,12,2,1,1,10,0,0,0.5,0.09453120573423074,0.9054687942657693,0.5,0.16666666666666666,1.0,N/D (<10 jogos),0.5,,

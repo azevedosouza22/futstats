@@ -1,0 +1,869 @@
+{
+  "projeto": "FUTSTATS F360",
+  "evento_brt": "2026-12-28",
+  "versao": "1.0.0",
+  "escopo": "Fechamento estatístico e documental. Fora da coorte. Egito separado.",
+  "registrado_em_utc": "2026-12-30T02:08:42+00:00",
+  "registro_transcricao_lote_utc": "2026-12-30T00:37:26.520Z",
+  "tempo": "Timestamp do lote posterior à leitura. Não representa o instante de navegação, apito inicial ou publicação pré-jogo.",
+  "referencias": {
+    "repo": "azevedosouza22/futstats",
+    "branch": "research/f360-hub-chats-2026-11-21",
+    "pr_draft": 104,
+    "issue": 105,
+    "ultimo_informado": "a878ea9a055fbfa560d79fa8235abfb4949fe329",
+    "head_consultado": "221c882ff6215affbf7f2af546e747ed4e79b11b",
+    "hub": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/",
+    "origem_pre": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/PREJOGO/F360-EXTRATOS-20261228/",
+    "apuração": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/POSJOGO/F360-POS-20261228-RECUP-WORK/",
+    "protocolo": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/PROTOCOLO_PROSPECTIVO.md",
+    "cp00_commit": "53c0c8c2d388d6fc0e9a12bf4ab0729edb316f98",
+    "drive_destino": "https://drive.google.com/drive/folders/1i8qREmfrBWDPcX5uL-ot2moL01zbC277",
+    "coorte_drive": "https://drive.google.com/drive/folders/1QIjac_Ns0rQpaeIwwECu0cJtDXsNz_Op",
+    "controle_previo_drive": [
+      {
+        "title": "SINAIS_CONGELADOS.jsonl",
+        "url": "https://drive.google.com/file/d/1xzhAFKLKG2nxf74QoK52J26FUNf9NMzH/view?usp=drivesdk",
+        "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+        "bytes": 1
+      },
+      {
+        "title": "INDICE_SNAPSHOTS.csv",
+        "url": "https://drive.google.com/file/d/1tHBFTgPpevYvrcHVl9B575GNrR5TB8Ui/view?usp=drivesdk",
+        "sha256": "e1da38b09411ccea523ba8bfc4d9fccddb78c0ef0dbac9629dcec90428790349",
+        "bytes": 245
+      },
+      {
+        "title": "BASE_REFERENCIA_CP00_6013_55COL.csv",
+        "url": "https://drive.google.com/file/d/1fVdQGWJV6NCPsxZYlMMWMVg7ZKrcfX2d/view?usp=drivesdk",
+        "sha256": "93e1832730ce95776057817fe898e5e376415eb9c43871e2159376327e93763b",
+        "bytes": 3082216
+      }
+    ],
+    "base_anterior_drive": {
+      "url": "https://drive.google.com/file/d/1kiyUux3IKmqpunyHqu1VDd_7r4wWlrtg/view?usp=drivesdk",
+      "id": "1kiyUux3IKmqpunyHqu1VDd_7r4wWlrtg",
+      "size": "3087410",
+      "sha256_checksum": "1d7f31b33012756bdf5e1f0d49d7b19b25a7ed431bf203c4e7e9a36de6c926c2"
+    }
+  },
+  "origem_emissoes": {
+    "conversa": "LV4 elite",
+    "Portugal": "2026-12-28T11:43:06-03:00",
+    "Egito": "2026-12-28T11:57:14-03:00",
+    "fechamento_anterior": "2026-12-29T17:15:53Z",
+    "formato": "Extratos de conversa. Sem exportação nativa, hash original ou prova de publicação dupla.",
+    "hash_transcricao": "SHA-256 do campo matrix de input/games.json unido por espaço ASCII em UTF-8, em ordem Gols, Finalizações, Chutes no gol, Escanteios, cada um FT/1T/2T. A indica ABSTER. * indica Elite. O e U precedem a linha e / precede o percentual."
+  },
+  "estatisticas": {
+    "fonte": "Flashscore",
+    "leitura": "Resumo para placares FT/1T/2T e Stats para finalizações, chutes no gol e escanteios em cada período. Valores inteiros não negativos.",
+    "confrontos": [
+      {
+        "id": "fq6hWyMG",
+        "jogo": "Marítimo × Braga",
+        "agenda_id": "11604",
+        "previsto_brt": "15:00",
+        "inicio_efetivo": null,
+        "resumo": "https://www.flashscore.com/match/football/braga-dpUer7ht/maritimo-noguvetP/?mid=fq6hWyMG",
+        "ft": "https://www.flashscore.com/match/football/braga-dpUer7ht/maritimo-noguvetP/summary/stats/overall/?mid=fq6hWyMG",
+        "pt": "https://www.flashscore.com/match/football/braga-dpUer7ht/maritimo-noguvetP/summary/stats/1st-half/?mid=fq6hWyMG",
+        "st": "https://www.flashscore.com/match/football/braga-dpUer7ht/maritimo-noguvetP/summary/stats/2nd-half/?mid=fq6hWyMG"
+      },
+      {
+        "id": "8S7pYci4",
+        "jogo": "Gil Vicente × Arouca",
+        "agenda_id": "11603",
+        "previsto_brt": "15:45",
+        "inicio_efetivo": null,
+        "resumo": "https://www.flashscore.com/match/football/arouca-fJqfm7CG/gil-vicente-CS0fFFd8/?mid=8S7pYci4",
+        "ft": "https://www.flashscore.com/match/football/arouca-fJqfm7CG/gil-vicente-CS0fFFd8/summary/stats/overall/?mid=8S7pYci4",
+        "pt": "https://www.flashscore.com/match/football/arouca-fJqfm7CG/gil-vicente-CS0fFFd8/summary/stats/1st-half/?mid=8S7pYci4",
+        "st": "https://www.flashscore.com/match/football/arouca-fJqfm7CG/gil-vicente-CS0fFFd8/summary/stats/2nd-half/?mid=8S7pYci4"
+      },
+      {
+        "id": "bueWOgEj",
+        "jogo": "Porto × Nacional",
+        "agenda_id": "11606",
+        "previsto_brt": "17:45",
+        "inicio_efetivo": null,
+        "resumo": "https://www.flashscore.com/match/football/fc-porto-S2NmScGp/nacional-4ETLrR7n/?mid=bueWOgEj",
+        "ft": "https://www.flashscore.com/match/football/fc-porto-S2NmScGp/nacional-4ETLrR7n/summary/stats/overall/?mid=bueWOgEj",
+        "pt": "https://www.flashscore.com/match/football/fc-porto-S2NmScGp/nacional-4ETLrR7n/summary/stats/1st-half/?mid=bueWOgEj",
+        "st": "https://www.flashscore.com/match/football/fc-porto-S2NmScGp/nacional-4ETLrR7n/summary/stats/2nd-half/?mid=bueWOgEj"
+      },
+      {
+        "id": "YD1OdoYj",
+        "jogo": "Arab Contractors × Abu Qir Semad",
+        "agenda_id": "N/D",
+        "previsto_brt": "12:00",
+        "inicio_efetivo": null,
+        "resumo": "https://www.flashscore.com/match/football/abu-qir-semad-0jGgnDRP/arab-contractors-al-mokawloon-hAgPF9Zc/?mid=YD1OdoYj",
+        "ft": "https://www.flashscore.com/match/football/abu-qir-semad-0jGgnDRP/arab-contractors-al-mokawloon-hAgPF9Zc/summary/stats/overall/?mid=YD1OdoYj",
+        "pt": "https://www.flashscore.com/match/football/abu-qir-semad-0jGgnDRP/arab-contractors-al-mokawloon-hAgPF9Zc/summary/stats/1st-half/?mid=YD1OdoYj",
+        "st": "https://www.flashscore.com/match/football/abu-qir-semad-0jGgnDRP/arab-contractors-al-mokawloon-hAgPF9Zc/summary/stats/2nd-half/?mid=YD1OdoYj"
+      },
+      {
+        "id": "Gf6U7Bth",
+        "jogo": "El Gounah × Ghazl El Mahallah",
+        "agenda_id": "N/D",
+        "previsto_brt": "12:00",
+        "inicio_efetivo": null,
+        "resumo": "https://www.flashscore.com/match/football/el-gouna-EHDG5a4M/ghazl-el-mahallah-WYauVS3c/?mid=Gf6U7Bth",
+        "ft": "https://www.flashscore.com/match/football/el-gouna-EHDG5a4M/ghazl-el-mahallah-WYauVS3c/summary/stats/overall/?mid=Gf6U7Bth",
+        "pt": "https://www.flashscore.com/match/football/el-gouna-EHDG5a4M/ghazl-el-mahallah-WYauVS3c/summary/stats/1st-half/?mid=Gf6U7Bth",
+        "st": "https://www.flashscore.com/match/football/el-gouna-EHDG5a4M/ghazl-el-mahallah-WYauVS3c/summary/stats/2nd-half/?mid=Gf6U7Bth"
+      },
+      {
+        "id": "2VjeBpmp",
+        "jogo": "Al Ahly × Al Ittihad Alexandria",
+        "agenda_id": "N/D",
+        "previsto_brt": "15:00",
+        "inicio_efetivo": null,
+        "resumo": "https://www.flashscore.com/match/football/al-ahly-EPsYDm4A/al-ittihad-alexandria-WpApD7JG/?mid=2VjeBpmp",
+        "ft": "https://www.flashscore.com/match/football/al-ahly-EPsYDm4A/al-ittihad-alexandria-WpApD7JG/summary/stats/overall/?mid=2VjeBpmp",
+        "pt": "https://www.flashscore.com/match/football/al-ahly-EPsYDm4A/al-ittihad-alexandria-WpApD7JG/summary/stats/1st-half/?mid=2VjeBpmp",
+        "st": "https://www.flashscore.com/match/football/al-ahly-EPsYDm4A/al-ittihad-alexandria-WpApD7JG/summary/stats/2nd-half/?mid=2VjeBpmp"
+      },
+      {
+        "id": "bZ1HISfA",
+        "jogo": "Al Qanah × Petrojet",
+        "agenda_id": "N/D",
+        "previsto_brt": "15:00",
+        "inicio_efetivo": null,
+        "resumo": "https://www.flashscore.com/match/football/al-qanah-nL7hY2js/petrojet-0ImETQmG/?mid=bZ1HISfA",
+        "ft": "https://www.flashscore.com/match/football/al-qanah-nL7hY2js/petrojet-0ImETQmG/summary/stats/overall/?mid=bZ1HISfA",
+        "pt": "https://www.flashscore.com/match/football/al-qanah-nL7hY2js/petrojet-0ImETQmG/summary/stats/1st-half/?mid=bZ1HISfA",
+        "st": "https://www.flashscore.com/match/football/al-qanah-nL7hY2js/petrojet-0ImETQmG/summary/stats/2nd-half/?mid=bZ1HISfA"
+      }
+    ],
+    "apoio": [
+      {
+        "id_flashscore": "fq6hWyMG",
+        "confronto": "Portugal, Marítimo e Braga",
+        "primaria": "https://www.flashscore.com/match/football/braga-dpUer7ht/maritimo-noguvetP/?mid=fq6hWyMG",
+        "complemento": "https://www.footballwebpages.co.uk/match/2026-2027/portuguese-primeira-liga/maritimo/sporting-braga/597230",
+        "agenda": "https://www.ligaportugal.pt/backoffice/assets/Comunicado_Oficial_n_129_Marcacao_de_jogos_das_Jornadas_15_a_18_da_Liga_Portugal_Betclic_a62896679c.pdf",
+        "campos": "FT e intervalo, finalizações, alvo e escanteios FT",
+        "observacao": "Sem diferença nos campos comparados.",
+        "impacto_sinais": "Nenhuma mudança",
+        "inicio_efetivo": "N/D"
+      },
+      {
+        "id_flashscore": "8S7pYci4",
+        "confronto": "Portugal, Gil Vicente e Arouca",
+        "primaria": "https://www.flashscore.com/match/football/arouca-fJqfm7CG/gil-vicente-CS0fFFd8/?mid=8S7pYci4",
+        "complemento": "https://www.footballwebpages.co.uk/match/2026-2027/portuguese-primeira-liga/gil-vicente/arouca/597231",
+        "agenda": "https://www.ligaportugal.pt/backoffice/assets/Comunicado_Oficial_n_129_Marcacao_de_jogos_das_Jornadas_15_a_18_da_Liga_Portugal_Betclic_a62896679c.pdf",
+        "campos": "FT e intervalo, finalizações, alvo e escanteios FT",
+        "observacao": "Sem diferença nos campos comparados.",
+        "impacto_sinais": "Nenhuma mudança",
+        "inicio_efetivo": "N/D"
+      },
+      {
+        "id_flashscore": "bueWOgEj",
+        "confronto": "Portugal, Porto e Nacional",
+        "primaria": "https://www.flashscore.com/match/football/fc-porto-S2NmScGp/nacional-4ETLrR7n/?mid=bueWOgEj",
+        "complemento": "https://www.footballwebpages.co.uk/match/2026-2027/portuguese-primeira-liga/fc-porto/nacional/597232",
+        "agenda": "https://www.ligaportugal.pt/backoffice/assets/Comunicado_Oficial_n_129_Marcacao_de_jogos_das_Jornadas_15_a_18_da_Liga_Portugal_Betclic_a62896679c.pdf",
+        "campos": "FT e intervalo, finalizações, alvo e escanteios FT",
+        "observacao": "Sem diferença nos campos comparados.",
+        "impacto_sinais": "Nenhuma mudança",
+        "inicio_efetivo": "N/D"
+      },
+      {
+        "id_flashscore": "YD1OdoYj",
+        "confronto": "Egito, Arab Contractors e Abu Qir",
+        "primaria": "https://www.flashscore.com/match/football/abu-qir-semad-0jGgnDRP/arab-contractors-al-mokawloon-hAgPF9Zc/?mid=YD1OdoYj",
+        "complemento": "https://english.ahram.org.eg/NewsContent/6/51/586706/Sports/Egyptian-Football/Egyptian-Premier-League-fixtures-Matchday-.aspx",
+        "agenda": "https://english.ajel.sa/sports/w5at5y7i6",
+        "campos": "Placar e período dos gols",
+        "observacao": "Minuto do gol 78 no Flashscore e 74 no Ahram. Os dois situam o gol no 2T. Créditos nominais distintos, sem conciliação de autoria.",
+        "impacto_sinais": "Nenhuma mudança",
+        "inicio_efetivo": "N/D"
+      },
+      {
+        "id_flashscore": "Gf6U7Bth",
+        "confronto": "Egito, El Gounah e Ghazl",
+        "primaria": "https://www.flashscore.com/match/football/el-gouna-EHDG5a4M/ghazl-el-mahallah-WYauVS3c/?mid=Gf6U7Bth",
+        "complemento": "https://english.ahram.org.eg/NewsContent/6/51/586706/Sports/Egyptian-Football/Egyptian-Premier-League-fixtures-Matchday-.aspx",
+        "agenda": "https://english.ajel.sa/sports/w5at5y7i6",
+        "campos": "Placar e período dos gols",
+        "observacao": "Gol aos 37 em ambas. O nome mostrado é Etman A. no Flashscore e Ahmed Ossman no Ahram. Identidade individual fora do escopo.",
+        "impacto_sinais": "Nenhuma mudança",
+        "inicio_efetivo": "N/D"
+      },
+      {
+        "id_flashscore": "2VjeBpmp",
+        "confronto": "Egito, Al Ahly e Al Ittihad",
+        "primaria": "https://www.flashscore.com/match/football/al-ahly-EPsYDm4A/al-ittihad-alexandria-WpApD7JG/?mid=2VjeBpmp",
+        "complemento": "https://english.ahram.org.eg/NewsContent/6/51/586706/Sports/Egyptian-Football/Egyptian-Premier-League-fixtures-Matchday-.aspx",
+        "agenda": "https://english.ajel.sa/sports/w5at5y7i6",
+        "campos": "Placar e período dos gols",
+        "observacao": "Primeiro gol aos 45+2 no Flashscore e 45+1 no Ahram. Mesmo período e mesmo placar.",
+        "impacto_sinais": "Nenhuma mudança",
+        "inicio_efetivo": "N/D"
+      },
+      {
+        "id_flashscore": "bZ1HISfA",
+        "confronto": "Egito, Al Qanah e Petrojet",
+        "primaria": "https://www.flashscore.com/match/football/al-qanah-nL7hY2js/petrojet-0ImETQmG/?mid=bZ1HISfA",
+        "complemento": "https://english.ahram.org.eg/NewsContent/6/51/586706/Sports/Egyptian-Football/Egyptian-Premier-League-fixtures-Matchday-.aspx",
+        "agenda": "https://english.ajel.sa/sports/w5at5y7i6",
+        "campos": "Placar e período dos gols",
+        "observacao": "Sem diferença nos campos comparados.",
+        "impacto_sinais": "Nenhuma mudança",
+        "inicio_efetivo": "N/D"
+      }
+    ],
+    "comparacoes_ft_soma_dos_tempos": 56,
+    "comparacoes_no_alvo_ate_finalizacoes": 42,
+    "valores_diretos": 168,
+    "duplicatas": 0,
+    "n_d_estatistico": 0
+  },
+  "reconciliacao": {
+    "por_jogo": [
+      {
+        "confronto": "Marítimo × Braga",
+        "pre_acertos": 10,
+        "pre_erros": 1,
+        "pre_pendentes": 0,
+        "revalidados_acertos": 10,
+        "revalidados_erros": 1,
+        "delta_acertos": 0,
+        "delta_erros": 0,
+        "partidas": 1,
+        "jogos_avaliados": 1,
+        "celulas": 12,
+        "sinais": 11,
+        "acertos": 10,
+        "erros": 1,
+        "abster": 1,
+        "nd": 0,
+        "void": 0,
+        "taxa": 0.9090909090909091,
+        "ic95_inf": 0.6226415635484045,
+        "ic95_sup": 0.9837678271141154,
+        "erro": 0.09090909090909091,
+        "selecao": 0.9166666666666666,
+        "apuracao": 1.0,
+        "ic95_agrupado": "N/D (<10 jogos)",
+        "media_por_jogo": 0.9090909090909091,
+        "sem_um_min": null,
+        "sem_um_max": null
+      },
+      {
+        "confronto": "Gil Vicente × Arouca",
+        "pre_acertos": 9,
+        "pre_erros": 3,
+        "pre_pendentes": 0,
+        "revalidados_acertos": 9,
+        "revalidados_erros": 3,
+        "delta_acertos": 0,
+        "delta_erros": 0,
+        "partidas": 1,
+        "jogos_avaliados": 1,
+        "celulas": 12,
+        "sinais": 12,
+        "acertos": 9,
+        "erros": 3,
+        "abster": 0,
+        "nd": 0,
+        "void": 0,
+        "taxa": 0.75,
+        "ic95_inf": 0.4676946650664344,
+        "ic95_sup": 0.9110583316059453,
+        "erro": 0.25,
+        "selecao": 1.0,
+        "apuracao": 1.0,
+        "ic95_agrupado": "N/D (<10 jogos)",
+        "media_por_jogo": 0.75,
+        "sem_um_min": null,
+        "sem_um_max": null
+      },
+      {
+        "confronto": "Porto × Nacional",
+        "pre_acertos": 4,
+        "pre_erros": 2,
+        "pre_pendentes": 4,
+        "revalidados_acertos": 4,
+        "revalidados_erros": 2,
+        "delta_acertos": 0,
+        "delta_erros": 0,
+        "partidas": 1,
+        "jogos_avaliados": 1,
+        "celulas": 12,
+        "sinais": 10,
+        "acertos": 7,
+        "erros": 3,
+        "abster": 2,
+        "nd": 0,
+        "void": 0,
+        "taxa": 0.7,
+        "ic95_inf": 0.39677814746114537,
+        "ic95_sup": 0.8922087325936989,
+        "erro": 0.3,
+        "selecao": 0.8333333333333334,
+        "apuracao": 1.0,
+        "ic95_agrupado": "N/D (<10 jogos)",
+        "media_por_jogo": 0.7,
+        "sem_um_min": null,
+        "sem_um_max": null
+      },
+      {
+        "confronto": "Arab Contractors × Abu Qir Semad",
+        "pre_acertos": 3,
+        "pre_erros": 0,
+        "pre_pendentes": 0,
+        "revalidados_acertos": 3,
+        "revalidados_erros": 0,
+        "delta_acertos": 0,
+        "delta_erros": 0,
+        "partidas": 1,
+        "jogos_avaliados": 1,
+        "celulas": 12,
+        "sinais": 3,
+        "acertos": 3,
+        "erros": 0,
+        "abster": 9,
+        "nd": 0,
+        "void": 0,
+        "taxa": 1.0,
+        "ic95_inf": 0.4385029682449546,
+        "ic95_sup": 1,
+        "erro": 0.0,
+        "selecao": 0.25,
+        "apuracao": 1.0,
+        "ic95_agrupado": "N/D (<10 jogos)",
+        "media_por_jogo": 1,
+        "sem_um_min": null,
+        "sem_um_max": null
+      },
+      {
+        "confronto": "El Gounah × Ghazl El Mahallah",
+        "pre_acertos": 1,
+        "pre_erros": 2,
+        "pre_pendentes": 0,
+        "revalidados_acertos": 1,
+        "revalidados_erros": 2,
+        "delta_acertos": 0,
+        "delta_erros": 0,
+        "partidas": 1,
+        "jogos_avaliados": 1,
+        "celulas": 12,
+        "sinais": 3,
+        "acertos": 1,
+        "erros": 2,
+        "abster": 9,
+        "nd": 0,
+        "void": 0,
+        "taxa": 0.3333333333333333,
+        "ic95_inf": 0.06149194472039626,
+        "ic95_sup": 0.7923403991979523,
+        "erro": 0.6666666666666666,
+        "selecao": 0.25,
+        "apuracao": 1.0,
+        "ic95_agrupado": "N/D (<10 jogos)",
+        "media_por_jogo": 0.3333333333333333,
+        "sem_um_min": null,
+        "sem_um_max": null
+      },
+      {
+        "confronto": "Al Ahly × Al Ittihad Alexandria",
+        "pre_acertos": 2,
+        "pre_erros": 0,
+        "pre_pendentes": 0,
+        "revalidados_acertos": 2,
+        "revalidados_erros": 0,
+        "delta_acertos": 0,
+        "delta_erros": 0,
+        "partidas": 1,
+        "jogos_avaliados": 1,
+        "celulas": 12,
+        "sinais": 2,
+        "acertos": 2,
+        "erros": 0,
+        "abster": 10,
+        "nd": 0,
+        "void": 0,
+        "taxa": 1.0,
+        "ic95_inf": 0.3423802275066532,
+        "ic95_sup": 1,
+        "erro": 0.0,
+        "selecao": 0.16666666666666666,
+        "apuracao": 1.0,
+        "ic95_agrupado": "N/D (<10 jogos)",
+        "media_por_jogo": 1,
+        "sem_um_min": null,
+        "sem_um_max": null
+      },
+      {
+        "confronto": "Al Qanah × Petrojet",
+        "pre_acertos": 1,
+        "pre_erros": 1,
+        "pre_pendentes": 0,
+        "revalidados_acertos": 1,
+        "revalidados_erros": 1,
+        "delta_acertos": 0,
+        "delta_erros": 0,
+        "partidas": 1,
+        "jogos_avaliados": 1,
+        "celulas": 12,
+        "sinais": 2,
+        "acertos": 1,
+        "erros": 1,
+        "abster": 10,
+        "nd": 0,
+        "void": 0,
+        "taxa": 0.5,
+        "ic95_inf": 0.09453120573423074,
+        "ic95_sup": 0.9054687942657693,
+        "erro": 0.5,
+        "selecao": 0.16666666666666666,
+        "apuracao": 1.0,
+        "ic95_agrupado": "N/D (<10 jogos)",
+        "media_por_jogo": 0.5,
+        "sem_um_min": null,
+        "sem_um_max": null
+      }
+    ],
+    "classificados_antes": {
+      "partidas": 7,
+      "jogos_avaliados": 7,
+      "celulas": 39,
+      "sinais": 39,
+      "acertos": 30,
+      "erros": 9,
+      "abster": 0,
+      "nd": 0,
+      "void": 0,
+      "taxa": 0.7692307692307693,
+      "ic95_inf": 0.6166374277165825,
+      "ic95_sup": 0.8735419587485715,
+      "erro": 0.23076923076923078,
+      "selecao": 1.0,
+      "apuracao": 1.0,
+      "ic95_agrupado": "N/D (<10 jogos)",
+      "media_por_jogo": 0.737012987012987,
+      "sem_um_min": 0.7142857142857143,
+      "sem_um_max": 0.8055555555555556
+    },
+    "resolvidas": {
+      "partidas": 1,
+      "jogos_avaliados": 1,
+      "celulas": 4,
+      "sinais": 4,
+      "acertos": 3,
+      "erros": 1,
+      "abster": 0,
+      "nd": 0,
+      "void": 0,
+      "taxa": 0.75,
+      "ic95_inf": 0.300641842582402,
+      "ic95_sup": 0.9544127391902995,
+      "erro": 0.25,
+      "selecao": 1.0,
+      "apuracao": 1.0,
+      "ic95_agrupado": "N/D (<10 jogos)",
+      "media_por_jogo": 0.75,
+      "sem_um_min": null,
+      "sem_um_max": null
+    },
+    "rotulos_anteriores_nativos": 0,
+    "implicacao_grupo_unanime": 11,
+    "indeterminados_anteriores": 28,
+    "divergencias_agregadas_por_jogo": 0
+  },
+  "metodo": {
+    "unidade": "ID do jogo, mercado e período. Elite exclusivo. Total mandante + visitante. Over > linha, Under < linha. Só foram emitidas meias linhas. ABSTER não entra no denominador.",
+    "taxa": "acertos / (acertos + erros)",
+    "taxa_erro": "erros / (acertos + erros)",
+    "selecao": "sinais / células avaliáveis do recorte, N/D sem atribuição",
+    "cobertura": "sinais liquidados / sinais emitidos",
+    "wilson": "Intervalo bilateral de 95% pelo escore de Wilson sem correção de continuidade, z = NormalDist().inv_cdf(.975).",
+    "bootstrap": "N/D. Sete jogos, abaixo do mínimo de dez distintos. Não executado.",
+    "sensibilidade": "Retirar cada partida com todos os sinais, calcular extremos. Média por partida sem pesos. Sem teste confirmatório.",
+    "taxas_armazenadas": "Fração 0–1, diferenças em pontos percentuais. N/D em taxas sem denominador, exibido como n.a. nos quocientes do XLSX.",
+    "rankings": 239
+  },
+  "resultados": {
+    "Portugal": {
+      "partidas": 3,
+      "jogos_avaliados": 3,
+      "celulas": 36,
+      "sinais": 33,
+      "acertos": 26,
+      "erros": 7,
+      "abster": 3,
+      "nd": 0,
+      "void": 0,
+      "taxa": 0.7878787878787878,
+      "ic95_inf": 0.6224835500784931,
+      "ic95_sup": 0.8932397846697919,
+      "erro": 0.21212121212121213,
+      "selecao": 0.9166666666666666,
+      "apuracao": 1.0,
+      "ic95_agrupado": "N/D (<10 jogos)",
+      "media_por_jogo": 0.7863636363636364,
+      "sem_um_min": 0.7272727272727273,
+      "sem_um_max": 0.8260869565217391
+    },
+    "Egito experimental": {
+      "partidas": 4,
+      "jogos_avaliados": 4,
+      "celulas": 48,
+      "sinais": 10,
+      "acertos": 7,
+      "erros": 3,
+      "abster": 38,
+      "nd": 0,
+      "void": 0,
+      "taxa": 0.7,
+      "ic95_inf": 0.39677814746114537,
+      "ic95_sup": 0.8922087325936989,
+      "erro": 0.3,
+      "selecao": 0.20833333333333334,
+      "apuracao": 1.0,
+      "ic95_agrupado": "N/D (<10 jogos)",
+      "media_por_jogo": 0.7083333333333334,
+      "sem_um_min": 0.5714285714285714,
+      "sem_um_max": 0.8571428571428571
+    },
+    "Conjunto descritivo": {
+      "partidas": 7,
+      "jogos_avaliados": 7,
+      "celulas": 84,
+      "sinais": 43,
+      "acertos": 33,
+      "erros": 10,
+      "abster": 41,
+      "nd": 0,
+      "void": 0,
+      "taxa": 0.7674418604651163,
+      "ic95_inf": 0.6225547970219101,
+      "ic95_sup": 0.8684632152061551,
+      "erro": 0.23255813953488372,
+      "selecao": 0.5119047619047619,
+      "apuracao": 1.0,
+      "ic95_agrupado": "N/D (<10 jogos)",
+      "media_por_jogo": 0.7417748917748918,
+      "sem_um_min": 0.71875,
+      "sem_um_max": 0.8
+    }
+  },
+  "comparacoes": [
+    {
+      "grupo": "Portugal",
+      "esquerda": "Elite",
+      "direita": "LV4 convencional",
+      "n1": 23,
+      "n2": 10,
+      "taxa1": 0.782608695652174,
+      "taxa2": 0.8,
+      "delta_pp": -1.7391304347826098
+    },
+    {
+      "grupo": "Portugal",
+      "esquerda": "Over",
+      "direita": "Under",
+      "n1": 16,
+      "n2": 17,
+      "taxa1": 0.875,
+      "taxa2": 0.7058823529411765,
+      "delta_pp": 16.911764705882348
+    },
+    {
+      "grupo": "Egito experimental",
+      "esquerda": "Elite",
+      "direita": "LV4 convencional",
+      "n1": 4,
+      "n2": 6,
+      "taxa1": 0.5,
+      "taxa2": 0.8333333333333334,
+      "delta_pp": -33.333333333333336
+    },
+    {
+      "grupo": "Egito experimental",
+      "esquerda": "Over",
+      "direita": "Under",
+      "n1": 5,
+      "n2": 5,
+      "taxa1": 0.4,
+      "taxa2": 1.0,
+      "delta_pp": -60.0
+    },
+    {
+      "grupo": "Conjunto descritivo",
+      "esquerda": "Elite",
+      "direita": "LV4 convencional",
+      "n1": 27,
+      "n2": 16,
+      "taxa1": 0.7407407407407407,
+      "taxa2": 0.8125,
+      "delta_pp": -7.17592592592593
+    },
+    {
+      "grupo": "Conjunto descritivo",
+      "esquerda": "Over",
+      "direita": "Under",
+      "n1": 21,
+      "n2": 22,
+      "taxa1": 0.7619047619047619,
+      "taxa2": 0.7727272727272727,
+      "delta_pp": -1.0822510822510845
+    },
+    {
+      "grupo": "Total",
+      "esquerda": "Portugal",
+      "direita": "Egito experimental",
+      "n1": 33,
+      "n2": 10,
+      "taxa1": 0.7878787878787878,
+      "taxa2": 0.7,
+      "delta_pp": 8.787878787878789
+    },
+    {
+      "grupo": "Gols",
+      "esquerda": "Portugal",
+      "direita": "Egito experimental",
+      "n1": 7,
+      "n2": 10,
+      "taxa1": 0.7142857142857143,
+      "taxa2": 0.7,
+      "delta_pp": 1.4285714285714346
+    }
+  ],
+  "bases": {
+    "origem": "1d7f31b33012756bdf5e1f0d49d7b19b25a7ed431bf203c4e7e9a36de6c926c2",
+    "final": "4d0528cd15c5edfade2953cb2a238ca69d9c286209d9c4a80544aa66c5561471",
+    "incremento": "bcd1453835436625a22a82d055be2260f01e559b9b0525f7cf3e4a8353891108",
+    "egito": "909cf4308e493b79490b4f80ed92ed4f880483c45d232be3751fba8233b4b042",
+    "prefixo_bytes": 3087410,
+    "originais": 6020,
+    "novos": 3,
+    "total": 6023,
+    "egito_isolado": 4,
+    "ids_unicos": true,
+    "chaves_unicas": true,
+    "colunas": 55,
+    "quebras_herdadas": 96
+  },
+  "coorte": {
+    "janela_brt": [
+      "2026-12-23",
+      "2027-01-21"
+    ],
+    "recorte_brt": [
+      "2026-12-23",
+      "2026-12-28"
+    ],
+    "dias_parciais": 6,
+    "preparacao": 2,
+    "partidas_com_prazo": 14,
+    "previas_localizadas_no_chat": 10,
+    "capturas_homologadas": 0,
+    "incluidos": 0,
+    "pendencias_recorte": 16,
+    "pendencias_outras_29dez_no_corte": 5,
+    "recibos_controle_conferidos": 18,
+    "preservada": true
+  },
+  "integridade": {
+    "arquivos_csv": {
+      "AUDITORIA_INDIVIDUAL_43_SINAIS.csv": {
+        "dados": 43,
+        "colunas": 39
+      },
+      "MATRIZES_ORIGINAIS_RECUPERADAS.csv": {
+        "dados": 84,
+        "colunas": 31
+      },
+      "BASE_EXPERIMENTAL_ATUALIZADA_55COL.csv": {
+        "dados": 6023,
+        "colunas": 55
+      },
+      "BASE_INCREMENTAL_55COL.csv": {
+        "dados": 3,
+        "colunas": 55
+      },
+      "RESOLUCAO_4_PENDENCIAS.csv": {
+        "dados": 4,
+        "colunas": 18
+      },
+      "BASE_EXPERIMENTAL_EGITO.csv": {
+        "dados": 4,
+        "colunas": 55
+      },
+      "RECONCILIACAO_39_SINAIS_PRELIMINARES.csv": {
+        "dados": 39,
+        "colunas": 25
+      },
+      "ESTATISTICAS_FLASHScore_28DEZ.csv": {
+        "dados": 168,
+        "colunas": 21
+      }
+    },
+    "planilhas": {
+      "AUDITORIA_16_PENDENCIAS_PROSPECTIVAS.xlsx": {
+        "abas": 4,
+        "formulas": 14,
+        "hiperlinks": 112,
+        "erros": 0
+      },
+      "RANKING_COMPLETO_IC95.xlsx": {
+        "abas": 7,
+        "formulas": 3092,
+        "hiperlinks": 126,
+        "erros": 0
+      }
+    },
+    "pdfs_de_duas_paginas": 4,
+    "reexecucao_exata": {
+      "AUDITORIA_INDIVIDUAL_43_SINAIS.csv": true,
+      "MATRIZES_ORIGINAIS_RECUPERADAS.csv": true,
+      "BASE_EXPERIMENTAL_ATUALIZADA_55COL.csv": true,
+      "RANKING_COMPLETO_IC95.csv": true,
+      "CONCILIACAO_POR_JOGO.csv": true,
+      "BASE_INCREMENTAL_55COL.csv": true,
+      "RESOLUCAO_4_PENDENCIAS.csv": true,
+      "BASE_EXPERIMENTAL_EGITO.csv": true,
+      "RECONCILIACAO_39_SINAIS_PRELIMINARES.csv": true,
+      "COMPARACOES_PP.csv": true,
+      "ESTATISTICAS_FLASHScore_28DEZ.csv": true,
+      "RESULTADOS.json": true
+    },
+    "procedimento": "Verificar os 17 itens pelo manifesto. O recibo externo PUBLICACOES_DRIVE.json no GitHub cobre os 18, incluindo o manifesto."
+  },
+  "reproducao": {
+    "versao_python": "3.12.16",
+    "requer": "Python 3.10+ e biblioteca padrão. Entradas ao lado de apurar.py no diretório POSJOGO.",
+    "comando": "python apurar.py --base /caminho/da/base_anterior_6020.csv --saida reproducao",
+    "escopo": "Reproduz as 8 tabelas de dados, ranking CSV, diferenças, conciliação por jogo e resultados JSON. Omitir --base para excluir os três arquivos de bases. A formatação de PDF/XLSX e as provas externas não são regeneradas.",
+    "fontes": {
+      "apurar.py": {
+        "bytes": 16879,
+        "sha256": "635d5689561b419cee4c1dfcc5a1030fd88a07f083f8aef306e442d3a7b80a07"
+      },
+      "add.json": {
+        "bytes": 11423,
+        "sha256": "5e78ff6a2ad6c1aa3e90c5331f514da41112a821ebfb1d900e7651789a6637ce"
+      },
+      "games.json": {
+        "bytes": 8600,
+        "sha256": "b99710a6d50c5c07537db7e52b3ddc943cb4175c256181d4950cda4a2b1ffc00"
+      },
+      "dest.json": {
+        "bytes": 582,
+        "sha256": "7925fe033b22884ba91591bfcfe37defda13c8daaadc57e957f8dcc121322119"
+      }
+    },
+    "complementos_auditoria": {
+      "AUDITORIA_16_PENDENCIAS.csv": {
+        "bytes": 16867,
+        "sha256": "b835d1dfa14e7e5fe64e8ff4791a1ce5ece79fd29476eb62c2b08b5ae107ea96"
+      },
+      "COBERTURA_23_28.csv": {
+        "bytes": 2034,
+        "sha256": "4db427d1c2d847aca12c53be5186638dfc9eb6da2772f9ab70bb5fd4cccfe95e"
+      },
+      "COMPARACOES_PP.csv": {
+        "bytes": 689,
+        "sha256": "d0d2788d82cb6d922688f7c98e90bcc7217b728e118beba068047124cc30f634"
+      },
+      "CONCILIACAO_POR_JOGO.csv": {
+        "bytes": 1350,
+        "sha256": "d82f9e606b9956e5839c9804ff6a07fb866f3c0e003bdfa7ff3c02cd01251b1a"
+      },
+      "DIVERGENCIAS_FONTES.csv": {
+        "bytes": 3415,
+        "sha256": "f4f4f0442b201f99d247373f5a862bf1ee6ae34c2fbf2b2188f69ac0b475721a"
+      },
+      "RANKING_COMPLETO_IC95.csv": {
+        "bytes": 35229,
+        "sha256": "c8bf2b40b03920e2ad9027072e834c468672d3dd2c361c124a446c6179747ca0"
+      },
+      "RECIBOS_CONFERIDOS.csv": {
+        "bytes": 9291,
+        "sha256": "d37709e2ef970243df7be7a4f78c6765f6678319c0dce174b0e32697f0ea4081"
+      }
+    }
+  },
+  "restricoes": {
+    "modelo_alterado": false,
+    "treino": false,
+    "bloqueio_recencia": true,
+    "protocolo_under": "C, sem substituição",
+    "egito_segregado": true,
+    "apostas_comprovadas_vinculadas": null,
+    "fluxo_5k_alterado": false,
+    "merge": false,
+    "deploy": false
+  },
+  "conteudo_anterior_ao_manifesto": {
+    "AUDITORIA_16_PENDENCIAS_PROSPECTIVAS.xlsx": {
+      "bytes": 22020,
+      "sha256": "e83133bce62fe255f1a17c38240368e24e4022d03275bfc115c9c98383c8778e"
+    },
+    "AUDITORIA_INDIVIDUAL_43_SINAIS.csv": {
+      "bytes": 33375,
+      "sha256": "bc849f519f4ed319af584fc1a06d979355478ed717457a8c79a052dca35e838b"
+    },
+    "BASE_EXPERIMENTAL_ATUALIZADA_55COL.csv": {
+      "bytes": 3089831,
+      "sha256": "4d0528cd15c5edfade2953cb2a238ca69d9c286209d9c4a80544aa66c5561471"
+    },
+    "BASE_EXPERIMENTAL_EGITO.csv": {
+      "bytes": 4644,
+      "sha256": "909cf4308e493b79490b4f80ed92ed4f880483c45d232be3751fba8233b4b042"
+    },
+    "BASE_INCREMENTAL_55COL.csv": {
+      "bytes": 3515,
+      "sha256": "bcd1453835436625a22a82d055be2260f01e559b9b0525f7cf3e4a8353891108"
+    },
+    "ESTATISTICAS_FLASHScore_28DEZ.csv": {
+      "bytes": 79938,
+      "sha256": "f8b13925802e57b9c1b29df2c1f4b341ef158a8eee028e415c76423a6dac1917"
+    },
+    "GRAFICOS_DESEMPENHO.pdf": {
+      "bytes": 53173,
+      "sha256": "34e2221b4cd0a2de74345a5e298cceb66c2543e6e26bc7171fbd764a518b6dd4"
+    },
+    "LIMITACOES_DOCUMENTAIS.md": {
+      "bytes": 8800,
+      "sha256": "a8a4e173dccd6e4dbfd282408e71f28a3899f17ab86c8e21cbc36e154f57daf3"
+    },
+    "MATRIZES_ORIGINAIS_RECUPERADAS.csv": {
+      "bytes": 48322,
+      "sha256": "e66ed209d777aa090ed84d181bdc08758d33c70bb504469d00576db691718530"
+    },
+    "RANKING_COMPLETO_IC95.xlsx": {
+      "bytes": 79817,
+      "sha256": "a4748aa1b2c689a212d31d3be17903af655ed7730d10e7cc3bb435084938407b"
+    },
+    "RECONCILIACAO_39_SINAIS_PRELIMINARES.csv": {
+      "bytes": 15774,
+      "sha256": "4c3823b0afdf1710262e814feb4dd27af73b06c9d770a81f5a2eb091109df768"
+    },
+    "RELATORIO_APRENDIZAGEM.md": {
+      "bytes": 5288,
+      "sha256": "cf9bc26f85ae3dd2b015489f1273a675b0f3ea68ec08323654b0ee4d866691e6"
+    },
+    "RELATORIO_EXECUTIVO_28DEZ2026.pdf": {
+      "bytes": 56599,
+      "sha256": "7d032b6e4932ce4e3a1a2fdfeae180344ea510a8a9ea5f551e143c3ac9399129"
+    },
+    "RELATORIO_EXPERIMENTAL_EGITO.pdf": {
+      "bytes": 60858,
+      "sha256": "0322a825719e3a751e5091efda6b378c0de87295787796a4e8b9392c68299855"
+    },
+    "RELATORIO_FECHAMENTO_PORTUGAL.pdf": {
+      "bytes": 58932,
+      "sha256": "f5aabcd0bc15689ddb15f1ca80336e21b81a1b02574ce177e58ecb2733506e74"
+    },
+    "RESOLUCAO_4_PENDENCIAS.csv": {
+      "bytes": 1447,
+      "sha256": "422e585cc82db0e3e3c63701d41c82981abcd21d47c24cf73a2b02d4c450c223"
+    }
+  }
+}
