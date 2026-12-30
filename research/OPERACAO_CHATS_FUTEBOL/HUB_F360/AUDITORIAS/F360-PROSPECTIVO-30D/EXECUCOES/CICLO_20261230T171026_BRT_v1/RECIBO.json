@@ -1,0 +1,20 @@
+{
+  "id": "CICLO_20261230T171026_BRT_v1",
+  "iniciado_brt": "2026-12-30T17:10:26-03:00",
+  "observacao_brt": "2026-12-30T17:15:32.622272-03:00",
+  "ref_lida": "820ede014ecc302921677de2086083d9a0074c33",
+  "novos_eventos": 8,
+  "pendencias": 29,
+  "novos_snapshots": 0,
+  "novos_sinais": 0,
+  "jogos_apurados": 0,
+  "inclusoes": 0,
+  "base_coorte": 6013,
+  "base_documental": 6023,
+  "egito_segregado": true,
+  "idempotencia": "Somente transições de estado. Ledger de pendências preservado.",
+  "inicio_efetivo": "N/D",
+  "primeira_captura_real": "PENDENTE DOCUMENTAL",
+  "merge": false,
+  "deploy": false
+}

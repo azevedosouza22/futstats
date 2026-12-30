@@ -1,0 +1,49 @@
+{
+  "consultado_utc": "2026-12-30 20:12:48 UTC",
+  "ref": "820ede014ecc302921677de2086083d9a0074c33",
+  "fila": [
+    {
+      "id": "1EAL6O7M3lKZ21JT1a2ll2lzCsNbgYA-X",
+      "nome": "LEIA_PRIMEIRO_CAPTURA_F360_v1.md",
+      "modificado": "2026-12-30T13:11:32.079Z"
+    }
+  ],
+  "drive_busca": [],
+  "originais_novos": 0,
+  "chat_busca": "Nenhuma nova matriz ou fonte bruta retornada no contexto acessível de 30/12. Não demonstra inexistência em canais não acessíveis.",
+  "snapshots": 0,
+  "sinais": 0,
+  "base": [
+    {
+      "tipo": "base6013",
+      "id": "1KUY6SyIWTkZxkyvrcLd1-rbyGC9rMLzO",
+      "bytes": 3082216,
+      "sha256": "93e1832730ce95776057817fe898e5e376415eb9c43871e2159376327e93763b",
+      "modificado": "2026-12-21T23:43:01.699Z"
+    },
+    {
+      "tipo": "base6023",
+      "id": "1enSwhcenRb2yKxKxoRJQSiOS-2VG9YQY",
+      "bytes": 3089831,
+      "sha256": "4d0528cd15c5edfade2953cb2a238ca69d9c286209d9c4a80544aa66c5561471",
+      "modificado": "2026-12-30T02:01:19.810Z"
+    },
+    {
+      "tipo": "egito",
+      "id": "1nelcbWSOB_jJs6G-QwQ--dBckqujw74a",
+      "bytes": 4644,
+      "sha256": "909cf4308e493b79490b4f80ed92ed4f880483c45d232be3751fba8233b4b042",
+      "modificado": "2026-12-30T02:01:14.894Z"
+    }
+  ],
+  "agenda_15ligas": "Fontes oficiais consultadas novamente. Cobertura global permanece parcial. Horários de hoje da Premier League e Liga Portugal reconfirmados.",
+  "inicio_efetivo": "N/D. Vencimento do horário previsto não comprova início efetivo.",
+  "ultima_consulta_fila_utc": "2026-12-30 20:15:32 UTC",
+  "fila_ultima": [
+    {
+      "nome": "LEIA_PRIMEIRO_CAPTURA_F360_v1.md",
+      "id": "1EAL6O7M3lKZ21JT1a2ll2lzCsNbgYA-X"
+    }
+  ],
+  "ultima_consulta_chat": "Nenhuma matriz retornada para os três jogos das 17h15. Não comprova inexistência em outros canais."
+}
