@@ -1,0 +1,136 @@
+{
+  "pasta": "https://drive.google.com/drive/folders/1ew0gaIMLGCmrmwY8U2daYinKGzvnwAfa",
+  "arquivos": [
+    {
+      "nome": "CAPTURA_DOCUMENTAL_v1.zip",
+      "id": "1u2yzRXxsOPrCbvh0erKskUw6ReikgHHw",
+      "url": "https://drive.google.com/file/d/1u2yzRXxsOPrCbvh0erKskUw6ReikgHHw/view?usp=drivesdk",
+      "bytes": 22420,
+      "sha256": "4be4ab3d7388e898624d543d032ba0d0248e7b2679f811b8a91a3dc6de2f3ef4",
+      "criado": "2026-12-30T13:14:28.383Z",
+      "modificado": "2026-12-30T13:14:28.383Z",
+      "ok": true
+    },
+    {
+      "nome": "CONFERENCIA.json",
+      "id": "18LaZdACbv3lERzFdx5zeB1ZZ4R9PlOOE",
+      "url": "https://drive.google.com/file/d/18LaZdACbv3lERzFdx5zeB1ZZ4R9PlOOE/view?usp=drivesdk",
+      "bytes": 2859,
+      "sha256": "3c58c51c9c680a581b763fa1f332e8163c8ce102473e811b629c539cd3bc31b4",
+      "criado": "2026-12-30T13:14:25.710Z",
+      "modificado": "2026-12-30T13:14:25.710Z",
+      "ok": true
+    },
+    {
+      "nome": "CONFERENCIA_18_RECIBOS_EXECUCAO.csv",
+      "id": "1Rm41GuvDu4gojsCPwXiOELHXlmuQhU8-",
+      "url": "https://drive.google.com/file/d/1Rm41GuvDu4gojsCPwXiOELHXlmuQhU8-/view?usp=drivesdk",
+      "bytes": 6088,
+      "sha256": "b834f5629f0475c2f6319c630e2650cec4f1504e0bd2fb42990a881c0ae4316d",
+      "criado": "2026-12-30T13:14:23.714Z",
+      "modificado": "2026-12-30T13:14:23.714Z",
+      "ok": true
+    },
+    {
+      "nome": "EXTRATOS_120_CELULAS_FORA_DA_COORTE.csv",
+      "id": "1e6CPKp1BBwPrMZzuVbpiXTF2z477CzEb",
+      "url": "https://drive.google.com/file/d/1e6CPKp1BBwPrMZzuVbpiXTF2z477CzEb/view?usp=drivesdk",
+      "bytes": 37029,
+      "sha256": "2dd774d25c73acaecae49d245e0d2231c001f9aa04c0b66b77dfd27e2a169080",
+      "criado": "2026-12-30T13:14:30.351Z",
+      "modificado": "2026-12-30T13:14:30.351Z",
+      "ok": true
+    },
+    {
+      "nome": "PENDENCIAS_16_DETALHADAS.csv",
+      "id": "1iIiZpkVUI5FT0kkXbHGMZrqT4YEf0UUk",
+      "url": "https://drive.google.com/file/d/1iIiZpkVUI5FT0kkXbHGMZrqT4YEf0UUk/view?usp=drivesdk",
+      "bytes": 21128,
+      "sha256": "6948564a2fa25ea63387436ce0c3a674061b98cdc189804787f928dbeb766e1f",
+      "criado": "2026-12-30T13:14:33.890Z",
+      "modificado": "2026-12-30T13:14:33.890Z",
+      "ok": true
+    },
+    {
+      "nome": "PRESERVACAO_18_ARQUIVOS.csv",
+      "id": "1I9nQOAtzgVrrPZar9O5qXuRfvVPESxop",
+      "url": "https://drive.google.com/file/d/1I9nQOAtzgVrrPZar9O5qXuRfvVPESxop/view?usp=drivesdk",
+      "bytes": 4764,
+      "sha256": "dff36894ec16282abfdc6e6138591b0552d8c478028b0ca2235111b0921773c8",
+      "criado": "2026-12-30T13:14:40.188Z",
+      "modificado": "2026-12-30T13:14:40.188Z",
+      "ok": true
+    },
+    {
+      "nome": "README.md",
+      "id": "1tapkXjibNAhoZnGOS56-39RXcEDYKFQm",
+      "url": "https://docs.google.com/document/d/1tapkXjibNAhoZnGOS56-39RXcEDYKFQm/edit?usp=drivesdk&ouid=116165943672446633954&rtpof=true&sd=true",
+      "bytes": 5180,
+      "sha256": "f9d66729ed73bc96ce85574cfd8bd1a7012126ab523242582a5cb46a79d6845a",
+      "criado": "2026-12-30T13:14:36.027Z",
+      "modificado": "2026-12-30T13:14:36.027Z",
+      "ok": true
+    },
+    {
+      "nome": "REFERENCIAS_15_LIGAS_CONTROLE_29DEZ.csv",
+      "id": "1s3ncjdJ-r1rzrucl3NyExj5bAub-tUdu",
+      "url": "https://drive.google.com/file/d/1s3ncjdJ-r1rzrucl3NyExj5bAub-tUdu/view?usp=drivesdk",
+      "bytes": 3335,
+      "sha256": "6a671abb2e6f00b5af1ab9908c31d66c78ed3d3f98ccd5e7aeeae940a69c9f2f",
+      "criado": "2026-12-30T13:14:38.172Z",
+      "modificado": "2026-12-30T13:14:38.172Z",
+      "ok": true
+    },
+    {
+      "nome": "RELATORIO_COMPLEMENTAR_28DEZ2026.pdf",
+      "id": "1Q9lsfXMOWOJ-331gROi1HpTb12aw6nAs",
+      "url": "https://drive.google.com/file/d/1Q9lsfXMOWOJ-331gROi1HpTb12aw6nAs/view?usp=drivesdk",
+      "bytes": 40848,
+      "sha256": "f96b1f13dd7abde6ea4841a783aa65622e7145842f3b870b37ec5763d08dbc18",
+      "criado": "2026-12-30T13:14:49.401Z",
+      "modificado": "2026-12-30T13:14:49.401Z",
+      "ok": true
+    },
+    {
+      "nome": "TRANSCRICOES_26DEZ.json",
+      "id": "1zSEFLvbpg83b7KZS6MhQhwsgBeVGGGto",
+      "url": "https://drive.google.com/file/d/1zSEFLvbpg83b7KZS6MhQhwsgBeVGGGto/view?usp=drivesdk",
+      "bytes": 3389,
+      "sha256": "92ce4ab168fb0b127825dc74fcdb67467b2122f063af9881e1499380b29b77a0",
+      "criado": "2026-12-30T13:14:47.312Z",
+      "modificado": "2026-12-30T13:14:47.312Z",
+      "ok": true
+    },
+    {
+      "nome": "VERIFICACAO_CAPTURA.json",
+      "id": "14NMGxQ4i7rMbr0y4FxMCGIeM_lANYI1s",
+      "url": "https://drive.google.com/file/d/14NMGxQ4i7rMbr0y4FxMCGIeM_lANYI1s/view?usp=drivesdk",
+      "bytes": 1145,
+      "sha256": "e06bfbf0b64b550f0af7b5ed6dbda962cbf88a6a628f2ee252e3533e8f02da1a",
+      "criado": "2026-12-30T13:14:45.053Z",
+      "modificado": "2026-12-30T13:14:45.053Z",
+      "ok": true
+    },
+    {
+      "nome": "MANIFESTO_SHA256.txt",
+      "id": "1s2rC0KNcaFQSqBqoGpKlXEWAZh9f_saL",
+      "url": "https://drive.google.com/file/d/1s2rC0KNcaFQSqBqoGpKlXEWAZh9f_saL/view?usp=drivesdk",
+      "bytes": 1038,
+      "sha256": "8ba2383e8473af2c7d55e969e0fa8f6dcd08a40cb2d33ba95b32ac58a8429862",
+      "criado": "2026-12-30T13:14:42.926Z",
+      "modificado": "2026-12-30T13:14:42.926Z",
+      "ok": true
+    }
+  ],
+  "entrada": "https://drive.google.com/drive/folders/1VOhWlLAxgj1ZceiCSfA0I_htDplcC4pM",
+  "instrucoes": {
+    "nome": "LEIA_PRIMEIRO_CAPTURA_F360_v1.md",
+    "id": "1EAL6O7M3lKZ21JT1a2ll2lzCsNbgYA-X",
+    "url": "https://docs.google.com/document/d/1EAL6O7M3lKZ21JT1a2ll2lzCsNbgYA-X/edit?usp=drivesdk&ouid=116165943672446633954&rtpof=true&sd=true",
+    "bytes": 5337,
+    "sha256": "b6ab55fdc6afdb1e53bcb10aa1e68401952fa6234b8adaf51606d40f6cd3ca6b",
+    "criado": "2026-12-30T13:11:32.079Z",
+    "modificado": "2026-12-30T13:11:32.079Z",
+    "ok": true
+  }
+}

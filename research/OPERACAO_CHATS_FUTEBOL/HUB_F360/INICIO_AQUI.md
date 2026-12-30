@@ -1,4 +1,11 @@
 # FUTSTATS FUTEBOL — HUB DE CONTINUIDADE F360
+
+## Captura no ato da emissão • 30/12/2026
+
+O chat de análise deve guardar a fonte da próxima emissão na [fila de originais](https://drive.google.com/drive/folders/1VOhWlLAxgj1ZceiCSfA0I_htDplcC4pM) antes de encerrar a análise. Siga o [procedimento de captura](AUDITORIAS/F360-PROSPECTIVO-30D/CAPTURA/README.md) para publicar fonte e matriz nos dois destinos antes do prazo. Confira as quatro evidências de publicação e os bytes relidos. O acompanhamento horário foi encontrado pausado. O HUB não sincroniza as conversas automaticamente.
+
+[Complemento de 28/12](AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/COMPLEMENTO_20261228_20261230_v1/README.md) · [Relatório](https://drive.google.com/file/d/1Q9lsfXMOWOJ-331gROi1HpTb12aw6nAs/view?usp=drivesdk) · [16 casos](AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/COMPLEMENTO_20261228_20261230_v1/PENDENCIAS_16_DETALHADAS.csv). Dez extratos e quatro jogos sem matriz. Duas pendências de preparação. Nenhum ingresso na coorte. Base documental de 6.023 e base prospectiva de 6.013 preservadas. Egito segregado.
+
 21/11/2026 · Documentação experimental · PR DRAFT · **sem merge**
 
 ## Ordem obrigatória em cada chat

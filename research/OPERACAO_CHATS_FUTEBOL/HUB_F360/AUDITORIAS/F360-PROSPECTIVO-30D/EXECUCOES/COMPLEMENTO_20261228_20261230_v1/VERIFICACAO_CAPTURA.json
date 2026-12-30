@@ -1,0 +1,14 @@
+{
+  "mesmo_id": true,
+  "agenda_preservada": true,
+  "habilitada": false,
+  "estado": "paused",
+  "atualizacao": "2026-12-30T13:11:53.464729+00:00",
+  "orientacao_salva": true,
+  "orientacao": "Captura documental F360 de 30/12. Antes da coleta, conferir a fila de originais https://drive.google.com/drive/folders/1VOhWlLAxgj1ZceiCSfA0I_htDplcC4pM e CAPTURA/README.md no diretório da missão. Só processar novos hashes entregues pelo emissor. Preservar os bytes originais e versionar a matriz de 12 células realmente emitida, sem preencher ausências. Usar CAPTURA/captura.py para conferir os bytes relidos e os horários de fonte e matriz nos dois destinos. Um commit fora da branch ou um extrato recuperado posteriormente não comprovam publicação prévia. Registrar início efetivo em evidência separada, sem editar a matriz. Não admitir automaticamente. Antes do avanço da ref, comprovar a prevenção de deploy automático. Em impedimento, guardar a fonte na fila e registrar a pendência.",
+  "testes": 14,
+  "aprovados": 14,
+  "testes_apenas_locais": true,
+  "prova_real_duplicada_previa": false,
+  "chat_sync_automatico": false
+}

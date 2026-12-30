@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "project": "FUTSTATS FUTEBOL F360",
-  "as_of_date_brt": "2026-12-29",
+  "as_of_date_brt": "2026-12-30",
   "repository": "azevedosouza22/futstats",
   "ref": "research/f360-hub-chats-2026-11-21",
   "hub_root": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360",
@@ -1289,7 +1289,7 @@
     "protocolo_primeiro_commit": "53c0c8c2d388d6fc0e9a12bf4ab0729edb316f98",
     "protocol_published_at": "2026-12-22T14:34:20Z",
     "drive_folder": "https://drive.google.com/drive/folders/1QIjac_Ns0rQpaeIwwECu0cJtDXsNz_Op",
-    "schedule": "ATIVA_CONFIRMADA;HOURLY_COHORT+7DAILY_TAIL",
+    "schedule": "ACOMPANHAMENTO_HORARIO_PAUSADO_30DEZ;REVISAO_DE_JANEIRO_SEM_ALTERACAO",
     "automation_ids": [
       "Automation_9154141c333c8191bbcc8c217bddd459",
       "Automation_c30cb53c3d088191981bea93e9d28a90"
@@ -1300,7 +1300,8 @@
     "merge": false,
     "deploy": false,
     "dias_calendario_registrados": 6,
-    "dias_com_lacuna": 6
+    "dias_com_lacuna": 6,
+    "schedule_at_creation": "ATIVA_CONFIRMADA;HOURLY_COHORT+7DAILY_TAIL"
   },
   "prospectivo_ultima_execucao": {
     "run_id": "AGENDA_COMPLEMENTO_20261229T231028_BRT_v1",
@@ -1446,5 +1447,36 @@
     "ids_unique": 6023,
     "original_unsorted_date_transitions": 96,
     "egypt_separate": 4
+  },
+  "latest_postgame_28dec_complement": {
+    "id": "F360-COMPLEMENTO-20261228-20261230-V1",
+    "data_brt": "2026-12-30",
+    "corte": "2026-12-23 a 2026-12-28",
+    "path": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/COMPLEMENTO_20261228_20261230_v1/README.md",
+    "drive": "https://drive.google.com/drive/folders/1ew0gaIMLGCmrmwY8U2daYinKGzvnwAfa",
+    "relatorio": "https://drive.google.com/file/d/1Q9lsfXMOWOJ-331gROi1HpTb12aw6nAs/view?usp=drivesdk",
+    "fila": "https://drive.google.com/drive/folders/1VOhWlLAxgj1ZceiCSfA0I_htDplcC4pM",
+    "ferramenta": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/CAPTURA/README.md",
+    "investigadas": 16,
+    "abertas": 16,
+    "resolvidas_integralmente": 0,
+    "preparacao": 2,
+    "jogos": 14,
+    "pares_ids_conferidos": 14,
+    "extratos_sem_publicacao_previa_comprovada": 10,
+    "matriz_nao_localizada": 4,
+    "admitidos": 0,
+    "cinco_pendencias_de_29dez_fora_do_recorte": true,
+    "base_documental_55col": 6023,
+    "base_coorte_55col": 6013,
+    "egito_separado": true,
+    "arquivos_originais_verificados": 18,
+    "estatisticas": 168,
+    "sinais_documentais": 43,
+    "teste_captura_local": "14/14",
+    "prova_real": "PENDENTE DOCUMENTAL",
+    "rotina_horaria": "PAUSADA",
+    "recencia_bloqueada": true,
+    "treino": false
   }
 }
