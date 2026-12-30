@@ -1,5 +1,10 @@
 # FUTSTATS FUTEBOL — HUB DE CONTINUIDADE F360
 
+## Alerta de captura • 30/12, ciclo das 15h10
+
+[Estado dos oito jogos](research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/CICLO_20261230T151026_BRT_v1/ALERTAS_8_CONFRONTOS.csv). Cinco prazos às 16h30 e três às 17h15 BRT. Fonte original ausente. Rotina ativa. [Primeiro balanço semanal parcial](research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/BALANCOS/SEMANA_01_20261223_20261229/v1/README.md). [Fechamento parcial de 29/12](research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/FECHAMENTOS/20261229/v1/README.md).
+
+
 ## Captura no ato da emissão • 30/12/2026
 
 O chat de análise deve guardar a fonte da próxima emissão na [fila de originais](https://drive.google.com/drive/folders/1VOhWlLAxgj1ZceiCSfA0I_htDplcC4pM) antes de encerrar a análise. Siga o [procedimento de captura](AUDITORIAS/F360-PROSPECTIVO-30D/CAPTURA/README.md) para publicar fonte e matriz nos dois destinos antes do prazo. Confira as quatro evidências de publicação e os bytes relidos. O acompanhamento horário foi encontrado pausado. O HUB não sincroniza as conversas automaticamente.

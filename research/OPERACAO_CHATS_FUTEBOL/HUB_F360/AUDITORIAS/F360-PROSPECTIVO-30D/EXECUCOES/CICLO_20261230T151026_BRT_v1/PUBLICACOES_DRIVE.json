@@ -1,0 +1,107 @@
+{
+  "pasta_ciclo": "https://drive.google.com/drive/folders/1GBzoPAQHftJ9sRh8HUoNj6wS9Kss-EMb",
+  "pasta_semanal": "https://drive.google.com/drive/folders/1_Osv0N1PyHqZH345gsqRRtgCBsBotf_8",
+  "arquivos": [
+    {
+      "nome": "F360_CICLO_20261230T151026_BRT_v1.zip",
+      "id": "1LMADhu4GqQww1tED1M2GihpRAUiTc_Ip",
+      "url": "https://drive.google.com/file/d/1LMADhu4GqQww1tED1M2GihpRAUiTc_Ip/view?usp=drivesdk",
+      "sha256": "6a28243a78efb9089603aa1c031b12b79ac3899d89790a44bf278d88901f12d0",
+      "bytes": 55027,
+      "criado": "2026-12-30T18:17:06.772Z",
+      "modificado": "2026-12-30T18:17:06.772Z",
+      "confere": true
+    },
+    {
+      "nome": "ALERTAS_8_CONFRONTOS.csv",
+      "id": "1xW36Ym93Z3xUTMILKN0mrafcDXIjVd--",
+      "url": "https://drive.google.com/file/d/1xW36Ym93Z3xUTMILKN0mrafcDXIjVd--/view?usp=drivesdk",
+      "sha256": "c717d9af8d3a33df27f9227cca44f07f84837c956b07d5545c0b6d881483a9af",
+      "bytes": 4196,
+      "criado": "2026-12-30T18:17:03.878Z",
+      "modificado": "2026-12-30T18:17:03.878Z",
+      "confere": true
+    },
+    {
+      "nome": "RECIBO.json",
+      "id": "1AD1gaL5kxljQipyCYAw0k-JiQOeFHowe",
+      "url": "https://drive.google.com/file/d/1AD1gaL5kxljQipyCYAw0k-JiQOeFHowe/view?usp=drivesdk",
+      "sha256": "21ffedb2337f04c20a21d861b8c9e4d0b7e8db6aa2174c80e0987cc9be9d7c04",
+      "bytes": 979,
+      "criado": "2026-12-30T18:17:08.960Z",
+      "modificado": "2026-12-30T18:17:08.960Z",
+      "confere": true
+    },
+    {
+      "nome": "FONTES_E_CONFERENCIAS.json",
+      "id": "1UuPoWIuQUbwMv5LBkOX2XRSbQiK13-Dt",
+      "url": "https://drive.google.com/file/d/1UuPoWIuQUbwMv5LBkOX2XRSbQiK13-Dt/view?usp=drivesdk",
+      "sha256": "affb1d5be53ca488757955b3baa4df66bf7ac6fd814d2ee143de5809325ee213",
+      "bytes": 1617,
+      "criado": "2026-12-30T18:17:14.459Z",
+      "modificado": "2026-12-30T18:17:14.459Z",
+      "confere": true
+    },
+    {
+      "nome": "DIAGNOSTICO_GITHUB_ACTIONS.md",
+      "id": "1uNGaXwJG-BZ6laQTp1uJw6lygRC457Ml",
+      "url": "https://docs.google.com/document/d/1uNGaXwJG-BZ6laQTp1uJw6lygRC457Ml/edit?usp=drivesdk&ouid=116165943672446633954&rtpof=true&sd=true",
+      "sha256": "34093c406825a7cd5ae70e61ad979e7ab5cbb3a6f9ba5f9bcf21971ef32b7f1f",
+      "bytes": 1229,
+      "criado": "2026-12-30T18:17:11.863Z",
+      "modificado": "2026-12-30T18:17:11.863Z",
+      "confere": true
+    },
+    {
+      "nome": "README.md",
+      "id": "1VwBIieVD-T3pGBRgHAZBben9QAsPumAn",
+      "url": "https://docs.google.com/document/d/1VwBIieVD-T3pGBRgHAZBben9QAsPumAn/edit?usp=drivesdk&ouid=116165943672446633954&rtpof=true&sd=true",
+      "sha256": "9a392ee0ccbbc3754f146485f0416e43addda7643c29cb1a65e8cf041e4678b2",
+      "bytes": 1270,
+      "criado": "2026-12-30T18:17:19.948Z",
+      "modificado": "2026-12-30T18:17:19.948Z",
+      "confere": true
+    },
+    {
+      "nome": "COBERTURA_SEMANA_1.csv",
+      "id": "1xAZcfVYMDE3HTmGT-1oSVYxavlEfyiz9",
+      "url": "https://drive.google.com/file/d/1xAZcfVYMDE3HTmGT-1oSVYxavlEfyiz9/view?usp=drivesdk",
+      "sha256": "b432fd5c07605187ae167855c9a75249047d3322ef6dea5184355bbbd5d75dad",
+      "bytes": 637,
+      "criado": "2026-12-30T18:17:17.664Z",
+      "modificado": "2026-12-30T18:17:17.664Z",
+      "confere": true
+    },
+    {
+      "nome": "ACUMULADO.json",
+      "id": "1XnQxoLdwmQmbsngW0bfDz6uB5vUR0evL",
+      "url": "https://drive.google.com/file/d/1XnQxoLdwmQmbsngW0bfDz6uB5vUR0evL/view?usp=drivesdk",
+      "sha256": "8d3086fad5ae091152ed9fe24e70d09168ba42ff58e3420d9359a75f23a36958",
+      "bytes": 841,
+      "criado": "2026-12-30T18:17:22.365Z",
+      "modificado": "2026-12-30T18:17:22.365Z",
+      "confere": true
+    },
+    {
+      "nome": "RANKINGS.csv",
+      "id": "1BjnhKHUkltKWXwvTTtqGlT6SXAve6F2H",
+      "url": "https://drive.google.com/file/d/1BjnhKHUkltKWXwvTTtqGlT6SXAve6F2H/view?usp=drivesdk",
+      "sha256": "e320125b3e6076002f422395cdf123ee21b71758bd64e06dd11303ab7b4517d8",
+      "bytes": 2671,
+      "criado": "2026-12-30T18:17:27.609Z",
+      "modificado": "2026-12-30T18:17:27.609Z",
+      "confere": true
+    },
+    {
+      "nome": "MANIFESTO_SHA256.txt",
+      "id": "1NgqUqHXdlOiiEJmEpCxEh9TAHvD9_qQJ",
+      "url": "https://drive.google.com/file/d/1NgqUqHXdlOiiEJmEpCxEh9TAHvD9_qQJ/view?usp=drivesdk",
+      "sha256": "f6a25c1c119b18dc757d01f4fad0863668b88c5a35c0ba8d5828f96d1e12fb8f",
+      "bytes": 325,
+      "criado": "2026-12-30T18:17:25.355Z",
+      "modificado": "2026-12-30T18:17:25.355Z",
+      "confere": true
+    }
+  ],
+  "arquivo_zip": "Checkpoint do conteúdo e controles antes de gerar os recibos Drive. PUBLICACOES_DRIVE.json é recibo posterior, preservado separadamente."
+}

@@ -28,12 +28,15 @@
   {
     "id": "CP02",
     "descricao": "7 dias",
-    "status": "AGUARDANDO",
+    "status": "BALANCO_7_DIAS_PUBLICADO_PARCIAL",
     "quantidades": {
+      "dias_calendario": 7,
       "dias_acompanhados": 0,
       "sinais": 0
     },
-    "evidencia": null
+    "evidencia": [
+      "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/BALANCOS/SEMANA_01_20261223_20261229/v1/README.md"
+    ]
   },
   {
     "id": "CP03",

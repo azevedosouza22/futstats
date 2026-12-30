@@ -1,0 +1,22 @@
+{
+  "id": "CICLO_20261230T151026_BRT_v1",
+  "iniciado_brt": "2026-12-30T15:10:26-03:00",
+  "corte_brt": "2026-12-30T15:16:09.239036-03:00",
+  "ref_lida": "407f427cce3699294a55f84e1c03d86ff586d4c0",
+  "novos_snapshots": 0,
+  "jogos_apurados": 0,
+  "inclusoes": 0,
+  "alertas": 8,
+  "pendencias_anteriores_preservadas": 21,
+  "pendencias_atuais": 29,
+  "balanco_semanal": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/BALANCOS/SEMANA_01_20261223_20261229/v1/",
+  "fechamento29": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/FECHAMENTOS/20261229/v1/",
+  "base6013_preservada": true,
+  "base6023_preservada": true,
+  "egito_segregado": true,
+  "modelos_alterados": false,
+  "deploy": false,
+  "merge": false,
+  "status": "ALERTA_DE_CAPTURA;SEMANA_1_PARCIAL",
+  "retomada": "Recuperar a ref e a fila atuais. Obter emissão original, provar as quatro publicações antes do prazo e anexar a comprovação de início efetivo."
+}

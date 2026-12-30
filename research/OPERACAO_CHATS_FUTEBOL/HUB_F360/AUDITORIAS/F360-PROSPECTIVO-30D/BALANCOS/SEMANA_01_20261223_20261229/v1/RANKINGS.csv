@@ -1,0 +1,32 @@
+﻿dim,segmento,partidas_elegiveis,sinais_elegiveis,acertos,erros,ABSTER,ND,taxa,IC95_Wilson,IC95_partida,cobertura,motivo
+GERAL,Coorte,0,0,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Sem observações homologadas
+METODO,LV4 convencional,0,0,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Sem observações homologadas
+METODO,Elite,0,0,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Sem observações homologadas
+LADO,Over,0,0,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Sem observações homologadas
+LADO,Under,0,0,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Sem observações homologadas
+MERCADO,Gols,0,0,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Sem observações homologadas
+MERCADO,Finalizações,0,0,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Sem observações homologadas
+MERCADO,Chutes no gol,0,0,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Sem observações homologadas
+MERCADO,Escanteios,0,0,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Sem observações homologadas
+PERIODO,FT90,0,0,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Sem observações homologadas
+PERIODO,1T,0,0,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Sem observações homologadas
+PERIODO,2T,0,0,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Sem observações homologadas
+FREQUENCIA,70%,0,0,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Sem observações homologadas
+FREQUENCIA,80%,0,0,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Sem observações homologadas
+FREQUENCIA,90%,0,0,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Sem observações homologadas
+FREQUENCIA,100%,0,0,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Sem observações homologadas
+LIGA,Argentina,0,0,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Sem observações homologadas
+LIGA,Brasileirão,0,0,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Sem observações homologadas
+LIGA,Bundesliga,0,0,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Sem observações homologadas
+LIGA,Eliteserien,0,0,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Sem observações homologadas
+LIGA,Eredivisie,0,0,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Sem observações homologadas
+LIGA,La Liga,0,0,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Sem observações homologadas
+LIGA,Liga Europa,0,0,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Sem observações homologadas
+LIGA,Liga Portugal,0,0,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Sem observações homologadas
+LIGA,Ligue 1,0,0,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Sem observações homologadas
+LIGA,MLS,0,0,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Sem observações homologadas
+LIGA,Premier League,0,0,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Sem observações homologadas
+LIGA,Saudi Pro League,0,0,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Sem observações homologadas
+LIGA,Serie A italiana,0,0,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Sem observações homologadas
+LIGA,Superliga Dinamarca,0,0,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Sem observações homologadas
+LIGA,Süper Lig,0,0,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Sem observações homologadas
