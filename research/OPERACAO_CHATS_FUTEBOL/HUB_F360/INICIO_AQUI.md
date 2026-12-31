@@ -81,3 +81,8 @@ Al Ettifaq × Al Fayha (KnkjrKTa) ultrapassou o prazo 10h10 sem original recebid
 ## Alerta documental de 31/12 às 12h10 BRT
 
 Al Kholood × Al Hazem (h0mbtbbC) ultrapassou o prazo de 12h10 sem original recebido. Al Ittihad × Al Taawoun (SWOA2lFE) entrou na janela de aviso, prazo 14h00. Zero snapshots e 31 pendências. Ver [relatório](research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTAS_20261231_1210_v1/README.md) e [Drive](https://drive.google.com/drive/folders/1oyc6-axltw2sj1NLPN8pl_Y6oO2EAqGP). Inícios efetivos N/D.
+
+
+## Vencimento documental de 31/12 às 14h00 BRT
+
+Al Ittihad × Al Taawoun (SWOA2lFE) ultrapassou o prazo sem original recebido. Início efetivo N/D. Zero snapshots e 32 pendências. Ver [relatório](research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20261231_SWOA2lFE_VENCIDO_v1/README.md) e [Drive](https://drive.google.com/drive/folders/1_elivyaEr14QHFBhMEiCI6aS3xTcOa8a). Os três vencimentos de hoje permanecem fora do denominador.
