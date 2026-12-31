@@ -1,0 +1,39 @@
+{
+  "ref": "bc05d0156acd1f0df25e0014a5bbaad6a27a3918",
+  "consulta_em": "2026-12-31T10:14:10.050969-03:00",
+  "fila": [
+    {
+      "id": "1EAL6O7M3lKZ21JT1a2ll2lzCsNbgYA-X",
+      "title": "LEIA_PRIMEIRO_CAPTURA_F360_v1.md",
+      "mime_type": "text/markdown",
+      "size": "5337",
+      "url": "https://docs.google.com/document/d/1EAL6O7M3lKZ21JT1a2ll2lzCsNbgYA-X/edit?usp=drivesdk&ouid=116165943672446633954&rtpof=true&sd=true",
+      "file_or_folder": "file",
+      "created_time": "2026-12-30T13:11:32.079Z",
+      "modified_time": "2026-12-30T13:11:32.079Z",
+      "parent_ids": null,
+      "drive_id": null,
+      "current_user_can_share": null,
+      "has_augmented_permissions": null,
+      "shared": false,
+      "permissions": null,
+      "source_visibility_status": "not_shared",
+      "can_download": true,
+      "can_list_children": false
+    }
+  ],
+  "busca_drive": {
+    "results": []
+  },
+  "contexto_acessivel": {
+    "messages": [
+      {
+        "author_role": "tool",
+        "content": "[convo search]\nNo conversations matched the query.\n\n[gmail]\n[INSUFFICIENT] No matching Gmail emails found.\n\n[files]\n[INSUFFICIENT] No relevant file context found."
+      }
+    ],
+    "error": null
+  },
+  "prejogo_arquivos": 0,
+  "limite": "Não há acesso integral garantido a outras conversas; não recuperar resumo como snapshot."
+}

@@ -71,3 +71,8 @@ Pré-jogo **congelado** → jogo concluído → auditoria por mercado/1ºT/2ºT/
 - Este HUB documenta a continuidade. Consultar cada fechamento e suas limitações antes de consolidar resultados.
 
 Para migrar para um chat novo, basta informar repositório, ref `research/f360-hub-chats-2026-11-21` e caminho `research/OPERACAO_CHATS_FUTEBOL/HUB_F360/INICIO_AQUI.md`.
+
+
+## Alerta documental de 31/12 às 10h10 BRT
+
+Al Ettifaq × Al Fayha (KnkjrKTa) ultrapassou o prazo 10h10 sem original recebido. Al Kholood × Al Hazem (h0mbtbbC) entrou na janela de 120 minutos para 12h10. Zero snapshots e 30 pendências abertas. Ver [relatório](research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTAS_20261231_1010_v1/README.md) e [Drive](https://drive.google.com/drive/folders/1OjPPj4zlf3wrH3mpQM0WUE830x3QeIXe). Preservar o início efetivo como N/D até prova independente.
