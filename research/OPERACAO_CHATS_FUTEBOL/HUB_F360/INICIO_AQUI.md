@@ -1,5 +1,9 @@
 # FUTSTATS FUTEBOL — HUB DE CONTINUIDADE F360
 
+## Fechamento prospectivo de 30/12
+
+[Fechamento parcial](AUDITORIAS/F360-PROSPECTIVO-30D/FECHAMENTOS/20261230/v1/README.md) com oito confrontos mínimos, zero snapshots e 29 pendências acumuladas. O acumulado até 30/12 registra oito datas com lacunas e zero dias integralmente acompanhados. A base congelada segue com 6.013 partidas.
+
 ## Envio pré-jogo • 30/12/2026
 
 **Aguardando a primeira matriz real.** Ao terminar a análise no chat LV4 Elite, execute o [comando de publicação](AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/INTEGRACAO_PREJOGO_20261230_v1/COMANDO_LV4_ELITE.txt). Confira a [origem, os prazos e os recibos](AUDITORIAS/F360-PROSPECTIVO-30D/CAPTURA/PUBLICAR.md). A rotina horária foi conferida como ativa. O envio a partir de outro chat depende do comando no próprio emissor.
