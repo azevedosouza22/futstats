@@ -1,5 +1,11 @@
 # FUTSTATS FUTEBOL — HUB DE CONTINUIDADE F360
 
+## Envio pré-jogo • 30/12/2026
+
+**Aguardando a primeira matriz real.** Ao terminar a análise no chat LV4 Elite, execute o [comando de publicação](AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/INTEGRACAO_PREJOGO_20261230_v1/COMANDO_LV4_ELITE.txt). Confira a [origem, os prazos e os recibos](AUDITORIAS/F360-PROSPECTIVO-30D/CAPTURA/PUBLICAR.md). A rotina horária foi conferida como ativa. O envio a partir de outro chat depende do comando no próprio emissor.
+
+[Auditoria das 29 pendências](AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/INTEGRACAO_PREJOGO_20261230_v1/README.md) · [Fila](https://drive.google.com/drive/folders/1VOhWlLAxgj1ZceiCSfA0I_htDplcC4pM) · [Evidências no Drive](https://drive.google.com/drive/folders/1ktUaQJB36ElizaknydJ7SybyrtJiANHl). Permanecem abertas 27 partidas e duas pendências de preparação. Nenhuma admissão retroativa.
+
 ## Vencimentos de 30/12 • ciclo das 17h10
 
 [8 novos eventos de prazo](research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/CICLO_20261230T171026_BRT_v1/EVENTOS_PRAZO.csv). As 29 pendências anteriores continuam abertas. [Situação dos oito confrontos](research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/CICLO_20261230T171026_BRT_v1/SITUACAO_8_CONFRONTOS.csv). Originais ausentes, sem primeira captura real.

@@ -1,5 +1,13 @@
 # Comandos de continuidade — futebol
 
+## Comando vigente de publicação • 30/12/2026
+
+Cole no próprio LV4 Elite depois da análise. A [rotina horária](AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/INTEGRACAO_PREJOGO_20261230_v1/ROTINA_CONFERIDA.json) está ativa na conferência atual. A observação antiga sobre rotina pausada é histórica. Consulte [instruções e retomada](AUDITORIAS/F360-PROSPECTIVO-30D/CAPTURA/PUBLICAR.md).
+
+> F360 PUBLICAR LV4 — Execute agora a publicação da análise que acabou de emitir neste chat. Preserve a fonte integral e as 12 células originais por jogo. Siga CAPTURA/PUBLICAR.md em https://github.com/azevedosouza22/futstats/blob/research/f360-hub-chats-2026-11-21/research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/CAPTURA/PUBLICAR.md . Envie imediatamente à fila https://drive.google.com/drive/folders/1VOhWlLAxgj1ZceiCSfA0I_htDplcC4pM e conclua Drive + Git protegido antes do prazo. Confirme links, horários BRT, versão, hashes e recibos. Se falhar, avise agora e preserve o bruto. Não reconstrua nem admita automaticamente.
+
+Confirmação prévia exige quatro publicações tempestivas. Registrar o início real em separado. A mensagem no chat, sozinha, não congela uma previsão.
+
 ## Captura no ato da emissão • 30/12/2026
 
 O chat de análise deve guardar a fonte da próxima emissão na [fila de originais](https://drive.google.com/drive/folders/1VOhWlLAxgj1ZceiCSfA0I_htDplcC4pM) antes de encerrar a análise. Siga o [procedimento de captura](AUDITORIAS/F360-PROSPECTIVO-30D/CAPTURA/README.md) para publicar fonte e matriz nos dois destinos antes do prazo. Confira as quatro evidências de publicação e os bytes relidos. O acompanhamento horário foi encontrado pausado. O HUB não sincroniza as conversas automaticamente.

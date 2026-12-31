@@ -151,10 +151,10 @@
   "tests_passed": 20,
   "additional_bootstrap_test_passed": true,
   "ultima_execucao": {
-    "run_id": "CICLO_20261230T171026_BRT_v1",
-    "status": "NOVO_EVENTO_DE_VENCIMENTO",
+    "run_id": "INTEGRACAO_PREJOGO_20261230_v1",
+    "status": "INTEGRACAO_TECNICA_AGUARDA_EMISSAO_REAL",
     "dias_contados": 0,
-    "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/CICLO_20261230T171026_BRT_v1/RECIBO.json"
+    "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/INTEGRACAO_PREJOGO_20261230_v1/RECIBO.json"
   },
   "base_posterior_disponivel": {
     "partidas": 6023,
@@ -267,5 +267,22 @@
     "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/BALANCOS/SEMANA_01_20261223_20261229/v1/README.md"
   },
   "pendencias_atuais": 29,
-  "ultimo_estado_alertas": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/CICLO_20261230T171026_BRT_v1/ALERTAS_ESTADO.json"
+  "ultimo_estado_alertas": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/CICLO_20261230T171026_BRT_v1/ALERTAS_ESTADO.json",
+  "integracao_prejogo": {
+    "run_id": "INTEGRACAO_PREJOGO_20261230_v1",
+    "estado": "INTEGRACAO_TECNICA_AGUARDA_EMISSAO_REAL",
+    "comando": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/CAPTURA/PUBLICAR.md",
+    "pasta": "https://drive.google.com/drive/folders/1ktUaQJB36ElizaknydJ7SybyrtJiANHl",
+    "fila": "https://drive.google.com/drive/folders/1VOhWlLAxgj1ZceiCSfA0I_htDplcC4pM",
+    "relatorio": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/INTEGRACAO_PREJOGO_20261230_v1/README.md",
+    "pendencias_individuais": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/INTEGRACAO_PREJOGO_20261230_v1/AUDITORIA_29_PENDENCIAS.csv",
+    "pendencias_abertas": 29,
+    "jogos": 27,
+    "preparacao": 2,
+    "admitidos": 0,
+    "sincronizacao_entre_chats": false,
+    "alertas": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/CAPTURA/alertas.py",
+    "acompanhamento": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/INTEGRACAO_PREJOGO_20261230_v1/ROTINA_CONFERIDA.json",
+    "proxima_acao": "Acionar F360 PUBLICAR LV4 no chat de origem ao emitir. Verificar fonte e matriz em Git e Drive antes do prazo e início real em evento separado."
+  }
 }
