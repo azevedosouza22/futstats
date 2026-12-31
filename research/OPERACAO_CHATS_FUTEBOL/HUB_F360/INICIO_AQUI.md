@@ -76,3 +76,8 @@ Para migrar para um chat novo, basta informar repositório, ref `research/f360-h
 ## Alerta documental de 31/12 às 10h10 BRT
 
 Al Ettifaq × Al Fayha (KnkjrKTa) ultrapassou o prazo 10h10 sem original recebido. Al Kholood × Al Hazem (h0mbtbbC) entrou na janela de 120 minutos para 12h10. Zero snapshots e 30 pendências abertas. Ver [relatório](research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTAS_20261231_1010_v1/README.md) e [Drive](https://drive.google.com/drive/folders/1OjPPj4zlf3wrH3mpQM0WUE830x3QeIXe). Preservar o início efetivo como N/D até prova independente.
+
+
+## Alerta documental de 31/12 às 12h10 BRT
+
+Al Kholood × Al Hazem (h0mbtbbC) ultrapassou o prazo de 12h10 sem original recebido. Al Ittihad × Al Taawoun (SWOA2lFE) entrou na janela de aviso, prazo 14h00. Zero snapshots e 31 pendências. Ver [relatório](research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTAS_20261231_1210_v1/README.md) e [Drive](https://drive.google.com/drive/folders/1oyc6-axltw2sj1NLPN8pl_Y6oO2EAqGP). Inícios efetivos N/D.

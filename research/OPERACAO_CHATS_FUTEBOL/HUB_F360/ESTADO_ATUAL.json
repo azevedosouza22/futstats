@@ -1492,24 +1492,24 @@
       "2026-12-30T16:30:00-03:00",
       "2026-12-30T17:15:00-03:00"
     ],
-    "estado": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTAS_20261231_1010_v1/ALERTAS_ESTADO.json",
+    "estado": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTAS_20261231_1210_v1/ALERTAS_ESTADO.json",
     "captura_dupla_real": "PENDENTE DOCUMENTAL",
-    "prazos_vencidos": 9,
+    "prazos_vencidos": 10,
     "ultimo_aviso": {
+      "jogo": "Al Ittihad × Al Taawoun",
+      "id_partida": "SWOA2lFE",
+      "prazo": "2026-12-31T14:00:00-03:00",
+      "status": "ORIGINAL_AUSENTE_ATE_120MIN",
+      "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTAS_20261231_1210_v1/RELATORIO.json"
+    },
+    "ultimo_vencimento": {
       "jogo": "Al Kholood × Al Hazem",
       "id_partida": "h0mbtbbC",
       "prazo": "2026-12-31T12:10:00-03:00",
-      "status": "ORIGINAL_AUSENTE_ATE_120MIN",
-      "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTAS_20261231_1010_v1/RELATORIO.json"
-    },
-    "ultimo_vencimento": {
-      "jogo": "Al Ettifaq × Al Fayha",
-      "id_partida": "KnkjrKTa",
-      "prazo": "2026-12-31T10:10:00-03:00",
       "inicio_efetivo": "N/D",
-      "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTAS_20261231_1010_v1/RELATORIO.json"
+      "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTAS_20261231_1210_v1/RELATORIO.json"
     },
-    "pendencias_abertas": 30
+    "pendencias_abertas": 31
   },
   "integracao_prejogo": {
     "run_id": "INTEGRACAO_PREJOGO_20261230_v1",

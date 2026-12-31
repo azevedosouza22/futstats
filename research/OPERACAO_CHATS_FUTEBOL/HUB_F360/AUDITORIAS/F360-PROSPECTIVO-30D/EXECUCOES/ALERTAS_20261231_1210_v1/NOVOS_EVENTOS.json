@@ -1,0 +1,24 @@
+[
+  {
+    "chave": "CAPTURA-20261231-h0mbtbbC",
+    "anterior": "ORIGINAL_AUSENTE_ATE_120MIN",
+    "estado": "PRAZO_ORIGINAL_ULTRAPASSADO",
+    "jogo": "Al Kholood × Al Hazem",
+    "id_partida": "h0mbtbbC",
+    "prazo_brt": "2026-12-31T12:10:00-03:00",
+    "observado_brt": "2026-12-31T12:12:34.154246-03:00",
+    "evidencia": "Ref 76beb6ea7bdd5dcd8196bb3a61a91cd9a4df2760 relida. Fila apenas com instrução. PREJOGO e índice sem snapshots. Busca Drive e contexto acessível sem novo original integral. Quinze fontes oficiais consultadas sem certificar cobertura diária integral. Prazos sauditas reconferidos. Conversas inacessíveis não são prova de ausência.",
+    "acao": "Preservar pendência. Conferir eventual prova contemporânea."
+  },
+  {
+    "chave": "CAPTURA-20261231-SWOA2lFE",
+    "anterior": null,
+    "estado": "ORIGINAL_AUSENTE_ATE_120MIN",
+    "jogo": "Al Ittihad × Al Taawoun",
+    "id_partida": "SWOA2lFE",
+    "prazo_brt": "2026-12-31T14:00:00-03:00",
+    "observado_brt": "2026-12-31T12:12:34.154246-03:00",
+    "evidencia": "Ref 76beb6ea7bdd5dcd8196bb3a61a91cd9a4df2760 relida. Fila apenas com instrução. PREJOGO e índice sem snapshots. Busca Drive e contexto acessível sem novo original integral. Quinze fontes oficiais consultadas sem certificar cobertura diária integral. Prazos sauditas reconferidos. Conversas inacessíveis não são prova de ausência.",
+    "acao": "Executar F360 PUBLICAR LV4 no chat de origem imediatamente."
+  }
+]
