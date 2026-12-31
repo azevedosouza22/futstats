@@ -1,0 +1,10 @@
+{
+  "testes_captura_aprovados": 30,
+  "base6023_aprovada": true,
+  "base6036_aprovada": true,
+  "normalizador_restaurado": true,
+  "alias6036_somente_hash_exato": true,
+  "scripts_protegidos_alterados": false,
+  "matriz_sintetica_publicada": false,
+  "previsao_gerada": false
+}

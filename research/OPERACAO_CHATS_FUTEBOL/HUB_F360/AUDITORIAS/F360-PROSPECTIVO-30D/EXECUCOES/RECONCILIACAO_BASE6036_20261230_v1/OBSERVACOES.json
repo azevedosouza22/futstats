@@ -1,0 +1,13 @@
+{
+  "consulta_completa": true,
+  "evidencia_consulta": "Ref e8f989b9ee3522f0b89186acd03f05d1c00ca604, fila e PREJOGO conferidos. Nenhuma nova emissão original nos canais acessíveis. Novo fechamento documental de 29/30 não é snapshot. Prazos sauditas confirmados.",
+  "infra": [
+    {
+      "canal": "BASE_CANDIDATA_1edb0868",
+      "estado": "NORMALIZADO",
+      "evidencia": "Adaptador documental emissor.py passou pelas bases de hashes 4d0528cd15c5edfade2953cb2a238ca69d9c286209d9c4a80544aa66c5561471 e 1edb0868bebf2d6acbe185af5bbb4b581c30dcea3f6d933ec80bde0e25db3c89. 30 testes aprovados e normalizador restaurado. Código original protegido inalterado.",
+      "acao": "Usar somente a base exata comprovada pelo emissor. Candidata 6036 continua fora da coorte até emissão original e demais gates."
+    }
+  ],
+  "jogos": {}
+}

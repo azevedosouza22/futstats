@@ -1,0 +1,24 @@
+[
+  {
+    "chave": "INFRA-BASE_CANDIDATA_1edb0868",
+    "anterior": null,
+    "estado": "FALHA_BASE",
+    "jogo": "Serviço BASE_CANDIDATA_1edb0868",
+    "id_partida": "N/D",
+    "prazo_brt": "N/D",
+    "observado_brt": "2026-12-30T23:15:43.870171-03:00",
+    "evidencia": "https://drive.google.com/file/d/1w3fTye_bOtgnfmwoa3dgyuzn-fp3M63Z/view ; SHA256 1edb0868bebf2d6acbe185af5bbb4b581c30dcea3f6d933ec80bde0e25db3c89 ; erro reproduzido Liga não mapeada: süper lig 2026/27",
+    "acao": "Registrar candidata sem promoção. Demonstrar base exata ao emitir e conferir compatibilidade do adaptador documental, sem alterar scripts protegidos nem substituir a base."
+  },
+  {
+    "chave": "INFRA-BASE_CANDIDATA_1edb0868",
+    "anterior": "FALHA_BASE",
+    "estado": "NORMALIZADO",
+    "jogo": "Serviço BASE_CANDIDATA_1edb0868",
+    "id_partida": "N/D",
+    "prazo_brt": "N/D",
+    "observado_brt": "2026-12-30T23:17:49.152917-03:00",
+    "evidencia": "Adaptador documental emissor.py passou pelas bases de hashes 4d0528cd15c5edfade2953cb2a238ca69d9c286209d9c4a80544aa66c5561471 e 1edb0868bebf2d6acbe185af5bbb4b581c30dcea3f6d933ec80bde0e25db3c89. 30 testes aprovados e normalizador restaurado. Código original protegido inalterado.",
+    "acao": "Usar somente a base exata comprovada pelo emissor. Candidata 6036 continua fora da coorte até emissão original e demais gates."
+  }
+]

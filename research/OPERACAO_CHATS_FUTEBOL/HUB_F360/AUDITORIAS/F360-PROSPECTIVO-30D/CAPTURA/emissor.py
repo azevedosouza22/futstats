@@ -11,6 +11,7 @@ import captura as cap
 from captura import p, exigir, ler, objeto, gravar
 
 BASE6023 = '4d0528cd15c5edfade2953cb2a238ca69d9c286209d9c4a80544aa66c5561471'
+BASE6036 = '1edb0868bebf2d6acbe185af5bbb4b581c30dcea3f6d933ec80bde0e25db3c89'
 PADRAO = cap.RAIZ/'CONTROLE_AGENDA.csv'
 PROTECAO = {'PROTOCOLO_PROSPECTIVO.md':'7935a874fca8e473aae0885f07a076ee09f496644dbe775bdcf2a1871aa7cff5',
             'REGISTRO_PREDECLARACAO.json':'c3e2aa35da16d97269ebf692f36a36e5f02077bf917ca0f48c6ca8809dc3b70f',
@@ -27,7 +28,7 @@ def grafia_documental(base):
         if s == 'Süper Lig 2026/27':
             return original('Super Lig Turquia 2026/27')
         return original(s)
-    alias = p.sha(ler(base)) == BASE6023
+    alias = p.sha(ler(base)) in (BASE6023, BASE6036)
     try:
         if alias:
             p.normalize_league = nome
@@ -46,7 +47,8 @@ def validar_base(base,x):
     exigir(info['rows']==x['base_partidas'] and info['last_date']==x['base_ultima_data'],
            'Tamanho ou corte da base divergente')
     return {'sha256':info['sha256'],'linhas':info['rows'],'colunas':info['columns'],
-            'ultima_data':info['last_date'],'alias_documental_6023':alias}
+            'ultima_data':info['last_date'],'alias_documental_6023':alias and p.sha(ler(base)) == BASE6023,
+            'alias_documental_aplicado':alias}
 
 def checar(x,bruto,base,agenda,agora):
     exigir(x.get('emissao_integral_conferida') is True and
@@ -143,7 +145,8 @@ def conferir(pasta,provas,base,agenda=PADRAO,inicio=None):
         exigir(pr['drive'].get('pasta_verificada') is True,'Pasta Drive não confirmada')
     with grafia_documental(base) as alias:
         estado=cap.conferir(pasta,provas,base,agenda,inicio)
-    return dict(estado=estado,alias_documental_6023=alias,admissao_automatica=False,
+    return dict(estado=estado,alias_documental_6023=alias and p.sha(ler(base)) == BASE6023,
+                alias_documental_aplicado=alias,admissao_automatica=False,
                 recibo_sha256=p.sha(ler(pasta/'recibo.json')))
 
 def executar():

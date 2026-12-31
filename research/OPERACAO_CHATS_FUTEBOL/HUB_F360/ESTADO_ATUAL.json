@@ -1304,10 +1304,10 @@
     "schedule_at_creation": "ATIVA_CONFIRMADA;HOURLY_COHORT+7DAILY_TAIL"
   },
   "prospectivo_ultima_execucao": {
-    "run_id": "INTEGRACAO_PREJOGO_20261230_v1",
-    "status": "INTEGRACAO_TECNICA_AGUARDA_EMISSAO_REAL",
+    "run_id": "RECONCILIACAO_BASE6036_20261230_v1",
+    "status": "RECONCILIACAO_DOCUMENTAL_SEM_NOVA_CAPTURA",
     "dias_contados": 0,
-    "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/INTEGRACAO_PREJOGO_20261230_v1/RECIBO.json"
+    "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/RECONCILIACAO_BASE6036_20261230_v1/RECONCILIACAO.json"
   },
   "latest_postgame_21dec": {
     "status": "ESTATISTICAS_COMPLETAS;DOCUMENTAL_CONDICIONADO_COM_LACUNAS_MATERIAIS",
@@ -1511,5 +1511,16 @@
     "alertas": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/CAPTURA/alertas.py",
     "acompanhamento": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/INTEGRACAO_PREJOGO_20261230_v1/ROTINA_CONFERIDA.json",
     "proxima_acao": "Acionar F360 PUBLICAR LV4 no chat de origem ao emitir. Verificar fonte e matriz em Git e Drive antes do prazo e início real em evento separado."
+  },
+  "base_documental_6036_disponivel": {
+    "run_id": "RECONCILIACAO_BASE6036_20261230_v1",
+    "status": "CANDIDATA_DOCUMENTAL_RECONCILIADA_SEM_PROMOCAO",
+    "partidas": 6036,
+    "sha256": "1edb0868bebf2d6acbe185af5bbb4b581c30dcea3f6d933ec80bde0e25db3c89",
+    "drive_url": "https://drive.google.com/file/d/1w3fTye_bOtgnfmwoa3dgyuzn-fp3M63Z/view",
+    "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/RECONCILIACAO_BASE6036_20261230_v1/RECONCILIACAO.json",
+    "pasta": "https://drive.google.com/drive/folders/1lfvwBbHreB579ESdAG1-nIM2_UChZDWh",
+    "compativel_capturador_atual": true,
+    "uso_na_coorte": false
   }
 }
