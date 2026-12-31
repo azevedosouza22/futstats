@@ -151,10 +151,10 @@
   "tests_passed": 20,
   "additional_bootstrap_test_passed": true,
   "ultima_execucao": {
-    "run_id": "F360-FECHAMENTO-20261230-PARCIAL-V1",
-    "status": "PARCIAL_LACUNA_CONFIRMACAO_AGENDA",
+    "run_id": "ALERTA_20261231_KnkjrKTa_120MIN_v1",
+    "status": "ORIGINAL_AUSENTE_ATE_120MIN",
     "dias_contados": 0,
-    "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/FECHAMENTOS/20261230/v1/RELATORIO.json"
+    "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20261231_KnkjrKTa_120MIN_v1/RELATORIO.json"
   },
   "base_posterior_disponivel": {
     "partidas": 6023,
@@ -268,7 +268,7 @@
     "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/BALANCOS/SEMANA_01_20261223_20261229/v1/README.md"
   },
   "pendencias_atuais": 29,
-  "ultimo_estado_alertas": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/RECONCILIACAO_BASE6036_20261230_v1/ALERTAS_ESTADO.json",
+  "ultimo_estado_alertas": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20261231_KnkjrKTa_120MIN_v1/ALERTAS_ESTADO.json",
   "integracao_prejogo": {
     "run_id": "INTEGRACAO_PREJOGO_20261230_v1",
     "estado": "INTEGRACAO_TECNICA_AGUARDA_EMISSAO_REAL",

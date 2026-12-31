@@ -1,5 +1,9 @@
 # FUTSTATS FUTEBOL — HUB DE CONTINUIDADE F360
 
+## Original pendente • prazo de 31/12 às 10h10 BRT
+
+Al Ettifaq × Al Fayha, ID KnkjrKTa, entrou na janela de aviso de duas horas sem original recebido. [Aviso e retomada](AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20261231_KnkjrKTa_120MIN_v1/README.md). Acionar F360 PUBLICAR LV4 no chat de origem. Preservar o bruto e concluir a conferência dos dois destinos antes do prazo.
+
 ## Fechamento prospectivo de 30/12
 
 [Fechamento parcial](AUDITORIAS/F360-PROSPECTIVO-30D/FECHAMENTOS/20261230/v1/README.md) com oito confrontos mínimos, zero snapshots e 29 pendências acumuladas. O acumulado até 30/12 registra oito datas com lacunas e zero dias integralmente acompanhados. A base congelada segue com 6.013 partidas.

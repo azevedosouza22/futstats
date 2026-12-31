@@ -1304,10 +1304,10 @@
     "schedule_at_creation": "ATIVA_CONFIRMADA;HOURLY_COHORT+7DAILY_TAIL"
   },
   "prospectivo_ultima_execucao": {
-    "run_id": "F360-FECHAMENTO-20261230-PARCIAL-V1",
-    "status": "PARCIAL_LACUNA_CONFIRMACAO_AGENDA",
+    "run_id": "ALERTA_20261231_KnkjrKTa_120MIN_v1",
+    "status": "ORIGINAL_AUSENTE_ATE_120MIN",
     "dias_contados": 0,
-    "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/FECHAMENTOS/20261230/v1/RELATORIO.json"
+    "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20261231_KnkjrKTa_120MIN_v1/RELATORIO.json"
   },
   "latest_postgame_21dec": {
     "status": "ESTATISTICAS_COMPLETAS;DOCUMENTAL_CONDICIONADO_COM_LACUNAS_MATERIAIS",
@@ -1492,9 +1492,16 @@
       "2026-12-30T16:30:00-03:00",
       "2026-12-30T17:15:00-03:00"
     ],
-    "estado": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/CICLO_20261230T171026_BRT_v1/ALERTAS_ESTADO.json",
+    "estado": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20261231_KnkjrKTa_120MIN_v1/ALERTAS_ESTADO.json",
     "captura_dupla_real": "PENDENTE DOCUMENTAL",
-    "prazos_vencidos": 8
+    "prazos_vencidos": 8,
+    "ultimo_aviso": {
+      "jogo": "Al Ettifaq × Al Fayha",
+      "id_partida": "KnkjrKTa",
+      "prazo": "2026-12-31T10:10:00-03:00",
+      "status": "ORIGINAL_AUSENTE_ATE_120MIN",
+      "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20261231_KnkjrKTa_120MIN_v1/RELATORIO.json"
+    }
   },
   "integracao_prejogo": {
     "run_id": "INTEGRACAO_PREJOGO_20261230_v1",
