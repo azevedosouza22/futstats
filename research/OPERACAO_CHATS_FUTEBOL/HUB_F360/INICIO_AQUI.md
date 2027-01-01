@@ -96,3 +96,8 @@ Quatro jogos com IDs confirmados e alertas preparados. Abha × Al Fateh 09h50; N
 ## Fechamento prospectivo parcial de 31/12/2026
 
 Três confrontos mínimos identificados, nenhuma matriz homologada e 32 pendências acumuladas. Nove datas registradas de 23 a 31/12, todas com lacunas. Zero dias acompanhados integralmente. Taxas e IC N/D. [Relatório](research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/FECHAMENTOS/20261231/v1/README.md) · [Drive](https://drive.google.com/drive/folders/17XHxh5abXULo3TGfwv_SSkaaIIus5yeF). Agenda de 01/01 preservada.
+
+
+## Aviso pré-jogo de 01/01/2027
+
+Abha × Al Fateh (MZTNdJrg) entrou na janela de 120 min sem original integral acessível; prazo 09h50 BRT. Zero snapshots e 32 pendências preservadas. [Relatório](research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20270101_MZTNdJrg_120MIN_v1/README.md) · [Drive](https://drive.google.com/drive/folders/1E19oGi6oZBDwleOumJb_EsASuTLto6YT). Executar F360 PUBLICAR LV4 no chat de origem. Sem admissão automática.
