@@ -151,10 +151,10 @@
   "tests_passed": 20,
   "additional_bootstrap_test_passed": true,
   "ultima_execucao": {
-    "run_id": "ALERTA_20261231_SWOA2lFE_VENCIDO_v1",
-    "status": "PRAZO_ORIGINAL_ULTRAPASSADO",
+    "run_id": "AGENDA_20270101_PREPARACAO_20261231_v1",
+    "status": "AGENDA_FUTURA_PREPARADA_PARCIAL",
     "dias_contados": 0,
-    "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20261231_SWOA2lFE_VENCIDO_v1/RELATORIO.json"
+    "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/AGENDA_20270101_PREPARACAO_20261231_v1/RELATORIO.json"
   },
   "base_posterior_disponivel": {
     "partidas": 6023,
@@ -296,5 +296,12 @@
     "pasta": "https://drive.google.com/drive/folders/1lfvwBbHreB579ESdAG1-nIM2_UChZDWh",
     "compativel_capturador_atual": true,
     "uso_na_coorte": false
+  },
+  "proxima_agenda_20270101": {
+    "id": "AGENDA_20270101_PREPARACAO_20261231_v1",
+    "confrontos": 4,
+    "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/AGENDA_20270101_PREPARACAO_20261231_v1/AGENDA_01JAN.json",
+    "pasta_drive": "https://drive.google.com/drive/folders/1DWwA7LykD-Y25BeP5xFGybIzu61dReaS",
+    "completa": false
   }
 }

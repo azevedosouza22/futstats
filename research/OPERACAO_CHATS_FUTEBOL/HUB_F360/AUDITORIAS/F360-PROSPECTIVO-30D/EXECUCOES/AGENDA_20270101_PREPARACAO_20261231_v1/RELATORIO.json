@@ -1,0 +1,22 @@
+{
+  "id": "AGENDA_20270101_PREPARACAO_20261231_v1",
+  "ref_lida": "88dd6b47f0480ae585a2c67c7ac20fe819d781ea",
+  "conferido_em": "2026-12-31T22:14:11.286353-03:00",
+  "status": "AGENDA_FUTURA_PREPARADA_PARCIAL",
+  "novos_confrontos": 4,
+  "data_jogos": "2027-01-01",
+  "novos_alertas": 0,
+  "originais_na_fila": 0,
+  "novos_snapshots": 0,
+  "apuracoes": 0,
+  "admissoes": 0,
+  "pendencias_abertas": 32,
+  "dias_adicionais_contados": 0,
+  "base_congelada": 6013,
+  "base_documental_preservada": 6023,
+  "base_candidata_preservada": 6036,
+  "egito_segregado": true,
+  "recencia_bloqueada": true,
+  "pasta_drive": "https://drive.google.com/drive/folders/1DWwA7LykD-Y25BeP5xFGybIzu61dReaS",
+  "retomada": "F360 RETOMAR CAPTURA. Reler fila e ref. Usar quatro novos IDs da agenda. Priorizar emissão real original antes dos respectivos prazos. Alertar na primeira execução a até 120 minutos, sem duplicar estado. Sem reconstrução nem admissão automática. Comprovar início efetivo em separado."
+}

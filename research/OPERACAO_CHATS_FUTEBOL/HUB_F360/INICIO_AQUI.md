@@ -86,3 +86,8 @@ Al Kholood × Al Hazem (h0mbtbbC) ultrapassou o prazo de 12h10 sem original rece
 ## Vencimento documental de 31/12 às 14h00 BRT
 
 Al Ittihad × Al Taawoun (SWOA2lFE) ultrapassou o prazo sem original recebido. Início efetivo N/D. Zero snapshots e 32 pendências. Ver [relatório](research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20261231_SWOA2lFE_VENCIDO_v1/README.md) e [Drive](https://drive.google.com/drive/folders/1_elivyaEr14QHFBhMEiCI6aS3xTcOa8a). Os três vencimentos de hoje permanecem fora do denominador.
+
+
+## Agenda prospectiva preparada para 01/01/2027
+
+Quatro jogos com IDs confirmados e alertas preparados. Abha × Al Fateh 09h50; NEOM × Al Ahli 11h00; Al Nassr × Al Hilal 13h30; Leeds × Everton 17h00, todos BRT. Nenhuma matriz recebida. Ver [agenda](research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/AGENDA_20270101_PREPARACAO_20261231_v1/AGENDA_01JAN.json) e [Drive](https://drive.google.com/drive/folders/1DWwA7LykD-Y25BeP5xFGybIzu61dReaS). Cobertura parcial, sem dia sem jogos presumido.
