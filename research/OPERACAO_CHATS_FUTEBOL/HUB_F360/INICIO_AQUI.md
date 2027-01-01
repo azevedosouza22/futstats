@@ -121,3 +121,8 @@ NEOM × Al Ahli (CMorptam) ultrapassou o prazo de 11h00 BRT sem original. PENDEN
 ## Aviso Al Nassr × Al Hilal de 01/01/2027
 
 Al Nassr × Al Hilal (lMVFbuEt) entrou na janela de 120 minutos sem original integral acessível. Prazo atual 13h30 BRT; original 14h30 preservado. Início efetivo N/D. Zero snapshots e 34 pendências. [Relatório](research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20270101_lMVFbuEt_120MIN_v1/README.md) · [Drive](https://drive.google.com/drive/folders/1FkO9TZ_rJvFshUtw56NpjSPZ2NLFhIeQ). Executar F360 PUBLICAR LV4 no chat de origem antes do prazo. Sem admissão automática.
+
+
+## Vencimento documental de Al Nassr em 01/01/2027
+
+Al Nassr × Al Hilal (lMVFbuEt) ultrapassou o prazo atual de 13h30 BRT sem original. Horário original de 14h30 preservado com antecipação oficial. PENDENTE DOCUMENTAL; início efetivo N/D. Zero snapshots e 35 pendências. [Relatório](research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20270101_lMVFbuEt_VENCIDO_v1/README.md) · [Drive](https://drive.google.com/drive/folders/15rvT9XTcPnXz_Lu8Fsxsj7EMq6fOk8IY). Sem admissão retroativa.

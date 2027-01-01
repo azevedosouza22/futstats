@@ -1304,13 +1304,13 @@
     "schedule_at_creation": "ATIVA_CONFIRMADA;HOURLY_COHORT+7DAILY_TAIL"
   },
   "prospectivo_ultima_execucao": {
-    "run_id": "ALERTA_20270101_lMVFbuEt_120MIN_v1",
-    "status": "ORIGINAL_AUSENTE_ATE_120MIN",
+    "run_id": "ALERTA_20270101_lMVFbuEt_VENCIDO_v1",
+    "status": "PRAZO_ORIGINAL_ULTRAPASSADO",
     "dias_contados": 0,
     "novos_snapshots": 0,
     "jogos_apurados": 0,
-    "pendencias": 34,
-    "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20270101_lMVFbuEt_120MIN_v1/RELATORIO.json"
+    "pendencias": 35,
+    "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20270101_lMVFbuEt_VENCIDO_v1/RELATORIO.json"
   },
   "latest_postgame_21dec": {
     "status": "ESTATISTICAS_COMPLETAS;DOCUMENTAL_CONDICIONADO_COM_LACUNAS_MATERIAIS",
@@ -1495,28 +1495,29 @@
       "2026-12-30T16:30:00-03:00",
       "2026-12-30T17:15:00-03:00"
     ],
-    "estado": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20270101_lMVFbuEt_120MIN_v1/ALERTAS_ESTADO.json",
+    "estado": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20270101_lMVFbuEt_VENCIDO_v1/ALERTAS_ESTADO.json",
     "captura_dupla_real": "PENDENTE DOCUMENTAL",
-    "prazos_vencidos": 13,
+    "prazos_vencidos": 14,
     "ultimo_aviso": {
       "jogo": "Al Nassr × Al Hilal",
       "id_partida": "lMVFbuEt",
       "prazo_brt": "2027-01-01T13:30:00-03:00",
       "inicio_original_brt": "2027-01-01T14:30:00-03:00",
-      "status": "ORIGINAL_AUSENTE_ATE_120MIN",
-      "observado_brt": "2027-01-01T12:12:14.070146-03:00",
-      "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20270101_lMVFbuEt_120MIN_v1/RELATORIO.json",
-      "pasta_drive": "https://drive.google.com/drive/folders/1FkO9TZ_rJvFshUtw56NpjSPZ2NLFhIeQ"
+      "status": "PRAZO_ORIGINAL_ULTRAPASSADO",
+      "observado_brt": "2027-01-01T14:12:16.058049-03:00",
+      "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20270101_lMVFbuEt_VENCIDO_v1/RELATORIO.json",
+      "pasta_drive": "https://drive.google.com/drive/folders/15rvT9XTcPnXz_Lu8Fsxsj7EMq6fOk8IY"
     },
     "ultimo_vencimento": {
-      "jogo": "NEOM × Al Ahli",
-      "id_partida": "CMorptam",
-      "prazo": "2027-01-01T11:00:00-03:00",
+      "jogo": "Al Nassr × Al Hilal",
+      "id_partida": "lMVFbuEt",
+      "prazo": "2027-01-01T13:30:00-03:00",
+      "inicio_original": "2027-01-01T14:30:00-03:00",
       "inicio_efetivo": "N/D",
-      "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20270101_CMorptam_VENCIDO_v1/RELATORIO.json"
+      "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20270101_lMVFbuEt_VENCIDO_v1/RELATORIO.json"
     },
-    "pendencias_abertas": 34,
-    "avisos_120min_ativos": 1,
+    "pendencias_abertas": 35,
+    "avisos_120min_ativos": 0,
     "falhas_acesso": {
       "AGENDA_TFF": {
         "estado": "NORMALIZADO",
