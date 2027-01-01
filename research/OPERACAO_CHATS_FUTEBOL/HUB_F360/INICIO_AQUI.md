@@ -126,3 +126,8 @@ Al Nassr × Al Hilal (lMVFbuEt) entrou na janela de 120 minutos sem original int
 ## Vencimento documental de Al Nassr em 01/01/2027
 
 Al Nassr × Al Hilal (lMVFbuEt) ultrapassou o prazo atual de 13h30 BRT sem original. Horário original de 14h30 preservado com antecipação oficial. PENDENTE DOCUMENTAL; início efetivo N/D. Zero snapshots e 35 pendências. [Relatório](research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20270101_lMVFbuEt_VENCIDO_v1/README.md) · [Drive](https://drive.google.com/drive/folders/15rvT9XTcPnXz_Lu8Fsxsj7EMq6fOk8IY). Sem admissão retroativa.
+
+
+## Aviso Leeds × Everton de 01/01/2027
+
+Leeds × Everton (EVuRHc6j) entrou na janela de 120 minutos sem original integral acessível. Prazo 17h00 BRT. Início efetivo N/D. Zero snapshots e 35 pendências. [Relatório](research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20270101_EVuRHc6j_120MIN_v1/README.md) · [Drive](https://drive.google.com/drive/folders/1_8ZTvAgp52TTmE111YBFhVHPZfdJT51c). Executar F360 PUBLICAR LV4 no chat de origem antes do prazo. Sem admissão automática.
