@@ -101,3 +101,8 @@ Três confrontos mínimos identificados, nenhuma matriz homologada e 32 pendênc
 ## Aviso pré-jogo de 01/01/2027
 
 Abha × Al Fateh (MZTNdJrg) entrou na janela de 120 min sem original integral acessível; prazo 09h50 BRT. Zero snapshots e 32 pendências preservadas. [Relatório](research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20270101_MZTNdJrg_120MIN_v1/README.md) · [Drive](https://drive.google.com/drive/folders/1E19oGi6oZBDwleOumJb_EsASuTLto6YT). Executar F360 PUBLICAR LV4 no chat de origem. Sem admissão automática.
+
+
+## Aviso NEOM e falha de agenda em 01/01/2027
+
+NEOM × Al Ahli (CMorptam) entrou na janela de 120 minutos sem original integral acessível; prazo 11h00 BRT. Fonte TFF inacessível em duas tentativas; manter lacuna. Aviso anterior de Abha preservado sem repetição. Zero snapshots e 32 pendências preservadas. [Relatório](research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20270101_CMorptam_120MIN_v1/README.md) · [Drive](https://drive.google.com/drive/folders/1E42PMn4h4eBXfpxrEX9Q2f77FK3Z5VAu). Executar F360 PUBLICAR LV4 no chat de origem. Sem admissão automática.

@@ -1304,13 +1304,13 @@
     "schedule_at_creation": "ATIVA_CONFIRMADA;HOURLY_COHORT+7DAILY_TAIL"
   },
   "prospectivo_ultima_execucao": {
-    "run_id": "ALERTA_20270101_MZTNdJrg_120MIN_v1",
-    "status": "ORIGINAL_AUSENTE_ATE_120MIN",
+    "run_id": "ALERTA_20270101_CMorptam_120MIN_v1",
+    "status": "ALERTA_PREJOGO_E_FALHA_AGENDA",
     "dias_contados": 0,
     "novos_snapshots": 0,
     "jogos_apurados": 0,
     "pendencias": 32,
-    "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20270101_MZTNdJrg_120MIN_v1/RELATORIO.json"
+    "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20270101_CMorptam_120MIN_v1/RELATORIO.json"
   },
   "latest_postgame_21dec": {
     "status": "ESTATISTICAS_COMPLETAS;DOCUMENTAL_CONDICIONADO_COM_LACUNAS_MATERIAIS",
@@ -1495,17 +1495,17 @@
       "2026-12-30T16:30:00-03:00",
       "2026-12-30T17:15:00-03:00"
     ],
-    "estado": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20270101_MZTNdJrg_120MIN_v1/ALERTAS_ESTADO.json",
+    "estado": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20270101_CMorptam_120MIN_v1/ALERTAS_ESTADO.json",
     "captura_dupla_real": "PENDENTE DOCUMENTAL",
     "prazos_vencidos": 11,
     "ultimo_aviso": {
-      "jogo": "Abha × Al Fateh",
-      "id_partida": "MZTNdJrg",
-      "prazo_brt": "2027-01-01T09:50:00-03:00",
+      "jogo": "NEOM × Al Ahli",
+      "id_partida": "CMorptam",
+      "prazo_brt": "2027-01-01T11:00:00-03:00",
       "status": "ORIGINAL_AUSENTE_ATE_120MIN",
-      "observado_brt": "2027-01-01T08:12:16.972156-03:00",
-      "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20270101_MZTNdJrg_120MIN_v1/RELATORIO.json",
-      "pasta_drive": "https://drive.google.com/drive/folders/1E19oGi6oZBDwleOumJb_EsASuTLto6YT"
+      "observado_brt": "2027-01-01T09:13:15.895521-03:00",
+      "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20270101_CMorptam_120MIN_v1/RELATORIO.json",
+      "pasta_drive": "https://drive.google.com/drive/folders/1E42PMn4h4eBXfpxrEX9Q2f77FK3Z5VAu"
     },
     "ultimo_vencimento": {
       "jogo": "Al Ittihad × Al Taawoun",
@@ -1515,7 +1515,15 @@
       "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20261231_SWOA2lFE_VENCIDO_v1/RELATORIO.json"
     },
     "pendencias_abertas": 32,
-    "avisos_120min_ativos": 1
+    "avisos_120min_ativos": 2,
+    "falhas_acesso": {
+      "AGENDA_TFF": {
+        "estado": "FALHA_AGENDA",
+        "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20270101_CMorptam_120MIN_v1/FONTES/TFF_RETENTATIVA.json",
+        "acao": "Retentar fonte oficial no próximo ciclo. Sem inferir dia sem jogos.",
+        "observado_brt": "2027-01-01T09:13:15.895521-03:00"
+      }
+    }
   },
   "integracao_prejogo": {
     "run_id": "INTEGRACAO_PREJOGO_20261230_v1",

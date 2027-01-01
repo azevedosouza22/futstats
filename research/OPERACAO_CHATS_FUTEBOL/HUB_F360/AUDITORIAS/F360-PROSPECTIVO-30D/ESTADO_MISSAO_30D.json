@@ -151,13 +151,13 @@
   "tests_passed": 20,
   "additional_bootstrap_test_passed": true,
   "ultima_execucao": {
-    "run_id": "ALERTA_20270101_MZTNdJrg_120MIN_v1",
-    "status": "ORIGINAL_AUSENTE_ATE_120MIN",
+    "run_id": "ALERTA_20270101_CMorptam_120MIN_v1",
+    "status": "ALERTA_PREJOGO_E_FALHA_AGENDA",
     "dias_contados": 0,
     "novos_snapshots": 0,
     "jogos_apurados": 0,
     "pendencias": 32,
-    "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20270101_MZTNdJrg_120MIN_v1/RELATORIO.json"
+    "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20270101_CMorptam_120MIN_v1/RELATORIO.json"
   },
   "base_posterior_disponivel": {
     "partidas": 6023,
@@ -271,7 +271,7 @@
     "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/BALANCOS/SEMANA_01_20261223_20261229/v1/README.md"
   },
   "pendencias_atuais": 32,
-  "ultimo_estado_alertas": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20270101_MZTNdJrg_120MIN_v1/ALERTAS_ESTADO.json",
+  "ultimo_estado_alertas": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20270101_CMorptam_120MIN_v1/ALERTAS_ESTADO.json",
   "integracao_prejogo": {
     "run_id": "INTEGRACAO_PREJOGO_20261230_v1",
     "estado": "INTEGRACAO_TECNICA_AGUARDA_EMISSAO_REAL",
@@ -308,12 +308,20 @@
     "completa": false
   },
   "ultimo_aviso_captura": {
-    "jogo": "Abha × Al Fateh",
-    "id_partida": "MZTNdJrg",
-    "prazo_brt": "2027-01-01T09:50:00-03:00",
+    "jogo": "NEOM × Al Ahli",
+    "id_partida": "CMorptam",
+    "prazo_brt": "2027-01-01T11:00:00-03:00",
     "status": "ORIGINAL_AUSENTE_ATE_120MIN",
-    "observado_brt": "2027-01-01T08:12:16.972156-03:00",
-    "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20270101_MZTNdJrg_120MIN_v1/RELATORIO.json",
-    "pasta_drive": "https://drive.google.com/drive/folders/1E19oGi6oZBDwleOumJb_EsASuTLto6YT"
+    "observado_brt": "2027-01-01T09:13:15.895521-03:00",
+    "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20270101_CMorptam_120MIN_v1/RELATORIO.json",
+    "pasta_drive": "https://drive.google.com/drive/folders/1E42PMn4h4eBXfpxrEX9Q2f77FK3Z5VAu"
+  },
+  "falhas_acesso_atuais": {
+    "AGENDA_TFF": {
+      "estado": "FALHA_AGENDA",
+      "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20270101_CMorptam_120MIN_v1/FONTES/TFF_RETENTATIVA.json",
+      "acao": "Retentar fonte oficial no próximo ciclo. Sem inferir dia sem jogos.",
+      "observado_brt": "2027-01-01T09:13:15.895521-03:00"
+    }
   }
 }
