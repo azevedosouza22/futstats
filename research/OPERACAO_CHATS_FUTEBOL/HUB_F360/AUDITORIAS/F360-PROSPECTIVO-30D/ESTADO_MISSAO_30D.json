@@ -151,10 +151,11 @@
   "tests_passed": 20,
   "additional_bootstrap_test_passed": true,
   "ultima_execucao": {
-    "run_id": "AGENDA_20270101_PREPARACAO_20261231_v1",
-    "status": "AGENDA_FUTURA_PREPARADA_PARCIAL",
+    "run_id": "F360-FECHAMENTO-20261231-PARCIAL-V1",
+    "status": "PARCIAL_LACUNA_CONFIRMACAO_AGENDA",
     "dias_contados": 0,
-    "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/AGENDA_20270101_PREPARACAO_20261231_v1/RELATORIO.json"
+    "datas_calendario_registradas_neste_ciclo": 1,
+    "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/FECHAMENTOS/20261231/v1/RELATORIO.json"
   },
   "base_posterior_disponivel": {
     "partidas": 6023,
@@ -172,13 +173,13 @@
     "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/AGENDA_COMPLEMENTO_20261229T231028_BRT_v1/RECIBO.json",
     "recibo_drive": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/AGENDA_COMPLEMENTO_20261229T231028_BRT_v1/PUBLICACAO_DRIVE.json"
   },
-  "dias_calendario_registrados": 8,
-  "dias_com_lacuna": 8,
+  "dias_calendario_registrados": 9,
+  "dias_com_lacuna": 9,
   "ultimo_fechamento": {
-    "dia": "2026-12-30",
+    "dia": "2026-12-31",
     "status": "PARCIAL_LACUNA_CONFIRMACAO_AGENDA",
-    "arquivo": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/FECHAMENTOS/20261230/v1/RELATORIO.json",
-    "pasta_drive": "https://drive.google.com/drive/folders/1zs_z6nJYN9kxw307yTR0IBpbb-2TgXH1"
+    "arquivo": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/FECHAMENTOS/20261231/v1/RELATORIO.json",
+    "pasta_drive": "https://drive.google.com/drive/folders/17XHxh5abXULo3TGfwv_SSkaaIIus5yeF"
   },
   "ultimo_complemento_documental": {
     "id": "F360-COMPLEMENTO-20261228-20261230-V1",

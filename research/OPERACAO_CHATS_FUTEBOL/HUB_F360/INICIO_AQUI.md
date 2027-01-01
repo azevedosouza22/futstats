@@ -91,3 +91,8 @@ Al Ittihad × Al Taawoun (SWOA2lFE) ultrapassou o prazo sem original recebido. I
 ## Agenda prospectiva preparada para 01/01/2027
 
 Quatro jogos com IDs confirmados e alertas preparados. Abha × Al Fateh 09h50; NEOM × Al Ahli 11h00; Al Nassr × Al Hilal 13h30; Leeds × Everton 17h00, todos BRT. Nenhuma matriz recebida. Ver [agenda](research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/AGENDA_20270101_PREPARACAO_20261231_v1/AGENDA_01JAN.json) e [Drive](https://drive.google.com/drive/folders/1DWwA7LykD-Y25BeP5xFGybIzu61dReaS). Cobertura parcial, sem dia sem jogos presumido.
+
+
+## Fechamento prospectivo parcial de 31/12/2026
+
+Três confrontos mínimos identificados, nenhuma matriz homologada e 32 pendências acumuladas. Nove datas registradas de 23 a 31/12, todas com lacunas. Zero dias acompanhados integralmente. Taxas e IC N/D. [Relatório](research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/FECHAMENTOS/20261231/v1/README.md) · [Drive](https://drive.google.com/drive/folders/17XHxh5abXULo3TGfwv_SSkaaIIus5yeF). Agenda de 01/01 preservada.

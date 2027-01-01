@@ -1386,10 +1386,10 @@
     "pendencias_abertas": 21
   },
   "prospectivo_ultimo_fechamento": {
-    "dia": "2026-12-30",
+    "dia": "2026-12-31",
     "status": "PARCIAL_LACUNA_CONFIRMACAO_AGENDA",
-    "arquivo": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/FECHAMENTOS/20261230/v1/RELATORIO.json",
-    "pasta_drive": "https://drive.google.com/drive/folders/1zs_z6nJYN9kxw307yTR0IBpbb-2TgXH1"
+    "arquivo": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/FECHAMENTOS/20261231/v1/RELATORIO.json",
+    "pasta_drive": "https://drive.google.com/drive/folders/17XHxh5abXULo3TGfwv_SSkaaIIus5yeF"
   },
   "latest_postgame_28dec": {
     "status": "ESTATISTICAS_COMPLETAS_DOCUMENTAL_CONDICIONADO",
@@ -1545,5 +1545,12 @@
     "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/AGENDA_20270101_PREPARACAO_20261231_v1/AGENDA_01JAN.json",
     "pasta_drive": "https://drive.google.com/drive/folders/1DWwA7LykD-Y25BeP5xFGybIzu61dReaS",
     "completa": false
+  },
+  "prospectivo_acumulado_23a31": {
+    "dias_calendario_registrados": 9,
+    "dias_com_lacuna": 9,
+    "dias_completos": 0,
+    "sinais_elegiveis": 0,
+    "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/FECHAMENTOS/20261231/v1/ACUMULADO_23A31.json"
   }
 }
