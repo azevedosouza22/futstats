@@ -1,0 +1,26 @@
+{
+  "id": "ALERTA_20270101_EVuRHc6j_VENCIDO_v1",
+  "ref": "09651e295ebd3202293a02ac7929226593059c1f",
+  "evento": {
+    "chave": "CAPTURA-20270101-EVuRHc6j",
+    "anterior": "ORIGINAL_AUSENTE_ATE_120MIN",
+    "estado": "PRAZO_ORIGINAL_ULTRAPASSADO",
+    "jogo": "Leeds × Everton",
+    "id_partida": "EVuRHc6j",
+    "prazo_brt": "2027-01-01T17:00:00-03:00",
+    "observado_brt": "2027-01-01T17:11:53.494544-03:00",
+    "evidencia": "01/01/2027 17h12 BRT: fila apenas LEIA_PRIMEIRO, Drive sem novo F360 desde15h19, contexto sem emissão integral. PREJOGO vazio, índice sem snapshots. Premier League confirma Leeds Everton20GMT=17BRT. Início efetivo N/D.",
+    "acao": "Preservar pendência. Conferir eventual prova contemporânea."
+  },
+  "pendencias": 36,
+  "snapshots": 0,
+  "sinais": 0,
+  "homologacoes": 0,
+  "inicio_efetivo": null,
+  "dia_aberto": true,
+  "base6013_preservada": true,
+  "base6023_documental": true,
+  "base6036_candidata_sem_promocao": true,
+  "agenda15": "Fontes e lacunas anteriores preservadas; prazo PL relido neste ciclo. Sem nova declaração de cobertura integral.",
+  "retomada": "F360 RETOMAR CAPTURA"
+}

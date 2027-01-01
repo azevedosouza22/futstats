@@ -151,13 +151,13 @@
   "tests_passed": 20,
   "additional_bootstrap_test_passed": true,
   "ultima_execucao": {
-    "run_id": "ALERTA_20270101_EVuRHc6j_120MIN_v1",
-    "status": "ORIGINAL_AUSENTE_ATE_120MIN",
+    "run_id": "ALERTA_20270101_EVuRHc6j_VENCIDO_v1",
+    "status": "PRAZO_ORIGINAL_ULTRAPASSADO",
     "dias_contados": 0,
     "novos_snapshots": 0,
     "jogos_apurados": 0,
-    "pendencias": 35,
-    "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20270101_EVuRHc6j_120MIN_v1/RELATORIO.json"
+    "pendencias": 36,
+    "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20270101_EVuRHc6j_VENCIDO_v1/RELATORIO.json"
   },
   "base_posterior_disponivel": {
     "partidas": 6023,
@@ -270,8 +270,8 @@
     "status": "PUBLICADO_PARCIAL",
     "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/BALANCOS/SEMANA_01_20261223_20261229/v1/README.md"
   },
-  "pendencias_atuais": 35,
-  "ultimo_estado_alertas": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20270101_EVuRHc6j_120MIN_v1/ALERTAS_ESTADO.json",
+  "pendencias_atuais": 36,
+  "ultimo_estado_alertas": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20270101_EVuRHc6j_VENCIDO_v1/ALERTAS_ESTADO.json",
   "integracao_prejogo": {
     "run_id": "INTEGRACAO_PREJOGO_20261230_v1",
     "estado": "INTEGRACAO_TECNICA_AGUARDA_EMISSAO_REAL",
@@ -311,10 +311,9 @@
     "jogo": "Leeds × Everton",
     "id_partida": "EVuRHc6j",
     "prazo_brt": "2027-01-01T17:00:00-03:00",
-    "status": "ORIGINAL_AUSENTE_ATE_120MIN",
-    "observado_brt": "2027-01-01T15:12:21.283178-03:00",
-    "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20270101_EVuRHc6j_120MIN_v1/RELATORIO.json",
-    "pasta_drive": "https://drive.google.com/drive/folders/1_8ZTvAgp52TTmE111YBFhVHPZfdJT51c"
+    "status": "PRAZO_ORIGINAL_ULTRAPASSADO",
+    "observado_brt": "2027-01-01T17:11:53.494544-03:00",
+    "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20270101_EVuRHc6j_VENCIDO_v1/RELATORIO.json"
   },
   "falhas_acesso_atuais": {
     "AGENDA_TFF": {
