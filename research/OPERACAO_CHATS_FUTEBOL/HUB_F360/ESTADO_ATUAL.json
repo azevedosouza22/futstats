@@ -1304,13 +1304,13 @@
     "schedule_at_creation": "ATIVA_CONFIRMADA;HOURLY_COHORT+7DAILY_TAIL"
   },
   "prospectivo_ultima_execucao": {
-    "run_id": "ALERTA_20270101_MZTNdJrg_VENCIDO_v1",
+    "run_id": "ALERTA_20270101_CMorptam_VENCIDO_v1",
     "status": "PRAZO_ORIGINAL_ULTRAPASSADO",
     "dias_contados": 0,
     "novos_snapshots": 0,
     "jogos_apurados": 0,
-    "pendencias": 33,
-    "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20270101_MZTNdJrg_VENCIDO_v1/RELATORIO.json"
+    "pendencias": 34,
+    "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20270101_CMorptam_VENCIDO_v1/RELATORIO.json"
   },
   "latest_postgame_21dec": {
     "status": "ESTATISTICAS_COMPLETAS;DOCUMENTAL_CONDICIONADO_COM_LACUNAS_MATERIAIS",
@@ -1495,35 +1495,36 @@
       "2026-12-30T16:30:00-03:00",
       "2026-12-30T17:15:00-03:00"
     ],
-    "estado": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20270101_MZTNdJrg_VENCIDO_v1/ALERTAS_ESTADO.json",
+    "estado": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20270101_CMorptam_VENCIDO_v1/ALERTAS_ESTADO.json",
     "captura_dupla_real": "PENDENTE DOCUMENTAL",
-    "prazos_vencidos": 12,
+    "prazos_vencidos": 13,
     "ultimo_aviso": {
-      "jogo": "Abha × Al Fateh",
-      "id_partida": "MZTNdJrg",
-      "prazo_brt": "2027-01-01T09:50:00-03:00",
+      "jogo": "NEOM × Al Ahli",
+      "id_partida": "CMorptam",
+      "prazo_brt": "2027-01-01T11:00:00-03:00",
       "status": "PRAZO_ORIGINAL_ULTRAPASSADO",
-      "observado_brt": "2027-01-01T10:12:54.966471-03:00",
-      "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20270101_MZTNdJrg_VENCIDO_v1/RELATORIO.json",
-      "pasta_drive": "https://drive.google.com/drive/folders/1aYLaE_zkkVj9tieJOHQFk86SnJo1GuFy"
+      "observado_brt": "2027-01-01T11:12:53.385235-03:00",
+      "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20270101_CMorptam_VENCIDO_v1/RELATORIO.json",
+      "pasta_drive": "https://drive.google.com/drive/folders/1QU0zsMheheTGL4u3z0nUB30UmQ90znPf"
     },
     "ultimo_vencimento": {
-      "jogo": "Abha × Al Fateh",
-      "id_partida": "MZTNdJrg",
-      "prazo": "2027-01-01T09:50:00-03:00",
+      "jogo": "NEOM × Al Ahli",
+      "id_partida": "CMorptam",
+      "prazo": "2027-01-01T11:00:00-03:00",
       "inicio_efetivo": "N/D",
-      "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20270101_MZTNdJrg_VENCIDO_v1/RELATORIO.json"
+      "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20270101_CMorptam_VENCIDO_v1/RELATORIO.json"
     },
-    "pendencias_abertas": 33,
-    "avisos_120min_ativos": 1,
+    "pendencias_abertas": 34,
+    "avisos_120min_ativos": 0,
     "falhas_acesso": {
       "AGENDA_TFF": {
         "estado": "NORMALIZADO",
         "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20270101_CMorptam_120MIN_v1/FONTES/TFF_RETENTATIVA.json",
-        "acao": "Continuar conferência da agenda sem presumir cobertura integral.",
+        "acao": "Preservar falha transitória e recuperação; continuar conferência sem presumir cobertura integral.",
         "observado_brt": "2027-01-01T09:13:15.895521-03:00",
-        "normalizado_brt": "2027-01-01T10:12:54.966471-03:00",
-        "evidencia_normalizacao": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20270101_MZTNdJrg_VENCIDO_v1/FONTES/PRAZOS_01JAN_TFF.json"
+        "normalizado_brt": "2027-01-01T11:12:53.385235-03:00",
+        "evidencia_normalizacao": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20270101_CMorptam_VENCIDO_v1/FONTES/TFF_RETENTATIVA.json",
+        "ultimo_incidente_transitorio": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20270101_CMorptam_VENCIDO_v1/ALERTAS_RESULTADO.json"
       }
     }
   },

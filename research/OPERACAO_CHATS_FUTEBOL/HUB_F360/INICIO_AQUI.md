@@ -111,3 +111,8 @@ NEOM × Al Ahli (CMorptam) entrou na janela de 120 minutos sem original integral
 ## Vencimento documental de Abha em 01/01/2027
 
 Abha × Al Fateh (MZTNdJrg) ultrapassou o prazo de 09h50 BRT sem original. PENDENTE DOCUMENTAL; início efetivo N/D. TFF voltou a responder. Zero snapshots e 33 pendências. [Relatório](research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20270101_MZTNdJrg_VENCIDO_v1/README.md) · [Drive](https://drive.google.com/drive/folders/1aYLaE_zkkVj9tieJOHQFk86SnJo1GuFy). Preservar aviso NEOM e não admitir recuperação tardia automaticamente.
+
+
+## Vencimento documental de NEOM em 01/01/2027
+
+NEOM × Al Ahli (CMorptam) ultrapassou o prazo de 11h00 BRT sem original. PENDENTE DOCUMENTAL; início efetivo N/D. TFF apresentou falha transitória e recuperou na nova tentativa. Zero snapshots e 34 pendências. [Relatório](research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20270101_CMorptam_VENCIDO_v1/README.md) · [Drive](https://drive.google.com/drive/folders/1QU0zsMheheTGL4u3z0nUB30UmQ90znPf). Sem admissão retroativa.
