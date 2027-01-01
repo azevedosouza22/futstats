@@ -106,3 +106,8 @@ Abha × Al Fateh (MZTNdJrg) entrou na janela de 120 min sem original integral ac
 ## Aviso NEOM e falha de agenda em 01/01/2027
 
 NEOM × Al Ahli (CMorptam) entrou na janela de 120 minutos sem original integral acessível; prazo 11h00 BRT. Fonte TFF inacessível em duas tentativas; manter lacuna. Aviso anterior de Abha preservado sem repetição. Zero snapshots e 32 pendências preservadas. [Relatório](research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20270101_CMorptam_120MIN_v1/README.md) · [Drive](https://drive.google.com/drive/folders/1E42PMn4h4eBXfpxrEX9Q2f77FK3Z5VAu). Executar F360 PUBLICAR LV4 no chat de origem. Sem admissão automática.
+
+
+## Vencimento documental de Abha em 01/01/2027
+
+Abha × Al Fateh (MZTNdJrg) ultrapassou o prazo de 09h50 BRT sem original. PENDENTE DOCUMENTAL; início efetivo N/D. TFF voltou a responder. Zero snapshots e 33 pendências. [Relatório](research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20270101_MZTNdJrg_VENCIDO_v1/README.md) · [Drive](https://drive.google.com/drive/folders/1aYLaE_zkkVj9tieJOHQFk86SnJo1GuFy). Preservar aviso NEOM e não admitir recuperação tardia automaticamente.

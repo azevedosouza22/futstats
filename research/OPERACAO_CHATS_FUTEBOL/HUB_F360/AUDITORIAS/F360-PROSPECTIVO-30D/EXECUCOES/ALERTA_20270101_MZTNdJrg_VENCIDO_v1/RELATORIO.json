@@ -1,0 +1,100 @@
+{
+  "id": "ALERTA_20270101_MZTNdJrg_VENCIDO_v1",
+  "status": "PRAZO_ORIGINAL_ULTRAPASSADO",
+  "observado_brt": "2027-01-01T10:12:54.966471-03:00",
+  "ref_lida": "77bc514c8f33636dd405609954dc7ec78d39ee23",
+  "coorte": {
+    "inicio": "2026-12-23",
+    "fim": "2027-01-21"
+  },
+  "eventos": [
+    {
+      "chave": "INFRA-AGENDA_TFF",
+      "anterior": "FALHA_AGENDA",
+      "estado": "NORMALIZADO",
+      "jogo": "Serviço AGENDA_TFF",
+      "id_partida": "N/D",
+      "prazo_brt": "N/D",
+      "observado_brt": "2027-01-01T10:12:54.966471-03:00",
+      "evidencia": "Fonte oficial https://www.tff.org/Default.aspx?ftxtId=50517&pageId=200 voltou a fornecer documento HTML com424linhas nesta consulta. A normalização de acesso não comprova cobertura integral.",
+      "acao": "Preservar evidência de falha anterior e continuar conferência oficial no próximo ciclo."
+    },
+    {
+      "chave": "CAPTURA-20270101-MZTNdJrg",
+      "anterior": "ORIGINAL_AUSENTE_ATE_120MIN",
+      "estado": "PRAZO_ORIGINAL_ULTRAPASSADO",
+      "jogo": "Abha × Al Fateh",
+      "id_partida": "MZTNdJrg",
+      "prazo_brt": "2027-01-01T09:50:00-03:00",
+      "observado_brt": "2027-01-01T10:12:54.966471-03:00",
+      "evidencia": "Em01/01/2027 10h12 BRT, ref77bc514c8f33636dd405609954dc7ec78d39ee23 relida. Fila apenas LEIA_PRIMEIRO; PREJOGO vazio e índice sem snapshots. Busca Drive desde09h18 BRT e contexto acessível sem original integral novo. Prazo original Abha x Al Fateh ID MZTNdJrg 09h50 BRT confirmado na agenda oficial. Início efetivo N/D. Quinze fontes consultadas; TFF voltou a responder. Não certifica cobertura integral. Sem pós-jogo com snapshot elegível.",
+      "acao": "Preservar pendência. Conferir eventual prova contemporânea."
+    }
+  ],
+  "consulta": {
+    "fila": "1VOhWlLAxgj1ZceiCSfA0I_htDplcC4pM",
+    "originais_novos": 0,
+    "git_prejogo_arquivos": 0,
+    "indice_snapshots_registros": 0,
+    "drive_busca_novos_originais": 0,
+    "contexto_original_integral_acessivel": false,
+    "fontes_oficiais_consultadas": 15,
+    "tff": "NORMALIZADO",
+    "cobertura_agenda_integral": false
+  },
+  "resultado": {
+    "snapshots_verificados": 0,
+    "sinais": 0,
+    "acertos": 0,
+    "erros": 0,
+    "partidas_apuradas": 0,
+    "valores_coletados": 0,
+    "novas_admissoes": 0,
+    "novas_integracoes": 0,
+    "pendencias_documentais_abertas": 33,
+    "pendencias_anteriores": 32,
+    "nova_pendencia": "CAPTURA-20270101-MZTNdJrg",
+    "vencimentos_total": 12,
+    "eventos_novos": 2,
+    "aviso_neom_repetido": false,
+    "ausencia_nao_e_abster": true,
+    "inicio_efetivo": "N/D",
+    "taxas_e_ic95": "N/D"
+  },
+  "bases": {
+    "congelada": {
+      "partidas": 6013,
+      "sha256": "93e1832730ce95776057817fe898e5e376415eb9c43871e2159376327e93763b"
+    },
+    "documental": {
+      "partidas": 6023,
+      "sha256": "4d0528cd15c5edfade2953cb2a238ca69d9c286209d9c4a80544aa66c5561471",
+      "anterior_sha256": "1d7f31b33012756bdf5e1f0d49d7b19b25a7ed431bf203c4e7e9a36de6c926c2",
+      "origem": "POSJOGO/F360-POS-20261228-RECUP-WORK",
+      "novas": 3,
+      "data_jogos": "2026-12-28",
+      "fora_coorte": true,
+      "validacao": "6.013 congelada, 6.020 anterior, 6.023 documental com prefixo exato. Egito à parte. Sem nova integração na coorte.",
+      "drive": "https://drive.google.com/file/d/1enSwhcenRb2yKxKxoRJQSiOS-2VG9YQY/view?usp=drivesdk"
+    },
+    "candidata_documental": {
+      "run_id": "RECONCILIACAO_BASE6036_20261230_v1",
+      "status": "CANDIDATA_DOCUMENTAL_RECONCILIADA_SEM_PROMOCAO",
+      "partidas": 6036,
+      "sha256": "1edb0868bebf2d6acbe185af5bbb4b581c30dcea3f6d933ec80bde0e25db3c89",
+      "drive_url": "https://drive.google.com/file/d/1w3fTye_bOtgnfmwoa3dgyuzn-fp3M63Z/view",
+      "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/RECONCILIACAO_BASE6036_20261230_v1/RECONCILIACAO.json",
+      "pasta": "https://drive.google.com/drive/folders/1lfvwBbHreB579ESdAG1-nIM2_UChZDWh",
+      "compativel_capturador_atual": true,
+      "uso_na_coorte": false
+    },
+    "egito_segregado": true,
+    "modificadas": false
+  },
+  "proxima_acao": "Manter Abha PENDENTE DOCUMENTAL e investigar somente prova contemporânea. Para próximos jogos, preservar original real e publicar nos dois destinos antes do prazo. Início efetivo em evidência separada; sem admissão automática.",
+  "retomada": "F360 RETOMAR CAPTURA — reler ref, fila por hash, versões e ultimo_estado_alertas. Sem reconstrução, merge ou deploy.",
+  "pasta_drive": "https://drive.google.com/drive/folders/1aYLaE_zkkVj9tieJOHQFk86SnJo1GuFy",
+  "modelo_alterado": false,
+  "protocolo_alterado": false,
+  "recencia_bloqueada": true
+}

@@ -1,0 +1,49 @@
+{
+  "eventos": [
+    {
+      "chave": "INFRA-AGENDA_TFF",
+      "anterior": "FALHA_AGENDA",
+      "estado": "NORMALIZADO",
+      "jogo": "Serviço AGENDA_TFF",
+      "id_partida": "N/D",
+      "prazo_brt": "N/D",
+      "observado_brt": "2027-01-01T10:12:54.966471-03:00",
+      "evidencia": "Fonte oficial https://www.tff.org/Default.aspx?ftxtId=50517&pageId=200 voltou a fornecer documento HTML com424linhas nesta consulta. A normalização de acesso não comprova cobertura integral.",
+      "acao": "Preservar evidência de falha anterior e continuar conferência oficial no próximo ciclo."
+    },
+    {
+      "chave": "CAPTURA-20270101-MZTNdJrg",
+      "anterior": "ORIGINAL_AUSENTE_ATE_120MIN",
+      "estado": "PRAZO_ORIGINAL_ULTRAPASSADO",
+      "jogo": "Abha × Al Fateh",
+      "id_partida": "MZTNdJrg",
+      "prazo_brt": "2027-01-01T09:50:00-03:00",
+      "observado_brt": "2027-01-01T10:12:54.966471-03:00",
+      "evidencia": "Em01/01/2027 10h12 BRT, ref77bc514c8f33636dd405609954dc7ec78d39ee23 relida. Fila apenas LEIA_PRIMEIRO; PREJOGO vazio e índice sem snapshots. Busca Drive desde09h18 BRT e contexto acessível sem original integral novo. Prazo original Abha x Al Fateh ID MZTNdJrg 09h50 BRT confirmado na agenda oficial. Início efetivo N/D. Quinze fontes consultadas; TFF voltou a responder. Não certifica cobertura integral. Sem pós-jogo com snapshot elegível.",
+      "acao": "Preservar pendência. Conferir eventual prova contemporânea."
+    }
+  ],
+  "estado": {
+    "ultima_observacao_brt": "2027-01-01T10:12:54.966471-03:00",
+    "estados": {
+      "CAPTURA-20261230-Ue3kzo5K": "PRAZO_ORIGINAL_ULTRAPASSADO",
+      "CAPTURA-20261230-QRlLUOSs": "PRAZO_ORIGINAL_ULTRAPASSADO",
+      "CAPTURA-20261230-K8jyRtS6": "PRAZO_ORIGINAL_ULTRAPASSADO",
+      "CAPTURA-20261230-zgn0s2Cm": "PRAZO_ORIGINAL_ULTRAPASSADO",
+      "CAPTURA-20261230-86p8uts0": "PRAZO_ORIGINAL_ULTRAPASSADO",
+      "CAPTURA-20261230-2kB3CsDD": "PRAZO_ORIGINAL_ULTRAPASSADO",
+      "CAPTURA-20261230-KStVnOlQ": "PRAZO_ORIGINAL_ULTRAPASSADO",
+      "CAPTURA-20261230-zF9xzKMi": "PRAZO_ORIGINAL_ULTRAPASSADO",
+      "INFRA-BASE_CANDIDATA_1edb0868": "NORMALIZADO",
+      "CAPTURA-20261231-KnkjrKTa": "PRAZO_ORIGINAL_ULTRAPASSADO",
+      "CAPTURA-20261231-h0mbtbbC": "PRAZO_ORIGINAL_ULTRAPASSADO",
+      "CAPTURA-20261231-SWOA2lFE": "PRAZO_ORIGINAL_ULTRAPASSADO",
+      "CAPTURA-20270101-MZTNdJrg": "PRAZO_ORIGINAL_ULTRAPASSADO",
+      "INFRA-AGENDA_TFF": "NORMALIZADO",
+      "CAPTURA-20270101-CMorptam": "ORIGINAL_AUSENTE_ATE_120MIN"
+    },
+    "referencia_evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/CICLO_20261230T171026_BRT_v1/EVENTOS_PRAZO.csv",
+    "notificar_mesmo_estado_novamente": false,
+    "proximo_evento": "Nova fonte, evidência de publicação ou mudança de prazo. Ausência de matriz não é ABSTER."
+  }
+}
