@@ -116,3 +116,8 @@ Abha × Al Fateh (MZTNdJrg) ultrapassou o prazo de 09h50 BRT sem original. PENDE
 ## Vencimento documental de NEOM em 01/01/2027
 
 NEOM × Al Ahli (CMorptam) ultrapassou o prazo de 11h00 BRT sem original. PENDENTE DOCUMENTAL; início efetivo N/D. TFF apresentou falha transitória e recuperou na nova tentativa. Zero snapshots e 34 pendências. [Relatório](research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20270101_CMorptam_VENCIDO_v1/README.md) · [Drive](https://drive.google.com/drive/folders/1QU0zsMheheTGL4u3z0nUB30UmQ90znPf). Sem admissão retroativa.
+
+
+## Aviso Al Nassr × Al Hilal de 01/01/2027
+
+Al Nassr × Al Hilal (lMVFbuEt) entrou na janela de 120 minutos sem original integral acessível. Prazo atual 13h30 BRT; original 14h30 preservado. Início efetivo N/D. Zero snapshots e 34 pendências. [Relatório](research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20270101_lMVFbuEt_120MIN_v1/README.md) · [Drive](https://drive.google.com/drive/folders/1FkO9TZ_rJvFshUtw56NpjSPZ2NLFhIeQ). Executar F360 PUBLICAR LV4 no chat de origem antes do prazo. Sem admissão automática.

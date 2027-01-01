@@ -151,13 +151,13 @@
   "tests_passed": 20,
   "additional_bootstrap_test_passed": true,
   "ultima_execucao": {
-    "run_id": "ALERTA_20270101_CMorptam_VENCIDO_v1",
-    "status": "PRAZO_ORIGINAL_ULTRAPASSADO",
+    "run_id": "ALERTA_20270101_lMVFbuEt_120MIN_v1",
+    "status": "ORIGINAL_AUSENTE_ATE_120MIN",
     "dias_contados": 0,
     "novos_snapshots": 0,
     "jogos_apurados": 0,
     "pendencias": 34,
-    "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20270101_CMorptam_VENCIDO_v1/RELATORIO.json"
+    "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20270101_lMVFbuEt_120MIN_v1/RELATORIO.json"
   },
   "base_posterior_disponivel": {
     "partidas": 6023,
@@ -271,7 +271,7 @@
     "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/BALANCOS/SEMANA_01_20261223_20261229/v1/README.md"
   },
   "pendencias_atuais": 34,
-  "ultimo_estado_alertas": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20270101_CMorptam_VENCIDO_v1/ALERTAS_ESTADO.json",
+  "ultimo_estado_alertas": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20270101_lMVFbuEt_120MIN_v1/ALERTAS_ESTADO.json",
   "integracao_prejogo": {
     "run_id": "INTEGRACAO_PREJOGO_20261230_v1",
     "estado": "INTEGRACAO_TECNICA_AGUARDA_EMISSAO_REAL",
@@ -308,13 +308,14 @@
     "completa": false
   },
   "ultimo_aviso_captura": {
-    "jogo": "NEOM × Al Ahli",
-    "id_partida": "CMorptam",
-    "prazo_brt": "2027-01-01T11:00:00-03:00",
-    "status": "PRAZO_ORIGINAL_ULTRAPASSADO",
-    "observado_brt": "2027-01-01T11:12:53.385235-03:00",
-    "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20270101_CMorptam_VENCIDO_v1/RELATORIO.json",
-    "pasta_drive": "https://drive.google.com/drive/folders/1QU0zsMheheTGL4u3z0nUB30UmQ90znPf"
+    "jogo": "Al Nassr × Al Hilal",
+    "id_partida": "lMVFbuEt",
+    "prazo_brt": "2027-01-01T13:30:00-03:00",
+    "inicio_original_brt": "2027-01-01T14:30:00-03:00",
+    "status": "ORIGINAL_AUSENTE_ATE_120MIN",
+    "observado_brt": "2027-01-01T12:12:14.070146-03:00",
+    "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20270101_lMVFbuEt_120MIN_v1/RELATORIO.json",
+    "pasta_drive": "https://drive.google.com/drive/folders/1FkO9TZ_rJvFshUtw56NpjSPZ2NLFhIeQ"
   },
   "falhas_acesso_atuais": {
     "AGENDA_TFF": {
