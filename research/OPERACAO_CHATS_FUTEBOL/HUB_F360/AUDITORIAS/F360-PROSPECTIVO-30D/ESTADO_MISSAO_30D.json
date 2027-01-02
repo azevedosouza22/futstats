@@ -175,13 +175,12 @@
     "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/AGENDA_COMPLEMENTO_20261229T231028_BRT_v1/RECIBO.json",
     "recibo_drive": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/AGENDA_COMPLEMENTO_20261229T231028_BRT_v1/PUBLICACAO_DRIVE.json"
   },
-  "dias_calendario_registrados": 9,
-  "dias_com_lacuna": 9,
+  "dias_calendario_registrados": 10,
+  "dias_com_lacuna": 10,
   "ultimo_fechamento": {
-    "dia": "2026-12-31",
+    "dia": "2027-01-01",
     "status": "PARCIAL_LACUNA_CONFIRMACAO_AGENDA",
-    "arquivo": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/FECHAMENTOS/20261231/v1/RELATORIO.json",
-    "pasta_drive": "https://drive.google.com/drive/folders/17XHxh5abXULo3TGfwv_SSkaaIIus5yeF"
+    "arquivo": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/FECHAMENTOS/20270101/v1/RELATORIO.json"
   },
   "ultimo_complemento_documental": {
     "id": "F360-COMPLEMENTO-20261228-20261230-V1",
