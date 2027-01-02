@@ -335,12 +335,12 @@
     "uso_na_coorte": false
   },
   "proxima_agenda_20270102": {
-    "id": "AGENDA_20270102_IDS_IT_v1",
-    "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/AGENDA_20270102_IDS_IT_v1/AGENDA.json",
+    "id": "AGENDA_20270102_IDS_PT_v1",
+    "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/AGENDA_20270102_IDS_PT_v1/AGENDA.json",
     "confrontos": 18,
     "completa": false,
-    "ids_pendentes": 1,
-    "ids_conciliados": 17,
+    "ids_pendentes": 0,
+    "ids_conciliados": 18,
     "primeiro_prazo_brt": "2027-01-02T08:30:00-03:00",
     "primeiro_alerta_brt": "2027-01-02T06:30:00-03:00"
   }
