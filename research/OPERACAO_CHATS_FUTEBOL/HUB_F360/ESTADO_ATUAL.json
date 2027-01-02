@@ -1604,15 +1604,15 @@
     "primeiro_alerta_brt": "2027-01-02T06:30:00-03:00"
   },
   "prospectivo_ultimo_aviso_captura": {
-    "chave": "CAPTURA-20270102-beL9jok1/ND/FALHA_EMISSOR",
+    "chave": "CAPTURA-20270102-AZjmPuEG/ND/FALHA_EMISSOR",
     "anterior": null,
     "estado": "FALHA_EMISSOR",
-    "jogo": "Cagliari × Genoa",
-    "id_partida": "beL9jok1",
-    "prazo_brt": "2027-01-02T08:30:00-03:00",
-    "observado_brt": "2027-01-02T07:11:40.752153-03:00",
-    "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20270102_beL9jok1_120MIN_v1/EVIDENCIA.json",
-    "acao": "Emissão original não disponível nos canais consultados. Executar F360 PUBLICAR LV4 no chat de origem imediatamente antes08h30BRT; não reconstruir.",
-    "run_id": "ALERTA_20270102_beL9jok1_120MIN_v1"
+    "jogo": "Brighton × Man Utd",
+    "id_partida": "AZjmPuEG",
+    "prazo_brt": "2027-01-02T09:30:00-03:00",
+    "observado_brt": "2027-01-02T08:11:30.916375-03:00",
+    "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20270102_AZjmPuEG_120MIN_v1/EVIDENCIA.json",
+    "acao": "Emissão original não disponível nos canais consultados. Executar F360 PUBLICAR LV4 no chat de origem imediatamente antes09h30BRT; não reconstruir.",
+    "run_id": "ALERTA_20270102_AZjmPuEG_120MIN_v1"
   }
 }

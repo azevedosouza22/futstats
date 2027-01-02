@@ -1,0 +1,17 @@
+{
+  "consulta_completa": false,
+  "evidencia_consulta": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20270102_AZjmPuEG_120MIN_v1/EVIDENCIA.json",
+  "infra": [],
+  "jogos": {
+    "AZjmPuEG": {
+      "estado": "FALHA_EMISSOR",
+      "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20270102_AZjmPuEG_120MIN_v1/EVIDENCIA.json",
+      "acao": "Emissão original não disponível nos canais consultados. Executar F360 PUBLICAR LV4 no chat de origem imediatamente antes09h30BRT; não reconstruir."
+    },
+    "beL9jok1": {
+      "estado": "FALHA_EMISSOR",
+      "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20270102_AZjmPuEG_120MIN_v1/EVIDENCIA.json",
+      "acao": "Aviso anterior preservado; capturar original antes08h30BRT se disponível."
+    }
+  }
+}
