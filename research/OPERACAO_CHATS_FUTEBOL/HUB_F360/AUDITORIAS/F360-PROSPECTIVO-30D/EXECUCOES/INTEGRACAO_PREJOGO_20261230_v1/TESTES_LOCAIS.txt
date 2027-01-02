@@ -1,0 +1,35 @@
+test_atraso (test_captura.Teste.test_atraso) ... ok
+test_ausente (test_captura.Teste.test_ausente) ... ok
+test_bloqueio (test_captura.Teste.test_bloqueio) ... ok
+test_conflito (test_captura.Teste.test_conflito) ... ok
+test_divergencia (test_captura.Teste.test_divergencia) ... ok
+test_drive_tardio (test_captura.Teste.test_drive_tardio) ... ok
+test_duplicado (test_captura.Teste.test_duplicado) ... ok
+test_estavel (test_captura.Teste.test_estavel) ... ok
+test_inicio_antecipado (test_captura.Teste.test_inicio_antecipado) ... ok
+test_inicio_efetivo (test_captura.Teste.test_inicio_efetivo) ... ok
+test_leitura (test_captura.Teste.test_leitura) ... ok
+test_revisao (test_captura.Teste.test_revisao) ... ok
+test_sem_abster_inferido (test_captura.Teste.test_sem_abster_inferido) ... ok
+test_sem_matriz (test_captura.Teste.test_sem_matriz) ... ok
+test_antecipacao (test_integracao.Alertas.test_antecipacao) ... ok
+test_duplicidade (test_integracao.Alertas.test_duplicidade) ... ok
+test_erro_e_recuperacao (test_integracao.Alertas.test_erro_e_recuperacao) ... ok
+test_falha_consulta (test_integracao.Alertas.test_falha_consulta) ... ok
+test_fila_sem_dupla (test_integracao.Alertas.test_fila_sem_dupla) ... ok
+test_prazos (test_integracao.Alertas.test_prazos) ... ok
+test_revisao (test_integracao.Alertas.test_revisao) ... ok
+test_sem_adiar (test_integracao.Alertas.test_sem_adiar) ... ok
+test_sem_recibo (test_integracao.Alertas.test_sem_recibo) ... ok
+test_tardia (test_integracao.Alertas.test_tardia) ... ok
+test_hash (test_integracao.Emissao.test_hash) ... ok
+test_mantem_normalizacao_original (test_integracao.Emissao.test_mantem_normalizacao_original) ... ok
+test_nao_trocar_base (test_integracao.Emissao.test_nao_trocar_base) ... ok
+test_sem_falsa_reproducao (test_integracao.Emissao.test_sem_falsa_reproducao) ... ok
+test_sem_preencher (test_integracao.Emissao.test_sem_preencher) ... ok
+test_sem_recuperacao_posterior (test_integracao.Emissao.test_sem_recuperacao_posterior) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 0.121s
+
+OK

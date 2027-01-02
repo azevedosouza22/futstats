@@ -1,0 +1,9 @@
+﻿grupo,esquerda,direita,n1,n2,taxa1,taxa2,delta_pp
+Portugal,Elite,LV4 convencional,23,10,0.782608695652174,0.8,-1.7391304347826098
+Portugal,Over,Under,16,17,0.875,0.7058823529411765,16.911764705882348
+Egito experimental,Elite,LV4 convencional,4,6,0.5,0.8333333333333334,-33.333333333333336
+Egito experimental,Over,Under,5,5,0.4,1.0,-60.0
+Conjunto descritivo,Elite,LV4 convencional,27,16,0.7407407407407407,0.8125,-7.17592592592593
+Conjunto descritivo,Over,Under,21,22,0.7619047619047619,0.7727272727272727,-1.0822510822510845
+Total,Portugal,Egito experimental,33,10,0.7878787878787878,0.7,8.787878787878789
+Gols,Portugal,Egito experimental,7,10,0.7142857142857143,0.7,1.4285714285714346

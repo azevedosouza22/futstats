@@ -1,0 +1,10 @@
+{
+  "status": "APROVADO",
+  "engine": "LibreOfficeDev 26.8.0.0.alpha0",
+  "workbook_opened_and_reexported": true,
+  "formula_values_compared": 21333,
+  "summary_values_compared": 11,
+  "native_error_cells": 0,
+  "original_published_file_unchanged": true,
+  "excel_desktop_not_tested": true
+}

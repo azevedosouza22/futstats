@@ -1,0 +1,54 @@
+{
+  "consultado_em": "2026-12-27T14:10:26-03:00",
+  "git_ref": "6b300f2448f0aeff5e62997033333e1bcd10a8dc",
+  "drive_consultas": [
+    {
+      "query": "'1t0GEXdb58kN_fMN_5WYwBtjV41LZ5GR5' in parents and trashed = false",
+      "resultado": {
+        "results": []
+      }
+    },
+    {
+      "query": "2026-12-27 F360",
+      "resultado": {
+        "results": []
+      }
+    }
+  ],
+  "git_snapshots": {
+    "indice_blob": "fa6bc2e91103391844ccbdbae7a693566ae732f8",
+    "sinais_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc"
+  },
+  "oficial": {
+    "url": "https://www.premierleague.com/en/news/4713230",
+    "ref": "turn957406432view0",
+    "excerto": "Revised fixtures (all times 15:00 GMT unless stated) / Sunday 27 December / 14:00 Coventry v Chelsea / 16:30 Man Utd v Nott'm Forest / 19:00 Crystal Palace v Arsenal",
+    "conversao": "GMT menos3horas = BRT",
+    "matchpage": "https://www.premierleague.com/en/match/2645362/manchester-united-vs-nottingham-forest/overview",
+    "limite_matchpage": "Corpo recuperado sem placar ou inicio efetivo"
+  },
+  "universo_busca": [
+    "Argentina",
+    "Brasileirão",
+    "Bundesliga",
+    "Eliteserien",
+    "Eredivisie",
+    "La Liga",
+    "Liga Europa",
+    "Liga Portugal",
+    "Ligue 1",
+    "MLS",
+    "Premier League",
+    "Saudi Pro League",
+    "Serie A italiana",
+    "Superliga Dinamarca",
+    "Süper Lig"
+  ],
+  "outras_fontes_oficiais_localizadas": [
+    "https://saff.com.sa/calendar.php?calendar_date=2026-12-27",
+    "https://www.bundesliga.com/en/bundesliga/news/what-when-is-the-winter-break-how-long-does-it-last-8158",
+    "https://ligue1.com/en/articles/l1_article_5292-",
+    "https://www.ligaportugal.pt/news/29486/media-kits-16.a-jornada-liga-portugal-betclic"
+  ],
+  "limite": "Cobertura parcial. Recesso ou ausencia na busca nao promovidos a SEM_JOGOS_CONFIRMADO; torneios sauditas fora da SPL excluidos. Nenhuma fonte externa e matriz F360."
+}

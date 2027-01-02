@@ -1,0 +1,9 @@
+﻿id,status,descricao,impacto
+DOC01,PENDENTE DOCUMENTAL,Exportação nativa da conversa21/12 e prova autenticada do horário; matrizes recuperadas por extratos,Não homologar prospectiva nem fechamento documental integral
+DOC02,PENDENTE DOCUMENTAL,Mapa individual dos38 sinais preliminares não recuperado,Todos78 reapurados; impossível provar quais38 ou contar divergências individuais contra preliminar
+DOC03,N/D,"Médias, versão do motor, hash da base pré-jogo e histórico por equipe indisponíveis nos extratos",Defasagem e causas dos erros não identificáveis
+FONTE01,PENDENTE DOCUMENTAL,Provedor que informou27 finalizações não identificado por URL/data,Divergência35vs27 não explicada;35menos6bloqueadas=29
+FIN01,N/D,Fuso dos comprovantes e início efetivo não autenticados,Pré-jogo versus ao vivo N/D; horários não bastam
+FIN02,N/D,Vínculo individual das18 apostas com a origem F360 não comprovado,Lucro não atribuído ao LV4/Elite
+BASE01,EXCLUIDO,Ham-Kam × Kongsvinger sem ID/temporada/24valores validados no escopo desta execução,Somente financeiro; não integrado
+UNDER,BLOQUEIO PRESERVADO,Classe C do seletor Under,Nenhuma regra substituta; sinais documentais apenas

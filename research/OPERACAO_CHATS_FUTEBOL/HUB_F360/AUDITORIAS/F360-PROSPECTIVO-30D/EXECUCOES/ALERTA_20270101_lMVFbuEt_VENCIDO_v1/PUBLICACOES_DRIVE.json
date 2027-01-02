@@ -1,0 +1,65 @@
+{
+  "pasta": "https://drive.google.com/drive/folders/15rvT9XTcPnXz_Lu8Fsxsj7EMq6fOk8IY",
+  "arquivos": [
+    {
+      "nome": "README.md",
+      "id": "1ETiCfbC5ZiwOqt3hnQOz0gOvDOYBicyu",
+      "url": "https://docs.google.com/document/d/1ETiCfbC5ZiwOqt3hnQOz0gOvDOYBicyu/edit?usp=drivesdk&ouid=116165943672446633954&rtpof=true&sd=true",
+      "sha256": "502ff3bed09fb9334fc7b231baf0207578d938d1455e7b23f9c10ec953600ffa",
+      "bytes": 2139,
+      "publicado_em": "2027-01-01T17:13:34.857Z",
+      "modificado_em": "2027-01-01T17:13:34.857Z",
+      "lido": true,
+      "pasta_verificada": true,
+      "pasta": "15rvT9XTcPnXz_Lu8Fsxsj7EMq6fOk8IY"
+    },
+    {
+      "nome": "RELATORIO.json",
+      "id": "1UHw9Mw7zQHqLmpps4z4NNyAd2MI3IMSe",
+      "url": "https://drive.google.com/file/d/1UHw9Mw7zQHqLmpps4z4NNyAd2MI3IMSe/view?usp=drivesdk",
+      "sha256": "c3aa511f814d619df5b71f9bbbae1fcf904c4ad32126092becc058355fc23342",
+      "bytes": 4369,
+      "publicado_em": "2027-01-01T17:13:40.755Z",
+      "modificado_em": "2027-01-01T17:13:40.755Z",
+      "lido": true,
+      "pasta_verificada": true,
+      "pasta": "15rvT9XTcPnXz_Lu8Fsxsj7EMq6fOk8IY"
+    },
+    {
+      "nome": "ALERTAS_ESTADO.json",
+      "id": "1JW63d6ZC7fDpW9otFXbWS4md8ckkHlGC",
+      "url": "https://drive.google.com/file/d/1JW63d6ZC7fDpW9otFXbWS4md8ckkHlGC/view?usp=drivesdk",
+      "sha256": "8be9b5be4e250c84185173748cbdc2b50ef70c607b9fa3e5c71a1a558fb5c769",
+      "bytes": 1396,
+      "publicado_em": "2027-01-01T17:13:46.182Z",
+      "modificado_em": "2027-01-01T17:13:46.182Z",
+      "lido": true,
+      "pasta_verificada": true,
+      "pasta": "15rvT9XTcPnXz_Lu8Fsxsj7EMq6fOk8IY"
+    },
+    {
+      "nome": "MANIFESTO_SHA256.txt",
+      "id": "1cT17WINMwy-3HhDoOEpSiZ0iNzWw9TDa",
+      "url": "https://drive.google.com/file/d/1cT17WINMwy-3HhDoOEpSiZ0iNzWw9TDa/view?usp=drivesdk",
+      "sha256": "7c10707e2b0b187688aeed6582c32c7d9f66b2f1ae68c61a5e1ce1c3ec2cc0da",
+      "bytes": 1705,
+      "publicado_em": "2027-01-01T17:13:51.173Z",
+      "modificado_em": "2027-01-01T17:13:51.173Z",
+      "lido": true,
+      "pasta_verificada": true,
+      "pasta": "15rvT9XTcPnXz_Lu8Fsxsj7EMq6fOk8IY"
+    },
+    {
+      "nome": "PACOTE_ALERTA.zip",
+      "id": "13Wv6zUlOZJdMXdcOuMDc5arwtSf3IHJs",
+      "url": "https://drive.google.com/file/d/13Wv6zUlOZJdMXdcOuMDc5arwtSf3IHJs/view?usp=drivesdk",
+      "sha256": "e961f8534678f0e1c604e6c7ed38455696b64577198f66f6411d94d44ea3d1f7",
+      "bytes": 73203,
+      "publicado_em": "2027-01-01T17:13:56.385Z",
+      "modificado_em": "2027-01-01T17:13:56.385Z",
+      "lido": true,
+      "pasta_verificada": true,
+      "pasta": "15rvT9XTcPnXz_Lu8Fsxsj7EMq6fOk8IY"
+    }
+  ]
+}

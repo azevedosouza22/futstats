@@ -1,0 +1,30 @@
+﻿segmentacao,segmento,bilhetes,partidas,ganhas,perdidas,devolvidas,apostado,retorno,lucro,roi
+periodo,FT90,6,4,3,2,1,26.00,32.49,6.49,0.24961538461538463
+periodo,1T,12,5,11,1,0,60.00,114.98,54.98,0.9163333333333333
+mercado,Vencedor,1,1,1,0,0,5.00,9.00,4.00,0.8
+mercado,Handicap,7,3,6,0,1,35.00,75.86,40.86,1.1674285714285715
+mercado,Gols totais,5,4,3,2,0,25.00,29.16,4.16,0.1664
+mercado,Gols da equipe,2,2,2,0,0,10.00,16.38,6.38,0.638
+mercado,1X2,2,2,2,0,0,10.00,17.07,7.07,0.707
+mercado,Finalizações totais,1,1,0,1,0,1.00,0.00,-1.00,-1.0
+liga,Liga Portugal,8,1,7,0,1,40.00,76.73,36.73,0.91825
+liga,Premier League,2,1,1,1,0,10.00,8.88,-1.12,-0.112
+liga,La Liga,1,1,0,1,0,5.00,0.00,-5.00,-1.0
+liga,Saudi Pro League,5,2,4,1,0,21.00,34.11,13.11,0.6242857142857143
+liga,N/D_COMPETICAO_NAO_COMPROVADA,2,1,2,0,0,10.00,27.75,17.75,1.775
+partida,Famalicão × Porto,8,1,7,0,1,40.00,76.73,36.73,0.91825
+partida,Chelsea × Aston Villa,2,1,1,1,0,10.00,8.88,-1.12,-0.112
+partida,Athletic Bilbao × Real Betis,1,1,0,1,0,5.00,0.00,-5.00,-1.0
+partida,Al-Ittihad × Al Shabab,1,1,1,0,0,5.00,9.40,4.40,0.88
+partida,Ham-Kam × Kongsvinger,2,1,2,0,0,10.00,27.75,17.75,1.775
+partida,Al Riyadh × Al Hilal,4,1,3,1,0,16.00,24.71,8.71,0.544375
+faixa_odds,1.50–1.99,14,5,10,3,1,66.00,91.97,25.97,0.3934848484848485
+faixa_odds,2.00–2.99,3,2,3,0,0,15.00,38.63,23.63,1.5753333333333333
+faixa_odds,3.00+,1,1,1,0,0,5.00,16.87,11.87,2.374
+tipo_selecao,Vencedor,1,1,1,0,0,5.00,9.00,4.00,0.8
+tipo_selecao,Handicap,7,3,6,0,1,35.00,75.86,40.86,1.1674285714285715
+tipo_selecao,Gols totais,5,4,3,2,0,25.00,29.16,4.16,0.1664
+tipo_selecao,Gols da equipe,2,2,2,0,0,10.00,16.38,6.38,0.638
+tipo_selecao,1X2,2,2,2,0,0,10.00,17.07,7.07,0.707
+tipo_selecao,Finalizações totais,1,1,0,1,0,1.00,0.00,-1.00,-1.0
+prejogo_ao_vivo,N/D_FUSO_E_INICIO_EFETIVO_NAO_COMPROVADOS,18,6,14,3,1,86.00,147.47,61.47,0.7147674418604651

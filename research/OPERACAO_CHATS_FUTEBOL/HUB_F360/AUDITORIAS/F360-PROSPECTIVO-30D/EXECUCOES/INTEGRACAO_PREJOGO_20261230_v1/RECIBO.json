@@ -1,0 +1,38 @@
+{
+  "run_id": "INTEGRACAO_PREJOGO_20261230_v1",
+  "status": "INTEGRACAO_TECNICA_AGUARDA_EMISSAO_REAL",
+  "dias_contados": 0,
+  "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/INTEGRACAO_PREJOGO_20261230_v1/RECIBO.json",
+  "iniciado_em": "2026-12-30T18:41:44-03:00",
+  "retomada_em": "2026-12-30T20:50:27-03:00",
+  "controle_local_em": "2026-12-30T21:00:50.599625-03:00",
+  "ref_lida": "cafea2d12dcf14993a873752c72ad149aaabe202",
+  "anterior": {
+    "run_id": "CICLO_20261230T171026_BRT_v1",
+    "status": "NOVO_EVENTO_DE_VENCIMENTO",
+    "dias_contados": 0,
+    "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/CICLO_20261230T171026_BRT_v1/RECIBO.json"
+  },
+  "emissao_real": false,
+  "novos_snapshots": 0,
+  "jogos_apurados": 0,
+  "novos_alertas": 0,
+  "controle": {
+    "run_id": "INTEGRACAO_PREJOGO_20261230_v1",
+    "estado": "INTEGRACAO_TECNICA_AGUARDA_EMISSAO_REAL",
+    "comando": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/CAPTURA/PUBLICAR.md",
+    "pasta": "https://drive.google.com/drive/folders/1ktUaQJB36ElizaknydJ7SybyrtJiANHl",
+    "fila": "https://drive.google.com/drive/folders/1VOhWlLAxgj1ZceiCSfA0I_htDplcC4pM",
+    "relatorio": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/INTEGRACAO_PREJOGO_20261230_v1/README.md",
+    "pendencias_individuais": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/INTEGRACAO_PREJOGO_20261230_v1/AUDITORIA_29_PENDENCIAS.csv",
+    "pendencias_abertas": 29,
+    "jogos": 27,
+    "preparacao": 2,
+    "admitidos": 0,
+    "sincronizacao_entre_chats": false,
+    "alertas": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/CAPTURA/alertas.py",
+    "acompanhamento": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/INTEGRACAO_PREJOGO_20261230_v1/ROTINA_CONFERIDA.json",
+    "proxima_acao": "Acionar F360 PUBLICAR LV4 no chat de origem ao emitir. Verificar fonte e matriz em Git e Drive antes do prazo e início real em evento separado."
+  },
+  "comprovacao_externa": "Consultar VERIFICACAO_FINAL.json na pasta do Drive após publicação e releitura. Este arquivo é de controle local."
+}

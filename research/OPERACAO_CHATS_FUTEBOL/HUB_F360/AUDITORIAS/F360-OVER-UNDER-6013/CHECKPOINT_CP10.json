@@ -1,0 +1,20 @@
+{
+  "status": "APROVADO_COM_LIMITACOES_UNDER_EXPLICITAS",
+  "base_original_preservada": true,
+  "base6013_sha256": "93e1832730ce95776057817fe898e5e376415eb9c43871e2159376327e93763b",
+  "forecast_rows": 72156,
+  "individual_rows": 73692,
+  "rankings": 10746,
+  "formula_caches": "taxa eWilson equivalentes Python",
+  "excel_error_cells": 0,
+  "paridade": {
+    "status": "APROVADO",
+    "partidas": 4822,
+    "celulas_paridade": 57864,
+    "testes_alvo_mesmo_dia_futuro": 4822,
+    "core": "corpo original analyzeV4Fixture executado sem mudanca de regras",
+    "adaptadores": "stats, researchDateBefore, resolveCalendarFixture apenas sobre IDs previamente normalizados; nao equivale a homologacao end-to-end da UI",
+    "divergencias": 0
+  },
+  "models_changed": false
+}

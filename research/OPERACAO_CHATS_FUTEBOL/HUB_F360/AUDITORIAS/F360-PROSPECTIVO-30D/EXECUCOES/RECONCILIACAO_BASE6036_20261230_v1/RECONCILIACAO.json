@@ -1,0 +1,92 @@
+{
+  "ref_lida": "e8f989b9ee3522f0b89186acd03f05d1c00ca604",
+  "conferido_em": "2026-12-30T23:13:53.102949-03:00",
+  "origem": "https://drive.google.com/drive/folders/1ZDZf2F61eUz03vT_KxAS-vf37Mq2zys3",
+  "base6013": {
+    "partidas": 6013,
+    "sha256": "93e1832730ce95776057817fe898e5e376415eb9c43871e2159376327e93763b"
+  },
+  "base6023": {
+    "partidas": 6023,
+    "sha256": "4d0528cd15c5edfade2953cb2a238ca69d9c286209d9c4a80544aa66c5561471"
+  },
+  "base6036": {
+    "partidas": 6036,
+    "sha256": "1edb0868bebf2d6acbe185af5bbb4b581c30dcea3f6d933ec80bde0e25db3c89",
+    "colunas": 55,
+    "publicada_em": "2026-12-31T01:44:33.939Z",
+    "id_drive": "1w3fTye_bOtgnfmwoa3dgyuzn-fp3M63Z",
+    "status": "CANDIDATA_DOCUMENTAL_RECONCILIADA_SEM_PROMOCAO"
+  },
+  "prefixos_preservados": true,
+  "incremental": {
+    "partidas": 13,
+    "ids_ineditos": true,
+    "mesmas_linhas_da_base": true,
+    "sha256": "f466ed3b29dc904543696ab82298fb3993e7ac80ebe60b39cd85b4ce03bc9666",
+    "ids": [
+      "hMlqPKdJ",
+      "GWmGwKBC",
+      "CrmTS2cf",
+      "Ig5PpyyA",
+      "88HjCGUp",
+      "Ue3kzo5K",
+      "QRlLUOSs",
+      "K8jyRtS6",
+      "zgn0s2Cm",
+      "86p8uts0",
+      "2kB3CsDD",
+      "KStVnOlQ",
+      "zF9xzKMi"
+    ]
+  },
+  "verificacoes": {
+    "somas": true,
+    "alvo_nao_supera_finalizacoes": true,
+    "ids_unicos": true,
+    "chaves_compostas_unicas": true,
+    "sem_datas_futuras": true,
+    "manifesto_6_arquivos": true,
+    "cotejo_312_valores_com_base": true
+  },
+  "registros_documentais": {
+    "partidas_com_estatisticas": 13,
+    "valores_equipes": 312,
+    "matrizes_extratos": 12,
+    "celulas": 144,
+    "resultados": {
+      "ERRO": 32,
+      "ACERTO": 99,
+      "ABSTER": 13
+    },
+    "fora_da_coorte": true,
+    "apenas_reuso": true,
+    "nova_leitura_flashscore": false
+  },
+  "pendencias_originais_mantidas": 29,
+  "snapshots": 0,
+  "admissoes": 0,
+  "limites": [
+    "Validação de estrutura e coerência dos arquivos publicados. Não refizemos a leitura do Flashscore. A declaração de leitura direta é do fechamento de origem.",
+    "Nenhum arquivo recebido é uma emissão pré-jogo nova. Sem vintage para prognósticos anteriores.",
+    "As estatísticas e taxas do fechamento documental não são resultados da coorte. Os parâmetros de bootstrap daquele relatório não substituem os congelados.",
+    "A candidata fica disponível documentalmente. O adaptador aceita sua grafia somente para o hash conferido. A base exata de uma emissão continua sendo responsabilidade do emissor."
+  ],
+  "compatibilidade_capturador_atual": {
+    "aprovada": true,
+    "erro": "ValueError: Liga não mapeada: süper lig 2026/27",
+    "script_blob": "2b47ca119d7d506aa9c41cbf372265fb3c5bcb79",
+    "acao": "Adaptador documental estendido exclusivamente ao hash comprovado de 6036. Dois tamanhos e restauração do normalizador testados. Validador protegido permanece idêntico.",
+    "falha_reproduzida_antes_da_correcao": true
+  },
+  "evidencias_ciclo": {
+    "fila": "https://drive.google.com/drive/folders/1VOhWlLAxgj1ZceiCSfA0I_htDplcC4pM",
+    "ref": "e8f989b9ee3522f0b89186acd03f05d1c00ca604",
+    "nova_fonte_original": false,
+    "proximos_prazos_brt": [
+      "2026-12-31T10:10:00-03:00",
+      "2026-12-31T12:10:00-03:00",
+      "2026-12-31T14:00:00-03:00"
+    ]
+  }
+}

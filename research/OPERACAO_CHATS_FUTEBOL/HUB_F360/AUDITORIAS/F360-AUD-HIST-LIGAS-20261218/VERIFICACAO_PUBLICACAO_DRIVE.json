@@ -1,0 +1,83 @@
+{
+  "verified": [
+    {
+      "name": "RANKING_LV4_VS_ELITE.csv",
+      "id": "1yad7HW7H_nfZn0hE7p_q1Vo1sWo-FV6-",
+      "sha256": "cfa2fa7588c1f33ec15cc4abc5808db715a9c1f672cde59f80763a9f84b52f26",
+      "bytes": "62035"
+    },
+    {
+      "name": "AUDITORIA_INDIVIDUAL_HISTORICA.csv",
+      "id": "1PDLP-BwMfKyiC5wyMVG7kBEqp8OQ2ysP",
+      "sha256": "6abf88001dd97a58e52ce7432f401d4c8b21dc73f4672d45783f88cfa8250eaf",
+      "bytes": "36329208"
+    },
+    {
+      "name": "RELATORIO_EXECUTIVO_POR_LIGA.pdf",
+      "id": "1G2c3iAf3IgaOK2YI2YubUfDCnr2Fc2N5",
+      "sha256": "97fa6deb1e51cf88de9b42ec9a4a35eb9381f19d11fd42a1d5e945db4f8ddabf",
+      "bytes": "1058208"
+    },
+    {
+      "name": "MANIFEST_SHA256.json",
+      "id": "1ETT5YDg6ll76-I46gShHifvQYfnltOfi",
+      "sha256": "c582e1e43ad7eeb2cf863ab02ee7539d3f8cbe35cd1d3ae28d2bc08210dfdacd",
+      "bytes": "9180"
+    },
+    {
+      "name": "RANKING_LIGA_MERCADO_PERIODO.csv",
+      "id": "1wZAEDFs2ezNCtQ1SpmcFKEXLFkIhHoPN",
+      "sha256": "a04a3080428169fad4aa9d4c8879e2937a6237e93b85602eb327282be44e5a56",
+      "bytes": "752442"
+    },
+    {
+      "name": "RANKING_LIGAS_IC95.csv",
+      "id": "1bOblFcyj5Z5A_HuK6HtVwt1rD0T8MtUB",
+      "sha256": "c5dae71f6598cf464c75ff28bd88dbaede6a62551d292089925a130eef13335c",
+      "bytes": "14670"
+    },
+    {
+      "name": "RESULTADOS.json",
+      "id": "14q111Vy7MBGPResNd-BcmyJirmxX8oME",
+      "sha256": "d00164d8da29ea1355a2fc2e007b9414c2cb9079c43c3aec81a1a02e04e02a76",
+      "bytes": "12939"
+    },
+    {
+      "name": "RANKING_VISUAL_LIGAS_IC95.png",
+      "id": "10vEswfdHqqej8sUzEzQTrdjtT6K_JhUk",
+      "sha256": "25c1e43274643d342e02f65ce0efab71dcd1c36ace2daedafa1001446ad6f8c2",
+      "bytes": "242646"
+    },
+    {
+      "name": "METODOLOGIA_REPRODUCAO_TEMPORAL.md",
+      "id": "1WUZQInF09QxexfXcgoMxKo-fMO1kgrcd",
+      "sha256": "4f4ee489aaca73060a4f625807aad91174945780886a4dcfa8fd447600392700",
+      "bytes": "6250"
+    },
+    {
+      "name": "AUDITORIA_HISTORICA_COMPLETA.xlsx",
+      "id": "11KaY0GiXwozmiJlv-Bos1jGv8A20DHId",
+      "sha256": "3dee3b2b8ee51eb713f1e7db72e4e2b372b61f1a2ba76bdea5d806c652db931b",
+      "bytes": "7261080"
+    },
+    {
+      "name": "RELATORIO_ROBUSTEZ_E_LIMITACOES.md",
+      "id": "1s6eCd7CEMaCbWLutCDu3tGCgLkE6MBpY",
+      "sha256": "c992c450181cd0cb4e2cd0bbaee9d9ea774758e8b67b172ae6d38d0b1a9273b9",
+      "bytes": "5810"
+    },
+    {
+      "name": "MATRIZ_DESEMPENHO_MAPA_CALOR.png",
+      "id": "1HkTK6blB83nC1qhcD3zqt2Biuqka8oH9",
+      "sha256": "16a0054382c2ecbbf263a530e27407d01f2a0f812cfae201572afc9fa086f50a",
+      "bytes": "335900"
+    },
+    {
+      "name": "F360_SUPLEMENTOS_E_REPRODUCAO.zip",
+      "id": "1CnAktsf_D0MEcx3VU4dAeuC1IdJre7On",
+      "sha256": "edda8852a6e501e932428ca9bbb30cd33c1d4715136d81f28ff6430c3d2eaca2",
+      "bytes": "5569601"
+    }
+  ],
+  "failures": []
+}

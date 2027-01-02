@@ -1,0 +1,14 @@
+data_utc,evento,fonte,escopo,certeza
+2026-10-21T00:08:07Z,Under em tipos e baselines V2/V3,5223157feb00c4ab2987ac0a081a0ab3da0f123b/src/radarProspective.ts,LEGADO_V2V3;NAO_LV4,Primeiro codigo localizado neste corpus;nao prova primeiraocorrencia absoluta
+2026-10-26T02:29:35Z,Etapa58contagensOver/Underporperiodo,24d16dfa392e3c58b14ca6a2b25fb6a6d5417a46,DESCRITIVO;NAOSELECIONA,Codigo e historicoGit;25/10BRT
+2026-10-26,Etapa63linhaescolhidapelousuario e push,28492c6dccd2d0f1858585019ba843e5a55a84ad/src/radarCustomPeriodLine.ts,CONSULTA_DESCRITIVA,VersaoGit ePR63
+2026-10-28,Frequencias individuais Over/Under,cff1eee1fb8f03ff1e6db8447be4d8124afcb2ab,INDIVIDUAL;NAOTOTAL_LV4,"Codigo,PR80/81,issue29"
+2026-10-29T09:31:10Z,Seletor exploratorioDailyPatternSignals,88b485ab6743393e2dc525be362e20c2d87e0d1d,"PROTOCOLO_DISTINTO:80%,4/5,opp60%;semElite",Codigo ePR92;naoorigemcomprovadados45
+2026-10-30T10:42:40Z,MotorLV4isolado,fcbe94597ef2b41ae0e8e71cdf352ecb6506593a,MAIOR_OVER>=70%;SEM_UNDER,Primeira versao e revisao6ef66d14consultadas
+2026-11-03T15:48:35Z,TriagemEliteprovisoria para04NOV,cc2f5b4d97d4ed5756c3bca9878319617d8e79f5,OVER_9/10+MARGEM;SEM_UNDER,PublicacaoGit03NOVdistinguidadeevento04NOV
+2026-11-15/18,ProcedimentoDriveoriginalreforcaOver,1lSrZ07mbxw4H0yBYRHnIJAkE4nAGubXi;1AFOc6EKqiCe5_GUhMmjdiuyEQETrMTwt,NAOTROCAR_OVER_POR_UNDER,MetadadosDrive e conteudo integral
+2026-11-28T22:48:31Z,AplicacaoUnderF360v1Botafogo-Bahia,1qxLFDe90CujcPaoMDW6t5uKXsm-Nqp-u,U1.5gols2T@1.95OBSERVAR;NAOAPOSTAREAL,CriacaoDrive28NOV;codigov1publicado01DEZ
+2026-12-01T00:20:13Z,PublicacaoGitIND-F360-v1,ad9a494acb1b47ad818ce7f4560660b0bfdee1e2,SHRINKAGE_K20_ODDS;SEM_LV4_ELITE,TimestampGitposterioraaplicacoes28/29NOV
+2026-12-01T00:56:51Z,F360v1.2-Fcalibrado,7a25baad6140e0af356d0a76ce337b443b122f6d,5mercadosperiodos;golsFT/alvo/finalizacoesfora;semElite,Codigo/regras originais;naoequivaleaochat20
+2026-12-20T02:00:45Z,45Under nos estudos denominadosLV4/Elite,MATRIZES_ORIGINAIS_RECUPERADAS_20DEZ.csv;extratoschat,"35A10E,13jogos;primeiroUnderElite localizadonesseconjuntodefontes",Timestamp referido;semexportacaonativa;seletor/baseoriginalND
+2026-12-21/22,Auditoria6013 e recuperacaometodologica,a2e3171;presenteauditoria,POSTERIOR;NAOPROVAORIGEMDOPROTOCOLO,Interpretacoes posteriores segregadas

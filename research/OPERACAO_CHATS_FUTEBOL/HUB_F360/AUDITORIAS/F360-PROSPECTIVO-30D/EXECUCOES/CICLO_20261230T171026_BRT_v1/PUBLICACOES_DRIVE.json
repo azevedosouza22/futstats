@@ -1,0 +1,46 @@
+{
+  "pasta": "https://drive.google.com/drive/folders/11UvQDC-hI-THhfJBBVK6TF76qm4RYM9L",
+  "arquivos": [
+    {
+      "nome": "F360_CICLO_20261230T171026_BRT_v1.zip",
+      "id": "1DrSHkFeyfiikSm_SP-_sOX2mLoRA2boG",
+      "url": "https://drive.google.com/file/d/1DrSHkFeyfiikSm_SP-_sOX2mLoRA2boG/view?usp=drivesdk",
+      "sha256": "b6108d97d545a6809c645344bd906932b265c2fed2871ff6c12e0825443d4a58",
+      "bytes": 43399,
+      "criado": "2026-12-30T20:15:34.814Z",
+      "modificado": "2026-12-30T20:15:34.814Z",
+      "confere": true
+    },
+    {
+      "nome": "EVENTOS_PRAZO.csv",
+      "id": "1I3RcAKh4Wt2A4kTmj-hIQA1gXRAXJKSV",
+      "url": "https://drive.google.com/file/d/1I3RcAKh4Wt2A4kTmj-hIQA1gXRAXJKSV/view?usp=drivesdk",
+      "sha256": "07d3871fdecd4acc0e5373327ba186637440b88f4d5128f6797c69b263f4863f",
+      "bytes": 3738,
+      "criado": "2026-12-30T20:15:37.467Z",
+      "modificado": "2026-12-30T20:15:37.467Z",
+      "confere": true
+    },
+    {
+      "nome": "README.md",
+      "id": "1Fq3jeeStwSeCthbN-_r_8ZVUbgq637GD",
+      "url": "https://docs.google.com/document/d/1Fq3jeeStwSeCthbN-_r_8ZVUbgq637GD/edit?usp=drivesdk&ouid=116165943672446633954&rtpof=true&sd=true",
+      "sha256": "117156e6abc8d0a77f3d38e3de498510a3f5c9aa0188e009ef79d58919467f58",
+      "bytes": 1703,
+      "criado": "2026-12-30T20:15:40.930Z",
+      "modificado": "2026-12-30T20:15:40.930Z",
+      "confere": true
+    },
+    {
+      "nome": "MANIFESTO_SHA256.txt",
+      "id": "1lE0IMz3jZC1WYaYoGCiiTiNTS1kkZE7V",
+      "url": "https://drive.google.com/file/d/1lE0IMz3jZC1WYaYoGCiiTiNTS1kkZE7V/view?usp=drivesdk",
+      "sha256": "38b9651e1bf0ef575ec8b61177400c6479f679700aa21fcb39e3ed402163f172",
+      "bytes": 591,
+      "criado": "2026-12-30T20:15:43.693Z",
+      "modificado": "2026-12-30T20:15:43.693Z",
+      "confere": true
+    }
+  ],
+  "nota": "Arquivo ZIP contém o conteúdo e controles antes do recibo de publicação. Este recibo é posterior e fica separado."
+}

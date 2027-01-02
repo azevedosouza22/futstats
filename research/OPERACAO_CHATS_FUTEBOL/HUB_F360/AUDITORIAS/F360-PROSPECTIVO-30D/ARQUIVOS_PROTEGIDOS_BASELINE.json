@@ -1,0 +1,222 @@
+{
+  "reference_commit": "144e507dca08c4a2db4ba283c6b93489f2e863de",
+  "files": [
+    {
+      "path": ".env.example",
+      "git_blob_sha": "ec9bed2b66f02f05da09dca59ad6c7eab114e37a"
+    },
+    {
+      "path": ".github/workflows/f360-hub-integridade.yml",
+      "git_blob_sha": "53ad1cf064e13000738bebe8a6f0469a5af1e994"
+    },
+    {
+      "path": ".gitignore",
+      "git_blob_sha": "2740b537958b9e4f654bec4f69259343d9756416"
+    },
+    {
+      "path": ".nvmrc",
+      "git_blob_sha": "2bd5a0a98a36cc08ada88b804d3be047e6aa5b8a"
+    },
+    {
+      "path": "DEPLOY.md",
+      "git_blob_sha": "796908e427529055f1108fea0f8966092c08d6a0"
+    },
+    {
+      "path": "OCR.md",
+      "git_blob_sha": "12a54537c2f0f50bf73c34568e2639c07362a6bf"
+    },
+    {
+      "path": "README.md",
+      "git_blob_sha": "327c2a73ca30eca2374789a28d82f43f13ada587"
+    },
+    {
+      "path": "api/thesportsdb.js",
+      "git_blob_sha": "6584d94feeb8f19e24f055f2ab88cdbe1191193e"
+    },
+    {
+      "path": "e2e/image-import.spec.ts",
+      "git_blob_sha": "e6e60334bfd6ba5b7adf6e3defac768dab9d5724"
+    },
+    {
+      "path": "index.html",
+      "git_blob_sha": "8807d506d568c3f5fd030271c8ef99316f0adc7e"
+    },
+    {
+      "path": "netlify.toml",
+      "git_blob_sha": "f90290842ad3a4b79205047de3154be5ed4d3ce8"
+    },
+    {
+      "path": "netlify/functions/thesportsdb.mjs",
+      "git_blob_sha": "e9b7689a41be5987b3a79f80748dbe2b6d6363fd"
+    },
+    {
+      "path": "package-lock.json",
+      "git_blob_sha": "f0e89e7290b7be26abda408a6e0c49f78e5c1760"
+    },
+    {
+      "path": "package.json",
+      "git_blob_sha": "17fbbfb581132d5f1a6efdbb41ae4b2366ea37f4"
+    },
+    {
+      "path": "playwright.config.ts",
+      "git_blob_sha": "5cbc98d9fd9ecb25a56eec09dc00280cc0b931b3"
+    },
+    {
+      "path": "public/icon-192.png",
+      "git_blob_sha": "096913dfdc33ea3cb0b613eae8b72036f81d3c97"
+    },
+    {
+      "path": "public/icon-512.png",
+      "git_blob_sha": "6e755146028b9466796c468942dd86ca1be323c2"
+    },
+    {
+      "path": "public/icon.svg",
+      "git_blob_sha": "48679f18b66a85ad9b4febe93e5f80599d4e5aca"
+    },
+    {
+      "path": "scripts/copy-ocr-assets.mjs",
+      "git_blob_sha": "b087c0f9f501e63f23a8ab73c3c389cc8d07c0ff"
+    },
+    {
+      "path": "scripts/f360_hub_validar.py",
+      "git_blob_sha": "0767746d60bef30c568d9403b2a49bea2f27e88f"
+    },
+    {
+      "path": "scripts/ignore-review-deploy.cjs",
+      "git_blob_sha": "30274ab6fa04905070cfb4b1f741320f92c9a97d"
+    },
+    {
+      "path": "server/thesportsdb.js",
+      "git_blob_sha": "6b5052e79c105c8787beceb798ce3094282c23d1"
+    },
+    {
+      "path": "src/App.tsx",
+      "git_blob_sha": "8b0dbf1dda97e96b7dc81b8fefb4b49a9c9f67f2"
+    },
+    {
+      "path": "src/Integration.tsx",
+      "git_blob_sha": "d412a4506c26264208262cd97fd7a082308669c9"
+    },
+    {
+      "path": "src/Live.tsx",
+      "git_blob_sha": "9b290d352079c9a1367ae49b29073976a4db8de7"
+    },
+    {
+      "path": "src/PreGame.tsx",
+      "git_blob_sha": "3d76f5c41f7975a45b4f4490d008c2c5b85a4a4c"
+    },
+    {
+      "path": "src/image/ImageImport.tsx",
+      "git_blob_sha": "a091fb3d666d4d625fc9d8ee778891a76f6563e7"
+    },
+    {
+      "path": "src/image/assistant.test.ts",
+      "git_blob_sha": "f9f86df6b124024d59b4c28edaea88fa8854e136"
+    },
+    {
+      "path": "src/image/header.ts",
+      "git_blob_sha": "351d668b0504b19f85915a379f639de569a611d9"
+    },
+    {
+      "path": "src/image/hull.test.ts",
+      "git_blob_sha": "3a49a738866b7818e8c0e931eee701a172cd8e3e"
+    },
+    {
+      "path": "src/image/image.test.ts",
+      "git_blob_sha": "b5e512b1aa4f4fd1c60c60d6d65508517aee17fc"
+    },
+    {
+      "path": "src/image/ocr.ts",
+      "git_blob_sha": "2acc24426a4744aed69100bb1c75489ecad490fd"
+    },
+    {
+      "path": "src/image/ocr.worker.ts",
+      "git_blob_sha": "1c14afb7b8db557add175bbdfe8dbd763f5e5bee"
+    },
+    {
+      "path": "src/image/parser.ts",
+      "git_blob_sha": "cff9bb655c3e5bd5808cb62c8a42dec0ea43d030"
+    },
+    {
+      "path": "src/image/precision.test.ts",
+      "git_blob_sha": "4cfb3ce4163e4f351400bb08ba68e6f0cc0d2d55"
+    },
+    {
+      "path": "src/image/preprocess.ts",
+      "git_blob_sha": "1b3820c52440add33465b57d91224c547a49eed2"
+    },
+    {
+      "path": "src/image/review.ts",
+      "git_blob_sha": "ceff0549dce8929e72de0b65e2581e16ee535d06"
+    },
+    {
+      "path": "src/image/spatial.ts",
+      "git_blob_sha": "45232774bf190a502670da9fad3e7f3dbc730b2c"
+    },
+    {
+      "path": "src/image/summary.ts",
+      "git_blob_sha": "96e67942543529847ed0aa5cb169373bbd4e9560"
+    },
+    {
+      "path": "src/main.tsx",
+      "git_blob_sha": "80c51bc27885c84fddb318cbd23773ac4d15acb9"
+    },
+    {
+      "path": "src/model.test.ts",
+      "git_blob_sha": "ef4ecec23d4a5720af6fc769ec05bab57f67647d"
+    },
+    {
+      "path": "src/model.ts",
+      "git_blob_sha": "336421b65281c687cf6a21983dee00a7aff3e9e9"
+    },
+    {
+      "path": "src/pregame.test.ts",
+      "git_blob_sha": "2c66ecd775bbd2ea49db3b1d6a16e7c428f32f74"
+    },
+    {
+      "path": "src/pregame.ts",
+      "git_blob_sha": "1b5b2ffae4152494302b7018b278f62cb5395948"
+    },
+    {
+      "path": "src/providers.test.ts",
+      "git_blob_sha": "149ecc17a2e85a55c016597e72750cd3624c7a11"
+    },
+    {
+      "path": "src/providers.ts",
+      "git_blob_sha": "f9356b6fc7761b506c8c1a6250b00a6178562a5e"
+    },
+    {
+      "path": "src/server.test.ts",
+      "git_blob_sha": "1c7b4d33e4628d2b98aba534ce605e2b4d46e4c4"
+    },
+    {
+      "path": "src/sportsdb.test.ts",
+      "git_blob_sha": "6b6fda9b9a15e74184dcde2a2dea2d7327592324"
+    },
+    {
+      "path": "src/sportsdb.ts",
+      "git_blob_sha": "844c9728a180b1fc1b74d67aab81f4e08b016115"
+    },
+    {
+      "path": "src/style.css",
+      "git_blob_sha": "cca2f741248efe036fe1830eafa901634135cf16"
+    },
+    {
+      "path": "tsconfig.json",
+      "git_blob_sha": "bf7d3485dba97314797b0c7f77b8bb5ba580b50e"
+    },
+    {
+      "path": "vercel.json",
+      "git_blob_sha": "ae555b8571c01c8e65fc55632d9d0a831b3768fd"
+    },
+    {
+      "path": "vite.config.ts",
+      "git_blob_sha": "f5c0a0c9d5bb938fecda0a427b5070611db73aad"
+    },
+    {
+      "path": "vitest.config.ts",
+      "git_blob_sha": "5a3e6a97aa68ac521adabbc10d39abea59dabd8a"
+    }
+  ],
+  "scope": "Arquivos fora de research; nenhuma alteracao autorizada. Codigo dos estudos em outras branches identificado por registro, nao presumido equivalente."
+}

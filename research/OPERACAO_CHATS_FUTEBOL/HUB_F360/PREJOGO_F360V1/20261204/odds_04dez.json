@@ -1,0 +1,282 @@
+[
+ {
+  "registro": "F360-PRE-20261204-ALAVES-ESPANYOL",
+  "mercado": "Escanteios",
+  "periodo": "FT",
+  "linha": 8.5,
+  "odd_acima": 1.53,
+  "odd_abaixo": 2.36,
+  "snapshot_brt": "2026-12-04T11:35-03:00",
+  "fonte": "Stake via Chrome"
+ },
+ {
+  "registro": "F360-PRE-20261204-ALAVES-ESPANYOL",
+  "mercado": "Escanteios",
+  "periodo": "FT",
+  "linha": 9.5,
+  "odd_acima": 1.86,
+  "odd_abaixo": 1.81,
+  "snapshot_brt": "2026-12-04T11:35-03:00",
+  "fonte": "Stake via Chrome"
+ },
+ {
+  "registro": "F360-PRE-20261204-ALAVES-ESPANYOL",
+  "mercado": "Escanteios",
+  "periodo": "FT",
+  "linha": 10.5,
+  "odd_acima": 2.34,
+  "odd_abaixo": 1.51,
+  "snapshot_brt": "2026-12-04T11:35-03:00",
+  "fonte": "Stake via Chrome"
+ },
+ {
+  "registro": "F360-PRE-20261204-ALAVES-ESPANYOL",
+  "mercado": "Escanteios",
+  "periodo": "1T",
+  "linha": 4.5,
+  "odd_acima": 1.9,
+  "odd_abaixo": 1.74,
+  "snapshot_brt": "2026-12-04T11:35-03:00",
+  "fonte": "Stake via Chrome"
+ },
+ {
+  "registro": "F360-PRE-20261204-ALAVES-ESPANYOL",
+  "mercado": "Gols",
+  "periodo": "1T",
+  "linha": 0.5,
+  "odd_acima": 1.45,
+  "odd_abaixo": 2.7,
+  "snapshot_brt": "2026-12-04T11:35-03:00",
+  "fonte": "Stake via Chrome"
+ },
+ {
+  "registro": "F360-PRE-20261204-ALAVES-ESPANYOL",
+  "mercado": "Gols",
+  "periodo": "1T",
+  "linha": 1.5,
+  "odd_acima": 3.05,
+  "odd_abaixo": 1.35,
+  "snapshot_brt": "2026-12-04T11:35-03:00",
+  "fonte": "Stake via Chrome"
+ },
+ {
+  "registro": "F360-PRE-20261204-ALAVES-ESPANYOL",
+  "mercado": "Gols",
+  "periodo": "2T",
+  "linha": 1.5,
+  "odd_acima": 2.37,
+  "odd_abaixo": 1.56,
+  "snapshot_brt": "2026-12-04T11:35-03:00",
+  "fonte": "Stake via Chrome"
+ },
+ {
+  "registro": "F360-PRE-20261204-BOLOGNA-ASROMA",
+  "mercado": "Escanteios",
+  "periodo": "FT",
+  "linha": 8.5,
+  "odd_acima": 1.57,
+  "odd_abaixo": 2.25,
+  "snapshot_brt": "2026-12-04T11:35-03:00",
+  "fonte": "Stake via Chrome"
+ },
+ {
+  "registro": "F360-PRE-20261204-BOLOGNA-ASROMA",
+  "mercado": "Escanteios",
+  "periodo": "FT",
+  "linha": 9.5,
+  "odd_acima": 1.93,
+  "odd_abaixo": 1.75,
+  "snapshot_brt": "2026-12-04T11:35-03:00",
+  "fonte": "Stake via Chrome"
+ },
+ {
+  "registro": "F360-PRE-20261204-BOLOGNA-ASROMA",
+  "mercado": "Escanteios",
+  "periodo": "FT",
+  "linha": 10.5,
+  "odd_acima": 2.44,
+  "odd_abaixo": 1.47,
+  "snapshot_brt": "2026-12-04T11:35-03:00",
+  "fonte": "Stake via Chrome"
+ },
+ {
+  "registro": "F360-PRE-20261204-BOLOGNA-ASROMA",
+  "mercado": "Escanteios",
+  "periodo": "1T",
+  "linha": 4.5,
+  "odd_acima": 1.95,
+  "odd_abaixo": 1.7,
+  "snapshot_brt": "2026-12-04T11:35-03:00",
+  "fonte": "Stake via Chrome"
+ },
+ {
+  "registro": "F360-PRE-20261204-BOLOGNA-ASROMA",
+  "mercado": "Gols",
+  "periodo": "1T",
+  "linha": 0.5,
+  "odd_acima": 1.35,
+  "odd_abaixo": 3.2,
+  "snapshot_brt": "2026-12-04T11:35-03:00",
+  "fonte": "Stake via Chrome"
+ },
+ {
+  "registro": "F360-PRE-20261204-BOLOGNA-ASROMA",
+  "mercado": "Gols",
+  "periodo": "1T",
+  "linha": 1.5,
+  "odd_acima": 2.55,
+  "odd_abaixo": 1.47,
+  "snapshot_brt": "2026-12-04T11:35-03:00",
+  "fonte": "Stake via Chrome"
+ },
+ {
+  "registro": "F360-PRE-20261204-BOLOGNA-ASROMA",
+  "mercado": "Gols",
+  "periodo": "2T",
+  "linha": 1.5,
+  "odd_acima": 2.05,
+  "odd_abaixo": 1.73,
+  "snapshot_brt": "2026-12-04T11:35-03:00",
+  "fonte": "Stake via Chrome"
+ },
+ {
+  "registro": "F360-PRE-20261204-TOULOUSE-PSG",
+  "mercado": "Escanteios",
+  "periodo": "FT",
+  "linha": 7.5,
+  "odd_acima": 1.43,
+  "odd_abaixo": 2.55,
+  "snapshot_brt": "2026-12-04T11:35-03:00",
+  "fonte": "Stake via Chrome"
+ },
+ {
+  "registro": "F360-PRE-20261204-TOULOUSE-PSG",
+  "mercado": "Escanteios",
+  "periodo": "FT",
+  "linha": 8.5,
+  "odd_acima": 1.72,
+  "odd_abaixo": 1.99,
+  "snapshot_brt": "2026-12-04T11:35-03:00",
+  "fonte": "Stake via Chrome"
+ },
+ {
+  "registro": "F360-PRE-20261204-TOULOUSE-PSG",
+  "mercado": "Escanteios",
+  "periodo": "FT",
+  "linha": 9.5,
+  "odd_acima": 2.16,
+  "odd_abaixo": 1.59,
+  "snapshot_brt": "2026-12-04T11:35-03:00",
+  "fonte": "Stake via Chrome"
+ },
+ {
+  "registro": "F360-PRE-20261204-TOULOUSE-PSG",
+  "mercado": "Escanteios",
+  "periodo": "1T",
+  "linha": 4.5,
+  "odd_acima": 2.12,
+  "odd_abaixo": 1.59,
+  "snapshot_brt": "2026-12-04T11:35-03:00",
+  "fonte": "Stake via Chrome"
+ },
+ {
+  "registro": "F360-PRE-20261204-TOULOUSE-PSG",
+  "mercado": "Gols",
+  "periodo": "1T",
+  "linha": 1.5,
+  "odd_acima": 1.99,
+  "odd_abaixo": 1.76,
+  "snapshot_brt": "2026-12-04T11:35-03:00",
+  "fonte": "Stake via Chrome"
+ },
+ {
+  "registro": "F360-PRE-20261204-TOULOUSE-PSG",
+  "mercado": "Gols",
+  "periodo": "2T",
+  "linha": 1.5,
+  "odd_acima": 1.65,
+  "odd_abaixo": 2.17,
+  "snapshot_brt": "2026-12-04T11:35-03:00",
+  "fonte": "Stake via Chrome"
+ },
+ {
+  "registro": "F360-PRE-20261204-SPORTING-MARITIMO",
+  "mercado": "Escanteios",
+  "periodo": "FT",
+  "linha": 8.5,
+  "odd_acima": 1.62,
+  "odd_abaixo": 2.15,
+  "snapshot_brt": "2026-12-04T11:35-03:00",
+  "fonte": "Stake via Chrome"
+ },
+ {
+  "registro": "F360-PRE-20261204-SPORTING-MARITIMO",
+  "mercado": "Escanteios",
+  "periodo": "FT",
+  "linha": 9.5,
+  "odd_acima": 2.01,
+  "odd_abaixo": 1.69,
+  "snapshot_brt": "2026-12-04T11:35-03:00",
+  "fonte": "Stake via Chrome"
+ },
+ {
+  "registro": "F360-PRE-20261204-SPORTING-MARITIMO",
+  "mercado": "Escanteios",
+  "periodo": "FT",
+  "linha": 10.5,
+  "odd_acima": 2.55,
+  "odd_abaixo": 1.43,
+  "snapshot_brt": "2026-12-04T11:35-03:00",
+  "fonte": "Stake via Chrome"
+ },
+ {
+  "registro": "F360-PRE-20261204-SPORTING-MARITIMO",
+  "mercado": "Escanteios",
+  "periodo": "1T",
+  "linha": 3.5,
+  "odd_acima": 1.51,
+  "odd_abaixo": 2.35,
+  "snapshot_brt": "2026-12-04T11:35-03:00",
+  "fonte": "Stake via Chrome"
+ },
+ {
+  "registro": "F360-PRE-20261204-SPORTING-MARITIMO",
+  "mercado": "Escanteios",
+  "periodo": "1T",
+  "linha": 4.5,
+  "odd_acima": 2.04,
+  "odd_abaixo": 1.67,
+  "snapshot_brt": "2026-12-04T11:35-03:00",
+  "fonte": "Stake via Chrome"
+ },
+ {
+  "registro": "F360-PRE-20261204-SPORTING-MARITIMO",
+  "mercado": "Escanteios",
+  "periodo": "1T",
+  "linha": 5.5,
+  "odd_acima": 2.95,
+  "odd_abaixo": 1.33,
+  "snapshot_brt": "2026-12-04T11:35-03:00",
+  "fonte": "Stake via Chrome"
+ },
+ {
+  "registro": "F360-PRE-20261204-SPORTING-MARITIMO",
+  "mercado": "Gols",
+  "periodo": "1T",
+  "linha": 1.5,
+  "odd_acima": 2.05,
+  "odd_abaixo": 1.69,
+  "snapshot_brt": "2026-12-04T11:35-03:00",
+  "fonte": "Stake via Chrome"
+ },
+ {
+  "registro": "F360-PRE-20261204-SPORTING-MARITIMO",
+  "mercado": "Gols",
+  "periodo": "2T",
+  "linha": 1.5,
+  "odd_acima": 1.73,
+  "odd_abaixo": 2.0,
+  "snapshot_brt": "2026-12-04T11:35-03:00",
+  "fonte": "Stake via Chrome"
+ }
+]

@@ -1,0 +1,5 @@
+﻿liga,melhor_mercado,melhor_taxa,pior_mercado,pior_taxa,melhor_combinacao,criterio_consistencia
+Premier League,Finalizações,1.0,Gols,0.8181818181818182,Premier League | Finalizações | FT,LimiteWilson inferior descritivo;amostras pequenas
+Bundesliga,Gols,1.0,Finalizações,0.8888888888888888,Bundesliga | Gols | FT,LimiteWilson inferior descritivo;amostras pequenas
+La Liga,Finalizações,1.0,Escanteios,0.8333333333333334,La Liga | Gols | 2T,LimiteWilson inferior descritivo;amostras pequenas
+Serie A,Escanteios,1.0,Gols,0.6923076923076923,Serie A | Finalizações | FT,LimiteWilson inferior descritivo;amostras pequenas

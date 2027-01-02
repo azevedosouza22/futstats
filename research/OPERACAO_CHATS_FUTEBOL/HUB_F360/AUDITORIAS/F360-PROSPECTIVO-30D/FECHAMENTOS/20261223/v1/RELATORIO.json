@@ -1,0 +1,52 @@
+{
+  "id": "FECHAMENTO_20261223_PARCIAL_v1",
+  "emitido_em": "2026-12-24T00:10:23-03:00",
+  "ref_origem": "4f62f86e7f100830d53e3c8a13f999796a6df038",
+  "dia": "2026-12-23",
+  "coorte_inicio": "2026-12-23",
+  "coorte_fim": "2027-01-21",
+  "status": "PARCIAL_LACUNA_CONFIRMACAO_AGENDA",
+  "agenda_verificada": false,
+  "sem_jogos_confirmado": false,
+  "partidas_agenda": null,
+  "snapshots_verificados": 0,
+  "sinais_emitidos_verificados": 0,
+  "apuracoes": 0,
+  "incorporacoes": 0,
+  "taxa_acerto": null,
+  "wilson": null,
+  "ic_por_partida": null,
+  "cobertura_selecao": null,
+  "cobertura_apuracao": null,
+  "ranking": "N/D_SEM_SINAIS_VERIFICADOS",
+  "dias_calendario_registrados": 1,
+  "dias_acompanhamento_completo": 0,
+  "lacunas": 1,
+  "base_inicial_preservada": {
+    "partidas": 6013,
+    "sha256": "93e1832730ce95776057817fe898e5e376415eb9c43871e2159376327e93763b"
+  },
+  "base_posterior_documental": {
+    "partidas": 6020,
+    "sha256": "1d7f31b33012756bdf5e1f0d49d7b19b25a7ed431bf203c4e7e9a36de6c926c2",
+    "origem": "POSJOGO/F360-POS-20261221-RECUP-WORK",
+    "jogos_fora_coorte": true,
+    "nova_integracao": false
+  },
+  "limites": [
+    "Buscas oficiais nao comprovam cobertura integral das15ligas nem inexistencia de remarcados; manter lacuna23/12",
+    "Nenhuma matriz original da coorte localizada no Git ou buscasDrive; ausencia nao equivaleABSTER; total emitido fora das fontes acessiveis N/D",
+    "Sem snapshots verificados nao ha lote posjogo elegivel; nenhuma previsao reconstruida",
+    "Resultados/apostas anteriores a23/12 permanecem fora dos denominadores"
+  ],
+  "evidencias_anteriores": [
+    "EXECUCOES/PREPARACAO_20261222T231023_BRT_v1/RELATORIO_PREPARACAO.json",
+    "EXECUCOES/CICLO_20261223T021024_BRT_v1/RECIBO.json",
+    "EXECUCOES/AGENDA_COMPLEMENTO_20261223T081034_v1/RECIBO.json"
+  ],
+  "retomada": "F360 PROSPECTIVO30D — RETOMAR ref atual; resolver lacuna de agenda23/12 sem alterar janela; verificar agenda24–27/12 e emissoes originais antes dos prazos; preservar snapshots e nao fazer backfill prospectivo. Reutilizar base6020 ja publicada; nao reintegrar7IDs21/12.",
+  "recency_lock": true,
+  "model_changes": false,
+  "merge": false,
+  "deploy": false
+}

@@ -1,0 +1,60 @@
+{
+  "eventos": [
+    {
+      "chave": "INFRA-AGENDA_TFF",
+      "anterior": "NORMALIZADO",
+      "estado": "FALHA_AGENDA",
+      "jogo": "Serviço AGENDA_TFF",
+      "id_partida": "N/D",
+      "prazo_brt": "N/D",
+      "observado_brt": "2027-01-01T11:12:53.385235-03:00",
+      "evidencia": "A consulta oficial TFF https://www.tff.org/Default.aspx?ftxtId=50517&pageId=200 retornou Internal Error no lote deste ciclo, preservado em FONTES/AGENDA_10.json.",
+      "acao": "Retentar fonte e preservar lacuna, sem inferir dia sem jogos."
+    },
+    {
+      "chave": "INFRA-AGENDA_TFF",
+      "anterior": "FALHA_AGENDA",
+      "estado": "NORMALIZADO",
+      "jogo": "Serviço AGENDA_TFF",
+      "id_partida": "N/D",
+      "prazo_brt": "N/D",
+      "observado_brt": "2027-01-01T11:12:53.385235-03:00",
+      "evidencia": "A nova tentativa TFF retornou documento oficial HTML com424linhas, preservado em FONTES/TFF_RETENTATIVA.json. Recuperação de acesso não certifica cobertura integral.",
+      "acao": "Preservar falha transitória e releitura bem-sucedida; continuar conferência oficial."
+    },
+    {
+      "chave": "CAPTURA-20270101-CMorptam",
+      "anterior": "ORIGINAL_AUSENTE_ATE_120MIN",
+      "estado": "PRAZO_ORIGINAL_ULTRAPASSADO",
+      "jogo": "NEOM × Al Ahli",
+      "id_partida": "CMorptam",
+      "prazo_brt": "2027-01-01T11:00:00-03:00",
+      "observado_brt": "2027-01-01T11:12:53.385235-03:00",
+      "evidencia": "01/01/2027 11h12 BRT: ref f11ee67d6390bf71c06bf05f18e192a477f362cf relida. Fila apenas LEIA_PRIMEIRO; PREJOGO vazio e índice sem snapshots. Busca Drive desde 10h18 BRT e contexto acessível sem original integral novo. Prazo original NEOM x Al Ahli, ID CMorptam, 11h00 BRT confirmado na agenda oficial. Início efetivo N/D. Quinze fontes consultadas mantendo lacunas. Sem pós-jogo com snapshot elegível.",
+      "acao": "Preservar pendência. Conferir eventual prova contemporânea."
+    }
+  ],
+  "estado": {
+    "ultima_observacao_brt": "2027-01-01T11:12:53.385235-03:00",
+    "estados": {
+      "CAPTURA-20261230-Ue3kzo5K": "PRAZO_ORIGINAL_ULTRAPASSADO",
+      "CAPTURA-20261230-QRlLUOSs": "PRAZO_ORIGINAL_ULTRAPASSADO",
+      "CAPTURA-20261230-K8jyRtS6": "PRAZO_ORIGINAL_ULTRAPASSADO",
+      "CAPTURA-20261230-zgn0s2Cm": "PRAZO_ORIGINAL_ULTRAPASSADO",
+      "CAPTURA-20261230-86p8uts0": "PRAZO_ORIGINAL_ULTRAPASSADO",
+      "CAPTURA-20261230-2kB3CsDD": "PRAZO_ORIGINAL_ULTRAPASSADO",
+      "CAPTURA-20261230-KStVnOlQ": "PRAZO_ORIGINAL_ULTRAPASSADO",
+      "CAPTURA-20261230-zF9xzKMi": "PRAZO_ORIGINAL_ULTRAPASSADO",
+      "INFRA-BASE_CANDIDATA_1edb0868": "NORMALIZADO",
+      "CAPTURA-20261231-KnkjrKTa": "PRAZO_ORIGINAL_ULTRAPASSADO",
+      "CAPTURA-20261231-h0mbtbbC": "PRAZO_ORIGINAL_ULTRAPASSADO",
+      "CAPTURA-20261231-SWOA2lFE": "PRAZO_ORIGINAL_ULTRAPASSADO",
+      "CAPTURA-20270101-MZTNdJrg": "PRAZO_ORIGINAL_ULTRAPASSADO",
+      "INFRA-AGENDA_TFF": "NORMALIZADO",
+      "CAPTURA-20270101-CMorptam": "PRAZO_ORIGINAL_ULTRAPASSADO"
+    },
+    "referencia_evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/CICLO_20261230T171026_BRT_v1/EVENTOS_PRAZO.csv",
+    "notificar_mesmo_estado_novamente": false,
+    "proximo_evento": "Nova fonte, evidência de publicação ou mudança de prazo. Ausência de matriz não é ABSTER."
+  }
+}

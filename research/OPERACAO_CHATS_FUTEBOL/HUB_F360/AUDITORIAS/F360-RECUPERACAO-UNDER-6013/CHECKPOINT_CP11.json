@@ -1,0 +1,11 @@
+{
+  "checkpoint": "CP11",
+  "date_brt": "2026-12-22",
+  "status": "LOCAL_DRIVE_VERIFICADOS;VERIFICACAO_GIT_POS_COMMIT_NOS_COMENTARIOS",
+  "base_SHA256_preserved": "93e1832730ce95776057817fe898e5e376415eb9c43871e2159376327e93763b",
+  "frozenOver_preserved": true,
+  "historicalUnder_reproduction": "BLOQUEADA_PROTOCOLO_ALVO_NAO_RECUPERADO",
+  "models_changed": false,
+  "merge": false,
+  "deploy": false
+}

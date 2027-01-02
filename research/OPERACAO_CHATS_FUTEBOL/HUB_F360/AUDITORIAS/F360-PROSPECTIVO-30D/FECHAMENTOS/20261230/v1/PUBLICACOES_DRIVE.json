@@ -1,0 +1,96 @@
+{
+  "id": "F360-FECHAMENTO-20261230-PARCIAL-V1",
+  "folder": "https://drive.google.com/drive/folders/1zs_z6nJYN9kxw307yTR0IBpbb-2TgXH1",
+  "arquivos": {
+    "ACUMULADO_23A30.json": {
+      "id": "1m47PDRwsO5_sCM1JQJNryAshoc5WkE9h",
+      "url": "https://drive.google.com/file/d/1m47PDRwsO5_sCM1JQJNryAshoc5WkE9h/view?usp=drivesdk",
+      "sha256": "d8840823c1d76c7d913c80356dd4447d9b2d705829272914028b22285bb69936",
+      "bytes": 886,
+      "publicado_em": "2026-12-31T05:16:13.640Z",
+      "modificado_em": "2026-12-31T05:16:13.640Z",
+      "lido": true,
+      "pasta_verificada": true,
+      "pasta": "1zs_z6nJYN9kxw307yTR0IBpbb-2TgXH1"
+    },
+    "CONFRONTOS_30DEZ.csv": {
+      "id": "1BlhLxwFvAY_i3I0gPiGpaphOUjcorJQy",
+      "url": "https://drive.google.com/file/d/1BlhLxwFvAY_i3I0gPiGpaphOUjcorJQy/view?usp=drivesdk",
+      "sha256": "f36ecbd231d74dcfef60e0116820710b0d548261421f74644d1f197dc414839e",
+      "bytes": 3169,
+      "publicado_em": "2026-12-31T05:16:15.605Z",
+      "modificado_em": "2026-12-31T05:16:15.605Z",
+      "lido": true,
+      "pasta_verificada": true,
+      "pasta": "1zs_z6nJYN9kxw307yTR0IBpbb-2TgXH1"
+    },
+    "RELATORIO.json": {
+      "id": "18FUYJTd1csN_ox3JOdNBSK15FEtmen37",
+      "url": "https://drive.google.com/file/d/18FUYJTd1csN_ox3JOdNBSK15FEtmen37/view?usp=drivesdk",
+      "sha256": "f3d66e6cb7b72cef12f58c642f0fc54f5410414fa2e8fd7780299b79f4b058e2",
+      "bytes": 1614,
+      "publicado_em": "2026-12-31T05:16:17.485Z",
+      "modificado_em": "2026-12-31T05:16:17.485Z",
+      "lido": true,
+      "pasta_verificada": true,
+      "pasta": "1zs_z6nJYN9kxw307yTR0IBpbb-2TgXH1"
+    },
+    "README.md": {
+      "id": "16oEsXmCaYH8vC31r8IjnBzvLuE2TZMKi",
+      "url": "https://docs.google.com/document/d/16oEsXmCaYH8vC31r8IjnBzvLuE2TZMKi/edit?usp=drivesdk&ouid=116165943672446633954&rtpof=true&sd=true",
+      "sha256": "7440413a0267072680c1bff76b7f1d17f5a15274e0ece0efe0cf5fa85e42cc51",
+      "bytes": 4600,
+      "publicado_em": "2026-12-31T05:16:19.351Z",
+      "modificado_em": "2026-12-31T05:16:19.351Z",
+      "lido": true,
+      "pasta_verificada": true,
+      "pasta": "1zs_z6nJYN9kxw307yTR0IBpbb-2TgXH1"
+    },
+    "RANKING_DESCRITIVO_ND.csv": {
+      "id": "1PGAd9EQLLyJL4LOR8JeZ-8VSF3ez-z4i",
+      "url": "https://drive.google.com/file/d/1PGAd9EQLLyJL4LOR8JeZ-8VSF3ez-z4i/view?usp=drivesdk",
+      "sha256": "b63e780c57d1c3607070a4e02fbca40d7b446a02511a69f1b1d53cdf5452966d",
+      "bytes": 6650,
+      "publicado_em": "2026-12-31T05:16:32.897Z",
+      "modificado_em": "2026-12-31T05:16:32.897Z",
+      "lido": true,
+      "pasta_verificada": true,
+      "pasta": "1zs_z6nJYN9kxw307yTR0IBpbb-2TgXH1"
+    },
+    "MANIFESTO_SHA256.txt": {
+      "id": "16wtWIQD3iJs52NkR02vK0wOy-wImfdFO",
+      "url": "https://drive.google.com/file/d/16wtWIQD3iJs52NkR02vK0wOy-wImfdFO/view?usp=drivesdk",
+      "sha256": "2891bceee19dbcbf0fc3c5cbd832b579c7cb47d1421e9673213005de8a766332",
+      "bytes": 2863,
+      "publicado_em": "2026-12-31T05:16:29.213Z",
+      "modificado_em": "2026-12-31T05:16:29.213Z",
+      "lido": true,
+      "pasta_verificada": true,
+      "pasta": "1zs_z6nJYN9kxw307yTR0IBpbb-2TgXH1"
+    },
+    "PROXIMOS_PRAZOS.csv": {
+      "id": "1RdQbzOhfJi2HdtNgtYqATdTy19WsqEnF",
+      "url": "https://drive.google.com/file/d/1RdQbzOhfJi2HdtNgtYqATdTy19WsqEnF/view?usp=drivesdk",
+      "sha256": "bc78aa2abc992ee893ab298878bc8a667139365836634f54c79d4b70fc783044",
+      "bytes": 608,
+      "publicado_em": "2026-12-31T05:16:31.109Z",
+      "modificado_em": "2026-12-31T05:16:31.109Z",
+      "lido": true,
+      "pasta_verificada": true,
+      "pasta": "1zs_z6nJYN9kxw307yTR0IBpbb-2TgXH1"
+    },
+    "F360_FECHAMENTO_20261230_PARCIAL_v1.zip": {
+      "id": "1PGRx-83AhFaEwiUCnyVjLnP6D8awo-W6",
+      "url": "https://drive.google.com/file/d/1PGRx-83AhFaEwiUCnyVjLnP6D8awo-W6/view?usp=drivesdk",
+      "sha256": "83d3d4d65fa2af391e662a6e7cc40b460e064df93ba6768a1213b64138193298",
+      "bytes": 48897,
+      "publicado_em": "2026-12-31T05:16:27.339Z",
+      "modificado_em": "2026-12-31T05:16:27.339Z",
+      "lido": true,
+      "pasta_verificada": true,
+      "pasta": "1zs_z6nJYN9kxw307yTR0IBpbb-2TgXH1"
+    }
+  },
+  "observacao": "Recibos gerados após releitura do pacote. Excluídos do manifesto que documenta os bytes anteriores à publicação.",
+  "captura_real": false
+}

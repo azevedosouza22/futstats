@@ -1,0 +1,50 @@
+{
+  "id": "ALERTAS_20261231_1010_v1",
+  "ref_lida": "bc05d0156acd1f0df25e0014a5bbaad6a27a3918",
+  "conferido_em": "2026-12-31T10:14:10.050969-03:00",
+  "status": "DOIS_EVENTOS_DOCUMENTAIS",
+  "eventos": [
+    {
+      "chave": "CAPTURA-20261231-KnkjrKTa",
+      "anterior": "ORIGINAL_AUSENTE_ATE_120MIN",
+      "estado": "PRAZO_ORIGINAL_ULTRAPASSADO",
+      "jogo": "Al Ettifaq × Al Fayha",
+      "id_partida": "KnkjrKTa",
+      "prazo_brt": "2026-12-31T10:10:00-03:00",
+      "observado_brt": "2026-12-31T10:14:10.177713-03:00",
+      "evidencia": "Ref bc05d0156acd1f0df25e0014a5bbaad6a27a3918 relida. Fila contém apenas instrução. PREJOGO vazio e índice sem snapshots. Busca no Drive e contexto acessível sem arquivos originais integrais novos. Fontes oficiais das 15 ligas consultadas, sem certificar cobertura diária integral. Prazos sauditas reconferidos. Conversas inacessíveis não são prova de inexistência.",
+      "acao": "Preservar pendência. Conferir eventual prova contemporânea."
+    },
+    {
+      "chave": "CAPTURA-20261231-h0mbtbbC",
+      "anterior": null,
+      "estado": "ORIGINAL_AUSENTE_ATE_120MIN",
+      "jogo": "Al Kholood × Al Hazem",
+      "id_partida": "h0mbtbbC",
+      "prazo_brt": "2026-12-31T12:10:00-03:00",
+      "observado_brt": "2026-12-31T10:14:10.177713-03:00",
+      "evidencia": "Ref bc05d0156acd1f0df25e0014a5bbaad6a27a3918 relida. Fila contém apenas instrução. PREJOGO vazio e índice sem snapshots. Busca no Drive e contexto acessível sem arquivos originais integrais novos. Fontes oficiais das 15 ligas consultadas, sem certificar cobertura diária integral. Prazos sauditas reconferidos. Conversas inacessíveis não são prova de inexistência.",
+      "acao": "Executar F360 PUBLICAR LV4 no chat de origem imediatamente."
+    }
+  ],
+  "originais_na_fila": 0,
+  "novos_snapshots": 0,
+  "admissoes": 0,
+  "novos_alertas": 2,
+  "fonte_original": "N/D",
+  "fonte_original_sha256": "N/D",
+  "versao_original": "N/D",
+  "abster_original": "N/D",
+  "inicio_efetivo": "N/D",
+  "base_congelada": 6013,
+  "base_documental_preservada": 6023,
+  "base_documental_candidata": 6036,
+  "egito_segregado": true,
+  "recencia_bloqueada": true,
+  "coleta_flashscore": false,
+  "pendencias_documentais_anteriores": 29,
+  "nova_pendencia_vencida": 1,
+  "pendencias_abertas_apos_ciclo": 30,
+  "pasta_drive": "https://drive.google.com/drive/folders/1OjPPj4zlf3wrH3mpQM0WUE830x3QeIXe",
+  "retomada": "F360 RETOMAR CAPTURA. Preservar pendência KnkjrKTa. Executar F360 PUBLICAR LV4 no emissor para h0mbtbbC antes de 12h10 BRT e SWOA2lFE antes de 14h00 BRT. Relê-los no Git e Drive, sem reconstrução. Início efetivo em evidência separada."
+}

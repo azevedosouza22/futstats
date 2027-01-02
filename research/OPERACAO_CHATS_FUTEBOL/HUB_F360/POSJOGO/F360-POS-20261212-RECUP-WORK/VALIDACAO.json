@@ -1,0 +1,42 @@
+{
+  "status": "APROVADO_ESTRUTURAL_DOCUMENTAL",
+  "games": 34,
+  "values": 816,
+  "direct_values": 810,
+  "derived_FT90_values": 6,
+  "decisions": 408,
+  "signals": 354,
+  "elite_subset": 35,
+  "abstentions": 54,
+  "pending": 0,
+  "duplicate_new_ids": 0,
+  "existing_rows_preserved": 5879,
+  "new_rows": 34,
+  "total": 5913,
+  "columns": 55,
+  "period_checks": 272,
+  "team_total_checks": 408,
+  "source": "Flashscore visual/DOM",
+  "other_sources": "Nao necessarias; nao consultadas nesta recuperacao",
+  "conflicts": [
+    {
+      "id": "zwUtdXmo",
+      "issue": "Aba Jogo inclui120min",
+      "resolution": "FT90 soma1T2T, igual total120-ET; gols90 diretos; penaltis2-4 excluidos",
+      "derived": true
+    }
+  ],
+  "frozen_cells_unchanged": true,
+  "no_new_forecasts": true,
+  "models_changed": false,
+  "merge": false,
+  "deploy": false,
+  "preliminary_153_cell_mapping_available": false,
+  "hashes": {
+    "BASE_EXPERIMENTAL_CP18_5879_55COL.csv": "077e932f036645f4da4f81ad94328e6c0c4222300d0e9afa4ac39892e8420e4a",
+    "PREJOGO_ESTUDOS__F360-ESTUDO-20261212-CP18-RECENCIA.md": "6e38a30098baa8449672190286588ad049a7fed125a405cadf833968282998c6",
+    "DADOS_RECUPERADOS_20261212_55COL.csv": "93dc4649010264d3588fbdb5db194887427268b8b48ae38a8e43862705f1aae4",
+    "AUDITORIA_408_FINAL.csv": "d114c7af29ebdbe75b08764696716e31ac16e0390ace23b734f7f3868cc8c2ab",
+    "BASE_EXPERIMENTAL_F360_RECUP12DEZ_5913_55COL.csv": "7d774ebece5594b06ff4f66e2e1c0d0d1719d9f701a4fee1dace765d4901cc25"
+  }
+}

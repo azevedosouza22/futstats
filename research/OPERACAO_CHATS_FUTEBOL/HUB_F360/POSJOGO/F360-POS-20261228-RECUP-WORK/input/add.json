@@ -1,0 +1,242 @@
+{
+  "fwp": [
+    "https://www.footballwebpages.co.uk/match/2026-2027/portuguese-primeira-liga/maritimo/sporting-braga/597230",
+    "https://www.footballwebpages.co.uk/match/2026-2027/portuguese-primeira-liga/gil-vicente/arouca/597231",
+    "https://www.footballwebpages.co.uk/match/2026-2027/portuguese-primeira-liga/fc-porto/nacional/597232"
+  ],
+  "ahram": "https://english.ahram.org.eg/NewsContent/6/51/586706/Sports/Egyptian-Football/Egyptian-Premier-League-fixtures-Matchday-.aspx",
+  "egypt": "https://english.ajel.sa/sports/w5at5y7i6",
+  "portugal": "https://www.ligaportugal.pt/backoffice/assets/Comunicado_Oficial_n_129_Marcacao_de_jogos_das_Jornadas_15_a_18_da_Liga_Portugal_Betclic_a62896679c.pdf",
+  "livept": "https://www.noticiasaominuto.com////desporto/3105323/em-direto-santa-clara-estrela-da-amadora-abre-a-16-jornada-da-i-liga",
+  "pllinks": [
+    "https://www.theguardian.com/football/live/2026/dec/26/aston-villa-v-leeds-united-premier-league-live",
+    "https://www.theguardian.com/football/live/2026/dec/27/manchester-united-v-nottingham-forest-premier-league-live",
+    "https://www.theguardian.com/football/live/2026/dec/26/hull-city-v-liverpool-premier-league-live",
+    "https://www.theguardian.com/football/live/2026/dec/26/newcastle-united-v-manchester-city-premier-league-live",
+    "https://www.theguardian.com/football/live/2026/dec/27/crystal-palace-v-arsenal-premier-league-live",
+    "https://www.theguardian.com/football/live/2026/dec/27/coventry-city-v-chelsea-premier-league-live",
+    "https://www.theguardian.com/football/live/2026/dec/26/tottenham-bournemouth-everton-sunderland-fulham-brighton-ipswich-brentford-boxing-day-football-live"
+  ],
+  "logs": [
+    {
+      "n": 1,
+      "title": "F360_PREPARACAO_20261222T231023_v1.zip",
+      "url": "https://drive.google.com/file/d/1J63SGqPnu8Zw_fUFi4BdgCDlXUUbAsWj/view?usp=drivesdk",
+      "sha256": "d941e485481527e38a80f1c997e5f989e4095f432d7f264fb441a5f2bb90742a",
+      "size": 53360,
+      "created": "2026-12-23T02:13:03.374Z",
+      "path": "EXECUCOES/PREPARACAO_20261222T231023_BRT_v1/RELATORIO_PREPARACAO.json",
+      "git_receipt_sha": "500d278de9d9fe0f49b5e6cd252069a916939bc7",
+      "hash_match": true
+    },
+    {
+      "n": 3,
+      "title": "F360_FECHAMENTO23_PARCIAL_v1.zip",
+      "url": "https://drive.google.com/file/d/17RBLTrJec8hm9d6lxW6UpRSZUK0xkjk6/view?usp=drivesdk",
+      "sha256": "d6e1a4016e67f896b2b9233ec36c6a63b8f77d82662cc7f837be7afa3c07c3a7",
+      "size": 31497,
+      "created": "2026-12-24T03:11:55.898Z",
+      "path": "FECHAMENTOS/20261223/v1/RELATORIO.json",
+      "git_receipt_sha": "d26ededb8c8d37e8897a55c3367744b2b00c45ff",
+      "hash_match": true
+    },
+    {
+      "n": 4,
+      "title": "F360_FECHAMENTO_20261224_PARCIAL_v1.zip",
+      "url": "https://drive.google.com/file/d/15TQKO6qk54DPDbnfl4Agmlc6cY8E_Fkz/view?usp=drivesdk",
+      "sha256": "fde3a07c72a055936a79afb24c90281796fb9947df4dc2f95bd5029e9e59d604",
+      "size": 33667,
+      "created": "2026-12-25T23:12:07.648Z",
+      "path": "FECHAMENTOS/20261224/v1/RELATORIO.json",
+      "git_receipt_sha": "febec92e73a9215bcdd3f5dc179eb6b8b7bafb16",
+      "hash_match": true
+    },
+    {
+      "n": 5,
+      "title": "F360_FECHAMENTO_20261225_PARCIAL_v1.zip",
+      "url": "https://drive.google.com/file/d/1ydMai1k22_SJo3wg6EJ7lSysmqwwT8JP/view?usp=drivesdk",
+      "sha256": "2d986dacf70dc9511c9d02cb9e83d21cdc66984a84d8178ed1b0dfe960863e01",
+      "size": 34131,
+      "created": "2026-12-26T03:11:39.446Z",
+      "path": "FECHAMENTOS/20261225/v1/RELATORIO.json",
+      "git_receipt_sha": "4b88caf7e2b40adc39b775723ca6af021c3f0ee5",
+      "hash_match": true
+    },
+    {
+      "n": 6,
+      "title": "F360_PRAZO_20261226T101027_BRT_v1.zip",
+      "url": "https://drive.google.com/file/d/17RucD7IlF_lKExlFIVgdgBCjnajhuYyG/view?usp=drivesdk",
+      "sha256": "adbb6ce0155ac867710baf0bf4cb662eb21c597e6f32018d8bfb3d547183514f",
+      "size": 39711,
+      "created": "2026-12-26T13:12:11.071Z",
+      "path": "EXECUCOES/PRAZO_20261226T101027_BRT_v1/RECIBO.json",
+      "git_receipt_sha": "a25b60b00294be133eaade65683497390b92c11f",
+      "hash_match": true
+    },
+    {
+      "n": 7,
+      "title": "F360_PRAZO_20261226T121023_BRT_v1.zip",
+      "url": "https://drive.google.com/file/d/1H9N2PzzoJM1c2EyrRbj3g3D7tlpsc1zL/view?usp=drivesdk",
+      "sha256": "cfd1a5463e3a0bab43726c18c5a0c4872b181665c98046a43051e0a681acc56a",
+      "size": 36516,
+      "created": "2026-12-26T15:11:39.331Z",
+      "path": "EXECUCOES/PRAZO_20261226T121023_BRT_v1/RECIBO.json",
+      "git_receipt_sha": "28db9c1e1b8211d2dadbdbe0ac8791a031d85adb",
+      "hash_match": true
+    },
+    {
+      "n": 8,
+      "title": "PRAZO_20261226T151024_BRT_v1.zip",
+      "url": "https://drive.google.com/file/d/1s5dJgDxRwGLSxpz9w8CPyNaBXwEYtINI/view?usp=drivesdk",
+      "sha256": "f8a66c15e46c0b3c556740291a7f86652298143e940f40b12b488cb47e062c50",
+      "size": 38829,
+      "created": "2026-12-26T18:13:07.323Z",
+      "path": "EXECUCOES/PRAZO_20261226T151024_BRT_v1/RECIBO.json",
+      "git_receipt_sha": "27357d8364c257c955a1db7be7a857f7f6b2bcd3",
+      "hash_match": true
+    },
+    {
+      "n": 10,
+      "title": "PRAZO_20261226T171032_BRT_v1.zip",
+      "url": "https://drive.google.com/file/d/10h-UkIcYRv_UUfGW-dtbF8hl2JQcDSa4/view?usp=drivesdk",
+      "sha256": "de526153d4ad8d2faa54574789680cfb8e2fce8f924ab6bc666969305aa95248",
+      "size": 37743,
+      "created": "2026-12-26T20:12:10.968Z",
+      "path": "EXECUCOES/PRAZO_20261226T171032_BRT_v1/RECIBO.json",
+      "git_receipt_sha": "e578574958eedfc38d33912f7c26d38be1a4d807",
+      "hash_match": true
+    },
+    {
+      "n": 11,
+      "title": "FECHAMENTO_20261226_PARCIAL_v1.zip",
+      "url": "https://drive.google.com/file/d/1E3W80Qn7HlKSVGQl3qCWwRtbUUcxL1VR/view?usp=drivesdk",
+      "sha256": "1ab7503978684dc337e51f5b45222f4fbf6d5e3ed3bae945f3f37efe2fd90cfb",
+      "size": 41647,
+      "created": "2026-12-27T03:11:59.189Z",
+      "path": "FECHAMENTOS/20261226/v1/RELATORIO.json",
+      "git_receipt_sha": "61867877e53f8acdcbc17c8cd5f262016a1d9df2",
+      "hash_match": true
+    },
+    {
+      "n": 12,
+      "title": "PRAZO_20261227T111038_BRT_v1.zip",
+      "url": "https://drive.google.com/file/d/1cuZgcsOZitxzqrcwXDHUQkDP6ssMs2uA/view?usp=drivesdk",
+      "sha256": "578bf8b4261d91a19ba7d6670eb800c45b66e482ad6fe3a68012da49fd92caaf",
+      "size": 40798,
+      "created": "2026-12-27T14:12:25.696Z",
+      "path": "EXECUCOES/PRAZO_20261227T111038_BRT_v1/RECIBO.json",
+      "git_receipt_sha": "f3232bd24c6db2df5221bc8595d5ca102b506d1f",
+      "hash_match": true
+    },
+    {
+      "n": 13,
+      "title": "PRAZO_20261227T131024_BRT_v1.zip",
+      "url": "https://drive.google.com/file/d/1CF9itNQedl77a_HHgMlFm_dhVwPp-UJW/view?usp=drivesdk",
+      "sha256": "5d3b1e653f5f1115b53039694e3755b2ddaa6324ce7e22396f0e0643193568c7",
+      "size": 40235,
+      "created": "2026-12-27T16:12:04.047Z",
+      "path": "EXECUCOES/PRAZO_20261227T131024_BRT_v1/RECIBO.json",
+      "git_receipt_sha": "70a0405f5b0ace42c17ca38918f24adb960d6048",
+      "hash_match": true
+    },
+    {
+      "n": 14,
+      "title": "F360_PRAZO_20261227T141026_BRT_v1.zip",
+      "url": "https://drive.google.com/file/d/1CTIbP-wIGQxGQIOenuZ3rQMzKp9wQM5W/view?usp=drivesdk",
+      "sha256": "f69404ffd48c2c5b479a1b89f48ea0dc5060b1c4e41936e5682358465def10fc",
+      "size": 31774,
+      "created": "2026-12-27T17:12:45.620Z",
+      "path": "EXECUCOES/PRAZO_20261227T141026_BRT_v1/RECIBO.json",
+      "git_receipt_sha": "bc0af8fcd40470a4c9ac2abb74234d42b7db1ebf",
+      "hash_match": true
+    },
+    {
+      "n": 15,
+      "title": "F360_PRAZO_20261227T161026_BRT_v1.zip",
+      "url": "https://drive.google.com/file/d/1BRdG1iUWgcMWhPi6AUvgnwhOa3IG4o-F/view?usp=drivesdk",
+      "sha256": "d97a40dd7aa5c3a2057611d3452d2a94343b1626000ee031c3f8d383c013f4c8",
+      "size": 31230,
+      "created": "2026-12-27T19:12:04.656Z",
+      "path": "EXECUCOES/PRAZO_20261227T161026_BRT_v1/RECIBO.json",
+      "git_receipt_sha": "65983cb1a72e249f15d6ff54c48afa85639c003b",
+      "hash_match": true
+    },
+    {
+      "n": 16,
+      "title": "F360_FECHAMENTO_20261227_PARCIAL_v1.zip",
+      "url": "https://drive.google.com/file/d/1wS69fVC1RkJr6psqUF5bSTEhagrqsCP7/view?usp=drivesdk",
+      "sha256": "83409c79dfd4432dcc532297fd45640b47f1192cf0f03b931e698b4240dec460",
+      "size": 31541,
+      "created": "2026-12-28T03:11:45.785Z",
+      "path": "FECHAMENTOS/20261227/v1/RELATORIO.json",
+      "git_receipt_sha": "0bf5abd8814c31a7ee963043f40c60291b8282d0",
+      "hash_match": true
+    },
+    {
+      "n": 17,
+      "title": "F360_PRAZO_20261228T151023_BRT_v1.zip",
+      "url": "https://drive.google.com/file/d/1qCE8_lhRWaI9qpETUUnclrmbGHz0Rcyh/view?usp=drivesdk",
+      "sha256": "eb45761c98225b1e3c5211f6fcfd39712b5177e6b86959778b6b90eeafb28bf7",
+      "size": 31294,
+      "created": "2026-12-28T18:11:48.069Z",
+      "path": "EXECUCOES/PRAZO_20261228T151023_BRT_v1/RECIBO.json",
+      "git_receipt_sha": "696172fd375c00dcc34fecf24dfa8514185c7f8c",
+      "hash_match": true
+    },
+    {
+      "n": 18,
+      "title": "F360_PRAZO_20261228T161032_BRT_v1.zip",
+      "url": "https://drive.google.com/file/d/157ZUIsqgz7-vCxfOO1rUS29EXQk0SFqL/view?usp=drivesdk",
+      "sha256": "05541227f2f2b5db6080bea858a5d26941dc72dd1391eccb91e6175fd3c88ae1",
+      "size": 31309,
+      "created": "2026-12-28T19:12:24.344Z",
+      "path": "EXECUCOES/PRAZO_20261228T161032_BRT_v1/RECIBO.json",
+      "git_receipt_sha": "b30168395b20447fadd47c2b0e2820b1d293813e",
+      "hash_match": true
+    },
+    {
+      "n": 19,
+      "title": "F360_PRAZO_20261228T181028_BRT_v1.zip",
+      "url": "https://drive.google.com/file/d/1WaqaOeW7kr6_hzKX2HqQFw1B2sO_lqv1/view?usp=drivesdk",
+      "sha256": "5bca7e3808851350e39bf654798fc78b6f9d3d457160637f7f45632460eafd38",
+      "size": 31455,
+      "created": "2026-12-28T21:11:55.431Z",
+      "path": "EXECUCOES/PRAZO_20261228T181028_BRT_v1/RECIBO.json",
+      "git_receipt_sha": "de51a581b8ff9d5f6719bce2e86da367c4c53615",
+      "hash_match": true
+    },
+    {
+      "n": 20,
+      "title": "F360_FECHAMENTO_20261228_PARCIAL_v1.zip",
+      "url": "https://drive.google.com/file/d/1UZJ9O9qzYfvr5OCLFYUBdkgS-5ZX7Slj/view?usp=drivesdk",
+      "sha256": "61120b8bcc0bdb85de239f8bd2dc38016d3c446cb6ef00675b1c3c8df365cf1e",
+      "size": 33846,
+      "created": "2026-12-29T03:12:11.537Z",
+      "path": "FECHAMENTOS/20261228/v1/RELATORIO.json",
+      "git_receipt_sha": "ef135b0a26a006d855be52d6b794f637491cc24c",
+      "hash_match": true
+    }
+  ],
+  "drive": [
+    {
+      "title": "SINAIS_CONGELADOS.jsonl",
+      "url": "https://drive.google.com/file/d/1xzhAFKLKG2nxf74QoK52J26FUNf9NMzH/view?usp=drivesdk",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "bytes": 1
+    },
+    {
+      "title": "INDICE_SNAPSHOTS.csv",
+      "url": "https://drive.google.com/file/d/1tHBFTgPpevYvrcHVl9B575GNrR5TB8Ui/view?usp=drivesdk",
+      "sha256": "e1da38b09411ccea523ba8bfc4d9fccddb78c0ef0dbac9629dcec90428790349",
+      "bytes": 245
+    },
+    {
+      "title": "BASE_REFERENCIA_CP00_6013_55COL.csv",
+      "url": "https://drive.google.com/file/d/1fVdQGWJV6NCPsxZYlMMWMVg7ZKrcfX2d/view?usp=drivesdk",
+      "sha256": "93e1832730ce95776057817fe898e5e376415eb9c43871e2159376327e93763b",
+      "bytes": 3082216
+    }
+  ],
+  "matriz_versao": "N/D",
+  "capture_utc": "2026-12-30T00:37:26.520Z"
+}

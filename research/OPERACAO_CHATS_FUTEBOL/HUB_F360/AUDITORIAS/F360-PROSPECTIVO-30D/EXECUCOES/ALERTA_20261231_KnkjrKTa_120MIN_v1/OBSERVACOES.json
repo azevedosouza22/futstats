@@ -1,0 +1,12 @@
+{
+  "consulta_completa": true,
+  "evidencia_consulta": "Ref 70ac43a8a0c447f670bbafeee1f7f259ae0a26fb relida. Fila contém apenas LEIA_PRIMEIRO_CAPTURA_F360_v1.md. PREJOGO e índice sem snapshots. Busca em Drive e conversa acessível sem nova fonte original. Agenda oficial saudita confirma prazo 10h10 BRT para KnkjrKTa. Não certifica conteúdo de conversas inacessíveis.",
+  "infra": [],
+  "jogos": {
+    "KnkjrKTa": {
+      "estado": "AUSENTE",
+      "evidencia": "https://drive.google.com/drive/folders/1VOhWlLAxgj1ZceiCSfA0I_htDplcC4pM ; https://images.spl.com.sa/image/private/fl_attachment/prd/m54jmnwpd2embhoz8bvb.pdf#page=8",
+      "acao": "Executar F360 PUBLICAR LV4 no chat de origem e confirmar fonte e matriz nos dois destinos antes de 10h10 BRT."
+    }
+  }
+}

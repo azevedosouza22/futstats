@@ -1,0 +1,131 @@
+{
+  "registro_id": "F360-POS-20261213-14-RECUP-WORK",
+  "status": "PARCIAL",
+  "consulta_utc": "2026-12-15T09:32:42.381599+00:00",
+  "base_origem": 5913,
+  "base_total": 5958,
+  "novos": 45,
+  "jogos_recuperados": 45,
+  "esperados": 46,
+  "valores_individuais": 1080,
+  "esperados_valores": 1104,
+  "counts": {
+    "ACERTO": 342,
+    "ABSTER": 47,
+    "ERRO": 151,
+    "N_D": 12
+  },
+  "invalid": [],
+  "duplicates": [],
+  "completed_ids": [
+    "YcmJRJHO",
+    "hKo3V1Ia",
+    "pfreXNmm",
+    "Op5wFtYI",
+    "lOdPxpQP",
+    "jHSjtJWH",
+    "4O8BPDqL",
+    "fydcG967",
+    "nVrqvDbE",
+    "SOQJJNe2",
+    "QextR53S",
+    "n9ab8Syo",
+    "fgg0SmTG",
+    "Ig9SDlEN",
+    "AXyUYLNb",
+    "63scKM85",
+    "fs5HCV6d",
+    "Mmc3zZb3",
+    "27YLzrgn",
+    "GUvxXahB",
+    "GEEb58H0",
+    "AHBj7Unl",
+    "lSC63nnD",
+    "IHoDArxq",
+    "vZKKCjPQ",
+    "b7mhNYeM",
+    "Es0CAeCG",
+    "M73K8ZtT",
+    "hCc2H5eC",
+    "AkqjSM9U",
+    "UBszW4A5",
+    "MovSXQug",
+    "v5JanQfn",
+    "4UkXbOho",
+    "biPG6zCi",
+    "6HSO4Et4",
+    "nVnyaqAr",
+    "IXmb6RH8",
+    "216hGbJc",
+    "bTa1ExlA",
+    "4SRYeUXr",
+    "QsGsf82e",
+    "b9TlhnX7",
+    "EHByGkPE",
+    "nV9qETgR"
+  ],
+  "remaining": [
+    {
+      "key": "F360-13DEC-27",
+      "data": "2026-12-13",
+      "hora_prejogo": "13:00",
+      "mandante": "Viking",
+      "visitante": "HamKam",
+      "historicos": [
+        [
+          "lz8KP5im",
+          "2026-11-21"
+        ],
+        [
+          "bXkDVzO8",
+          "2026-11-08"
+        ],
+        [
+          "bVd89Yqh",
+          "2026-10-30"
+        ],
+        [
+          "O8O1rSAC",
+          "2026-10-25"
+        ],
+        [
+          "EmQe4w8C",
+          "2026-10-17"
+        ],
+        [
+          "WplLTEhL",
+          "2026-11-21"
+        ],
+        [
+          "d8qqefnd",
+          "2026-11-08"
+        ],
+        [
+          "8KdX3UDT",
+          "2026-11-01"
+        ],
+        [
+          "06BBXAdf",
+          "2026-10-24"
+        ],
+        [
+          "W485gMgf",
+          "2026-10-17"
+        ]
+      ]
+    }
+  ],
+  "frozen_study_sha256": "4c31204d645953b3d275e2d38286708d63af3a73b44a105b4947ec018714d9b3",
+  "base_sha256": "efcf783fee63acdf30af9449cd8ced9f003e9a5aa471a62e2e1df0ceeef3b0ed",
+  "merge": false,
+  "deploy": false,
+  "models_changed": false,
+  "base_CP18_preserved": true,
+  "preliminary_provided_by_user": {
+    "evaluated": 220,
+    "hits": 159,
+    "errors": 61,
+    "pending": 285
+  },
+  "preliminary_cell_file_found": false
+}

@@ -1,0 +1,5 @@
+﻿tipo,partidas,quantidade,unidade,impacto,status
+PREVISAO_ORIGINAL_18DEZ,5,60,celulas sem linhas,18/12 nao pode ser fechado;45sinais e15ABSTER agregados nao alocados,PENDENTE_DOCUMENTAL
+MAPA_PRELIMINAR_19DEZ,25,127,classificacoes individuais,267 sinais liquidados diretamente; impossivel confrontar individualmente as127 classificacoes preliminares,PENDENTE_DOCUMENTAL
+ADIAMENTOS_19DEZ,2,23,sinais,Separados; nova data21/12; nao entram acertos/erros,AGUARDAR_REALIZACAO
+SAFF_CALENDARIO,2,1,divergencia versoes,Atual indexado21/12; legado19/12; horario Ittihad20:00/20:30 divergente; UI sem fixtures,DIVERGENCIA_REGISTRADA

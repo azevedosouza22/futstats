@@ -1,0 +1,152 @@
+{
+  "id": "AGENDA_20270102_PARCIAL_v1",
+  "completa": false,
+  "jogos": [
+    {
+      "liga": "Premier League",
+      "mandante": "Brighton",
+      "visitante": "Man Utd",
+      "inicio_previsto_brt": "2027-01-02T09:30:00-03:00",
+      "id_flashscore": null,
+      "motivo_id": "Link de confronto ou card ainda não conciliado com ID; não inferir pelo ID de equipe.",
+      "inicio_efetivo": null,
+      "original": null,
+      "status": "AGUARDANDO_ORIGINAL_ID_PENDENTE",
+      "fonte": "https://www.premierleague.com/en/news/4713230"
+    },
+    {
+      "liga": "Premier League",
+      "mandante": "Arsenal",
+      "visitante": "Ipswich",
+      "inicio_previsto_brt": "2027-01-02T12:00:00-03:00",
+      "id_flashscore": null,
+      "motivo_id": "Link de confronto ou card ainda não conciliado com ID; não inferir pelo ID de equipe.",
+      "inicio_efetivo": null,
+      "original": null,
+      "status": "AGUARDANDO_ORIGINAL_ID_PENDENTE",
+      "fonte": "https://www.premierleague.com/en/news/4713230"
+    },
+    {
+      "liga": "Premier League",
+      "mandante": "Brentford",
+      "visitante": "Crystal Palace",
+      "inicio_previsto_brt": "2027-01-02T12:00:00-03:00",
+      "id_flashscore": null,
+      "motivo_id": "Link de confronto ou card ainda não conciliado com ID; não inferir pelo ID de equipe.",
+      "inicio_efetivo": null,
+      "original": null,
+      "status": "AGUARDANDO_ORIGINAL_ID_PENDENTE",
+      "fonte": "https://www.premierleague.com/en/news/4713230"
+    },
+    {
+      "liga": "Premier League",
+      "mandante": "Liverpool",
+      "visitante": "Coventry",
+      "inicio_previsto_brt": "2027-01-02T12:00:00-03:00",
+      "id_flashscore": null,
+      "motivo_id": "Link de confronto ou card ainda não conciliado com ID; não inferir pelo ID de equipe.",
+      "inicio_efetivo": null,
+      "original": null,
+      "status": "AGUARDANDO_ORIGINAL_ID_PENDENTE",
+      "fonte": "https://www.premierleague.com/en/news/4713230"
+    },
+    {
+      "liga": "Premier League",
+      "mandante": "Nott'm Forest",
+      "visitante": "Fulham",
+      "inicio_previsto_brt": "2027-01-02T12:00:00-03:00",
+      "id_flashscore": null,
+      "motivo_id": "Link de confronto ou card ainda não conciliado com ID; não inferir pelo ID de equipe.",
+      "inicio_efetivo": null,
+      "original": null,
+      "status": "AGUARDANDO_ORIGINAL_ID_PENDENTE",
+      "fonte": "https://www.premierleague.com/en/news/4713230"
+    },
+    {
+      "liga": "Premier League",
+      "mandante": "Sunderland",
+      "visitante": "Hull",
+      "inicio_previsto_brt": "2027-01-02T12:00:00-03:00",
+      "id_flashscore": null,
+      "motivo_id": "Link de confronto ou card ainda não conciliado com ID; não inferir pelo ID de equipe.",
+      "inicio_efetivo": null,
+      "original": null,
+      "status": "AGUARDANDO_ORIGINAL_ID_PENDENTE",
+      "fonte": "https://www.premierleague.com/en/news/4713230"
+    },
+    {
+      "liga": "Premier League",
+      "mandante": "AFC Bournemouth",
+      "visitante": "Aston Villa",
+      "inicio_previsto_brt": "2027-01-02T14:30:00-03:00",
+      "id_flashscore": null,
+      "motivo_id": "Link de confronto ou card ainda não conciliado com ID; não inferir pelo ID de equipe.",
+      "inicio_efetivo": null,
+      "original": null,
+      "status": "AGUARDANDO_ORIGINAL_ID_PENDENTE",
+      "fonte": "https://www.premierleague.com/en/news/4713230"
+    },
+    {
+      "liga": "Ligue1",
+      "mandante": "Brest",
+      "visitante": "Marseille",
+      "inicio_previsto_brt": "2027-01-02T13:00:00-03:00",
+      "id_flashscore": null,
+      "motivo_id": "Link de confronto ou card ainda não conciliado com ID; não inferir pelo ID de equipe.",
+      "inicio_efetivo": null,
+      "original": null,
+      "status": "AGUARDANDO_ORIGINAL_ID_PENDENTE",
+      "fonte": "https://ligue1.com/fr/articles/l1_article_6216-reprise-ou-et-quand-regarder-la-j15-ligue-1-2026-2027"
+    },
+    {
+      "liga": "Ligue1",
+      "mandante": "Monaco",
+      "visitante": "Nice",
+      "inicio_previsto_brt": "2027-01-02T17:00:00-03:00",
+      "id_flashscore": null,
+      "motivo_id": "Link de confronto ou card ainda não conciliado com ID; não inferir pelo ID de equipe.",
+      "inicio_efetivo": null,
+      "original": null,
+      "status": "AGUARDANDO_ORIGINAL_ID_PENDENTE",
+      "fonte": "https://ligue1.com/fr/articles/l1_article_6216-reprise-ou-et-quand-regarder-la-j15-ligue-1-2026-2027"
+    },
+    {
+      "liga": "Ligue1",
+      "mandante": "Troyes",
+      "visitante": "Rennes",
+      "inicio_previsto_brt": "2027-01-02T17:00:00-03:00",
+      "id_flashscore": null,
+      "motivo_id": "Link de confronto ou card ainda não conciliado com ID; não inferir pelo ID de equipe.",
+      "inicio_efetivo": null,
+      "original": null,
+      "status": "AGUARDANDO_ORIGINAL_ID_PENDENTE",
+      "fonte": "https://ligue1.com/fr/articles/l1_article_6216-reprise-ou-et-quand-regarder-la-j15-ligue-1-2026-2027"
+    },
+    {
+      "liga": "Ligue1",
+      "mandante": "Toulouse",
+      "visitante": "Angers",
+      "inicio_previsto_brt": "2027-01-02T17:00:00-03:00",
+      "id_flashscore": null,
+      "motivo_id": "Link de confronto ou card ainda não conciliado com ID; não inferir pelo ID de equipe.",
+      "inicio_efetivo": null,
+      "original": null,
+      "status": "AGUARDANDO_ORIGINAL_ID_PENDENTE",
+      "fonte": "https://ligue1.com/fr/articles/l1_article_6216-reprise-ou-et-quand-regarder-la-j15-ligue-1-2026-2027"
+    },
+    {
+      "liga": "Ligue1",
+      "mandante": "Lorient",
+      "visitante": "Auxerre",
+      "inicio_previsto_brt": "2027-01-02T17:00:00-03:00",
+      "id_flashscore": null,
+      "motivo_id": "Link de confronto ou card ainda não conciliado com ID; não inferir pelo ID de equipe.",
+      "inicio_efetivo": null,
+      "original": null,
+      "status": "AGUARDANDO_ORIGINAL_ID_PENDENTE",
+      "fonte": "https://ligue1.com/fr/articles/l1_article_6216-reprise-ou-et-quand-regarder-la-j15-ligue-1-2026-2027"
+    }
+  ],
+  "limite": "Agenda parcial de duas ligas; demais13fontes e remarcações continuam pendentes. Sem nova matriz nem aprovação.",
+  "proxima_acao": "Conciliar IDs Flashscore dos12jogos sem substituir IDs de equipes; primeiro prazo09h30 BRT; alerta120min a partir07h30."
+}

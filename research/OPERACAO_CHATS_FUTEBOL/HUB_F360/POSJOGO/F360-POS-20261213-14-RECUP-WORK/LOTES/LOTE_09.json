@@ -1,0 +1,222 @@
+[
+  {
+    "id": "4SRYeUXr",
+    "league": "Noruega",
+    "home": "Fredrikstad",
+    "away": "Molde",
+    "date": "13.12.2026 13:00",
+    "values": [
+      [
+        2,
+        2,
+        13,
+        17,
+        5,
+        7,
+        4,
+        6
+      ],
+      [
+        0,
+        1,
+        6,
+        8,
+        2,
+        3,
+        1,
+        2
+      ],
+      [
+        2,
+        1,
+        7,
+        9,
+        3,
+        4,
+        3,
+        4
+      ]
+    ],
+    "url": "https://www.flashscore.com.br/jogo/futebol/fredrikstad-bPdl4V8N/molde-KYcp5BgH/?mid=4SRYeUXr",
+    "status": "ENCERRADO",
+    "extra": false,
+    "title_date": "2026-12-13",
+    "at": "2026-12-15T09:32:28.604Z"
+  },
+  {
+    "id": "QsGsf82e",
+    "league": "Noruega",
+    "home": "Lilleström",
+    "away": "Tromsö",
+    "date": "13.12.2026 13:00",
+    "values": [
+      [
+        0,
+        3,
+        8,
+        16,
+        3,
+        7,
+        1,
+        3
+      ],
+      [
+        0,
+        0,
+        1,
+        6,
+        0,
+        1,
+        0,
+        2
+      ],
+      [
+        0,
+        3,
+        7,
+        10,
+        3,
+        6,
+        1,
+        1
+      ]
+    ],
+    "url": "https://www.flashscore.com.br/jogo/futebol/lillestrom-xYWBZlwN/tromso-25HpQh9o/?mid=QsGsf82e",
+    "status": "ENCERRADO",
+    "extra": false,
+    "title_date": "2026-12-13",
+    "at": "2026-12-15T09:32:28.604Z"
+  },
+  {
+    "id": "b9TlhnX7",
+    "league": "Noruega",
+    "home": "Rosenborg",
+    "away": "KFUM Oslo",
+    "date": "13.12.2026 13:00",
+    "values": [
+      [
+        5,
+        1,
+        22,
+        5,
+        10,
+        2,
+        13,
+        3
+      ],
+      [
+        3,
+        0,
+        11,
+        1,
+        6,
+        0,
+        6,
+        1
+      ],
+      [
+        2,
+        1,
+        11,
+        4,
+        4,
+        2,
+        7,
+        2
+      ]
+    ],
+    "url": "https://www.flashscore.com.br/jogo/futebol/kfum-oslo-K4YaWRyM/rosenborg-G8LlPCOi/?mid=b9TlhnX7",
+    "status": "ENCERRADO",
+    "extra": false,
+    "title_date": "2026-12-13",
+    "at": "2026-12-15T09:32:28.604Z"
+  },
+  {
+    "id": "EHByGkPE",
+    "league": "Noruega",
+    "home": "Sandefjord",
+    "away": "Vålerenga",
+    "date": "13.12.2026 13:00",
+    "values": [
+      [
+        3,
+        0,
+        15,
+        13,
+        5,
+        5,
+        3,
+        4
+      ],
+      [
+        2,
+        0,
+        11,
+        4,
+        4,
+        2,
+        2,
+        2
+      ],
+      [
+        1,
+        0,
+        4,
+        9,
+        1,
+        3,
+        1,
+        2
+      ]
+    ],
+    "url": "https://www.flashscore.com.br/jogo/futebol/sandefjord-IXyr4UxA/valerenga-ph9NNA8A/?mid=EHByGkPE",
+    "status": "ENCERRADO",
+    "extra": false,
+    "title_date": "2026-12-13",
+    "at": "2026-12-15T09:32:28.604Z"
+  },
+  {
+    "id": "nV9qETgR",
+    "league": "Noruega",
+    "home": "Start",
+    "away": "Kristiansund",
+    "date": "13.12.2026 13:00",
+    "values": [
+      [
+        1,
+        3,
+        15,
+        13,
+        3,
+        5,
+        1,
+        5
+      ],
+      [
+        0,
+        1,
+        6,
+        4,
+        1,
+        1,
+        0,
+        2
+      ],
+      [
+        1,
+        2,
+        9,
+        9,
+        2,
+        4,
+        1,
+        3
+      ]
+    ],
+    "url": "https://www.flashscore.com.br/jogo/futebol/kristiansund-IDDWgzKt/start-CUoNY9xc/?mid=nV9qETgR",
+    "status": "ENCERRADO",
+    "extra": false,
+    "title_date": "2026-12-13",
+    "at": "2026-12-15T09:32:28.604Z"
+  }
+]

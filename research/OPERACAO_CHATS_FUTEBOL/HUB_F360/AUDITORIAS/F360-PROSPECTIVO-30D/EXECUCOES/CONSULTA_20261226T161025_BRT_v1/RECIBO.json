@@ -1,0 +1,28 @@
+{
+  "run_id": "CONSULTA_20261226T161025_BRT_v1",
+  "consultado_em": "2026-12-26T16:10:25-03:00",
+  "ref": "c9fe4d9918e4851e1324578944a246f79af7a79f",
+  "status": "ATUALIZACAO_DOCUMENTAL_FONTE_INDEXADA",
+  "achado": {
+    "partida": "Aston Villa–Leeds",
+    "id_oficial": "2645355",
+    "fonte": "https://www.premierleague.com/en/news/4805205/aston-villa-2-0-leeds-united",
+    "resultado_indexado": "2-0",
+    "encerramento": "RELATO_OFICIAL_INDEXADO; LEITURA_DIRETA_INACESSIVEL",
+    "inicio_efetivo": null,
+    "flashscore_id": null,
+    "estatisticas24": null,
+    "snapshot_original_verificado": false,
+    "elegivel_principal": false
+  },
+  "limites": "Busca1 retornou relato oficial integral indexado; open direto retornou inacessivel. Preservar evidencia e nao homologar24valores nem inicio efetivo. Outros4FT apenas snippet sem homologacao. Agenda15ligas parcial; nenhuma ausencia de jogos inferida.",
+  "novos_snapshots": 0,
+  "sinais": 0,
+  "jogos_apurados": 0,
+  "integracoes": 0,
+  "dias_contados": 0,
+  "recency_lock": true,
+  "retomada": "F360 PROSPECTIVO 30D — RETOMAR ULTIMO CHECKPOINT: reler ref/estado e originais Git/Drive; priorizar Newcastle–City26dez17hBRT; depois27dez; resolver inicio efetivo/IDs e confirmar relatos sem backfill de previsoes.",
+  "matriz_newcastle": "NAO_LOCALIZADA; prevista26dez17hBRT; prazo ainda nao ultrapassado na consulta",
+  "base": "6013 congelada;6020 previamente reconciliada fora da coorte"
+}

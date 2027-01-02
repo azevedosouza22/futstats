@@ -1,0 +1,7 @@
+# ALERTAS_20270102_1011_v1
+
+02/01/2027 10h11BRT: Brighton–ManUtdAZjmPuEG ultrapassou prazo09h30 sem captura dupla comprovada:pendência37→38,fora denominador,início efetivoN/D. Primeiros avisos120min para5PL12h:Arsenal × Ipswich GhkXSNEi;Brentford × Crystal Palace 29muR1q4;Liverpool × Coventry v9XCu1bc;Nott'm Forest × Fulham KnZSyJcM;Sunderland × Hull jVPbWdLq.
+
+alertas.py gerou5falhas emissor;vencimento adicional conferido documentalmente poisconsulta_completa=false o suprime. Script protegido preservado. Avisos Cagliari vencido eitalianos11h preservados sem repetição. Fila/PREJOGO sem novos hashes,busca contextual sem emissão íntegra;acesso nativo integral ao chat não comprovado. Não inferir inexistência de emissão nemABSTER.38pendências documentais,0snapshots/sinais/homologações,sem liquidação elegível.18IDs conhecidos,agenda parcial4ligas/11ligas e remarcações pendentes. Bases6013congelada e candidatos6023/6036/6040 preservados;sem integração55col. Dia02aberto,último fechamento01parcial mantido.
+
+Retomada:F360 RETOMAR CAPTURA;reler ref/fila/estado/PUBLICAR.md. Publicar original íntegro imediatamente pelo emissor antes11hitalianos/12hPL;capturar apenas novos hashes com base exata. Se vencer,registrar perda no primeiro ciclo posterior sem reconstruir ou aprovar retroativamente. Início efetivo separado;conferir11agendas restantes. Sem merge/deploy ou mudanças em scripts/modelos.

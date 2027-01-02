@@ -1,0 +1,42 @@
+{
+  "drive": {
+    "accepted_input": "file_uri",
+    "success": true,
+    "id": "1CF9itNQedl77a_HHgMlFm_dhVwPp-UJW",
+    "title": "PRAZO_20261227T131024_BRT_v1.zip",
+    "file_name": "PRAZO_20261227T131024_BRT_v1.zip",
+    "mime_type": "application/zip",
+    "url": "https://drive.google.com/file/d/1CF9itNQedl77a_HHgMlFm_dhVwPp-UJW/view?usp=drivesdk",
+    "parent_id": "15UCAII3u6sobdLo-DCDJh0kMNVACF_df",
+    "structuredContent": {
+      "accepted_input": "file_uri",
+      "success": true,
+      "id": "1CF9itNQedl77a_HHgMlFm_dhVwPp-UJW",
+      "title": "PRAZO_20261227T131024_BRT_v1.zip",
+      "file_name": "PRAZO_20261227T131024_BRT_v1.zip",
+      "mime_type": "application/zip",
+      "url": "https://drive.google.com/file/d/1CF9itNQedl77a_HHgMlFm_dhVwPp-UJW/view?usp=drivesdk",
+      "parent_id": "15UCAII3u6sobdLo-DCDJh0kMNVACF_df"
+    }
+  },
+  "metadata": {
+    "id": "1CF9itNQedl77a_HHgMlFm_dhVwPp-UJW",
+    "title": "PRAZO_20261227T131024_BRT_v1.zip",
+    "mime_type": null,
+    "size": null,
+    "url": null,
+    "file_or_folder": null,
+    "created_time": "2026-12-27T16:12:04.047Z",
+    "modified_time": null,
+    "parent_ids": null,
+    "drive_id": null,
+    "current_user_can_share": null,
+    "has_augmented_permissions": null,
+    "shared": null,
+    "permissions": null,
+    "source_visibility_status": "access_not_verified",
+    "sha256_checksum": "5d3b1e653f5f1115b53039694e3755b2ddaa6324ce7e22396f0e0643193568c7"
+  },
+  "sha256_verificado": true,
+  "previsao": false
+}

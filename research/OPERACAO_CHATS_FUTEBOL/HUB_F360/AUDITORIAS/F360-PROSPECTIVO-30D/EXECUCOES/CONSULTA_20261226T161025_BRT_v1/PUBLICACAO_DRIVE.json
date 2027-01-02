@@ -1,0 +1,42 @@
+{
+  "drive": {
+    "accepted_input": "file_uri",
+    "success": true,
+    "id": "1ft93WKQsvzIoPzqY0rR9wzNqrAxQSlDl",
+    "title": "CONSULTA_20261226T161025_BRT_v1.zip",
+    "file_name": "CONSULTA_20261226T161025_BRT_v1.zip",
+    "mime_type": "application/zip",
+    "url": "https://drive.google.com/file/d/1ft93WKQsvzIoPzqY0rR9wzNqrAxQSlDl/view?usp=drivesdk",
+    "parent_id": "15UCAII3u6sobdLo-DCDJh0kMNVACF_df",
+    "structuredContent": {
+      "accepted_input": "file_uri",
+      "success": true,
+      "id": "1ft93WKQsvzIoPzqY0rR9wzNqrAxQSlDl",
+      "title": "CONSULTA_20261226T161025_BRT_v1.zip",
+      "file_name": "CONSULTA_20261226T161025_BRT_v1.zip",
+      "mime_type": "application/zip",
+      "url": "https://drive.google.com/file/d/1ft93WKQsvzIoPzqY0rR9wzNqrAxQSlDl/view?usp=drivesdk",
+      "parent_id": "15UCAII3u6sobdLo-DCDJh0kMNVACF_df"
+    }
+  },
+  "metadata": {
+    "id": "1ft93WKQsvzIoPzqY0rR9wzNqrAxQSlDl",
+    "title": "CONSULTA_20261226T161025_BRT_v1.zip",
+    "mime_type": null,
+    "size": null,
+    "url": null,
+    "file_or_folder": null,
+    "created_time": "2026-12-26T19:12:16.806Z",
+    "modified_time": null,
+    "parent_ids": null,
+    "drive_id": null,
+    "current_user_can_share": null,
+    "has_augmented_permissions": null,
+    "shared": null,
+    "permissions": null,
+    "source_visibility_status": "access_not_verified",
+    "sha256_checksum": "e9b858270ec6cc5c40fe0b234e9810c559b7659fe8988b95cbdbaa412b888b23"
+  },
+  "sha256_verificado": true,
+  "previsao": false
+}

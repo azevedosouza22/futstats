@@ -1,0 +1,24 @@
+[
+  {
+    "chave": "CAPTURA-20261231-KnkjrKTa",
+    "anterior": "ORIGINAL_AUSENTE_ATE_120MIN",
+    "estado": "PRAZO_ORIGINAL_ULTRAPASSADO",
+    "jogo": "Al Ettifaq × Al Fayha",
+    "id_partida": "KnkjrKTa",
+    "prazo_brt": "2026-12-31T10:10:00-03:00",
+    "observado_brt": "2026-12-31T10:14:10.177713-03:00",
+    "evidencia": "Ref bc05d0156acd1f0df25e0014a5bbaad6a27a3918 relida. Fila contém apenas instrução. PREJOGO vazio e índice sem snapshots. Busca no Drive e contexto acessível sem arquivos originais integrais novos. Fontes oficiais das 15 ligas consultadas, sem certificar cobertura diária integral. Prazos sauditas reconferidos. Conversas inacessíveis não são prova de inexistência.",
+    "acao": "Preservar pendência. Conferir eventual prova contemporânea."
+  },
+  {
+    "chave": "CAPTURA-20261231-h0mbtbbC",
+    "anterior": null,
+    "estado": "ORIGINAL_AUSENTE_ATE_120MIN",
+    "jogo": "Al Kholood × Al Hazem",
+    "id_partida": "h0mbtbbC",
+    "prazo_brt": "2026-12-31T12:10:00-03:00",
+    "observado_brt": "2026-12-31T10:14:10.177713-03:00",
+    "evidencia": "Ref bc05d0156acd1f0df25e0014a5bbaad6a27a3918 relida. Fila contém apenas instrução. PREJOGO vazio e índice sem snapshots. Busca no Drive e contexto acessível sem arquivos originais integrais novos. Fontes oficiais das 15 ligas consultadas, sem certificar cobertura diária integral. Prazos sauditas reconferidos. Conversas inacessíveis não são prova de inexistência.",
+    "acao": "Executar F360 PUBLICAR LV4 no chat de origem imediatamente."
+  }
+]

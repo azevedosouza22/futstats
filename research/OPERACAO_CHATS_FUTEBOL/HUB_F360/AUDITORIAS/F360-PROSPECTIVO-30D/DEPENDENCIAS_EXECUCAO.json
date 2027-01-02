@@ -1,0 +1,12 @@
+{
+  "python": "3.11+",
+  "numpy": "usado somente IC/robustez; nao modelo",
+  "local_timestamp": "2026-12-22T11:29:12.213036-03:00",
+  "source_files": [
+    "prospectivo.py",
+    "test_prospectivo.py"
+  ],
+  "executor_independente_de_scratch": true,
+  "recovery": "Recuperar repo e arquivos versionados Drive por IDs; nao depender de caminhos temporarios de sessoes anteriores",
+  "native_model_execution": "Nao efetuada; toolkit nao gera nem substitui previsoes"
+}

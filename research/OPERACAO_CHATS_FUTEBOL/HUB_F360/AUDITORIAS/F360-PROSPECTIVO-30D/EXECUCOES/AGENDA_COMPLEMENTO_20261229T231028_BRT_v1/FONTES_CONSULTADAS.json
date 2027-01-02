@@ -1,0 +1,93 @@
+{
+  "ref_lida": "221c882ff6215affbf7f2af546e747ed4e79b11b",
+  "momento_consolidacao_brt": "2026-12-29T23:17:14-03:00",
+  "limite": "Agenda de 29 a 31/12. Fontes de calendário, rodada ou temporada das 15 ligas. Não foi possível excluir todas as alterações avulsas. Não certifica cobertura diária integral.",
+  "arquivos_git_blobs": {
+    "PROTOCOLO_PROSPECTIVO.md": "7a7b1dd4917a2ce5e9be2bc38a844f956fff2aa0",
+    "REGISTRO_PREDECLARACAO.json": "e156c576317ed7d577acd94ec3b1a8597fc8e6ee",
+    "COMPROVANTE_CONGELAMENTO_PROTOCOLO.json": "cae61f45140005a78c80d0a1cadf3e07fcda55f3",
+    "ROTINA_DIARIA_E_RETOMADA.md": "029db22f115ac617b547f85203a84c25fb9ee138",
+    "ROTINA_AGENDADA.json": "100c44cf88dea179d89fd8999e06dbc4e06d8075",
+    "ESTADO_MISSAO_30D.json": "3aa2b7c04bbf542dc38da56a92176b5712c5b439",
+    "CRONOGRAMA_BALANCOS.csv": "0085c12686a5fd10ec321f6beb55260fb9458472",
+    "CONTROLE_EXECUCOES.csv": "87236cd48197bc9177274252540ede9b174cc036",
+    "CONTROLE_AGENDA.csv": "43418f518796fda676def3064d4ba596d10c2388",
+    "CONTROLE_PENDENCIAS.csv": "c719e5ea91784d536ed95d6c9728c461bfadec4b",
+    "CONTROLE_VERSOES_BASE.csv": "ec009ec3d9a161484837674d0478bf1e1dda55ba",
+    "CATALOGO_LIGAS_BASE_CP00.csv": "8a5df3ce91c89415d2650ed5ac7ee2ee69d153a3",
+    "CONTROLE_DIARIO.csv": "90529969b53a9ad0357f535ba6718e4afec5c627",
+    "INDICE_SNAPSHOTS.csv": "fa6bc2e91103391844ccbdbae7a693566ae732f8",
+    "SINAIS_CONGELADOS.jsonl": "8b137891791fe96927ad78e64b0aad7bded08bdc"
+  },
+  "conferencia_drive": [
+    {
+      "id": "1oXc9m4RwjYS3hBTCJ_P_GnBelAC4e-_Z",
+      "arquivo": "PROTOCOLO_PROSPECTIVO.md",
+      "sha256": "7935a874fca8e473aae0885f07a076ee09f496644dbe775bdcf2a1871aa7cff5",
+      "criado_utc": "2026-12-22T14:33:58.748Z",
+      "bytes": 14727,
+      "link": "https://docs.google.com/document/d/1oXc9m4RwjYS3hBTCJ_P_GnBelAC4e-_Z/edit?usp=drivesdk&ouid=116165943672446633954&rtpof=true&sd=true"
+    },
+    {
+      "id": "1X9yRAT8Xi4cGrC-fWzLcVcYukHfStLa6",
+      "arquivo": "REGISTRO_PREDECLARACAO.json",
+      "sha256": "c3e2aa35da16d97269ebf692f36a36e5f02077bf917ca0f48c6ca8809dc3b70f",
+      "criado_utc": "2026-12-22T14:34:01.089Z",
+      "bytes": 5877,
+      "link": "https://drive.google.com/file/d/1X9yRAT8Xi4cGrC-fWzLcVcYukHfStLa6/view?usp=drivesdk"
+    },
+    {
+      "id": "1xzhAFKLKG2nxf74QoK52J26FUNf9NMzH",
+      "arquivo": "SINAIS_CONGELADOS.jsonl",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "criado_utc": "2026-12-22T14:35:24.599Z",
+      "bytes": 1,
+      "link": "https://drive.google.com/file/d/1xzhAFKLKG2nxf74QoK52J26FUNf9NMzH/view?usp=drivesdk"
+    },
+    {
+      "id": "1tHBFTgPpevYvrcHVl9B575GNrR5TB8Ui",
+      "arquivo": "INDICE_SNAPSHOTS.csv",
+      "sha256": "e1da38b09411ccea523ba8bfc4d9fccddb78c0ef0dbac9629dcec90428790349",
+      "criado_utc": "2026-12-22T14:34:25.865Z",
+      "bytes": 245,
+      "link": "https://drive.google.com/file/d/1tHBFTgPpevYvrcHVl9B575GNrR5TB8Ui/view?usp=drivesdk"
+    },
+    {
+      "id": "1fVdQGWJV6NCPsxZYlMMWMVg7ZKrcfX2d",
+      "arquivo": "BASE_REFERENCIA_CP00_6013_55COL.csv",
+      "sha256": "93e1832730ce95776057817fe898e5e376415eb9c43871e2159376327e93763b",
+      "criado_utc": "2026-12-22T14:34:51.113Z",
+      "bytes": 3082216,
+      "link": "https://drive.google.com/file/d/1fVdQGWJV6NCPsxZYlMMWMVg7ZKrcfX2d/view?usp=drivesdk"
+    },
+    {
+      "id": "1kiyUux3IKmqpunyHqu1VDd_7r4wWlrtg",
+      "arquivo": "BASE_EXPERIMENTAL_ATUALIZADA_55COL.csv",
+      "sha256": "1d7f31b33012756bdf5e1f0d49d7b19b25a7ed431bf203c4e7e9a36de6c926c2",
+      "criado_utc": "2026-12-23T02:14:10.374Z",
+      "bytes": 3087410,
+      "link": "https://drive.google.com/file/d/1kiyUux3IKmqpunyHqu1VDd_7r4wWlrtg/view?usp=drivesdk"
+    }
+  ],
+  "publicacao_cp00_utc": "2026-12-22T14:34:20Z",
+  "sites": [
+    "https://www.flashscore.com/football/england/premier-league/results/",
+    "https://www.flashscore.com/football/portugal/liga-portugal/results/",
+    "https://www.flashscore.com/football/saudi-arabia/saudi-professional-league/fixtures/",
+    "https://www.spl.com.sa/ar/news/spl-announces-changes-20-rsl-fixtures",
+    "https://images.spl.com.sa/image/private/fl_attachment/prd/azyhwhq5kay9wqq335vy.pdf"
+  ],
+  "originais": "Árvore da ref, HUB, PREJOGO, pasta 01 e pesquisa no Drive, extratos de LV4 elite. Nenhuma fonte prévia utilizável de 30 e 31/12. Controles de snapshots sem registros. Quatro extratos de 29/12 identificados após os prazos, sem arquivos nativos nem publicação dupla.",
+  "conferencia_base_6023": {
+    "nome": "BASE_EXPERIMENTAL_ATUALIZADA_55COL.csv",
+    "id": "1enSwhcenRb2yKxKxoRJQSiOS-2VG9YQY",
+    "url": "https://drive.google.com/file/d/1enSwhcenRb2yKxKxoRJQSiOS-2VG9YQY/view?usp=drivesdk",
+    "bytes": 3089831,
+    "sha256": "4d0528cd15c5edfade2953cb2a238ca69d9c286209d9c4a80544aa66c5561471",
+    "criado_utc": "2026-12-30T02:01:19.810Z",
+    "modificado_utc": "2026-12-30T02:01:19.810Z",
+    "verificado": true
+  },
+  "relatorio_auditoria_28": "https://drive.google.com/drive/folders/1i8qREmfrBWDPcX5uL-ot2moL01zbC277",
+  "mandante_e_horario": "Confirmados como referência de agenda no Flashscore, sem inferir o instante efetivo do apito inicial."
+}

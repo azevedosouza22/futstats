@@ -1,0 +1,34 @@
+{
+  "run_id": "PRAZO_20261229T181024_BRT_v1",
+  "iniciado_em": "2026-12-29T18:10:24-03:00",
+  "ref_lida": "ef1a64979b487911122cf52c81a2115c1f1e8992",
+  "status": "PENDENTE_DOCUMENTAL_PRAZO_ORIGINAL_ULTRAPASSADO",
+  "partidas": [
+    {
+      "jogo": "Everton–ManCity",
+      "inicio_previsto_original": "2026-12-29T17:15:00-03:00",
+      "id_oficial": "2645368"
+    },
+    {
+      "jogo": "Benfica–Sporting",
+      "inicio_previsto_original": "2026-12-29T17:45:00-03:00",
+      "id_oficial": "11608"
+    }
+  ],
+  "inicio_efetivo": null,
+  "id_flashscore": null,
+  "matriz_original_localizada": false,
+  "snapshots_verificados": 0,
+  "sinais": 0,
+  "apuracoes": 0,
+  "inclusoes": 0,
+  "pendencias_abertas": 21,
+  "dias_contados": 0,
+  "dias_calendario_registrados": 6,
+  "dias_com_lacuna": 6,
+  "abster": null,
+  "base_congelada": 6013,
+  "base_reconciliada": 6020,
+  "recency_lock": true,
+  "retomada": "F360 PROSPECTIVO30D — RETOMAR ref/estado atuais; buscar originais30dez PL16h30/17h15 e Estoril–Alverca17h15BRT. Resolver IDs/inicio efetivo e agenda15ligas; fechar29dez apenas apos00h; primeiro semanal30dez; nao reconstruir previsoes retroativas."
+}

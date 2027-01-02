@@ -1,0 +1,28 @@
+{
+  "id": "FECHAMENTO_20270101_PARCIAL_v1",
+  "dia": "2027-01-01",
+  "status": "PARCIAL_LACUNA_CONFIRMACAO_AGENDA",
+  "agenda_completa": false,
+  "confrontos_minimos": 4,
+  "ids": [
+    "MZTNdJrg",
+    "CMorptam",
+    "lMVFbuEt",
+    "EVuRHc6j"
+  ],
+  "snapshots": 0,
+  "sinais": 0,
+  "homologacoes": 0,
+  "pendencias_documentais": 36,
+  "acertos": null,
+  "erros": null,
+  "wilson": null,
+  "ic_partida": null,
+  "dias_calendario": 10,
+  "dias_lacuna": 10,
+  "dias_completos": 0,
+  "base_coorte": 6013,
+  "documental_6040": "CANDIDATA_SEM_PROMOCAO",
+  "documental_resultados": "Relatorio externo01/01 declara34A10E; fora da coorte. Sem duplicar integracao ou apuracao.",
+  "retomada": "F360 RETOMAR CAPTURA — prioridade originais02/01 e confirmação de agenda/IDs; manter36pendências. Sem reconstrução ou admissão retroativa."
+}

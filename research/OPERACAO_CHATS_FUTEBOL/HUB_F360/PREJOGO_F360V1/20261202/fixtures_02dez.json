@@ -1,0 +1,192 @@
+[
+ {
+  "registro": "F360-PRE-20261202-BOURNEMOUT-BRIGHTON",
+  "liga": "Premier League inglesa 2026/27",
+  "data": "2026-12-02",
+  "hora_brt": "17:00",
+  "mandante": "Bournemouth",
+  "visitante": "Brighton",
+  "mandante_base": "Bournemouth",
+  "visitante_base": "Brighton"
+ },
+ {
+  "registro": "F360-PRE-20261202-ASTONVILLA-EVERTON",
+  "liga": "Premier League inglesa 2026/27",
+  "data": "2026-12-02",
+  "hora_brt": "17:00",
+  "mandante": "Aston Villa",
+  "visitante": "Everton",
+  "mandante_base": "Aston Villa",
+  "visitante_base": "Everton"
+ },
+ {
+  "registro": "F360-PRE-20261202-BRENTFORD-ARSENAL",
+  "liga": "Premier League inglesa 2026/27",
+  "data": "2026-12-02",
+  "hora_brt": "17:00",
+  "mandante": "Brentford",
+  "visitante": "Arsenal",
+  "mandante_base": "Brentford",
+  "visitante_base": "Arsenal"
+ },
+ {
+  "registro": "F360-PRE-20261202-CHELSEA-CRYSTALPAL",
+  "liga": "Premier League inglesa 2026/27",
+  "data": "2026-12-02",
+  "hora_brt": "17:00",
+  "mandante": "Chelsea",
+  "visitante": "Crystal Palace",
+  "mandante_base": "Chelsea",
+  "visitante_base": "Crystal Palace"
+ },
+ {
+  "registro": "F360-PRE-20261202-HULL-NOTTINGHAM",
+  "liga": "Premier League inglesa 2026/27",
+  "data": "2026-12-02",
+  "hora_brt": "17:00",
+  "mandante": "Hull",
+  "visitante": "Nottingham",
+  "mandante_base": "Hull",
+  "visitante_base": "Nottingham"
+ },
+ {
+  "registro": "F360-PRE-20261202-LIVERPOOL-SUNDERLAND",
+  "liga": "Premier League inglesa 2026/27",
+  "data": "2026-12-02",
+  "hora_brt": "17:00",
+  "mandante": "Liverpool",
+  "visitante": "Sunderland",
+  "mandante_base": "Liverpool",
+  "visitante_base": "Sunderland"
+ },
+ {
+  "registro": "F360-PRE-20261202-MANCHESTER-LEEDS",
+  "liga": "Premier League inglesa 2026/27",
+  "data": "2026-12-02",
+  "hora_brt": "17:00",
+  "mandante": "Manchester City",
+  "visitante": "Leeds",
+  "mandante_base": "Manchester City",
+  "visitante_base": "Leeds"
+ },
+ {
+  "registro": "F360-PRE-20261202-NEWCASTLE-MANCHESTER",
+  "liga": "Premier League inglesa 2026/27",
+  "data": "2026-12-02",
+  "hora_brt": "17:00",
+  "mandante": "Newcastle",
+  "visitante": "Manchester Utd",
+  "mandante_base": "Newcastle",
+  "visitante_base": "Manchester Utd"
+ },
+ {
+  "registro": "F360-PRE-20261202-TOTTENHAM-FULHAM",
+  "liga": "Premier League inglesa 2026/27",
+  "data": "2026-12-02",
+  "hora_brt": "17:00",
+  "mandante": "Tottenham",
+  "visitante": "Fulham",
+  "mandante_base": "Tottenham",
+  "visitante_base": "Fulham"
+ },
+ {
+  "registro": "F360-PRE-20261202-GREMIO-MIRASSOL",
+  "liga": "Brasileirão Série A 2026",
+  "data": "2026-12-02",
+  "hora_brt": "21:30",
+  "mandante": "Grêmio",
+  "visitante": "Mirassol",
+  "mandante_base": "Grêmio",
+  "visitante_base": "Mirassol"
+ },
+ {
+  "registro": "F360-PRE-20261202-VASCO-VITORIA",
+  "liga": "Brasileirão Série A 2026",
+  "data": "2026-12-02",
+  "hora_brt": "21:30",
+  "mandante": "Vasco",
+  "visitante": "Vitória",
+  "mandante_base": "Vasco",
+  "visitante_base": "Vitória"
+ },
+ {
+  "registro": "F360-PRE-20261202-CRUZEIRO-INTERNACIO",
+  "liga": "Brasileirão Série A 2026",
+  "data": "2026-12-02",
+  "hora_brt": "21:30",
+  "mandante": "Cruzeiro",
+  "visitante": "Internacional",
+  "mandante_base": "Cruzeiro",
+  "visitante_base": "Internacional"
+ },
+ {
+  "registro": "F360-PRE-20261202-RBBRAGANTI-FLUMINENSE",
+  "liga": "Brasileirão Série A 2026",
+  "data": "2026-12-02",
+  "hora_brt": "21:30",
+  "mandante": "Red Bull Bragantino",
+  "visitante": "Fluminense",
+  "mandante_base": "RB Bragantino|Red Bull Bragantino",
+  "visitante_base": "Fluminense"
+ },
+ {
+  "registro": "F360-PRE-20261202-PALMEIRAS-CORITIBA",
+  "liga": "Brasileirão Série A 2026",
+  "data": "2026-12-02",
+  "hora_brt": "21:30",
+  "mandante": "Palmeiras",
+  "visitante": "Coritiba",
+  "mandante_base": "Palmeiras",
+  "visitante_base": "Coritiba"
+ },
+ {
+  "registro": "F360-PRE-20261202-SANTOS-BOTAFOGO",
+  "liga": "Brasileirão Série A 2026",
+  "data": "2026-12-02",
+  "hora_brt": "21:30",
+  "mandante": "Santos",
+  "visitante": "Botafogo",
+  "mandante_base": "Santos",
+  "visitante_base": "Botafogo"
+ },
+ {
+  "registro": "F360-PRE-20261202-FLAMENGO-CHAPECOENS",
+  "liga": "Brasileirão Série A 2026",
+  "data": "2026-12-02",
+  "hora_brt": "21:30",
+  "mandante": "Flamengo",
+  "visitante": "Chapecoense",
+  "mandante_base": "Flamengo",
+  "visitante_base": "Chapecoense"
+ },
+ {
+  "registro": "F360-PRE-20261202-ATHLETICOP-SAOPAULO",
+  "liga": "Brasileirão Série A 2026",
+  "data": "2026-12-02",
+  "hora_brt": "21:30",
+  "mandante": "Athletico-PR",
+  "visitante": "São Paulo",
+  "mandante_base": "Athletico-PR",
+  "visitante_base": "São Paulo"
+ },
+ {
+  "registro": "F360-PRE-20261202-BAHIA-ATLETICOMG",
+  "liga": "Brasileirão Série A 2026",
+  "data": "2026-12-02",
+  "hora_brt": "21:30",
+  "mandante": "Bahia",
+  "visitante": "Atlético-MG",
+  "mandante_base": "Bahia",
+  "visitante_base": "Atlético-MG"
+ },
+ {
+  "registro": "F360-PRE-20261202-REMO-CORINTHIAN",
+  "liga": "Brasileirão Série A 2026",
+  "data": "2026-12-02",
+  "hora_brt": "21:30",
+  "mandante": "Remo",
+  "visitante": "Corinthians",
+  "mandante_base": "Remo",
+  "visitante_base": "Corinthians"
+ }
+]

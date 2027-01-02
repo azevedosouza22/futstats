@@ -1,0 +1,40 @@
+{
+  "status": "CP11_CONCLUIDO_COM_LIMITACOES_DOCUMENTAIS_EXPLICITAS",
+  "commit_publicacao_dados": "e7c718c3721049efb626fa935f97fdcc9ced4f9f",
+  "branch": "research/f360-hub-chats-2026-11-21",
+  "partidas": 7,
+  "valores_diretos": 168,
+  "pendencias_estatisticas": 0,
+  "base_final": 6020,
+  "base_sha256": "1d7f31b33012756bdf5e1f0d49d7b19b25a7ed431bf203c4e7e9a36de6c926c2",
+  "sha_tamanho_drive_conferidos": 28,
+  "originais_privados_conferidos": 4,
+  "blobs_prospectivos_preservados": 44,
+  "modelos_radar_android_producao_659pessoais_inalterados": true,
+  "protocolo_e_rotinas_prospectivas_inalterados": true,
+  "coorte_sinais_adicionados": 0,
+  "merge": false,
+  "deploy": false,
+  "limites": [
+    "Exportação nativa das matrizes e horários não homologados",
+    "Mapa individual38preliminares não recuperado",
+    "Médias/basehash/versão pré-jogo N/D",
+    "Provedor27finalizações não identificado",
+    "Fuso/pré-jogo/ao-vivo/vínculo financeiro comF360 N/D",
+    "HistóricoUnder classeC"
+  ],
+  "checkpoints": {
+    "CP01": "PARCIAL_EXTRATOS_84_CELULAS_SEM_EXPORTACAO_NATIVA",
+    "CP02": "CONCLUIDO_40_PENDENCIAS_ESTATISTICAS_RESOLVIDAS",
+    "CP03": "78_SINAIS_REAPURADOS_MAPA38INDIVIDUAIS_NAO_RECUPERADO",
+    "CP04": "CONCLUIDO_VERSOES19E21_PRESERVADAS_SEM_DUPLA_CONTAGEM",
+    "CP05": "CONCLUIDO_18_BILHETES",
+    "CP06": "CONCLUIDO_RETORNO_CREDITADO_E_DEPENDENCIA",
+    "CP07": "CONCLUIDO_BASE6020_PREFIXO_PRESERVADO",
+    "CP08": "CONCLUIDO_WILSON_E_BOOTSTRAP_EXPLORATORIO7PARTIDAS",
+    "CP09": "CONCLUIDO_DOCUMENTAL_CONDICIONADO_1077A373E",
+    "CP10": "CONCLUIDO_DRIVE_E_GIT_VERIFICADOS",
+    "CP11": "CONCLUIDO_INTEGRIDADE_PRIVACIDADE_ESCOPO_PRESERVADO"
+  },
+  "retomada": "Ler ref atual e CHECKPOINT_FINAL;reusar168valores/18bilhetes;buscar somente pendências documentais,sem recolher novamente ou gerar linhas."
+}

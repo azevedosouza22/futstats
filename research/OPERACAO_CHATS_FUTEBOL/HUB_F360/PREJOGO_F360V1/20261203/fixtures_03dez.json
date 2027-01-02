@@ -1,0 +1,52 @@
+[
+ {
+  "registro": "F360-PRE-20261203-ALSHABAB-ALETTIFAQ",
+  "liga": "Saudi Pro League 2026/27",
+  "data": "2026-12-03",
+  "hora_brt": "11:40",
+  "mandante": "Al Shabab",
+  "visitante": "Al Ettifaq",
+  "mandante_base": "Al Shabab",
+  "visitante_base": "Al Ettifaq"
+ },
+ {
+  "registro": "F360-PRE-20261203-ALTAAWON-ABHA",
+  "liga": "Saudi Pro League 2026/27",
+  "data": "2026-12-03",
+  "hora_brt": "11:45",
+  "mandante": "Al-Taawon",
+  "visitante": "Abha",
+  "mandante_base": "Al-Taawon",
+  "visitante_base": "Abha"
+ },
+ {
+  "registro": "F360-PRE-20261203-ALHILAL-ALDIRIYAH",
+  "liga": "Saudi Pro League 2026/27",
+  "data": "2026-12-03",
+  "hora_brt": "14:30",
+  "mandante": "Al Hilal",
+  "visitante": "Al Diriyah",
+  "mandante_base": "Al Hilal",
+  "visitante_base": "Al Diriyah"
+ },
+ {
+  "registro": "F360-PRE-20261203-ALRIYADH-ALITTIHAD",
+  "liga": "Saudi Pro League 2026/27",
+  "data": "2026-12-03",
+  "hora_brt": "17:00",
+  "mandante": "Al Riyadh",
+  "visitante": "Al-Ittihad",
+  "mandante_base": "Al Riyadh",
+  "visitante_base": "Al-Ittihad"
+ },
+ {
+  "registro": "F360-PRE-20261203-TOTTENHAM-FULHAM",
+  "liga": "Premier League inglesa 2026/27",
+  "data": "2026-12-03",
+  "hora_brt": "17:00",
+  "mandante": "Tottenham",
+  "visitante": "Fulham",
+  "mandante_base": "Tottenham",
+  "visitante_base": "Fulham"
+ }
+]

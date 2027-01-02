@@ -1,0 +1,88 @@
+{
+  "id": "ALERTA_20270101_EVuRHc6j_120MIN_v1",
+  "status": "ORIGINAL_AUSENTE_ATE_120MIN",
+  "observado_brt": "2027-01-01T15:12:21.283178-03:00",
+  "ref_lida": "2ec01018ea72b9f4001cad9b4fb3a71192df5fb6",
+  "coorte": {
+    "inicio": "2026-12-23",
+    "fim": "2027-01-21"
+  },
+  "eventos": [
+    {
+      "chave": "CAPTURA-20270101-EVuRHc6j",
+      "anterior": null,
+      "estado": "ORIGINAL_AUSENTE_ATE_120MIN",
+      "jogo": "Leeds × Everton",
+      "id_partida": "EVuRHc6j",
+      "prazo_brt": "2027-01-01T17:00:00-03:00",
+      "observado_brt": "2027-01-01T15:12:21.283178-03:00",
+      "evidencia": "01/01/2027 15h12 BRT: ref2ec01018ea72b9f4001cad9b4fb3a71192df5fb6 relida. Fila apenas LEIA_PRIMEIRO; PREJOGO vazio e índice sem snapshots. Busca Drive desde14h17 BRT e contexto acessível sem original integral novo. Leeds x Everton ID EVuRHc6j: prazo17h00 BRT confirmado por fonte oficial da Premier League (20h00GMT). Início efetivo N/D. Quinze fontes consultadas mantendo lacunas. Sem pós-jogo com snapshot elegível.",
+      "acao": "Executar F360 PUBLICAR LV4 no chat de origem imediatamente."
+    }
+  ],
+  "consulta": {
+    "fila": "1VOhWlLAxgj1ZceiCSfA0I_htDplcC4pM",
+    "originais_novos": 0,
+    "git_prejogo_arquivos": 0,
+    "indice_snapshots_registros": 0,
+    "drive_busca_novos_originais": 0,
+    "contexto_original_integral_acessivel": false,
+    "fontes_oficiais_consultadas": 15,
+    "tff": "ACESSIVEL",
+    "cobertura_agenda_integral": false
+  },
+  "resultado": {
+    "snapshots_verificados": 0,
+    "sinais": 0,
+    "acertos": 0,
+    "erros": 0,
+    "partidas_apuradas": 0,
+    "valores_coletados": 0,
+    "novas_admissoes": 0,
+    "novas_integracoes": 0,
+    "pendencias_documentais_abertas": 35,
+    "pendencias_novas_vencidas": 0,
+    "vencimentos_total": 14,
+    "eventos_novos": 1,
+    "estados_anteriores_preservados": 16,
+    "ausencia_nao_e_abster": true,
+    "inicio_efetivo": "N/D",
+    "taxas_e_ic95": "N/D"
+  },
+  "bases": {
+    "congelada": {
+      "partidas": 6013,
+      "sha256": "93e1832730ce95776057817fe898e5e376415eb9c43871e2159376327e93763b"
+    },
+    "documental": {
+      "partidas": 6023,
+      "sha256": "4d0528cd15c5edfade2953cb2a238ca69d9c286209d9c4a80544aa66c5561471",
+      "anterior_sha256": "1d7f31b33012756bdf5e1f0d49d7b19b25a7ed431bf203c4e7e9a36de6c926c2",
+      "origem": "POSJOGO/F360-POS-20261228-RECUP-WORK",
+      "novas": 3,
+      "data_jogos": "2026-12-28",
+      "fora_coorte": true,
+      "validacao": "6.013 congelada, 6.020 anterior, 6.023 documental com prefixo exato. Egito à parte. Sem nova integração na coorte.",
+      "drive": "https://drive.google.com/file/d/1enSwhcenRb2yKxKxoRJQSiOS-2VG9YQY/view?usp=drivesdk"
+    },
+    "candidata_documental": {
+      "run_id": "RECONCILIACAO_BASE6036_20261230_v1",
+      "status": "CANDIDATA_DOCUMENTAL_RECONCILIADA_SEM_PROMOCAO",
+      "partidas": 6036,
+      "sha256": "1edb0868bebf2d6acbe185af5bbb4b581c30dcea3f6d933ec80bde0e25db3c89",
+      "drive_url": "https://drive.google.com/file/d/1w3fTye_bOtgnfmwoa3dgyuzn-fp3M63Z/view",
+      "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/RECONCILIACAO_BASE6036_20261230_v1/RECONCILIACAO.json",
+      "pasta": "https://drive.google.com/drive/folders/1lfvwBbHreB579ESdAG1-nIM2_UChZDWh",
+      "compativel_capturador_atual": true,
+      "uso_na_coorte": false
+    },
+    "egito_segregado": true,
+    "modificadas": false
+  },
+  "proxima_acao": "Executar F360 PUBLICAR LV4 no chat de origem. Publicar fonte integral e matriz realmente emitida nos dois destinos antes de17h00 BRT; conferir bytes, hashes e quatro horários. Início efetivo em evidência separada. Sem admissão automática.",
+  "retomada": "F360 RETOMAR CAPTURA — reler ref, fila por hash, versões e ultimo_estado_alertas. Sem reconstrução, merge ou deploy.",
+  "pasta_drive": "https://drive.google.com/drive/folders/1_8ZTvAgp52TTmE111YBFhVHPZfdJT51c",
+  "modelo_alterado": false,
+  "protocolo_alterado": false,
+  "recencia_bloqueada": true
+}

@@ -1,0 +1,253 @@
+{
+  "registro_id": "F360-POS-20261212-RECUP-WORK",
+  "status": "PARCIAL",
+  "consulta_utc": "2026-12-14T01:15:07.631047+00:00",
+  "base_origem": 5879,
+  "base_total": 5894,
+  "novos": 15,
+  "jogos_recuperados": 15,
+  "esperados": 34,
+  "valores_individuais": 360,
+  "esperados_valores": 816,
+  "counts": {
+    "N_D": 193,
+    "ERRO": 46,
+    "ABSTER": 54,
+    "ACERTO": 115
+  },
+  "invalid": [],
+  "duplicates": [],
+  "completed_ids": [
+    "txljwYo3",
+    "AZ6QMC1M",
+    "dC0AQf2c",
+    "fBSBLqRk",
+    "nBhkIVye",
+    "fenixiTQ",
+    "0ffsKi7r",
+    "EPEeakaU",
+    "xG7CHWEb",
+    "AT5KFAqB",
+    "v3npWVTi",
+    "nTkhU9b4",
+    "riPrru25",
+    "0pkBTumC",
+    "2DNSoN2t"
+  ],
+  "remaining": [
+    {
+      "key": "F360-12DEC-01",
+      "hora_prejogo": "07:30",
+      "mandante": "Erzurumspor",
+      "visitante": "Kasimpasa",
+      "titulo": "07:30 Erzurumspor x Kasimpasa"
+    },
+    {
+      "key": "F360-12DEC-04",
+      "hora_prejogo": "10:00",
+      "mandante": "Alanyaspor",
+      "visitante": "Samsunspor",
+      "titulo": "10:00 Alanyaspor x Samsunspor"
+    },
+    {
+      "key": "F360-12DEC-05",
+      "hora_prejogo": "11:00",
+      "mandante": "Cagliari",
+      "visitante": "Venezia",
+      "titulo": "11:00 Cagliari x Venezia"
+    },
+    {
+      "key": "F360-12DEC-07",
+      "hora_prejogo": "11:30",
+      "mandante": "Dortmund",
+      "visitante": "Augsburg",
+      "titulo": "11:30 Dortmund x Augsburg"
+    },
+    {
+      "key": "F360-12DEC-08",
+      "hora_prejogo": "11:30",
+      "mandante": "Köln",
+      "visitante": "RB Leipzig",
+      "titulo": "11:30 Köln x RB Leipzig"
+    },
+    {
+      "key": "F360-12DEC-09",
+      "hora_prejogo": "11:30",
+      "mandante": "Paderborn",
+      "visitante": "Elversberg",
+      "titulo": "11:30 Paderborn x Elversberg"
+    },
+    {
+      "key": "F360-12DEC-10",
+      "hora_prejogo": "11:30",
+      "mandante": "Stuttgart",
+      "visitante": "Union Berlin",
+      "titulo": "11:30 Stuttgart x Union Berlin"
+    },
+    {
+      "key": "F360-12DEC-13",
+      "hora_prejogo": "12:00",
+      "mandante": "Liverpool",
+      "visitante": "Leeds",
+      "titulo": "12:00 Liverpool x Leeds"
+    },
+    {
+      "key": "F360-12DEC-15",
+      "hora_prejogo": "12:30",
+      "mandante": "Utrecht",
+      "visitante": "Sittard",
+      "titulo": "12:30 Utrecht x Sittard"
+    },
+    {
+      "key": "F360-12DEC-16",
+      "hora_prejogo": "12:30",
+      "mandante": "Estoril",
+      "visitante": "Santa Clara",
+      "titulo": "12:30 Estoril x Santa Clara"
+    },
+    {
+      "key": "F360-12DEC-17",
+      "hora_prejogo": "13:00",
+      "mandante": "Eyupspor",
+      "visitante": "Galatasaray",
+      "titulo": "13:00 Eyupspor x Galatasaray"
+    },
+    {
+      "key": "F360-12DEC-20",
+      "hora_prejogo": "14:00",
+      "mandante": "Lecce",
+      "visitante": "Sassuolo",
+      "titulo": "14:00 Lecce x Sassuolo"
+    },
+    {
+      "key": "F360-12DEC-23",
+      "hora_prejogo": "14:30",
+      "mandante": "Monchengladbach",
+      "visitante": "Frankfurt",
+      "titulo": "14:30 Monchengladbach x Frankfurt"
+    },
+    {
+      "key": "F360-12DEC-24",
+      "hora_prejogo": "14:45",
+      "mandante": "Heerenveen",
+      "visitante": "G.A. Eagles",
+      "titulo": "14:45 Heerenveen x G.A. Eagles"
+    },
+    {
+      "key": "F360-12DEC-25",
+      "hora_prejogo": "15:00",
+      "mandante": "Marítimo",
+      "visitante": "Rio Ave",
+      "titulo": "15:00 Marítimo x Rio Ave"
+    },
+    {
+      "key": "F360-12DEC-26",
+      "hora_prejogo": "16:45",
+      "mandante": "Como",
+      "visitante": "Bologna",
+      "titulo": "16:45 Como x Bologna"
+    },
+    {
+      "key": "F360-12DEC-32",
+      "hora_prejogo": "17:00",
+      "mandante": "Zwolle",
+      "visitante": "Excelsior",
+      "titulo": "17:00 Zwolle x Excelsior"
+    },
+    {
+      "key": "F360-12DEC-33",
+      "hora_prejogo": "17:30",
+      "mandante": "Gil Vicente",
+      "visitante": "Sporting",
+      "titulo": "17:30 Gil Vicente x Sporting"
+    },
+    {
+      "key": "F360-12DEC-34",
+      "hora_prejogo": "19:00",
+      "mandante": "Rosario Central",
+      "visitante": "River Plate",
+      "titulo": "19:00 Rosario Central x River Plate"
+    }
+  ],
+  "frozen_study_sha256": "6e38a30098baa8449672190286588ad049a7fed125a405cadf833968282998c6",
+  "base_sha256": "dcf2a034685ffa638a97313b54adbb5b913e8a31588bfc275d4f39efaa1d0c9e",
+  "merge": false,
+  "deploy": false,
+  "models_changed": false,
+  "base_CP18_preserved": true,
+  "preliminary_provided_by_user": {
+    "evaluated": 153,
+    "hits": 108,
+    "errors": 45,
+    "pending": 201,
+    "pending_by_market": {
+      "Finalizações": 68,
+      "Chutes no gol": 66,
+      "Escanteios": 65,
+      "Gols": 2
+    }
+  },
+  "preliminary_cell_file_found": false,
+  "drive_files": [
+    {
+      "accepted_input": "file_uri",
+      "success": true,
+      "id": "1TsnnKbJ29TCvSwBqofoQDNb9zDl9F5Zu",
+      "title": "LOTE_03.json",
+      "file_name": "LOTE_03.json",
+      "mime_type": "application/json",
+      "url": "https://drive.google.com/file/d/1TsnnKbJ29TCvSwBqofoQDNb9zDl9F5Zu/view?usp=drivesdk",
+      "parent_id": "1-JMKYBDbJrTSNsVuUcAtufjtMjpL3zVh",
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1TsnnKbJ29TCvSwBqofoQDNb9zDl9F5Zu",
+        "title": "LOTE_03.json",
+        "file_name": "LOTE_03.json",
+        "mime_type": "application/json",
+        "url": "https://drive.google.com/file/d/1TsnnKbJ29TCvSwBqofoQDNb9zDl9F5Zu/view?usp=drivesdk",
+        "parent_id": "1-JMKYBDbJrTSNsVuUcAtufjtMjpL3zVh"
+      }
+    },
+    {
+      "accepted_input": "file_uri",
+      "success": true,
+      "id": "1c0i0-_faW2ewz4De7-yH57SfRooeRqIe",
+      "title": "LOTE3_DADOS_RECUPERADOS_20261212_55COL.csv",
+      "file_name": "LOTE3_DADOS_RECUPERADOS_20261212_55COL.csv",
+      "mime_type": "text/csv",
+      "url": "https://drive.google.com/file/d/1c0i0-_faW2ewz4De7-yH57SfRooeRqIe/view?usp=drivesdk",
+      "parent_id": "1-JMKYBDbJrTSNsVuUcAtufjtMjpL3zVh",
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1c0i0-_faW2ewz4De7-yH57SfRooeRqIe",
+        "title": "LOTE3_DADOS_RECUPERADOS_20261212_55COL.csv",
+        "file_name": "LOTE3_DADOS_RECUPERADOS_20261212_55COL.csv",
+        "mime_type": "text/csv",
+        "url": "https://drive.google.com/file/d/1c0i0-_faW2ewz4De7-yH57SfRooeRqIe/view?usp=drivesdk",
+        "parent_id": "1-JMKYBDbJrTSNsVuUcAtufjtMjpL3zVh"
+      }
+    },
+    {
+      "accepted_input": "file_uri",
+      "success": true,
+      "id": "1t53Z_2bIwAlCmbprSg-M7BOED0cRfgcs",
+      "title": "LOTE3_CHECKPOINT_FINAL.json",
+      "file_name": "LOTE3_CHECKPOINT_FINAL.json",
+      "mime_type": "application/json",
+      "url": "https://drive.google.com/file/d/1t53Z_2bIwAlCmbprSg-M7BOED0cRfgcs/view?usp=drivesdk",
+      "parent_id": "1-JMKYBDbJrTSNsVuUcAtufjtMjpL3zVh",
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1t53Z_2bIwAlCmbprSg-M7BOED0cRfgcs",
+        "title": "LOTE3_CHECKPOINT_FINAL.json",
+        "file_name": "LOTE3_CHECKPOINT_FINAL.json",
+        "mime_type": "application/json",
+        "url": "https://drive.google.com/file/d/1t53Z_2bIwAlCmbprSg-M7BOED0cRfgcs/view?usp=drivesdk",
+        "parent_id": "1-JMKYBDbJrTSNsVuUcAtufjtMjpL3zVh"
+      }
+    }
+  ]
+}

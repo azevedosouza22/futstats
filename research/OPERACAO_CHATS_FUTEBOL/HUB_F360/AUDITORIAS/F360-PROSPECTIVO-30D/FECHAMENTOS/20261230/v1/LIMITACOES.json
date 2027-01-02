@@ -1,0 +1,12 @@
+{
+  "agenda_integral": false,
+  "confrontos_minimos": 8,
+  "sem_original": true,
+  "sem_inicio_efetivo_comprovado": true,
+  "sem_denominador": true,
+  "sem_IC_estimavel": true,
+  "bootstrap": "N/D por ausência de partidas elegíveis",
+  "ausencia_nao_abster": true,
+  "coorte_sem_resultados_documentais_externos": true,
+  "dias_registrados_nao_sao_dias_completos": true
+}

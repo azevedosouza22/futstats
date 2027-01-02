@@ -1,0 +1,219 @@
+{
+  "id": "F360-PROSPECTIVO-30D",
+  "versao": "1.0.0",
+  "criado_em": "2026-12-22T11:29:12.213036-03:00",
+  "coorte_inicio": "2026-12-23",
+  "coorte_fim": "2027-01-21",
+  "dias": 30,
+  "timezone": "America/Sao_Paulo",
+  "publicacao_protocolo_em": null,
+  "comprovacao_publicacao": "Arquivo separado COMPROVANTE_CONGELAMENTO_PROTOCOLO.json; timestamps observados Git/Drive antes do inicio da coorte; nao retrodatados",
+  "reference_commit": "144e507dca08c4a2db4ba283c6b93489f2e863de",
+  "base_referencia": {
+    "rows": 6013,
+    "columns": 55,
+    "sha256": "93e1832730ce95776057817fe898e5e376415eb9c43871e2159376327e93763b",
+    "last_date": "2026-12-20",
+    "leagues": [
+      "Argentina",
+      "Brasileirão",
+      "Bundesliga",
+      "Eliteserien",
+      "Eredivisie",
+      "La Liga",
+      "Liga Europa",
+      "Liga Portugal",
+      "Ligue 1",
+      "MLS",
+      "Premier League",
+      "Saudi Pro League",
+      "Serie A italiana",
+      "Superliga Dinamarca",
+      "Süper Lig"
+    ]
+  },
+  "base_drive_id": "1KUY6SyIWTkZxkyvrcLd1-rbyGC9rMLzO",
+  "universo_ligas": [
+    "Argentina",
+    "Brasileirão",
+    "Bundesliga",
+    "Eliteserien",
+    "Eredivisie",
+    "La Liga",
+    "Liga Europa",
+    "Liga Portugal",
+    "Ligue 1",
+    "MLS",
+    "Premier League",
+    "Saudi Pro League",
+    "Serie A italiana",
+    "Superliga Dinamarca",
+    "Süper Lig"
+  ],
+  "markets": [
+    "Gols",
+    "Finalizações",
+    "Chutes no gol",
+    "Escanteios"
+  ],
+  "periods": [
+    "FT90",
+    "1T",
+    "2T"
+  ],
+  "snapshot_deadline": "Publicacoes Git E Drive anteriores ao inicio previsto original E ao inicio efetivo, usando o mais cedo para validar; revisoes sempre append-only",
+  "coorte_principal": "Partidas com inicio efetivo BRT dentro dos30dias e12celulas originais controladas; precoorte e adiados alem da janela segregados",
+  "recency_lock": true,
+  "operational_approval": false,
+  "under_selector_recovered": false,
+  "under_policy": "Somente emissao original comprovada; documental nao reproduzivel separado; sem inversao/simetrizacao/substituicao",
+  "bootstrap_final": 10000,
+  "bootstrap_daily_weekly": 2000,
+  "semente_bootstrap": 20261223,
+  "min_match_clusters_ci": 10,
+  "min_games_each_arm_confirmatory": 30,
+  "min_games_each_arm_per_common_stratum": 5,
+  "min_valid_bootstrap_replicates": 9500,
+  "confidence": 0.95,
+  "matched_weights": "iguais por estrato comum, suporte fixo calculado antes do bootstrap; nao reescolher suporte nas replicas",
+  "bootstrap_unit": "partida; todas as observacoes do jogo recebem o mesmo multiplicador",
+  "bootstrap_pvalue": "(1+sum(abs(delta_b-delta_obs)>=abs(delta_obs)))/(B_validas+1), bilateral, aproximacao centrada por clusters",
+  "multiple_testing": "Benjamini-Hochberg em familia fixa de5contrastes; nao estimaveis usam p=1 apenas no ajuste e resultado N/D",
+  "contrastes": [
+    {
+      "id": "H1_OU_AJUSTADO",
+      "prioridade": "PRIMARIO",
+      "variavel": "lado",
+      "grupo0": [
+        "Under"
+      ],
+      "grupo1": [
+        "Over"
+      ],
+      "estratos": [
+        "liga",
+        "mercado",
+        "periodo",
+        "linha",
+        "frequencia_historica",
+        "origem_classe",
+        "disponibilidade_linha",
+        "metodo"
+      ]
+    },
+    {
+      "id": "H2_ELITE_CONV_AJUSTADO",
+      "prioridade": "PRIMARIO",
+      "variavel": "metodo",
+      "grupo0": [
+        "LV4_CONVENCIONAL"
+      ],
+      "grupo1": [
+        "ELITE"
+      ],
+      "estratos": [
+        "liga",
+        "mercado",
+        "periodo",
+        "linha",
+        "frequencia_historica",
+        "origem_classe",
+        "disponibilidade_linha",
+        "lado"
+      ]
+    },
+    {
+      "id": "H3_FREQUENCIA_AJUSTADO",
+      "prioridade": "SECUNDARIO",
+      "variavel": "frequencia_grupo",
+      "grupo0": [
+        "70_80"
+      ],
+      "grupo1": [
+        "90_100"
+      ],
+      "estratos": [
+        "liga",
+        "mercado",
+        "periodo",
+        "linha",
+        "lado",
+        "metodo",
+        "origem_classe"
+      ]
+    },
+    {
+      "id": "H4_OU_BRUTO",
+      "prioridade": "SECUNDARIO_DESCRITIVO_COMPOSICAO_NAO_CONTROLADA",
+      "variavel": "lado",
+      "grupo0": [
+        "Under"
+      ],
+      "grupo1": [
+        "Over"
+      ],
+      "estratos": []
+    },
+    {
+      "id": "H5_ELITE_CONV_BRUTO",
+      "prioridade": "SECUNDARIO_DESCRITIVO_COMPOSICAO_NAO_CONTROLADA",
+      "variavel": "metodo",
+      "grupo0": [
+        "LV4_CONVENCIONAL"
+      ],
+      "grupo1": [
+        "ELITE"
+      ],
+      "estratos": []
+    }
+  ],
+  "temporal_tests": "Somente fechamento final como analise principal. Semanas descritivas, sem early stopping; conjunto prospectivo nao sera usado para ajustar modelos",
+  "sample_classes": {
+    "pequena": "<30 partidas",
+    "limitada": "30-99",
+    "intermediaria": "100-299",
+    "ampla": ">=300"
+  },
+  "defasagem_faixas_dias": [
+    "0-3",
+    "4-7",
+    "8-14",
+    "15-30",
+    ">30",
+    "N/D"
+  ],
+  "defasagem_faixas_nao_sao_filtros": true,
+  "external_references_not_cohort": {
+    "retrospectivo_over": {
+      "eligible": 4822,
+      "signals": 49574,
+      "hits": 35027,
+      "errors": 14547,
+      "rate": 0.7065598902650583,
+      "ic95_cluster": [
+        0.7002,
+        0.7131
+      ]
+    },
+    "documental12_20_sem18": {
+      "signals": 1372,
+      "hits": 1012,
+      "errors": 360,
+      "rate": 0.7376093294460642,
+      "elite_hits": 206,
+      "elite_errors": 34,
+      "conv_hits": 806,
+      "conv_errors": 326
+    },
+    "mission1": {
+      "classification": "C",
+      "evidence": 129,
+      "under_documental": 45,
+      "under_historical": null
+    }
+  },
+  "referencias_sao_descritivas": "Nao usadas como observacoes independentes na coorte nem no bootstrap; nao se testa diferenca com amostra historica sobreposta como se fosse independente",
+  "model_changes": false,
+  "merge": false,
+  "deploy": false
+}

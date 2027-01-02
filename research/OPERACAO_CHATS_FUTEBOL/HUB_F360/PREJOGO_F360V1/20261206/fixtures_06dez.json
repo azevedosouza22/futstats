@@ -1,0 +1,222 @@
+[
+ {
+  "registro": "F360-PRE-20261206-OSASUNA-ELCHE",
+  "liga": "La Liga espanhola 2026/27",
+  "data": "2026-12-06",
+  "hora_brt": "10:00",
+  "mandante": "Osasuna",
+  "visitante": "Elche",
+  "mandante_base": "Osasuna",
+  "visitante_base": "Elche"
+ },
+ {
+  "registro": "F360-PRE-20261206-AJAX-UTRECHT",
+  "liga": "Eredivisie Holanda 2026/27",
+  "data": "2026-12-06",
+  "hora_brt": "10:30",
+  "mandante": "Ajax",
+  "visitante": "Utrecht",
+  "mandante_base": "Ajax",
+  "visitante_base": "Utrecht"
+ },
+ {
+  "registro": "F360-PRE-20261206-GAEAGLES-TWENTE",
+  "liga": "Eredivisie Holanda 2026/27",
+  "data": "2026-12-06",
+  "hora_brt": "10:30",
+  "mandante": "G.A. Eagles",
+  "visitante": "Twente",
+  "mandante_base": "G.A. Eagles",
+  "visitante_base": "Twente"
+ },
+ {
+  "registro": "F360-PRE-20261206-NEWCASTLE-SUNDERLAND",
+  "liga": "Premier League inglesa 2026/27",
+  "data": "2026-12-06",
+  "hora_brt": "11:00",
+  "mandante": "Newcastle",
+  "visitante": "Sunderland",
+  "mandante_base": "Newcastle",
+  "visitante_base": "Sunderland"
+ },
+ {
+  "registro": "F360-PRE-20261206-EVERTON-FULHAM",
+  "liga": "Premier League inglesa 2026/27",
+  "data": "2026-12-06",
+  "hora_brt": "11:00",
+  "mandante": "Everton",
+  "visitante": "Fulham",
+  "mandante_base": "Everton",
+  "visitante_base": "Fulham"
+ },
+ {
+  "registro": "F360-PRE-20261206-LAZIO-ATALANTA",
+  "liga": "Serie A italiana 2026/27",
+  "data": "2026-12-06",
+  "hora_brt": "11:00",
+  "mandante": "Lazio",
+  "visitante": "Atalanta",
+  "mandante_base": "Lazio",
+  "visitante_base": "Atalanta"
+ },
+ {
+  "registro": "F360-PRE-20261206-TROYES-LYON",
+  "liga": "Ligue 1 francesa 2026/27",
+  "data": "2026-12-06",
+  "hora_brt": "11:00",
+  "mandante": "Troyes",
+  "visitante": "Lyon",
+  "mandante_base": "Troyes",
+  "visitante_base": "Lyon"
+ },
+ {
+  "registro": "F360-PRE-20261206-SCHALKE-DORTMUND",
+  "liga": "Bundesliga 2026/27",
+  "data": "2026-12-06",
+  "hora_brt": "11:30",
+  "mandante": "Schalke",
+  "visitante": "Dortmund",
+  "mandante_base": "Schalke",
+  "visitante_base": "Dortmund"
+ },
+ {
+  "registro": "F360-PRE-20261206-ATHBILBAO-REALMADRID",
+  "liga": "La Liga espanhola 2026/27",
+  "data": "2026-12-06",
+  "hora_brt": "12:15",
+  "mandante": "Ath. Bilbao",
+  "visitante": "Real Madrid",
+  "mandante_base": "Ath. Bilbao",
+  "visitante_base": "Real Madrid"
+ },
+ {
+  "registro": "F360-PRE-20261206-ESTRELADAA-GILVICENTE",
+  "liga": "Liga Portugal 2026/27",
+  "data": "2026-12-06",
+  "hora_brt": "12:30",
+  "mandante": "Estrela da Amadora",
+  "visitante": "Gil Vicente",
+  "mandante_base": "Estrela da Amadora",
+  "visitante_base": "Gil Vicente"
+ },
+ {
+  "registro": "F360-PRE-20261206-RIOAVE-CASAPIA",
+  "liga": "Liga Portugal 2026/27",
+  "data": "2026-12-06",
+  "hora_brt": "12:30",
+  "mandante": "Rio Ave",
+  "visitante": "Casa Pia",
+  "mandante_base": "Rio Ave",
+  "visitante_base": "Casa Pia"
+ },
+ {
+  "registro": "F360-PRE-20261206-DENHAAG-EXCELSIOR",
+  "liga": "Eredivisie Holanda 2026/27",
+  "data": "2026-12-06",
+  "hora_brt": "12:45",
+  "mandante": "Den Haag",
+  "visitante": "Excelsior",
+  "mandante_base": "Den Haag",
+  "visitante_base": "Excelsior"
+ },
+ {
+  "registro": "F360-PRE-20261206-RENNES-BREST",
+  "liga": "Ligue 1 francesa 2026/27",
+  "data": "2026-12-06",
+  "hora_brt": "13:15",
+  "mandante": "Rennes",
+  "visitante": "Brest",
+  "mandante_base": "Rennes",
+  "visitante_base": "Brest"
+ },
+ {
+  "registro": "F360-PRE-20261206-TOTTENHAM-ARSENAL",
+  "liga": "Premier League inglesa 2026/27",
+  "data": "2026-12-06",
+  "hora_brt": "13:30",
+  "mandante": "Tottenham",
+  "visitante": "Arsenal",
+  "mandante_base": "Tottenham",
+  "visitante_base": "Arsenal"
+ },
+ {
+  "registro": "F360-PRE-20261206-ELVERSBERG-STUTTGART",
+  "liga": "Bundesliga 2026/27",
+  "data": "2026-12-06",
+  "hora_brt": "13:30",
+  "mandante": "Elversberg",
+  "visitante": "Stuttgart",
+  "mandante_base": "Elversberg",
+  "visitante_base": "Stuttgart"
+ },
+ {
+  "registro": "F360-PRE-20261206-JUVENTUS-UDINESE",
+  "liga": "Serie A italiana 2026/27",
+  "data": "2026-12-06",
+  "hora_brt": "14:00",
+  "mandante": "Juventus",
+  "visitante": "Udinese",
+  "mandante_base": "Juventus",
+  "visitante_base": "Udinese"
+ },
+ {
+  "registro": "F360-PRE-20261206-GETAFE-VALENCIA",
+  "liga": "La Liga espanhola 2026/27",
+  "data": "2026-12-06",
+  "hora_brt": "14:30",
+  "mandante": "Getafe",
+  "visitante": "Valencia",
+  "mandante_base": "Getafe",
+  "visitante_base": "Valencia"
+ },
+ {
+  "registro": "F360-PRE-20261206-ESTORIL-VITORIADEG",
+  "liga": "Liga Portugal 2026/27",
+  "data": "2026-12-06",
+  "hora_brt": "15:00",
+  "mandante": "Estoril",
+  "visitante": "Vitória de Guimarães",
+  "mandante_base": "Estoril",
+  "visitante_base": "Vitória de Guimarães"
+ },
+ {
+  "registro": "F360-PRE-20261206-ACMILAN-PARMA",
+  "liga": "Serie A italiana 2026/27",
+  "data": "2026-12-06",
+  "hora_brt": "16:45",
+  "mandante": "AC Milan",
+  "visitante": "Parma",
+  "mandante_base": "AC Milan",
+  "visitante_base": "Parma"
+ },
+ {
+  "registro": "F360-PRE-20261206-MARSEILLE-NICE",
+  "liga": "Ligue 1 francesa 2026/27",
+  "data": "2026-12-06",
+  "hora_brt": "16:45",
+  "mandante": "Marseille",
+  "visitante": "Nice",
+  "mandante_base": "Marseille",
+  "visitante_base": "Nice"
+ },
+ {
+  "registro": "F360-PRE-20261206-ATLMADRID-BETIS",
+  "liga": "La Liga espanhola 2026/27",
+  "data": "2026-12-06",
+  "hora_brt": "17:00",
+  "mandante": "Atl. Madrid",
+  "visitante": "Bétis",
+  "mandante_base": "Atl. Madrid",
+  "visitante_base": "Bétis"
+ },
+ {
+  "registro": "F360-PRE-20261206-FAMALICAO-ACADEMICOV",
+  "liga": "Liga Portugal 2026/27",
+  "data": "2026-12-06",
+  "hora_brt": "17:30",
+  "mandante": "Famalicão",
+  "visitante": "Académico Viseu",
+  "mandante_base": "Famalicão",
+  "visitante_base": "Académico Viseu"
+ }
+]

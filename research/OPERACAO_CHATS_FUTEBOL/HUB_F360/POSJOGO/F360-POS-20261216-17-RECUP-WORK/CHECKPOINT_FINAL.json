@@ -1,0 +1,50 @@
+{
+  "registro_id": "F360-POS-20261216-17-RECUP-WORK",
+  "status": "CONCLUIDO_DOCUMENTAL_SIMULACAO_SEGREGADA",
+  "consulta_utc": "2026-12-18T12:12:27.175476+00:00",
+  "base_origem": 5961,
+  "base_total": 5966,
+  "novos": 5,
+  "jogos_recuperados": 5,
+  "esperados": 5,
+  "valores_individuais": 120,
+  "esperados_valores": 120,
+  "counts": {
+    "ERRO": 20,
+    "ACERTO": 29,
+    "ABSTER": 11
+  },
+  "invalid": [],
+  "duplicates": [],
+  "completed_ids": [
+    "42ZqS7w2",
+    "KnV8rTNr",
+    "06p6ZkoS",
+    "SCYGt7he",
+    "EknbyCGF"
+  ],
+  "remaining": [],
+  "frozen_study_sha256": "0d576c956392b50e17acd2d09c8780db00432dca853e50c0a7d86ef25240d3f0",
+  "base_sha256": "a1791b8c27549a9754cb8c9baf6ff38329e5fa35a529647b6380489968bc417e",
+  "merge": false,
+  "deploy": false,
+  "models_changed": false,
+  "base_CP18_preserved": true,
+  "preliminary_provided_by_user": {
+    "evaluated": 8,
+    "hits": 4,
+    "errors": 4,
+    "pending": 1
+  },
+  "preliminary_cell_file_found": false,
+  "pending_statistics": 0,
+  "direct_values": 120,
+  "derived_values": 0,
+  "regular_signals": 37,
+  "regular_hits": 24,
+  "regular_errors": 13,
+  "late_signals": 12,
+  "late_hits": 5,
+  "late_errors": 7,
+  "recency_block": true
+}

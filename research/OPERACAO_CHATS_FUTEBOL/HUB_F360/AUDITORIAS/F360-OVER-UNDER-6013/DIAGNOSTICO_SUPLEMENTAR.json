@@ -1,0 +1,44 @@
+{
+  "Under_documentais": 45,
+  "Under_dias": 1,
+  "Under_jogos": 13,
+  "under_erros": 10,
+  "erros_under_acima2sd": 3,
+  "erros_under_acima_max": 3,
+  "suporte_comum_liga_mercado_periodo_linha_Over_Under": 5,
+  "comum": [
+    [
+      "Serie A italiana",
+      "Finalizações",
+      "1T",
+      "15.5"
+    ],
+    [
+      "Serie A italiana",
+      "Chutes no gol",
+      "FT",
+      "10.5"
+    ],
+    [
+      "Serie A italiana",
+      "Gols",
+      "1T",
+      "1.5"
+    ],
+    [
+      "Premier League inglesa",
+      "Escanteios",
+      "2T",
+      "6.5"
+    ],
+    [
+      "Serie A italiana",
+      "Escanteios",
+      "FT",
+      "11.5"
+    ]
+  ],
+  "episodio_brighton": "cinco errosUnder;uma partida;nao causalidade",
+  "prova_temporal_git_19": "267sinais;commitb96751f17cd7e4c2283063924b316c8c642dc106 anterioraosjogos;subconjunto documental;sem homologacao nativa;nao somar como nova populacao",
+  "nativo_homologado": 0
+}

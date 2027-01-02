@@ -1,0 +1,31 @@
+{
+  "run_id": "PRAZO_20261227T111038_BRT_v1",
+  "iniciado_em": "2026-12-27T11:10:38-03:00",
+  "ref_lida": "e3d6eaa3a5f0f2d7ea890002769146ea318c3848",
+  "status": "PENDENTE_DOCUMENTAL_PRAZO_ORIGINAL_ULTRAPASSADO",
+  "partida": {
+    "mandante": "Coventry City",
+    "visitante": "Chelsea",
+    "id_oficial": "2645356",
+    "id_flashscore": null,
+    "inicio_previsto_original_brt": "2026-12-27T11:00:00-03:00",
+    "inicio_efetivo_brt": null,
+    "fonte": "https://www.premierleague.com/en/match/2645356/coventry-city-vs-chelsea/info"
+  },
+  "matriz_original_acessivel": false,
+  "fonte_versao_matriz": "N/D",
+  "prospectivo_verificado": false,
+  "abster_inferido": false,
+  "simulacao_tardia_produzida": false,
+  "novos_snapshots": 0,
+  "sinais": 0,
+  "jogos_apurados": 0,
+  "integracoes": 0,
+  "pendencias_abertas": 10,
+  "dias_contados": 0,
+  "recency_lock": true,
+  "cobertura15ligas": "PARCIAL; ausencia na busca nao confirma ausencia de jogos",
+  "base": "6013 congelada;6020 ja reconciliada documentalmente fora da coorte; sem nova integracao",
+  "retomada": "F360 PROSPECTIVO30D — RETOMAR ref/estado atuais. Priorizar originais SantaClara–Estrela27dez12h30BRT; ManUtd–Forest13h30; Palace–Arsenal16h. Resolver IDs/inicio efetivo e lacunas15ligas; sem backfill. Preservar4dias registrados com lacunas e coorte23dez–21jan.",
+  "limites": "Agenda oficial indexada confirma horario previsto; inicio efetivo nao comprovado. Sem snapshots originais verificados nao ha lote posjogo elegivel. Rankings/Wilson/IC N/D; sem novos testes."
+}

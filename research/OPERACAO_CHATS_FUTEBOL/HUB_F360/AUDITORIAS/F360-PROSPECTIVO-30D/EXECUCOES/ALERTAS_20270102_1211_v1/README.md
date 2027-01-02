@@ -1,0 +1,7 @@
+# ALERTAS_20270102_1211_v1
+
+02/01/2027 12h11BRT:5PL ultrapassaram prazo12h sem captura dupla prévia comprovada:Arsenal × Ipswich GhkXSNEi;Brentford × Crystal Palace 29muR1q4;Liverpool × Coventry v9XCu1bc;Nottingham Forest × Fulham KnZSyJcM;Sunderland × Hull jVPbWdLq.5pendências novas:40→45,fora denominador,início efetivoN/D. Roma–Frosinone I1geoBUI prazo14h,primeiro aviso120min sem original recebido.
+
+alertas.py gerou1falha emissor;5vencimentos adicionais conferidos documentalmente poisconsulta_completa=false os suprime. Script protegido preservado. Avisos anterioresBrest13h e vencidos preservados sem repetição. Fila/PREJOGO sem novos hashes,busca contextual sem emissão íntegra;acesso nativo integral ao chat não comprovado. Não inferir inexistência de emissão nemABSTER.45pendências,0snapshots/sinais/homologações,sem liquidação elegível.18IDs conhecidos,agenda parcial4ligas/11ligas/remarcações pendentes. Bases6013congelada e candidatos6023/6036/6040 preservados;sem integração55col. Dia02aberto,último fechamento01parcial mantido.
+
+Retomada:F360 RETOMAR CAPTURA;reler ref/fila/estado/PUBLICAR.md. Priorizar originaisBrest13h eRoma14h;capturar apenasnovos hashes combase exata;registrar vencimentos no primeiro ciclo posterior se faltar prova contemporânea. Bournemouth–AstonVilla14h30 entra120min12h30. Início efetivo separado;sem reconstrução ou aprovação automática/retroativa. Conferir11agendas restantes;sem merge/deploy/mudanças emscripts/modelos.

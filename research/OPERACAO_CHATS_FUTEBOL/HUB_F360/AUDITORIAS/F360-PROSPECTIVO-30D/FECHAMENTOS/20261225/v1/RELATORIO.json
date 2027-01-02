@@ -1,0 +1,52 @@
+{
+  "id": "FECHAMENTO_20261225_PARCIAL_v1",
+  "emitido_em": "2026-12-26T00:10:24-03:00",
+  "ref_origem": "a942c26521c08c0aa181ded7ce8ab81e47f5fcdc",
+  "dia": "2026-12-25",
+  "coorte_inicio": "2026-12-23",
+  "coorte_fim": "2027-01-21",
+  "status": "PARCIAL_LACUNA_CONFIRMACAO_AGENDA",
+  "agenda_verificada": false,
+  "sem_jogos_confirmado": false,
+  "partidas_agenda": null,
+  "snapshots_verificados": 0,
+  "sinais_emitidos_verificados": 0,
+  "apuracoes": 0,
+  "incorporacoes": 0,
+  "taxa_acerto": null,
+  "wilson": null,
+  "ic_por_partida": null,
+  "cobertura_selecao": null,
+  "cobertura_apuracao": null,
+  "ranking": "N/D_SEM_SINAIS_VERIFICADOS",
+  "dias_calendario_registrados": 3,
+  "dias_acompanhamento_completo": 0,
+  "lacunas": 3,
+  "base_inicial_preservada": {
+    "partidas": 6013,
+    "sha256": "93e1832730ce95776057817fe898e5e376415eb9c43871e2159376327e93763b"
+  },
+  "base_posterior_documental": {
+    "partidas": 6020,
+    "sha256": "1d7f31b33012756bdf5e1f0d49d7b19b25a7ed431bf203c4e7e9a36de6c926c2",
+    "origem": "POSJOGO/F360-POS-20261221-RECUP-WORK",
+    "jogos_fora_coorte": true,
+    "nova_integracao": false
+  },
+  "limites": [
+    "Cobertura oficial integral das15ligas nao comprovada;25/12 permanece lacuna, nao SEM_JOGOS. Nenhuma contagem baseada somente em ausencia nas buscas.",
+    "Nenhuma matriz original da coorte localizada no Git ou buscasDrive; ausencia nao equivaleABSTER; total emitido fora das fontes acessiveis N/D",
+    "Sem snapshots verificados nao ha lote posjogo elegivel; nenhuma previsao reconstruida",
+    "Resultados/apostas anteriores a23/12 permanecem fora dos denominadores"
+  ],
+  "evidencias_anteriores": [
+    "EXECUCOES/PREPARACAO_20261222T231023_BRT_v1/RELATORIO_PREPARACAO.json",
+    "EXECUCOES/CICLO_20261223T021024_BRT_v1/RECIBO.json",
+    "EXECUCOES/AGENDA_COMPLEMENTO_20261223T081034_v1/RECIBO.json"
+  ],
+  "retomada": "F360 PROSPECTIVO30D — RETOMAR ref atual; resolver lacunas23–25/12 sem deslocar janela. Priorizar matrizes originais26/12 antes09h30BRT para AstonVilla–Leeds; demais jogos por horario original e efetivo. Sem backfill; conservar base6020 documental fora da coorte.",
+  "recency_lock": true,
+  "model_changes": false,
+  "merge": false,
+  "deploy": false
+}

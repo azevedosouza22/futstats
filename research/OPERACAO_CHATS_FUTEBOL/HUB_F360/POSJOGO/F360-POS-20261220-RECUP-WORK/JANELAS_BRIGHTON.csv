@@ -1,0 +1,111 @@
+﻿decisao_id,equipe,id_historico,data,mandante,visitante,papel,mercado,periodo,total,linha,direcao,valor_equipe,valor_adversario,adversario
+F360-20DEC-ERRNfIoB-Gols-FT,Brighton,lOdPxpQP,2026-12-13,Brighton,Everton,MANDANTE,Gols,FT,3.0,3.5,Under,2.0,1.0,Everton
+F360-20DEC-ERRNfIoB-Gols-FT,Brighton,OluRZ1ie,2026-11-22,Hull,Brighton,VISITANTE,Gols,FT,2.0,3.5,Under,0.0,2.0,Hull
+F360-20DEC-ERRNfIoB-Gols-FT,Brighton,M109CYgU,2026-11-08,Brighton,Brentford,MANDANTE,Gols,FT,2.0,3.5,Under,2.0,0.0,Brentford
+F360-20DEC-ERRNfIoB-Gols-FT,Brighton,S0hwKbet,2026-10-31,Manchester City,Brighton,VISITANTE,Gols,FT,1.0,3.5,Under,1.0,0.0,Manchester City
+F360-20DEC-ERRNfIoB-Gols-FT,Brighton,t8xcEZ7K,2026-10-25,Liverpool,Brighton,VISITANTE,Gols,FT,2.0,3.5,Under,0.0,2.0,Liverpool
+F360-20DEC-ERRNfIoB-Gols-FT,Ipswich,2DNSoN2t,2026-12-12,Ipswich,Newcastle,MANDANTE,Gols,FT,3.0,3.5,Under,0.0,3.0,Newcastle
+F360-20DEC-ERRNfIoB-Gols-FT,Ipswich,0lPbl16l,2026-11-21,Tottenham,Ipswich,VISITANTE,Gols,FT,2.0,3.5,Under,0.0,2.0,Tottenham
+F360-20DEC-ERRNfIoB-Gols-FT,Ipswich,2sa6AoOq,2026-11-08,Ipswich,Bournemouth,MANDANTE,Gols,FT,3.0,3.5,Under,1.0,2.0,Bournemouth
+F360-20DEC-ERRNfIoB-Gols-FT,Ipswich,4OEL1HuC,2026-10-31,Hull,Ipswich,VISITANTE,Gols,FT,4.0,3.5,Under,2.0,2.0,Hull
+F360-20DEC-ERRNfIoB-Gols-FT,Ipswich,lEkBjWFD,2026-10-23,Ipswich,Nottingham,MANDANTE,Gols,FT,2.0,3.5,Under,1.0,1.0,Nottingham
+F360-20DEC-ERRNfIoB-Gols-1T,Brighton,lOdPxpQP,2026-12-13,Brighton,Everton,MANDANTE,Gols,1T,1.0,0.5,Over,1.0,0.0,Everton
+F360-20DEC-ERRNfIoB-Gols-1T,Brighton,OluRZ1ie,2026-11-22,Hull,Brighton,VISITANTE,Gols,1T,0.0,0.5,Over,0.0,0.0,Hull
+F360-20DEC-ERRNfIoB-Gols-1T,Brighton,M109CYgU,2026-11-08,Brighton,Brentford,MANDANTE,Gols,1T,2.0,0.5,Over,2.0,0.0,Brentford
+F360-20DEC-ERRNfIoB-Gols-1T,Brighton,S0hwKbet,2026-10-31,Manchester City,Brighton,VISITANTE,Gols,1T,1.0,0.5,Over,1.0,0.0,Manchester City
+F360-20DEC-ERRNfIoB-Gols-1T,Brighton,t8xcEZ7K,2026-10-25,Liverpool,Brighton,VISITANTE,Gols,1T,2.0,0.5,Over,0.0,2.0,Liverpool
+F360-20DEC-ERRNfIoB-Gols-1T,Ipswich,2DNSoN2t,2026-12-12,Ipswich,Newcastle,MANDANTE,Gols,1T,3.0,0.5,Over,0.0,3.0,Newcastle
+F360-20DEC-ERRNfIoB-Gols-1T,Ipswich,0lPbl16l,2026-11-21,Tottenham,Ipswich,VISITANTE,Gols,1T,1.0,0.5,Over,0.0,1.0,Tottenham
+F360-20DEC-ERRNfIoB-Gols-1T,Ipswich,2sa6AoOq,2026-11-08,Ipswich,Bournemouth,MANDANTE,Gols,1T,1.0,0.5,Over,0.0,1.0,Bournemouth
+F360-20DEC-ERRNfIoB-Gols-1T,Ipswich,4OEL1HuC,2026-10-31,Hull,Ipswich,VISITANTE,Gols,1T,1.0,0.5,Over,1.0,0.0,Hull
+F360-20DEC-ERRNfIoB-Gols-1T,Ipswich,lEkBjWFD,2026-10-23,Ipswich,Nottingham,MANDANTE,Gols,1T,2.0,0.5,Over,1.0,1.0,Nottingham
+F360-20DEC-ERRNfIoB-Gols-2T,Brighton,lOdPxpQP,2026-12-13,Brighton,Everton,MANDANTE,Gols,2T,2.0,2.5,Under,1.0,1.0,Everton
+F360-20DEC-ERRNfIoB-Gols-2T,Brighton,OluRZ1ie,2026-11-22,Hull,Brighton,VISITANTE,Gols,2T,2.0,2.5,Under,0.0,2.0,Hull
+F360-20DEC-ERRNfIoB-Gols-2T,Brighton,M109CYgU,2026-11-08,Brighton,Brentford,MANDANTE,Gols,2T,0.0,2.5,Under,0.0,0.0,Brentford
+F360-20DEC-ERRNfIoB-Gols-2T,Brighton,S0hwKbet,2026-10-31,Manchester City,Brighton,VISITANTE,Gols,2T,0.0,2.5,Under,0.0,0.0,Manchester City
+F360-20DEC-ERRNfIoB-Gols-2T,Brighton,t8xcEZ7K,2026-10-25,Liverpool,Brighton,VISITANTE,Gols,2T,0.0,2.5,Under,0.0,0.0,Liverpool
+F360-20DEC-ERRNfIoB-Gols-2T,Ipswich,2DNSoN2t,2026-12-12,Ipswich,Newcastle,MANDANTE,Gols,2T,0.0,2.5,Under,0.0,0.0,Newcastle
+F360-20DEC-ERRNfIoB-Gols-2T,Ipswich,0lPbl16l,2026-11-21,Tottenham,Ipswich,VISITANTE,Gols,2T,1.0,2.5,Under,0.0,1.0,Tottenham
+F360-20DEC-ERRNfIoB-Gols-2T,Ipswich,2sa6AoOq,2026-11-08,Ipswich,Bournemouth,MANDANTE,Gols,2T,2.0,2.5,Under,1.0,1.0,Bournemouth
+F360-20DEC-ERRNfIoB-Gols-2T,Ipswich,4OEL1HuC,2026-10-31,Hull,Ipswich,VISITANTE,Gols,2T,3.0,2.5,Under,1.0,2.0,Hull
+F360-20DEC-ERRNfIoB-Gols-2T,Ipswich,lEkBjWFD,2026-10-23,Ipswich,Nottingham,MANDANTE,Gols,2T,0.0,2.5,Under,0.0,0.0,Nottingham
+F360-20DEC-ERRNfIoB-Finalizações-FT,Brighton,lOdPxpQP,2026-12-13,Brighton,Everton,MANDANTE,Finalizações,FT,31.0,20.5,Over,18.0,13.0,Everton
+F360-20DEC-ERRNfIoB-Finalizações-FT,Brighton,OluRZ1ie,2026-11-22,Hull,Brighton,VISITANTE,Finalizações,FT,26.0,20.5,Over,15.0,11.0,Hull
+F360-20DEC-ERRNfIoB-Finalizações-FT,Brighton,M109CYgU,2026-11-08,Brighton,Brentford,MANDANTE,Finalizações,FT,25.0,20.5,Over,20.0,5.0,Brentford
+F360-20DEC-ERRNfIoB-Finalizações-FT,Brighton,S0hwKbet,2026-10-31,Manchester City,Brighton,VISITANTE,Finalizações,FT,28.0,20.5,Over,7.0,21.0,Manchester City
+F360-20DEC-ERRNfIoB-Finalizações-FT,Brighton,t8xcEZ7K,2026-10-25,Liverpool,Brighton,VISITANTE,Finalizações,FT,30.0,20.5,Over,17.0,13.0,Liverpool
+F360-20DEC-ERRNfIoB-Finalizações-FT,Ipswich,2DNSoN2t,2026-12-12,Ipswich,Newcastle,MANDANTE,Finalizações,FT,25.0,20.5,Over,13.0,12.0,Newcastle
+F360-20DEC-ERRNfIoB-Finalizações-FT,Ipswich,0lPbl16l,2026-11-21,Tottenham,Ipswich,VISITANTE,Finalizações,FT,28.0,20.5,Over,11.0,17.0,Tottenham
+F360-20DEC-ERRNfIoB-Finalizações-FT,Ipswich,2sa6AoOq,2026-11-08,Ipswich,Bournemouth,MANDANTE,Finalizações,FT,25.0,20.5,Over,10.0,15.0,Bournemouth
+F360-20DEC-ERRNfIoB-Finalizações-FT,Ipswich,4OEL1HuC,2026-10-31,Hull,Ipswich,VISITANTE,Finalizações,FT,24.0,20.5,Over,15.0,9.0,Hull
+F360-20DEC-ERRNfIoB-Finalizações-FT,Ipswich,lEkBjWFD,2026-10-23,Ipswich,Nottingham,MANDANTE,Finalizações,FT,24.0,20.5,Over,7.0,17.0,Nottingham
+F360-20DEC-ERRNfIoB-Finalizações-1T,Brighton,lOdPxpQP,2026-12-13,Brighton,Everton,MANDANTE,Finalizações,1T,15.0,8.5,Over,13.0,2.0,Everton
+F360-20DEC-ERRNfIoB-Finalizações-1T,Brighton,OluRZ1ie,2026-11-22,Hull,Brighton,VISITANTE,Finalizações,1T,15.0,8.5,Over,10.0,5.0,Hull
+F360-20DEC-ERRNfIoB-Finalizações-1T,Brighton,M109CYgU,2026-11-08,Brighton,Brentford,MANDANTE,Finalizações,1T,13.0,8.5,Over,10.0,3.0,Brentford
+F360-20DEC-ERRNfIoB-Finalizações-1T,Brighton,S0hwKbet,2026-10-31,Manchester City,Brighton,VISITANTE,Finalizações,1T,10.0,8.5,Over,3.0,7.0,Manchester City
+F360-20DEC-ERRNfIoB-Finalizações-1T,Brighton,t8xcEZ7K,2026-10-25,Liverpool,Brighton,VISITANTE,Finalizações,1T,17.0,8.5,Over,8.0,9.0,Liverpool
+F360-20DEC-ERRNfIoB-Finalizações-1T,Ipswich,2DNSoN2t,2026-12-12,Ipswich,Newcastle,MANDANTE,Finalizações,1T,10.0,8.5,Over,3.0,7.0,Newcastle
+F360-20DEC-ERRNfIoB-Finalizações-1T,Ipswich,0lPbl16l,2026-11-21,Tottenham,Ipswich,VISITANTE,Finalizações,1T,17.0,8.5,Over,4.0,13.0,Tottenham
+F360-20DEC-ERRNfIoB-Finalizações-1T,Ipswich,2sa6AoOq,2026-11-08,Ipswich,Bournemouth,MANDANTE,Finalizações,1T,13.0,8.5,Over,5.0,8.0,Bournemouth
+F360-20DEC-ERRNfIoB-Finalizações-1T,Ipswich,4OEL1HuC,2026-10-31,Hull,Ipswich,VISITANTE,Finalizações,1T,7.0,8.5,Over,5.0,2.0,Hull
+F360-20DEC-ERRNfIoB-Finalizações-1T,Ipswich,lEkBjWFD,2026-10-23,Ipswich,Nottingham,MANDANTE,Finalizações,1T,12.0,8.5,Over,6.0,6.0,Nottingham
+F360-20DEC-ERRNfIoB-Finalizações-2T,Brighton,lOdPxpQP,2026-12-13,Brighton,Everton,MANDANTE,Finalizações,2T,16.0,9.5,Over,5.0,11.0,Everton
+F360-20DEC-ERRNfIoB-Finalizações-2T,Brighton,OluRZ1ie,2026-11-22,Hull,Brighton,VISITANTE,Finalizações,2T,11.0,9.5,Over,5.0,6.0,Hull
+F360-20DEC-ERRNfIoB-Finalizações-2T,Brighton,M109CYgU,2026-11-08,Brighton,Brentford,MANDANTE,Finalizações,2T,12.0,9.5,Over,10.0,2.0,Brentford
+F360-20DEC-ERRNfIoB-Finalizações-2T,Brighton,S0hwKbet,2026-10-31,Manchester City,Brighton,VISITANTE,Finalizações,2T,18.0,9.5,Over,4.0,14.0,Manchester City
+F360-20DEC-ERRNfIoB-Finalizações-2T,Brighton,t8xcEZ7K,2026-10-25,Liverpool,Brighton,VISITANTE,Finalizações,2T,13.0,9.5,Over,9.0,4.0,Liverpool
+F360-20DEC-ERRNfIoB-Finalizações-2T,Ipswich,2DNSoN2t,2026-12-12,Ipswich,Newcastle,MANDANTE,Finalizações,2T,15.0,9.5,Over,10.0,5.0,Newcastle
+F360-20DEC-ERRNfIoB-Finalizações-2T,Ipswich,0lPbl16l,2026-11-21,Tottenham,Ipswich,VISITANTE,Finalizações,2T,11.0,9.5,Over,7.0,4.0,Tottenham
+F360-20DEC-ERRNfIoB-Finalizações-2T,Ipswich,2sa6AoOq,2026-11-08,Ipswich,Bournemouth,MANDANTE,Finalizações,2T,12.0,9.5,Over,5.0,7.0,Bournemouth
+F360-20DEC-ERRNfIoB-Finalizações-2T,Ipswich,4OEL1HuC,2026-10-31,Hull,Ipswich,VISITANTE,Finalizações,2T,17.0,9.5,Over,10.0,7.0,Hull
+F360-20DEC-ERRNfIoB-Finalizações-2T,Ipswich,lEkBjWFD,2026-10-23,Ipswich,Nottingham,MANDANTE,Finalizações,2T,12.0,9.5,Over,1.0,11.0,Nottingham
+F360-20DEC-ERRNfIoB-Chutes no gol-FT,Brighton,lOdPxpQP,2026-12-13,Brighton,Everton,MANDANTE,Chutes no gol,FT,9.0,10.5,Under,6.0,3.0,Everton
+F360-20DEC-ERRNfIoB-Chutes no gol-FT,Brighton,OluRZ1ie,2026-11-22,Hull,Brighton,VISITANTE,Chutes no gol,FT,13.0,10.5,Under,8.0,5.0,Hull
+F360-20DEC-ERRNfIoB-Chutes no gol-FT,Brighton,M109CYgU,2026-11-08,Brighton,Brentford,MANDANTE,Chutes no gol,FT,6.0,10.5,Under,6.0,0.0,Brentford
+F360-20DEC-ERRNfIoB-Chutes no gol-FT,Brighton,S0hwKbet,2026-10-31,Manchester City,Brighton,VISITANTE,Chutes no gol,FT,9.0,10.5,Under,3.0,6.0,Manchester City
+F360-20DEC-ERRNfIoB-Chutes no gol-FT,Brighton,t8xcEZ7K,2026-10-25,Liverpool,Brighton,VISITANTE,Chutes no gol,FT,5.0,10.5,Under,1.0,4.0,Liverpool
+F360-20DEC-ERRNfIoB-Chutes no gol-FT,Ipswich,2DNSoN2t,2026-12-12,Ipswich,Newcastle,MANDANTE,Chutes no gol,FT,5.0,10.5,Under,2.0,3.0,Newcastle
+F360-20DEC-ERRNfIoB-Chutes no gol-FT,Ipswich,0lPbl16l,2026-11-21,Tottenham,Ipswich,VISITANTE,Chutes no gol,FT,11.0,10.5,Under,3.0,8.0,Tottenham
+F360-20DEC-ERRNfIoB-Chutes no gol-FT,Ipswich,2sa6AoOq,2026-11-08,Ipswich,Bournemouth,MANDANTE,Chutes no gol,FT,6.0,10.5,Under,2.0,4.0,Bournemouth
+F360-20DEC-ERRNfIoB-Chutes no gol-FT,Ipswich,4OEL1HuC,2026-10-31,Hull,Ipswich,VISITANTE,Chutes no gol,FT,6.0,10.5,Under,3.0,3.0,Hull
+F360-20DEC-ERRNfIoB-Chutes no gol-FT,Ipswich,lEkBjWFD,2026-10-23,Ipswich,Nottingham,MANDANTE,Chutes no gol,FT,8.0,10.5,Under,3.0,5.0,Nottingham
+F360-20DEC-ERRNfIoB-Chutes no gol-1T,Brighton,lOdPxpQP,2026-12-13,Brighton,Everton,MANDANTE,Chutes no gol,1T,4.0,2.5,Over,4.0,0.0,Everton
+F360-20DEC-ERRNfIoB-Chutes no gol-1T,Brighton,OluRZ1ie,2026-11-22,Hull,Brighton,VISITANTE,Chutes no gol,1T,7.0,2.5,Over,5.0,2.0,Hull
+F360-20DEC-ERRNfIoB-Chutes no gol-1T,Brighton,M109CYgU,2026-11-08,Brighton,Brentford,MANDANTE,Chutes no gol,1T,4.0,2.5,Over,4.0,0.0,Brentford
+F360-20DEC-ERRNfIoB-Chutes no gol-1T,Brighton,S0hwKbet,2026-10-31,Manchester City,Brighton,VISITANTE,Chutes no gol,1T,3.0,2.5,Over,2.0,1.0,Manchester City
+F360-20DEC-ERRNfIoB-Chutes no gol-1T,Brighton,t8xcEZ7K,2026-10-25,Liverpool,Brighton,VISITANTE,Chutes no gol,1T,5.0,2.5,Over,1.0,4.0,Liverpool
+F360-20DEC-ERRNfIoB-Chutes no gol-1T,Ipswich,2DNSoN2t,2026-12-12,Ipswich,Newcastle,MANDANTE,Chutes no gol,1T,3.0,2.5,Over,0.0,3.0,Newcastle
+F360-20DEC-ERRNfIoB-Chutes no gol-1T,Ipswich,0lPbl16l,2026-11-21,Tottenham,Ipswich,VISITANTE,Chutes no gol,1T,9.0,2.5,Over,2.0,7.0,Tottenham
+F360-20DEC-ERRNfIoB-Chutes no gol-1T,Ipswich,2sa6AoOq,2026-11-08,Ipswich,Bournemouth,MANDANTE,Chutes no gol,1T,4.0,2.5,Over,1.0,3.0,Bournemouth
+F360-20DEC-ERRNfIoB-Chutes no gol-1T,Ipswich,4OEL1HuC,2026-10-31,Hull,Ipswich,VISITANTE,Chutes no gol,1T,2.0,2.5,Over,2.0,0.0,Hull
+F360-20DEC-ERRNfIoB-Chutes no gol-1T,Ipswich,lEkBjWFD,2026-10-23,Ipswich,Nottingham,MANDANTE,Chutes no gol,1T,6.0,2.5,Over,3.0,3.0,Nottingham
+F360-20DEC-ERRNfIoB-Chutes no gol-2T,Brighton,lOdPxpQP,2026-12-13,Brighton,Everton,MANDANTE,Chutes no gol,2T,5.0,6.5,Under,2.0,3.0,Everton
+F360-20DEC-ERRNfIoB-Chutes no gol-2T,Brighton,OluRZ1ie,2026-11-22,Hull,Brighton,VISITANTE,Chutes no gol,2T,6.0,6.5,Under,3.0,3.0,Hull
+F360-20DEC-ERRNfIoB-Chutes no gol-2T,Brighton,M109CYgU,2026-11-08,Brighton,Brentford,MANDANTE,Chutes no gol,2T,2.0,6.5,Under,2.0,0.0,Brentford
+F360-20DEC-ERRNfIoB-Chutes no gol-2T,Brighton,S0hwKbet,2026-10-31,Manchester City,Brighton,VISITANTE,Chutes no gol,2T,6.0,6.5,Under,1.0,5.0,Manchester City
+F360-20DEC-ERRNfIoB-Chutes no gol-2T,Brighton,t8xcEZ7K,2026-10-25,Liverpool,Brighton,VISITANTE,Chutes no gol,2T,0.0,6.5,Under,0.0,0.0,Liverpool
+F360-20DEC-ERRNfIoB-Chutes no gol-2T,Ipswich,2DNSoN2t,2026-12-12,Ipswich,Newcastle,MANDANTE,Chutes no gol,2T,2.0,6.5,Under,2.0,0.0,Newcastle
+F360-20DEC-ERRNfIoB-Chutes no gol-2T,Ipswich,0lPbl16l,2026-11-21,Tottenham,Ipswich,VISITANTE,Chutes no gol,2T,2.0,6.5,Under,1.0,1.0,Tottenham
+F360-20DEC-ERRNfIoB-Chutes no gol-2T,Ipswich,2sa6AoOq,2026-11-08,Ipswich,Bournemouth,MANDANTE,Chutes no gol,2T,2.0,6.5,Under,1.0,1.0,Bournemouth
+F360-20DEC-ERRNfIoB-Chutes no gol-2T,Ipswich,4OEL1HuC,2026-10-31,Hull,Ipswich,VISITANTE,Chutes no gol,2T,4.0,6.5,Under,1.0,3.0,Hull
+F360-20DEC-ERRNfIoB-Chutes no gol-2T,Ipswich,lEkBjWFD,2026-10-23,Ipswich,Nottingham,MANDANTE,Chutes no gol,2T,2.0,6.5,Under,0.0,2.0,Nottingham
+F360-20DEC-ERRNfIoB-Escanteios-FT,Brighton,lOdPxpQP,2026-12-13,Brighton,Everton,MANDANTE,Escanteios,FT,7.0,11.5,Under,1.0,6.0,Everton
+F360-20DEC-ERRNfIoB-Escanteios-FT,Brighton,OluRZ1ie,2026-11-22,Hull,Brighton,VISITANTE,Escanteios,FT,7.0,11.5,Under,4.0,3.0,Hull
+F360-20DEC-ERRNfIoB-Escanteios-FT,Brighton,M109CYgU,2026-11-08,Brighton,Brentford,MANDANTE,Escanteios,FT,10.0,11.5,Under,7.0,3.0,Brentford
+F360-20DEC-ERRNfIoB-Escanteios-FT,Brighton,S0hwKbet,2026-10-31,Manchester City,Brighton,VISITANTE,Escanteios,FT,10.0,11.5,Under,2.0,8.0,Manchester City
+F360-20DEC-ERRNfIoB-Escanteios-FT,Brighton,t8xcEZ7K,2026-10-25,Liverpool,Brighton,VISITANTE,Escanteios,FT,6.0,11.5,Under,2.0,4.0,Liverpool
+F360-20DEC-ERRNfIoB-Escanteios-FT,Ipswich,2DNSoN2t,2026-12-12,Ipswich,Newcastle,MANDANTE,Escanteios,FT,9.0,11.5,Under,5.0,4.0,Newcastle
+F360-20DEC-ERRNfIoB-Escanteios-FT,Ipswich,0lPbl16l,2026-11-21,Tottenham,Ipswich,VISITANTE,Escanteios,FT,14.0,11.5,Under,6.0,8.0,Tottenham
+F360-20DEC-ERRNfIoB-Escanteios-FT,Ipswich,2sa6AoOq,2026-11-08,Ipswich,Bournemouth,MANDANTE,Escanteios,FT,9.0,11.5,Under,2.0,7.0,Bournemouth
+F360-20DEC-ERRNfIoB-Escanteios-FT,Ipswich,4OEL1HuC,2026-10-31,Hull,Ipswich,VISITANTE,Escanteios,FT,9.0,11.5,Under,3.0,6.0,Hull
+F360-20DEC-ERRNfIoB-Escanteios-FT,Ipswich,lEkBjWFD,2026-10-23,Ipswich,Nottingham,MANDANTE,Escanteios,FT,5.0,11.5,Under,0.0,5.0,Nottingham
+F360-20DEC-ERRNfIoB-Escanteios-2T,Brighton,lOdPxpQP,2026-12-13,Brighton,Everton,MANDANTE,Escanteios,2T,5.0,2.5,Over,0.0,5.0,Everton
+F360-20DEC-ERRNfIoB-Escanteios-2T,Brighton,OluRZ1ie,2026-11-22,Hull,Brighton,VISITANTE,Escanteios,2T,3.0,2.5,Over,1.0,2.0,Hull
+F360-20DEC-ERRNfIoB-Escanteios-2T,Brighton,M109CYgU,2026-11-08,Brighton,Brentford,MANDANTE,Escanteios,2T,6.0,2.5,Over,4.0,2.0,Brentford
+F360-20DEC-ERRNfIoB-Escanteios-2T,Brighton,S0hwKbet,2026-10-31,Manchester City,Brighton,VISITANTE,Escanteios,2T,6.0,2.5,Over,1.0,5.0,Manchester City
+F360-20DEC-ERRNfIoB-Escanteios-2T,Brighton,t8xcEZ7K,2026-10-25,Liverpool,Brighton,VISITANTE,Escanteios,2T,5.0,2.5,Over,2.0,3.0,Liverpool
+F360-20DEC-ERRNfIoB-Escanteios-2T,Ipswich,2DNSoN2t,2026-12-12,Ipswich,Newcastle,MANDANTE,Escanteios,2T,5.0,2.5,Over,3.0,2.0,Newcastle
+F360-20DEC-ERRNfIoB-Escanteios-2T,Ipswich,0lPbl16l,2026-11-21,Tottenham,Ipswich,VISITANTE,Escanteios,2T,7.0,2.5,Over,4.0,3.0,Tottenham
+F360-20DEC-ERRNfIoB-Escanteios-2T,Ipswich,2sa6AoOq,2026-11-08,Ipswich,Bournemouth,MANDANTE,Escanteios,2T,5.0,2.5,Over,2.0,3.0,Bournemouth
+F360-20DEC-ERRNfIoB-Escanteios-2T,Ipswich,4OEL1HuC,2026-10-31,Hull,Ipswich,VISITANTE,Escanteios,2T,3.0,2.5,Over,0.0,3.0,Hull
+F360-20DEC-ERRNfIoB-Escanteios-2T,Ipswich,lEkBjWFD,2026-10-23,Ipswich,Nottingham,MANDANTE,Escanteios,2T,3.0,2.5,Over,0.0,3.0,Nottingham

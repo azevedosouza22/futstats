@@ -1,0 +1,163 @@
+{
+  "registro_id": "F360-POS-20261212-RECUP-WORK",
+  "status": "PARCIAL",
+  "consulta_utc": "2026-12-14T01:18:04.187862+00:00",
+  "base_origem": 5879,
+  "base_total": 5909,
+  "novos": 30,
+  "jogos_recuperados": 30,
+  "esperados": 34,
+  "valores_individuais": 720,
+  "esperados_valores": 816,
+  "counts": {
+    "N_D": 44,
+    "ERRO": 82,
+    "ABSTER": 54,
+    "ACERTO": 228
+  },
+  "invalid": [],
+  "duplicates": [],
+  "completed_ids": [
+    "txljwYo3",
+    "AZ6QMC1M",
+    "dC0AQf2c",
+    "fBSBLqRk",
+    "nBhkIVye",
+    "fenixiTQ",
+    "0ffsKi7r",
+    "EPEeakaU",
+    "xG7CHWEb",
+    "AT5KFAqB",
+    "v3npWVTi",
+    "nTkhU9b4",
+    "riPrru25",
+    "0pkBTumC",
+    "2DNSoN2t",
+    "AwRzp1Xh",
+    "nebCGv8U",
+    "nH19Eixp",
+    "vVf4I0wI",
+    "xnrT60y8",
+    "6LMCECfE",
+    "jVqL8M6e",
+    "zwUtdXmo",
+    "jNgj3D4j",
+    "Y3bdEwDi",
+    "jsppPfR9",
+    "fwZNHCJq",
+    "tU14CHs4",
+    "0x1AFqQO",
+    "lYuKZnBt"
+  ],
+  "remaining": [
+    {
+      "key": "F360-12DEC-01",
+      "hora_prejogo": "07:30",
+      "mandante": "Erzurumspor",
+      "visitante": "Kasimpasa",
+      "titulo": "07:30 Erzurumspor x Kasimpasa"
+    },
+    {
+      "key": "F360-12DEC-15",
+      "hora_prejogo": "12:30",
+      "mandante": "Utrecht",
+      "visitante": "Sittard",
+      "titulo": "12:30 Utrecht x Sittard"
+    },
+    {
+      "key": "F360-12DEC-24",
+      "hora_prejogo": "14:45",
+      "mandante": "Heerenveen",
+      "visitante": "G.A. Eagles",
+      "titulo": "14:45 Heerenveen x G.A. Eagles"
+    },
+    {
+      "key": "F360-12DEC-32",
+      "hora_prejogo": "17:00",
+      "mandante": "Zwolle",
+      "visitante": "Excelsior",
+      "titulo": "17:00 Zwolle x Excelsior"
+    }
+  ],
+  "frozen_study_sha256": "6e38a30098baa8449672190286588ad049a7fed125a405cadf833968282998c6",
+  "base_sha256": "8509ae0728ffd4b85a63c4aee38a77aafb0a27ff624a703aaca6a0370d69975b",
+  "merge": false,
+  "deploy": false,
+  "models_changed": false,
+  "base_CP18_preserved": true,
+  "preliminary_provided_by_user": {
+    "evaluated": 153,
+    "hits": 108,
+    "errors": 45,
+    "pending": 201,
+    "pending_by_market": {
+      "Finalizações": 68,
+      "Chutes no gol": 66,
+      "Escanteios": 65,
+      "Gols": 2
+    }
+  },
+  "preliminary_cell_file_found": false,
+  "drive_files": [
+    {
+      "accepted_input": "file_uri",
+      "success": true,
+      "id": "102GDki5pAl3h6ZVFw8eJGaNYUjqkyUJL",
+      "title": "LOTE_06.json",
+      "file_name": "LOTE_06.json",
+      "mime_type": "application/json",
+      "url": "https://drive.google.com/file/d/102GDki5pAl3h6ZVFw8eJGaNYUjqkyUJL/view?usp=drivesdk",
+      "parent_id": "1-JMKYBDbJrTSNsVuUcAtufjtMjpL3zVh",
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "102GDki5pAl3h6ZVFw8eJGaNYUjqkyUJL",
+        "title": "LOTE_06.json",
+        "file_name": "LOTE_06.json",
+        "mime_type": "application/json",
+        "url": "https://drive.google.com/file/d/102GDki5pAl3h6ZVFw8eJGaNYUjqkyUJL/view?usp=drivesdk",
+        "parent_id": "1-JMKYBDbJrTSNsVuUcAtufjtMjpL3zVh"
+      }
+    },
+    {
+      "accepted_input": "file_uri",
+      "success": true,
+      "id": "1e34fAa052ft8tnLVw1Maz5TR-W5HcE2k",
+      "title": "LOTE6_DADOS_RECUPERADOS_20261212_55COL.csv",
+      "file_name": "LOTE6_DADOS_RECUPERADOS_20261212_55COL.csv",
+      "mime_type": "text/csv",
+      "url": "https://drive.google.com/file/d/1e34fAa052ft8tnLVw1Maz5TR-W5HcE2k/view?usp=drivesdk",
+      "parent_id": "1-JMKYBDbJrTSNsVuUcAtufjtMjpL3zVh",
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1e34fAa052ft8tnLVw1Maz5TR-W5HcE2k",
+        "title": "LOTE6_DADOS_RECUPERADOS_20261212_55COL.csv",
+        "file_name": "LOTE6_DADOS_RECUPERADOS_20261212_55COL.csv",
+        "mime_type": "text/csv",
+        "url": "https://drive.google.com/file/d/1e34fAa052ft8tnLVw1Maz5TR-W5HcE2k/view?usp=drivesdk",
+        "parent_id": "1-JMKYBDbJrTSNsVuUcAtufjtMjpL3zVh"
+      }
+    },
+    {
+      "accepted_input": "file_uri",
+      "success": true,
+      "id": "1n1YPF16SvLn8ZwcattuZ96uQ3MjdVvVG",
+      "title": "LOTE6_CHECKPOINT_FINAL.json",
+      "file_name": "LOTE6_CHECKPOINT_FINAL.json",
+      "mime_type": "application/json",
+      "url": "https://drive.google.com/file/d/1n1YPF16SvLn8ZwcattuZ96uQ3MjdVvVG/view?usp=drivesdk",
+      "parent_id": "1-JMKYBDbJrTSNsVuUcAtufjtMjpL3zVh",
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1n1YPF16SvLn8ZwcattuZ96uQ3MjdVvVG",
+        "title": "LOTE6_CHECKPOINT_FINAL.json",
+        "file_name": "LOTE6_CHECKPOINT_FINAL.json",
+        "mime_type": "application/json",
+        "url": "https://drive.google.com/file/d/1n1YPF16SvLn8ZwcattuZ96uQ3MjdVvVG/view?usp=drivesdk",
+        "parent_id": "1-JMKYBDbJrTSNsVuUcAtufjtMjpL3zVh"
+      }
+    }
+  ]
+}

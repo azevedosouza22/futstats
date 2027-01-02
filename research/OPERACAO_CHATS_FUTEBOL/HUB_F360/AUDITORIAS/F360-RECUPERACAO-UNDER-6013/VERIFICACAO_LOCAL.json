@@ -1,0 +1,26 @@
+[
+  {
+    "file": "COMPARATIVO_OVER_UNDER.xlsx",
+    "style_exit": 0,
+    "style": "{\n  \"workbook\": \"/workspace/scratch/41b66faaf8c7/outputs/f360_recuperacao_under_6013/COMPARATIVO_OVER_UNDER.xlsx\",\n  \"expected\": \"Helvetica Neue\",\n  \"pass\": true,\n  \"checked\": {\n    \"titleRanges\": 0,\n    \"theme\": 2,\n    \"normal\": 1,\n    \"worksheets\": 4,\n    \"cells\": 1244\n  },\n  \"titleRanges\": {},\n  \"gutters\": {},\n  \"resultBodies\": {},\n  \"periodHeaders\": {},\n  \"supportingLabels\": {},\n  \"neutralHeaders\": [],\n  \"centerValues\": {},\n  \"authoredProse\": {},\n  \"stackedText\": {},\n  \"decisionFontSizes\": {\n    \"Comparacao\": {\n      \"bodySizePt\": 10,\n      \"checkedCells\": 4\n    }\n  },\n  \"violations\": {},\n  \"examples\": {},\n  \"coverGeometry\": {},\n  \"scope\": \"Saved Latin typography on worksheet cells and standard charts. Title spans are caller-specified; immediate neighbors are checked. Rendering, installed fonts, external templates and non-Latin fallback are outside this check.\",\n  \"printLayout\": {\n    \"pass\": true,\n    \"mismatchedParts\": []\n  }\n}\n",
+    "formula_exit": 0,
+    "formula": "Formula checks passed (0 declared Active Selection ranges).\n"
+  },
+  {
+    "file": "AUDITORIA_BRIGHTON_IPSWICH.xlsx",
+    "style_exit": 0,
+    "style": "{\n  \"workbook\": \"/workspace/scratch/41b66faaf8c7/outputs/f360_recuperacao_under_6013/AUDITORIA_BRIGHTON_IPSWICH.xlsx\",\n  \"expected\": \"Helvetica Neue\",\n  \"pass\": true,\n  \"checked\": {\n    \"titleRanges\": 0,\n    \"theme\": 2,\n    \"normal\": 1,\n    \"worksheets\": 4,\n    \"cells\": 1674\n  },\n  \"titleRanges\": {},\n  \"gutters\": {},\n  \"resultBodies\": {},\n  \"periodHeaders\": {},\n  \"supportingLabels\": {},\n  \"neutralHeaders\": [],\n  \"centerValues\": {},\n  \"authoredProse\": {},\n  \"stackedText\": {},\n  \"decisionFontSizes\": {\n    \"Conclusao\": {\n      \"bodySizePt\": 10,\n      \"checkedCells\": 0\n    }\n  },\n  \"violations\": {},\n  \"examples\": {},\n  \"coverGeometry\": {},\n  \"scope\": \"Saved Latin typography on worksheet cells and standard charts. Title spans are caller-specified; immediate neighbors are checked. Rendering, installed fonts, external templates and non-Latin fallback are outside this check.\",\n  \"printLayout\": {\n    \"pass\": true,\n    \"mismatchedParts\": []\n  }\n}\n",
+    "formula_exit": 0,
+    "formula": "Formula checks passed (0 declared Active Selection ranges).\n"
+  },
+  {
+    "file": "AUDITORIA_HISTORICA_UNDER.xlsx",
+    "style_exit": 0,
+    "style": "{\n  \"workbook\": \"/workspace/scratch/41b66faaf8c7/outputs/f360_recuperacao_under_6013/AUDITORIA_HISTORICA_UNDER.xlsx\",\n  \"expected\": \"Helvetica Neue\",\n  \"pass\": true,\n  \"checked\": {\n    \"titleRanges\": 0,\n    \"theme\": 2,\n    \"normal\": 1,\n    \"worksheets\": 5,\n    \"cells\": 1400\n  },\n  \"titleRanges\": {},\n  \"gutters\": {},\n  \"resultBodies\": {},\n  \"periodHeaders\": {},\n  \"supportingLabels\": {},\n  \"neutralHeaders\": [],\n  \"centerValues\": {},\n  \"authoredProse\": {},\n  \"stackedText\": {},\n  \"decisionFontSizes\": {\n    \"Decisao\": {\n      \"bodySizePt\": 10,\n      \"checkedCells\": 22\n    }\n  },\n  \"violations\": {},\n  \"examples\": {},\n  \"coverGeometry\": {},\n  \"scope\": \"Saved Latin typography on worksheet cells and standard charts. Title spans are caller-specified; immediate neighbors are checked. Rendering, installed fonts, external templates and non-Latin fallback are outside this check.\",\n  \"printLayout\": {\n    \"pass\": true,\n    \"mismatchedParts\": []\n  }\n}\n",
+    "formula_exit": 0,
+    "formula": "Formula checks passed (0 declared Active Selection ranges).\n"
+  },
+  {
+    "assertions": "3XLSX loadable; no error cells; styled and formula-checked"
+  }
+]

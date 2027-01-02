@@ -1,0 +1,607 @@
+{
+  "registro_id": "F360-POS-20261213-14-RECUP-WORK",
+  "status": "PARCIAL",
+  "consulta_utc": "2026-12-15T09:31:00.940744+00:00",
+  "base_origem": 5913,
+  "base_total": 5948,
+  "novos": 35,
+  "jogos_recuperados": 35,
+  "esperados": 46,
+  "valores_individuais": 840,
+  "esperados_valores": 1104,
+  "counts": {
+    "ACERTO": 270,
+    "ABSTER": 47,
+    "ERRO": 103,
+    "N_D": 132
+  },
+  "invalid": [],
+  "duplicates": [],
+  "completed_ids": [
+    "YcmJRJHO",
+    "hKo3V1Ia",
+    "pfreXNmm",
+    "Op5wFtYI",
+    "lOdPxpQP",
+    "jHSjtJWH",
+    "4O8BPDqL",
+    "fydcG967",
+    "nVrqvDbE",
+    "SOQJJNe2",
+    "QextR53S",
+    "n9ab8Syo",
+    "fgg0SmTG",
+    "Ig9SDlEN",
+    "AXyUYLNb",
+    "63scKM85",
+    "fs5HCV6d",
+    "Mmc3zZb3",
+    "27YLzrgn",
+    "GUvxXahB",
+    "GEEb58H0",
+    "AHBj7Unl",
+    "lSC63nnD",
+    "IHoDArxq",
+    "vZKKCjPQ",
+    "b7mhNYeM",
+    "Es0CAeCG",
+    "M73K8ZtT",
+    "hCc2H5eC",
+    "AkqjSM9U",
+    "UBszW4A5",
+    "MovSXQug",
+    "v5JanQfn",
+    "4UkXbOho",
+    "biPG6zCi"
+  ],
+  "remaining": [
+    {
+      "key": "F360-13DEC-02",
+      "data": "2026-12-13",
+      "hora_prejogo": "08:15",
+      "mandante": "PSV",
+      "visitante": "Telstar",
+      "historicos": [
+        [
+          "YmOtuU1C",
+          "2026-11-28"
+        ],
+        [
+          "CxCKSaCk",
+          "2026-11-21"
+        ],
+        [
+          "YqdLARj4",
+          "2026-11-08"
+        ],
+        [
+          "86lT3JwK",
+          "2026-10-31"
+        ],
+        [
+          "vkadkKOQ",
+          "2026-10-25"
+        ],
+        [
+          "GAxgUCmf",
+          "2026-11-28"
+        ],
+        [
+          "xbCDlsZ8",
+          "2026-11-21"
+        ],
+        [
+          "EVoSlpUp",
+          "2026-11-07"
+        ],
+        [
+          "OIbtbl7b",
+          "2026-11-01"
+        ],
+        [
+          "QuGb2On9",
+          "2026-10-23"
+        ]
+      ]
+    },
+    {
+      "key": "F360-13DEC-07",
+      "data": "2026-12-13",
+      "hora_prejogo": "10:30",
+      "mandante": "Groningen",
+      "visitante": "Feyenoord",
+      "historicos": [
+        [
+          "Ozt1SjI6",
+          "2026-11-27"
+        ],
+        [
+          "SCOvGMSq",
+          "2026-11-21"
+        ],
+        [
+          "AZdldSyB",
+          "2026-11-01"
+        ],
+        [
+          "WOelitfE",
+          "2026-10-25"
+        ],
+        [
+          "bZNCvLf2",
+          "2026-10-18"
+        ],
+        [
+          "UXr9QUnJ",
+          "2026-11-29"
+        ],
+        [
+          "YTHtzrKF",
+          "2026-11-21"
+        ],
+        [
+          "ENcy7qjT",
+          "2026-11-08"
+        ],
+        [
+          "GC1stGoD",
+          "2026-10-31"
+        ],
+        [
+          "vkadkKOQ",
+          "2026-10-25"
+        ]
+      ]
+    },
+    {
+      "key": "F360-13DEC-08",
+      "data": "2026-12-13",
+      "hora_prejogo": "10:30",
+      "mandante": "Willem II",
+      "visitante": "Den Haag",
+      "historicos": [
+        [
+          "Ozt1SjI6",
+          "2026-11-27"
+        ],
+        [
+          "zwSnE0cd",
+          "2026-11-22"
+        ],
+        [
+          "Ia0df66N",
+          "2026-11-06"
+        ],
+        [
+          "86lT3JwK",
+          "2026-10-31"
+        ],
+        [
+          "Uy5xetuq",
+          "2026-10-24"
+        ],
+        [
+          "rcvoWYIs",
+          "2026-11-29"
+        ],
+        [
+          "Wtw9Lr5M",
+          "2026-11-22"
+        ],
+        [
+          "6cfT85LG",
+          "2026-11-07"
+        ],
+        [
+          "QPqNhgVI",
+          "2026-11-01"
+        ],
+        [
+          "zZ7pgK9e",
+          "2026-10-24"
+        ]
+      ]
+    },
+    {
+      "key": "F360-13DEC-20",
+      "data": "2026-12-13",
+      "hora_prejogo": "13:00",
+      "mandante": "Bodo/Glimt",
+      "visitante": "Sarpsborg 08",
+      "historicos": [
+        [
+          "Ueb0KAF7",
+          "2026-11-20"
+        ],
+        [
+          "rP7Q7XV1",
+          "2026-11-08"
+        ],
+        [
+          "bVd89Yqh",
+          "2026-10-30"
+        ],
+        [
+          "4vI2ZWRs",
+          "2026-10-24"
+        ],
+        [
+          "W485gMgf",
+          "2026-10-17"
+        ],
+        [
+          "d2jnrE7E",
+          "2026-11-22"
+        ],
+        [
+          "d8qqefnd",
+          "2026-11-08"
+        ],
+        [
+          "4jr3b8yi",
+          "2026-11-01"
+        ],
+        [
+          "fTWpnABm",
+          "2026-10-25"
+        ],
+        [
+          "p8Yv8L8m",
+          "2026-10-18"
+        ]
+      ]
+    },
+    {
+      "key": "F360-13DEC-21",
+      "data": "2026-12-13",
+      "hora_prejogo": "13:00",
+      "mandante": "Brann",
+      "visitante": "Aalesund",
+      "historicos": [
+        [
+          "0G6qOhGr",
+          "2026-11-22"
+        ],
+        [
+          "0tjzcGHq",
+          "2026-11-08"
+        ],
+        [
+          "KpoH7CE4",
+          "2026-11-01"
+        ],
+        [
+          "Uo3STSeJ",
+          "2026-10-25"
+        ],
+        [
+          "WO4MoVio",
+          "2026-10-18"
+        ],
+        [
+          "IFayMNjC",
+          "2026-11-22"
+        ],
+        [
+          "pUPwHy9F",
+          "2026-11-08"
+        ],
+        [
+          "j7442xfM",
+          "2026-10-31"
+        ],
+        [
+          "fTWpnABm",
+          "2026-10-25"
+        ],
+        [
+          "SW1Ei0O6",
+          "2026-10-17"
+        ]
+      ]
+    },
+    {
+      "key": "F360-13DEC-22",
+      "data": "2026-12-13",
+      "hora_prejogo": "13:00",
+      "mandante": "Fredrikstad",
+      "visitante": "Molde",
+      "historicos": [
+        [
+          "WplLTEhL",
+          "2026-11-21"
+        ],
+        [
+          "0tjzcGHq",
+          "2026-11-08"
+        ],
+        [
+          "SAlP5jqH",
+          "2026-10-31"
+        ],
+        [
+          "zqjEiWmQ",
+          "2026-10-25"
+        ],
+        [
+          "EmQe4w8C",
+          "2026-10-17"
+        ],
+        [
+          "Ueb0KAF7",
+          "2026-11-20"
+        ],
+        [
+          "za4I9g1k",
+          "2026-11-08"
+        ],
+        [
+          "KpoH7CE4",
+          "2026-11-01"
+        ],
+        [
+          "YT4MkvgJ",
+          "2026-10-18"
+        ]
+      ]
+    },
+    {
+      "key": "F360-13DEC-23",
+      "data": "2026-12-13",
+      "hora_prejogo": "13:00",
+      "mandante": "Start",
+      "visitante": "Kristiansund",
+      "historicos": [
+        [
+          "Mm6SNqMa",
+          "2026-11-21"
+        ],
+        [
+          "jRSoFFwS",
+          "2026-11-07"
+        ],
+        [
+          "MRCm6Kfc",
+          "2026-11-01"
+        ],
+        [
+          "StVhplt0",
+          "2026-10-25"
+        ],
+        [
+          "YT4MkvgJ",
+          "2026-10-18"
+        ],
+        [
+          "8tAiMWpe",
+          "2026-11-22"
+        ],
+        [
+          "l2WUIcv3",
+          "2026-11-09"
+        ],
+        [
+          "4jr3b8yi",
+          "2026-11-01"
+        ],
+        [
+          "8WEJVlR6",
+          "2026-10-25"
+        ],
+        [
+          "SW1Ei0O6",
+          "2026-10-17"
+        ]
+      ]
+    },
+    {
+      "key": "F360-13DEC-24",
+      "data": "2026-12-13",
+      "hora_prejogo": "13:00",
+      "mandante": "Lillestrom",
+      "visitante": "Tromso",
+      "historicos": [
+        [
+          "d2jnrE7E",
+          "2026-11-22"
+        ],
+        [
+          "pUPwHy9F",
+          "2026-11-08"
+        ],
+        [
+          "MRCm6Kfc",
+          "2026-11-01"
+        ],
+        [
+          "Uo3STSeJ",
+          "2026-10-25"
+        ],
+        [
+          "EPs9DsoQ",
+          "2026-10-18"
+        ],
+        [
+          "lz8KP5im",
+          "2026-11-21"
+        ],
+        [
+          "rP7Q7XV1",
+          "2026-11-08"
+        ],
+        [
+          "UiGe4bP9",
+          "2026-11-01"
+        ],
+        [
+          "O8O1rSAC",
+          "2026-10-25"
+        ],
+        [
+          "tzSm6aw0",
+          "2026-10-18"
+        ]
+      ]
+    },
+    {
+      "key": "F360-13DEC-25",
+      "data": "2026-12-13",
+      "hora_prejogo": "13:00",
+      "mandante": "Rosenborg",
+      "visitante": "KFUM Oslo",
+      "historicos": [
+        [
+          "IFayMNjC",
+          "2026-11-22"
+        ],
+        [
+          "jRSoFFwS",
+          "2026-11-07"
+        ],
+        [
+          "SAlP5jqH",
+          "2026-10-31"
+        ],
+        [
+          "06BBXAdf",
+          "2026-10-24"
+        ],
+        [
+          "p8Yv8L8m",
+          "2026-10-18"
+        ],
+        [
+          "0G6qOhGr",
+          "2026-11-22"
+        ],
+        [
+          "bXkDVzO8",
+          "2026-11-08"
+        ],
+        [
+          "8KdX3UDT",
+          "2026-11-01"
+        ],
+        [
+          "8WEJVlR6",
+          "2026-10-25"
+        ],
+        [
+          "tzSm6aw0",
+          "2026-10-18"
+        ]
+      ]
+    },
+    {
+      "key": "F360-13DEC-26",
+      "data": "2026-12-13",
+      "hora_prejogo": "13:00",
+      "mandante": "Sandefjord",
+      "visitante": "Valerenga",
+      "historicos": [
+        [
+          "8tAiMWpe",
+          "2026-11-22"
+        ],
+        [
+          "za4I9g1k",
+          "2026-11-08"
+        ],
+        [
+          "j7442xfM",
+          "2026-10-31"
+        ],
+        [
+          "StVhplt0",
+          "2026-10-25"
+        ],
+        [
+          "EPs9DsoQ",
+          "2026-10-18"
+        ],
+        [
+          "Mm6SNqMa",
+          "2026-11-21"
+        ],
+        [
+          "l2WUIcv3",
+          "2026-11-09"
+        ],
+        [
+          "UiGe4bP9",
+          "2026-11-01"
+        ],
+        [
+          "4vI2ZWRs",
+          "2026-10-24"
+        ],
+        [
+          "WO4MoVio",
+          "2026-10-18"
+        ]
+      ]
+    },
+    {
+      "key": "F360-13DEC-27",
+      "data": "2026-12-13",
+      "hora_prejogo": "13:00",
+      "mandante": "Viking",
+      "visitante": "HamKam",
+      "historicos": [
+        [
+          "lz8KP5im",
+          "2026-11-21"
+        ],
+        [
+          "bXkDVzO8",
+          "2026-11-08"
+        ],
+        [
+          "bVd89Yqh",
+          "2026-10-30"
+        ],
+        [
+          "O8O1rSAC",
+          "2026-10-25"
+        ],
+        [
+          "EmQe4w8C",
+          "2026-10-17"
+        ],
+        [
+          "WplLTEhL",
+          "2026-11-21"
+        ],
+        [
+          "d8qqefnd",
+          "2026-11-08"
+        ],
+        [
+          "8KdX3UDT",
+          "2026-11-01"
+        ],
+        [
+          "06BBXAdf",
+          "2026-10-24"
+        ],
+        [
+          "W485gMgf",
+          "2026-10-17"
+        ]
+      ]
+    }
+  ],
+  "frozen_study_sha256": "4c31204d645953b3d275e2d38286708d63af3a73b44a105b4947ec018714d9b3",
+  "base_sha256": "829eab01eacecdea0e815e944baab37bc99b1192496c10c64391eeac2c08c47f",
+  "merge": false,
+  "deploy": false,
+  "models_changed": false,
+  "base_CP18_preserved": true,
+  "preliminary_provided_by_user": {
+    "evaluated": 220,
+    "hits": 159,
+    "errors": 61,
+    "pending": 285
+  },
+  "preliminary_cell_file_found": false
+}

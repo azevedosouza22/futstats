@@ -1,0 +1,22 @@
+{
+  "status": "APROVADO",
+  "celulas_preservadas": 71592,
+  "partidas": 5966,
+  "elegiveis": 4775,
+  "sinais": 49062,
+  "acertos": 34630,
+  "erros": 14432,
+  "abster": 8238,
+  "nd_inelegibilidade": 14292,
+  "nd_resultado_elegivel": 0,
+  "wilson_conferencias_scipy": 4245,
+  "paridade_core": 57300,
+  "testes_futuro": 4775,
+  "source_base_unchanged": true,
+  "coortes_separadas": true,
+  "doc_recent_preserved": true,
+  "duplicate_ids": 0,
+  "models_changed": false,
+  "merge": false,
+  "deploy": false
+}

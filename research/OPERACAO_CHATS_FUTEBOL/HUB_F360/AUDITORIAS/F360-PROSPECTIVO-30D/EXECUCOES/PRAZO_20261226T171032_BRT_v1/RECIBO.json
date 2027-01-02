@@ -1,0 +1,31 @@
+{
+  "run_id": "PRAZO_20261226T171032_BRT_v1",
+  "iniciado_em": "2026-12-26T17:10:32-03:00",
+  "ref_lida": "3afb1876c5dddfea7a13ddc27a0359821eb70463",
+  "status": "PENDENTE_DOCUMENTAL_PRAZO_ORIGINAL_ULTRAPASSADO",
+  "partida": {
+    "mandante": "Newcastle",
+    "visitante": "Man City",
+    "id_oficial": "2645363",
+    "id_flashscore": null,
+    "inicio_previsto_original_brt": "2026-12-26T17:00:00-03:00",
+    "inicio_efetivo_brt": null,
+    "fonte": "https://www.premierleague.com/en/match/2645363/newcastle-united-vs-manchester-city/info"
+  },
+  "matriz_original_acessivel": false,
+  "fonte_versao_matriz": "N/D",
+  "prospectivo_verificado": false,
+  "abster_inferido": false,
+  "simulacao_tardia_produzida": false,
+  "novos_snapshots": 0,
+  "sinais": 0,
+  "jogos_apurados": 0,
+  "integracoes": 0,
+  "pendencias_abertas": 9,
+  "dias_contados": 0,
+  "cobertura15ligas": "PARCIAL; busca oficial nao comprova ausencia de jogos",
+  "base": "6013 congelada;6020 ja reconciliada documentalmente com7jogos21dez fora da coorte; sem nova integracao",
+  "recency_lock": true,
+  "retomada": "F360 PROSPECTIVO 30D — RETOMAR ULTIMO CHECKPOINT. Reler ref/estado e originais Git/Drive; priorizar jogos27dez Coventry–Chelsea11hBRT; SantaClara–Estrela12h30; ManUtd–Forest13h30; Palace–Arsenal16h. Resolver IDs/inicio efetivo e lacunas15ligas. Nao reconstruir previsoes retroativas.",
+  "limite": "Agenda indexada confirma inicio previsto; inicio efetivo nao comprovado. Nenhum snapshot original para apuracao posjogo; nao repetir estatisticas sem elegibilidade. Dias23–25 com lacunas preservadas; rankings/IC N/D."
+}

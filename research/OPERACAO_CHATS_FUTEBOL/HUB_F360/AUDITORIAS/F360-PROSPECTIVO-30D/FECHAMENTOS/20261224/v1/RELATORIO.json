@@ -1,0 +1,52 @@
+{
+  "id": "FECHAMENTO_20261224_PARCIAL_v1",
+  "emitido_em": "2026-12-25T20:10:26-03:00",
+  "ref_origem": "cf5abbae6f2115755fec31c05a424bbe1933d719",
+  "dia": "2026-12-24",
+  "coorte_inicio": "2026-12-23",
+  "coorte_fim": "2027-01-21",
+  "status": "PARCIAL_LACUNA_CONFIRMACAO_AGENDA",
+  "agenda_verificada": false,
+  "sem_jogos_confirmado": false,
+  "partidas_agenda": null,
+  "snapshots_verificados": 0,
+  "sinais_emitidos_verificados": 0,
+  "apuracoes": 0,
+  "incorporacoes": 0,
+  "taxa_acerto": null,
+  "wilson": null,
+  "ic_por_partida": null,
+  "cobertura_selecao": null,
+  "cobertura_apuracao": null,
+  "ranking": "N/D_SEM_SINAIS_VERIFICADOS",
+  "dias_calendario_registrados": 2,
+  "dias_acompanhamento_completo": 0,
+  "lacunas": 2,
+  "base_inicial_preservada": {
+    "partidas": 6013,
+    "sha256": "93e1832730ce95776057817fe898e5e376415eb9c43871e2159376327e93763b"
+  },
+  "base_posterior_documental": {
+    "partidas": 6020,
+    "sha256": "1d7f31b33012756bdf5e1f0d49d7b19b25a7ed431bf203c4e7e9a36de6c926c2",
+    "origem": "POSJOGO/F360-POS-20261221-RECUP-WORK",
+    "jogos_fora_coorte": true,
+    "nova_integracao": false
+  },
+  "limites": [
+    "Cobertura oficial integral das15ligas nao comprovada;24/12 permanece lacuna, nao SEM_JOGOS. Fechamento publicado nesta retomada25/12; sem alegar execucao concluida nos horarios nao comprovados.",
+    "Nenhuma matriz original da coorte localizada no Git ou buscasDrive; ausencia nao equivaleABSTER; total emitido fora das fontes acessiveis N/D",
+    "Sem snapshots verificados nao ha lote posjogo elegivel; nenhuma previsao reconstruida",
+    "Resultados/apostas anteriores a23/12 permanecem fora dos denominadores"
+  ],
+  "evidencias_anteriores": [
+    "EXECUCOES/PREPARACAO_20261222T231023_BRT_v1/RELATORIO_PREPARACAO.json",
+    "EXECUCOES/CICLO_20261223T021024_BRT_v1/RECIBO.json",
+    "EXECUCOES/AGENDA_COMPLEMENTO_20261223T081034_v1/RECIBO.json"
+  ],
+  "retomada": "F360 PROSPECTIVO30D — RETOMAR ref atual; resolver lacunas23–24/12 sem alterar janela; verificar agenda25–27/12 e matrizes originais antes dos inicios originais e efetivos. Nao reconstruir sinais. Base6020 documental fora da coorte; nao reintegrar7IDs21/12.",
+  "recency_lock": true,
+  "model_changes": false,
+  "merge": false,
+  "deploy": false
+}

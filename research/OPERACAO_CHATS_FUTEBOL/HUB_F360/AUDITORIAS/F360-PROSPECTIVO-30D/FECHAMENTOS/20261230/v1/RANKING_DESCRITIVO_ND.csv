@@ -1,0 +1,41 @@
+﻿tipo,segmento,partidas_elegiveis,sinais_elegiveis,acertos,erros,ABSTER_original,ND,taxa,wilson_inf,wilson_sup,IC_partida_inf,IC_partida_sup,cobertura,taxa_erros,diferenca_pp,motivo
+total,TOTAL,0,0,0,0,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Sem snapshot elegível. Ausência de matriz não é ABSTER. Agenda integral não confirmada.
+liga,Argentina,0,0,0,0,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Sem snapshot elegível. Ausência de matriz não é ABSTER. Agenda integral não confirmada.
+liga,Brasileirão,0,0,0,0,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Sem snapshot elegível. Ausência de matriz não é ABSTER. Agenda integral não confirmada.
+liga,Bundesliga,0,0,0,0,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Sem snapshot elegível. Ausência de matriz não é ABSTER. Agenda integral não confirmada.
+liga,Eliteserien,0,0,0,0,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Sem snapshot elegível. Ausência de matriz não é ABSTER. Agenda integral não confirmada.
+liga,Eredivisie,0,0,0,0,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Sem snapshot elegível. Ausência de matriz não é ABSTER. Agenda integral não confirmada.
+liga,La Liga,0,0,0,0,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Sem snapshot elegível. Ausência de matriz não é ABSTER. Agenda integral não confirmada.
+liga,Liga Europa,0,0,0,0,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Sem snapshot elegível. Ausência de matriz não é ABSTER. Agenda integral não confirmada.
+liga,Liga Portugal,0,0,0,0,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Sem snapshot elegível. Ausência de matriz não é ABSTER. Agenda integral não confirmada.
+liga,Ligue 1,0,0,0,0,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Sem snapshot elegível. Ausência de matriz não é ABSTER. Agenda integral não confirmada.
+liga,MLS,0,0,0,0,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Sem snapshot elegível. Ausência de matriz não é ABSTER. Agenda integral não confirmada.
+liga,Premier League,0,0,0,0,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Sem snapshot elegível. Ausência de matriz não é ABSTER. Agenda integral não confirmada.
+liga,Saudi Pro League,0,0,0,0,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Sem snapshot elegível. Ausência de matriz não é ABSTER. Agenda integral não confirmada.
+liga,Serie A italiana,0,0,0,0,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Sem snapshot elegível. Ausência de matriz não é ABSTER. Agenda integral não confirmada.
+liga,Superliga Dinamarca,0,0,0,0,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Sem snapshot elegível. Ausência de matriz não é ABSTER. Agenda integral não confirmada.
+liga,Süper Lig,0,0,0,0,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Sem snapshot elegível. Ausência de matriz não é ABSTER. Agenda integral não confirmada.
+mercado,Gols,0,0,0,0,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Sem snapshot elegível. Ausência de matriz não é ABSTER. Agenda integral não confirmada.
+mercado,Finalizações,0,0,0,0,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Sem snapshot elegível. Ausência de matriz não é ABSTER. Agenda integral não confirmada.
+mercado,Chutes no gol,0,0,0,0,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Sem snapshot elegível. Ausência de matriz não é ABSTER. Agenda integral não confirmada.
+mercado,Escanteios,0,0,0,0,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Sem snapshot elegível. Ausência de matriz não é ABSTER. Agenda integral não confirmada.
+periodo,FT90,0,0,0,0,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Sem snapshot elegível. Ausência de matriz não é ABSTER. Agenda integral não confirmada.
+periodo,1T,0,0,0,0,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Sem snapshot elegível. Ausência de matriz não é ABSTER. Agenda integral não confirmada.
+periodo,2T,0,0,0,0,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Sem snapshot elegível. Ausência de matriz não é ABSTER. Agenda integral não confirmada.
+lado,Over,0,0,0,0,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Sem snapshot elegível. Ausência de matriz não é ABSTER. Agenda integral não confirmada.
+lado,Under,0,0,0,0,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Sem snapshot elegível. Ausência de matriz não é ABSTER. Agenda integral não confirmada.
+metodo,LV4_CONVENCIONAL,0,0,0,0,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Sem snapshot elegível. Ausência de matriz não é ABSTER. Agenda integral não confirmada.
+metodo,ELITE,0,0,0,0,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Sem snapshot elegível. Ausência de matriz não é ABSTER. Agenda integral não confirmada.
+frequencia_historica,70%,0,0,0,0,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Sem snapshot elegível. Ausência de matriz não é ABSTER. Agenda integral não confirmada.
+frequencia_historica,80%,0,0,0,0,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Sem snapshot elegível. Ausência de matriz não é ABSTER. Agenda integral não confirmada.
+frequencia_historica,90%,0,0,0,0,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Sem snapshot elegível. Ausência de matriz não é ABSTER. Agenda integral não confirmada.
+frequencia_historica,100%,0,0,0,0,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Sem snapshot elegível. Ausência de matriz não é ABSTER. Agenda integral não confirmada.
+linha,N/D,0,0,0,0,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Sem snapshot elegível. Ausência de matriz não é ABSTER. Agenda integral não confirmada.
+confronto,Coventry × Brentford,0,0,0,0,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Sem snapshot elegível. Ausência de matriz não é ABSTER. Agenda integral não confirmada.
+confronto,Crystal Palace × AFC Bournemouth,0,0,0,0,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Sem snapshot elegível. Ausência de matriz não é ABSTER. Agenda integral não confirmada.
+confronto,Fulham × Arsenal,0,0,0,0,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Sem snapshot elegível. Ausência de matriz não é ABSTER. Agenda integral não confirmada.
+confronto,Man Utd × Sunderland,0,0,0,0,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Sem snapshot elegível. Ausência de matriz não é ABSTER. Agenda integral não confirmada.
+confronto,Newcastle × Nott'm Forest,0,0,0,0,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Sem snapshot elegível. Ausência de matriz não é ABSTER. Agenda integral não confirmada.
+confronto,Aston Villa × Liverpool,0,0,0,0,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Sem snapshot elegível. Ausência de matriz não é ABSTER. Agenda integral não confirmada.
+confronto,Ipswich × Chelsea,0,0,0,0,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Sem snapshot elegível. Ausência de matriz não é ABSTER. Agenda integral não confirmada.
+confronto,Estoril Praia × FC Alverca,0,0,0,0,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,N/D,Sem snapshot elegível. Ausência de matriz não é ABSTER. Agenda integral não confirmada.

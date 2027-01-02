@@ -1,0 +1,17 @@
+{
+  "status": "APROVADO",
+  "individual_rows": 71592,
+  "individual_cells_checked": 1288656,
+  "authored_by": "Artifact Tool JS",
+  "export": "blocos unidos em OOXML por memoria",
+  "formulas_error_cells": 0,
+  "style_check": true,
+  "formula_check": true,
+  "calculation_settings": {
+    "calcMode": "autoNoTable",
+    "iterate": "1",
+    "iterateCount": "100",
+    "iterateDelta": "0.001"
+  },
+  "native_excel_application_test": false
+}

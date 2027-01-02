@@ -1,0 +1,17 @@
+{
+  "consulta_completa": false,
+  "evidencia_consulta": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTAS_20270102_1311_v1/EVIDENCIA.json",
+  "infra": [],
+  "jogos": {
+    "MVFmLBeo": {
+      "estado": "FALHA_EMISSOR",
+      "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTAS_20270102_1311_v1/EVIDENCIA.json",
+      "acao": "Original íntegro não recebido;F360 PUBLICAR LV4 no chat de origem antes14h30BRT;sem reconstrução."
+    },
+    "I1geoBUI": {
+      "estado": "FALHA_EMISSOR",
+      "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTAS_20270102_1311_v1/EVIDENCIA.json",
+      "acao": "Aviso anterior preservado;publicar original antes14hBRT."
+    }
+  }
+}

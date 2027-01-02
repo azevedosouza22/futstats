@@ -1,0 +1,86 @@
+{
+  "id": "ALERTA_20270101_MZTNdJrg_120MIN_v1",
+  "status": "ORIGINAL_AUSENTE_ATE_120MIN",
+  "observado_brt": "2027-01-01T08:12:16.972156-03:00",
+  "ref_lida": "28f5a978d6e888240d300bc50f4447d69abdc9a8",
+  "coorte": {
+    "inicio": "2026-12-23",
+    "fim": "2027-01-21"
+  },
+  "eventos": [
+    {
+      "chave": "CAPTURA-20270101-MZTNdJrg",
+      "anterior": null,
+      "estado": "ORIGINAL_AUSENTE_ATE_120MIN",
+      "jogo": "Abha × Al Fateh",
+      "id_partida": "MZTNdJrg",
+      "prazo_brt": "2027-01-01T09:50:00-03:00",
+      "observado_brt": "2027-01-01T08:12:16.972156-03:00",
+      "evidencia": "Em01/01/2027 08h12 BRT, ref28f5a978d6e888240d300bc50f4447d69abdc9a8, fila listada integralmente com apenas LEIA_PRIMEIRO; PREJOGO vazio e índice sem snapshots. Busca Drive desde07h10 BRT e contexto LV4 acessível sem original integral novo. Consulta das15fontes oficiais preserva lacunas de cobertura. Abha x Al Fateh ID MZTNdJrg confirmado na agenda vigente para09h50 BRT. Não há pós-jogo com snapshot elegível.",
+      "acao": "Executar F360 PUBLICAR LV4 no chat de origem imediatamente."
+    }
+  ],
+  "consulta": {
+    "fila": "1VOhWlLAxgj1ZceiCSfA0I_htDplcC4pM",
+    "originais_novos": 0,
+    "git_prejogo_arquivos": 0,
+    "indice_snapshots_registros": 0,
+    "drive_busca_novos_originais": 0,
+    "contexto_original_integral_acessivel": false,
+    "quinze_fontes_oficiais_consultadas": true,
+    "cobertura_agenda_integral": false,
+    "limite": "Calendários gerais e fonte dinâmica insuficiente não certificam cobertura integral diária."
+  },
+  "resultado": {
+    "snapshots_verificados": 0,
+    "sinais": 0,
+    "acertos": 0,
+    "erros": 0,
+    "partidas_apuradas": 0,
+    "valores_coletados": 0,
+    "novas_admissoes": 0,
+    "novas_integracoes": 0,
+    "pendencias_documentais_abertas": 32,
+    "pendencias_novas_vencidas": 0,
+    "avisos_novos": 1,
+    "ausencia_nao_e_abster": true,
+    "inicio_efetivo": "N/D",
+    "taxas_e_ic95": "N/D"
+  },
+  "bases": {
+    "congelada": {
+      "partidas": 6013,
+      "sha256": "93e1832730ce95776057817fe898e5e376415eb9c43871e2159376327e93763b"
+    },
+    "documental": {
+      "partidas": 6023,
+      "sha256": "4d0528cd15c5edfade2953cb2a238ca69d9c286209d9c4a80544aa66c5561471",
+      "anterior_sha256": "1d7f31b33012756bdf5e1f0d49d7b19b25a7ed431bf203c4e7e9a36de6c926c2",
+      "origem": "POSJOGO/F360-POS-20261228-RECUP-WORK",
+      "novas": 3,
+      "data_jogos": "2026-12-28",
+      "fora_coorte": true,
+      "validacao": "6.013 congelada, 6.020 anterior, 6.023 documental com prefixo exato. Egito à parte. Sem nova integração na coorte.",
+      "drive": "https://drive.google.com/file/d/1enSwhcenRb2yKxKxoRJQSiOS-2VG9YQY/view?usp=drivesdk"
+    },
+    "candidata_documental": {
+      "run_id": "RECONCILIACAO_BASE6036_20261230_v1",
+      "status": "CANDIDATA_DOCUMENTAL_RECONCILIADA_SEM_PROMOCAO",
+      "partidas": 6036,
+      "sha256": "1edb0868bebf2d6acbe185af5bbb4b581c30dcea3f6d933ec80bde0e25db3c89",
+      "drive_url": "https://drive.google.com/file/d/1w3fTye_bOtgnfmwoa3dgyuzn-fp3M63Z/view",
+      "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/RECONCILIACAO_BASE6036_20261230_v1/RECONCILIACAO.json",
+      "pasta": "https://drive.google.com/drive/folders/1lfvwBbHreB579ESdAG1-nIM2_UChZDWh",
+      "compativel_capturador_atual": true,
+      "uso_na_coorte": false
+    },
+    "egito_segregado": true,
+    "modificadas": false
+  },
+  "proxima_acao": "F360 PUBLICAR LV4 no chat de origem. Transmitir fonte integral e12células originais para a fila, Git e Drive antes de09h50 BRT. Conferir bytes, hashes, quatro horários e recibos. Início efetivo em evidência separada; sem admissão automática.",
+  "retomada": "F360 RETOMAR CAPTURA — reler ref, fila por hash, versões e ultimo_estado_alertas; priorizar original real. Sem reconstrução, merge ou deploy.",
+  "pasta_drive": "https://drive.google.com/drive/folders/1E19oGi6oZBDwleOumJb_EsASuTLto6YT",
+  "modelo_alterado": false,
+  "protocolo_alterado": false,
+  "recencia_bloqueada": true
+}

@@ -1,0 +1,47 @@
+{
+  "run_id": "PREPARACAO_20261222T231023_BRT_v1",
+  "upload": {
+    "accepted_input": "file_uri",
+    "success": true,
+    "id": "1J63SGqPnu8Zw_fUFi4BdgCDlXUUbAsWj",
+    "title": "F360_PREPARACAO_20261222T231023_v1.zip",
+    "file_name": "F360_PREPARACAO_20261222T231023_v1.zip",
+    "mime_type": "application/zip",
+    "url": "https://drive.google.com/file/d/1J63SGqPnu8Zw_fUFi4BdgCDlXUUbAsWj/view?usp=drivesdk",
+    "parent_id": "15UCAII3u6sobdLo-DCDJh0kMNVACF_df",
+    "structuredContent": {
+      "accepted_input": "file_uri",
+      "success": true,
+      "id": "1J63SGqPnu8Zw_fUFi4BdgCDlXUUbAsWj",
+      "title": "F360_PREPARACAO_20261222T231023_v1.zip",
+      "file_name": "F360_PREPARACAO_20261222T231023_v1.zip",
+      "mime_type": "application/zip",
+      "url": "https://drive.google.com/file/d/1J63SGqPnu8Zw_fUFi4BdgCDlXUUbAsWj/view?usp=drivesdk",
+      "parent_id": "15UCAII3u6sobdLo-DCDJh0kMNVACF_df"
+    }
+  },
+  "metadata_readback": {
+    "id": "1J63SGqPnu8Zw_fUFi4BdgCDlXUUbAsWj",
+    "title": "F360_PREPARACAO_20261222T231023_v1.zip",
+    "mime_type": null,
+    "size": "53360",
+    "url": null,
+    "file_or_folder": null,
+    "created_time": "2026-12-23T02:13:03.374Z",
+    "modified_time": "2026-12-23T02:13:03.374Z",
+    "parent_ids": [
+      "15UCAII3u6sobdLo-DCDJh0kMNVACF_df"
+    ],
+    "drive_id": null,
+    "current_user_can_share": null,
+    "has_augmented_permissions": null,
+    "shared": null,
+    "permissions": null,
+    "source_visibility_status": "access_not_verified",
+    "md5_checksum": "8f8868e674fcba6e6de8381e26c8d8bf",
+    "sha256_checksum": "d941e485481527e38a80f1c997e5f989e4095f432d7f264fb441a5f2bb90742a"
+  },
+  "sha256_local": "d941e485481527e38a80f1c997e5f989e4095f432d7f264fb441a5f2bb90742a",
+  "hash_match": true,
+  "nota": "Pacote versionado de preparacao; nao contem snapshot de previsao. Manifesto usa caminhos relativos do pacote; HUB/ mapeia raiz HUB_F360."
+}

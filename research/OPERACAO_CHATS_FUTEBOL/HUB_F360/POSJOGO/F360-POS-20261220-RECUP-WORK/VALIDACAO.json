@@ -1,0 +1,10 @@
+{
+  "status": "APROVADO_ESTRUTURA_E_ARITMETICA",
+  "partidas": 6013,
+  "incremental": 17,
+  "valores_diretos": 408,
+  "formulas_xlsx": "caches equivalentes Wilson Python",
+  "pendencias_documentais": true,
+  "revisao_visual_pdf": true,
+  "modelo_alterado": false
+}

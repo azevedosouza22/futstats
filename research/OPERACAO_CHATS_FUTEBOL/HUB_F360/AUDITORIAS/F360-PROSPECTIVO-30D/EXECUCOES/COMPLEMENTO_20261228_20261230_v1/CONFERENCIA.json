@@ -1,0 +1,91 @@
+{
+  "ob": {
+    "status": "paused",
+    "habilitada": false,
+    "atualizada_em": "2026-12-30T02:19:26.908604+00:00",
+    "ultima_execucao_concluida": "2026-12-30T02:18:12.106423Z"
+  },
+  "links": {
+    "original": "https://drive.google.com/drive/folders/1i8qREmfrBWDPcX5uL-ot2moL01zbC277",
+    "complemento": "https://drive.google.com/drive/folders/1ew0gaIMLGCmrmwY8U2daYinKGzvnwAfa",
+    "entrada": "https://drive.google.com/drive/folders/1VOhWlLAxgj1ZceiCSfA0I_htDplcC4pM"
+  },
+  "superior": "221c882ff6215affbf7f2af546e747ed4e79b11b",
+  "preparado": "e33ba7ab841bdf37c569dfb7bbea853e49d62af5",
+  "historico_git": {
+    "histpre": [
+      [
+        "80b03926261d3ca980a21fba59cb032f89b6a077",
+        "2026-12-22T14:39:46Z"
+      ]
+    ],
+    "histsnap": [
+      [
+        "53c0c8c2d388d6fc0e9a12bf4ab0729edb316f98",
+        "2026-12-22T14:34:20Z"
+      ]
+    ],
+    "histsig": [
+      [
+        "80b03926261d3ca980a21fba59cb032f89b6a077",
+        "2026-12-22T14:39:46Z"
+      ],
+      [
+        "53c0c8c2d388d6fc0e9a12bf4ab0729edb316f98",
+        "2026-12-22T14:34:20Z"
+      ]
+    ]
+  },
+  "oficiais": [
+    "https://www.premierleague.com/en/match/2645358/everton-vs-sunderland/lineups",
+    "https://www.premierleague.com/en/match/2645359/fulham-vs-brighton-and-hove-albion/info",
+    "https://www.premierleague.com/en/match/2645361/ipswich-town-vs-brentford/info",
+    "https://www.premierleague.com/en/match/2645364/tottenham-hotspur-vs-bournemouth/overview"
+  ],
+  "amostra": "23 a 28/12/2026 BRT",
+  "pendencias": 16,
+  "abertas": 16,
+  "admissoes": 0,
+  "fora_do_recorte_29dez": 5,
+  "extratos": 10,
+  "celulas": 120,
+  "referencia_26": "SHA-256 do texto UTF-8 de cada extrato em TRANSCRICOES_26DEZ.json. Coleta posterior, sem prova de publicação.",
+  "referencia_28": "SHA-256 da transcrição de 12 células transportado sem alteração de MATRIZES_ORIGINAIS_RECUPERADAS.csv. Três partidas já incluídas no fechamento.",
+  "arquivos_inalterados": 18,
+  "recibos_conferidos": 18,
+  "estatisticas": 168,
+  "sinais": 43,
+  "apuracao_documental": {
+    "ACERTO": 33,
+    "ERRO": 10
+  },
+  "egito_separado": 4,
+  "bases": [
+    {
+      "rows": 6013,
+      "columns": 55,
+      "sha256": "93e1832730ce95776057817fe898e5e376415eb9c43871e2159376327e93763b",
+      "ids_unicos": 6013,
+      "chaves_unicas": 6013
+    },
+    {
+      "rows": 6020,
+      "columns": 55,
+      "sha256": "1d7f31b33012756bdf5e1f0d49d7b19b25a7ed431bf203c4e7e9a36de6c926c2",
+      "ids_unicos": 6020,
+      "chaves_unicas": 6020
+    },
+    {
+      "rows": 6023,
+      "columns": 55,
+      "sha256": "4d0528cd15c5edfade2953cb2a238ca69d9c286209d9c4a80544aa66c5561471",
+      "ids_unicos": 6023,
+      "chaves_unicas": 6023
+    }
+  ],
+  "prefixos_identicos": true,
+  "protocolo_alterado": false,
+  "admissao_automatica": false,
+  "treino": false,
+  "recencia_bloqueada": true
+}

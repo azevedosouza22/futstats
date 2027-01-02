@@ -1,0 +1,69 @@
+{
+  "payload_required": [
+    "id_partida",
+    "liga",
+    "temporada",
+    "mandante",
+    "visitante",
+    "inicio_previsto",
+    "criado_em",
+    "fonte_capturada_em",
+    "origem_previsao",
+    "versao_snapshot",
+    "base_partidas",
+    "base_sha256",
+    "base_ultima_data",
+    "commit_referencia",
+    "recencia_bloqueada",
+    "aprovacao_operacional",
+    "celulas"
+  ],
+  "payload_optional_explicit_ND": [
+    "fonte_emitida_em",
+    "inicio_efetivo",
+    "mando",
+    "fase"
+  ],
+  "cell_required": [
+    "id_sinal",
+    "id_celula",
+    "mercado",
+    "periodo",
+    "status_selecao",
+    "lado",
+    "linha",
+    "metodo",
+    "frequencia_historica",
+    "media_historica",
+    "historicos_ids",
+    "janela_historica_original",
+    "origem_classe",
+    "versao_metodologica",
+    "commit_modelo",
+    "defasagem_dias",
+    "status_documental"
+  ],
+  "receipt_required": [
+    "snapshot_id",
+    "sha256_payload_canonico",
+    "sha256_arquivo",
+    "raw_source_sha256",
+    "raw_source_url",
+    "git_commit",
+    "git_blob_sha",
+    "git_url",
+    "git_published_at",
+    "git_readback_verified",
+    "drive_id",
+    "drive_url",
+    "drive_created_at",
+    "drive_readback_verified"
+  ],
+  "notes": [
+    "Campos desconhecidos usam null com motivo; nao0. ABSTER sem lado/metodo inferidos. Cada matriz controla exatamente12celulas.",
+    "SHA256payload é JSON UTF8 sort_keys=True separators compactos, sem o própriohash ou recibo. Hash dos bytes do arquivo separado; sem autorreferencia.",
+    "fonte_emitida_em pode ser null; captura e publicacao verificadas antes do jogo comprovam congelamento, sem fingir timestamp nativo da conversa.",
+    "Recibo so recebe readback_verified após consultar metadados Git/Drive; hash local ou horario digitado nao comprovam publicacao.",
+    "IDs de sinal incluem versao. ID de celula estavel=partida+mercado+periodo. Revisoes preservadas; so a ultima valida antes do prazo e efetiva."
+  ]
+}

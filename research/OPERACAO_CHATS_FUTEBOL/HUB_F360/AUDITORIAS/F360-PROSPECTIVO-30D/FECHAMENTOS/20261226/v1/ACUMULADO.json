@@ -1,0 +1,17 @@
+{
+  "inicio": "2026-12-23",
+  "ate": "2026-12-26",
+  "fim_coorte": "2027-01-21",
+  "dias_calendario_registrados": 4,
+  "dias_acompanhamento_completo": 0,
+  "dias_com_lacuna": 4,
+  "snapshots": 0,
+  "sinais_verificados": 0,
+  "apuracoes": 0,
+  "integracoes": 0,
+  "taxa": null,
+  "wilson": null,
+  "IC_por_partida": null,
+  "rankings": "N/D_SEM_SINAIS_VERIFICADOS",
+  "testes_confirmatorios_intermediarios": false
+}

@@ -1,0 +1,10 @@
+{
+  "checkpoint": "CP10",
+  "date_brt": "2026-12-22",
+  "status": "CONCLUIDO",
+  "deliverables": 20,
+  "supplements": 2,
+  "drive_SHA256_size_parent_verified": true,
+  "decision": "C",
+  "models_changed": false
+}

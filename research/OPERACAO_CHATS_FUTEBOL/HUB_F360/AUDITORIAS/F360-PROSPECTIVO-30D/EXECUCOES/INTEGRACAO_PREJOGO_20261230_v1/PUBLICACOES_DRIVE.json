@@ -1,0 +1,163 @@
+{
+  "run_id": "INTEGRACAO_PREJOGO_20261230_v1",
+  "pasta": "https://drive.google.com/drive/folders/1ktUaQJB36ElizaknydJ7SybyrtJiANHl",
+  "arquivos": {
+    "PROVA_TRANSPORTE.txt": {
+      "id": "1UQ8ICsb5PRb5nHDKKeOmb511Cp-Eolwv",
+      "url": "https://drive.google.com/file/d/1UQ8ICsb5PRb5nHDKKeOmb511Cp-Eolwv/view?usp=drivesdk",
+      "sha256": "ad87b61753a98b75b69f7368cb3d1697cbb61cb048cece62ce5543d01c0dc1e2",
+      "bytes": 501,
+      "publicado_em": "2026-12-30T21:50:02.670Z",
+      "modificado_em": "2026-12-30T21:50:02.670Z",
+      "lido": true,
+      "pasta_verificada": true,
+      "pasta": "1ktUaQJB36ElizaknydJ7SybyrtJiANHl"
+    },
+    "PROXIMOS_PRAZOS_BRT.csv": {
+      "id": "1BaHDkUMFC_piy93cf2vs6M4jRmzUaPO9",
+      "url": "https://drive.google.com/file/d/1BaHDkUMFC_piy93cf2vs6M4jRmzUaPO9/view?usp=drivesdk",
+      "sha256": "b342f0331099d645812cedd96afef236bbeda02492a25264f1fd00caa6d03c95",
+      "bytes": 1123,
+      "publicado_em": "2026-12-31T00:00:14.381Z",
+      "modificado_em": "2026-12-31T00:00:14.381Z",
+      "lido": true,
+      "pasta_verificada": true,
+      "pasta": "1ktUaQJB36ElizaknydJ7SybyrtJiANHl"
+    },
+    "AUDITORIA_29_PENDENCIAS.csv": {
+      "id": "1aWJfgBFpVFWukqdNeLdWleJjCOFN3_FY",
+      "url": "https://drive.google.com/file/d/1aWJfgBFpVFWukqdNeLdWleJjCOFN3_FY/view?usp=drivesdk",
+      "sha256": "f7621d85b9949a2e6b0ff0f138fe3347ef0199133415207cc684aed6e8be2b09",
+      "bytes": 31020,
+      "publicado_em": "2026-12-31T00:00:20.189Z",
+      "modificado_em": "2026-12-31T00:00:20.189Z",
+      "lido": true,
+      "pasta_verificada": true,
+      "pasta": "1ktUaQJB36ElizaknydJ7SybyrtJiANHl"
+    },
+    "COMANDO_LV4_ELITE.txt": {
+      "id": "1pkK97fCCYwZRHla33yrO4PuiSBi74eNa",
+      "url": "https://drive.google.com/file/d/1pkK97fCCYwZRHla33yrO4PuiSBi74eNa/view?usp=drivesdk",
+      "sha256": "51ed3a0aabf6df8f85a9c7cc6d0cd7365bb416f77446765dd9d42b7f19bfff06",
+      "bytes": 659,
+      "publicado_em": "2026-12-31T00:00:17.283Z",
+      "modificado_em": "2026-12-31T00:00:17.283Z",
+      "lido": true,
+      "pasta_verificada": true,
+      "pasta": "1ktUaQJB36ElizaknydJ7SybyrtJiANHl"
+    },
+    "TESTES_LOCAIS.txt": {
+      "id": "1Eos1pWfItJYni7YPHkTNe5xVG_7hCBV9",
+      "url": "https://drive.google.com/file/d/1Eos1pWfItJYni7YPHkTNe5xVG_7hCBV9/view?usp=drivesdk",
+      "sha256": "fa870b9e2ed59671fe91f0695f1c990ce6880344eb7c5209ed8030bfca71dcab",
+      "bytes": 2085,
+      "publicado_em": "2026-12-31T00:00:28.050Z",
+      "modificado_em": "2026-12-31T00:00:28.050Z",
+      "lido": true,
+      "pasta_verificada": true,
+      "pasta": "1ktUaQJB36ElizaknydJ7SybyrtJiANHl"
+    },
+    "ROTINA_CONFERIDA.json": {
+      "id": "1_HCro9e2qZHa_YBbeKmaMU6ay84d1vWD",
+      "url": "https://drive.google.com/file/d/1_HCro9e2qZHa_YBbeKmaMU6ay84d1vWD/view?usp=drivesdk",
+      "sha256": "10c5fb025ffdcb5b10b3433ff5d192f790f63db99962b0e3668f9485470fa5d8",
+      "bytes": 1767,
+      "publicado_em": "2026-12-31T00:00:30.857Z",
+      "modificado_em": "2026-12-31T00:00:30.857Z",
+      "lido": true,
+      "pasta_verificada": true,
+      "pasta": "1ktUaQJB36ElizaknydJ7SybyrtJiANHl"
+    },
+    "INTEGRIDADE.json": {
+      "id": "1FsPUHhKOsJYnn4WOwMcQyclWjohpwOFY",
+      "url": "https://drive.google.com/file/d/1FsPUHhKOsJYnn4WOwMcQyclWjohpwOFY/view?usp=drivesdk",
+      "sha256": "ce294f721fc9e211faf3f44acf9a8424e9fd46c4d701c3918dbdddb06212a549",
+      "bytes": 5038,
+      "publicado_em": "2026-12-31T00:00:33.526Z",
+      "modificado_em": "2026-12-31T00:00:33.526Z",
+      "lido": true,
+      "pasta_verificada": true,
+      "pasta": "1ktUaQJB36ElizaknydJ7SybyrtJiANHl"
+    },
+    "CONFERENCIA_22_CONTROLES.csv": {
+      "id": "1EVvA0rFSaYU5VMUveHkU3mughzWI3Rzl",
+      "url": "https://drive.google.com/file/d/1EVvA0rFSaYU5VMUveHkU3mughzWI3Rzl/view?usp=drivesdk",
+      "sha256": "a77b3288da88f45822607741708adac59c9a85222c8773c9a447c42addfa4341",
+      "bytes": 9846,
+      "publicado_em": "2026-12-31T00:00:42.495Z",
+      "modificado_em": "2026-12-31T00:00:42.495Z",
+      "lido": true,
+      "pasta_verificada": true,
+      "pasta": "1ktUaQJB36ElizaknydJ7SybyrtJiANHl"
+    },
+    "MANIFESTO_SHA256.txt": {
+      "id": "1imnPJ0HfP8sXVz41veEsiiVB6_B93GMh",
+      "url": "https://drive.google.com/file/d/1imnPJ0HfP8sXVz41veEsiiVB6_B93GMh/view?usp=drivesdk",
+      "sha256": "cdd5462a30c46b83ab426fae63b863ad17fb32a6c4a7b150bf24668a746f06be",
+      "bytes": 5956,
+      "publicado_em": "2026-12-31T00:01:00.419Z",
+      "modificado_em": "2026-12-31T00:01:00.419Z",
+      "lido": true,
+      "pasta_verificada": true,
+      "pasta": "1ktUaQJB36ElizaknydJ7SybyrtJiANHl"
+    },
+    "README.md": {
+      "id": "1hF7to9I96XUb2xZapDf9OmnpyAYZC9cl",
+      "url": "https://docs.google.com/document/d/1hF7to9I96XUb2xZapDf9OmnpyAYZC9cl/edit?usp=drivesdk&ouid=116165943672446633954&rtpof=true&sd=true",
+      "sha256": "4e5ba7b8addc15f0de8cb6eb0858e83c3857b82551ba925d36cac1f60f40405e",
+      "bytes": 6565,
+      "publicado_em": "2026-12-31T00:01:03.314Z",
+      "modificado_em": "2026-12-31T00:01:03.314Z",
+      "lido": true,
+      "pasta_verificada": true,
+      "pasta": "1ktUaQJB36ElizaknydJ7SybyrtJiANHl"
+    },
+    "RECIBO.json": {
+      "id": "1a0FN3ASUk9jPWrlyb9vb5NYANuY1Xo6A",
+      "url": "https://drive.google.com/file/d/1a0FN3ASUk9jPWrlyb9vb5NYANuY1Xo6A/view?usp=drivesdk",
+      "sha256": "f55b3fe4daf60e3e2c86a133c961c142acd5b736f164c8db939b951d20c57f7e",
+      "bytes": 2295,
+      "publicado_em": "2026-12-31T00:01:06.110Z",
+      "modificado_em": "2026-12-31T00:01:06.110Z",
+      "lido": true,
+      "pasta_verificada": true,
+      "pasta": "1ktUaQJB36ElizaknydJ7SybyrtJiANHl"
+    },
+    "PUBLICAR.md": {
+      "id": "12G9-QyOEypymtoi-6URV1fW5GWImMlqb",
+      "url": "https://docs.google.com/document/d/12G9-QyOEypymtoi-6URV1fW5GWImMlqb/edit?usp=drivesdk&ouid=116165943672446633954&rtpof=true&sd=true",
+      "sha256": "f16b44f48956c556421dc4b7c9ff19b990cf85f6ccf9456f65da66a7a9566e5b",
+      "bytes": 9465,
+      "publicado_em": "2026-12-31T00:01:13.462Z",
+      "modificado_em": "2026-12-31T00:01:13.462Z",
+      "lido": true,
+      "pasta_verificada": true,
+      "pasta": "1ktUaQJB36ElizaknydJ7SybyrtJiANHl"
+    },
+    "F360_INTEGRACAO_PREJOGO_20261230_v1.zip": {
+      "id": "114cfpNa-6yuxlMN7gWBRYefbQGJ3zfqa",
+      "url": "https://drive.google.com/file/d/114cfpNa-6yuxlMN7gWBRYefbQGJ3zfqa/view?usp=drivesdk",
+      "sha256": "02edadbf640d733f14354aedb89d804ac859ce776bb26c84fb5835f52de67613",
+      "bytes": 117110,
+      "publicado_em": "2026-12-31T00:01:16.623Z",
+      "modificado_em": "2026-12-31T00:01:16.623Z",
+      "lido": true,
+      "pasta_verificada": true,
+      "pasta": "1ktUaQJB36ElizaknydJ7SybyrtJiANHl"
+    },
+    "NOTA_DE_CONFERENCIA.md": {
+      "id": "14GRQzGGJ-AHYHwCQMQOEZQ-ErkaCqkta",
+      "url": "https://docs.google.com/document/d/14GRQzGGJ-AHYHwCQMQOEZQ-ErkaCqkta/edit?usp=drivesdk&ouid=116165943672446633954&rtpof=true&sd=true",
+      "sha256": "93169c73bf9c07dcbeb7432c65290ef2a00aa2885a17c57b8cad27e88e6d17d3",
+      "bytes": 1871,
+      "publicado_em": "2026-12-31T00:02:16.465Z",
+      "modificado_em": "2026-12-31T00:02:16.465Z",
+      "lido": true,
+      "pasta_verificada": true,
+      "pasta": "1ktUaQJB36ElizaknydJ7SybyrtJiANHl"
+    }
+  },
+  "releitura_igual": true,
+  "captura_real": false,
+  "registrado_em": "2026-12-31T00:02:20.711Z"
+}

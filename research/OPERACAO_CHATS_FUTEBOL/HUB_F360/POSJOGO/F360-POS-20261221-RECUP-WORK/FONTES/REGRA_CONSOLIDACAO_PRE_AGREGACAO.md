@@ -1,0 +1,3 @@
+# Regra de agregação das versões sauditas
+
+Regra fixada para esta auditoria antes de agregar os resultados ao consolidado: uma versão canônica por partida real e célula. A matriz documental de21/12 é a revisão mais recente recuperada para a data de realização; a matriz de19/12 permanece íntegra como suplemento, com seu resultado próprio. Não selecionar por acerto, frequência ou método. Não somar duas vezes o mesmo jogo/célula. Comparar linhas, frequência, média disponível, método e validade temporal. Ausência de prova nativa não é suprida pela regra. As duas versões permanecem documentais não homologadas. A integração esportiva ocorre uma vez por ID confirmado.

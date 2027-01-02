@@ -1,0 +1,30 @@
+{
+  "run_id": "PRAZO_20261228T181028_BRT_v1",
+  "iniciado_em": "2026-12-28T18:10:28-03:00",
+  "ref_lida": "edaf04b4352f33c3270a1a6f256b290e13d9e966",
+  "status": "PENDENTE_DOCUMENTAL_PRAZO_ORIGINAL_ULTRAPASSADO",
+  "partida": {
+    "mandante": "FC Porto",
+    "visitante": "CD Nacional",
+    "id_oficial": "11606",
+    "id_flashscore": null,
+    "inicio_previsto_original_brt": "2026-12-28T17:45:00-03:00",
+    "inicio_efetivo_brt": null
+  },
+  "matriz_original_acessivel": false,
+  "fonte_versao_matriz": "N/D",
+  "prospectivo_verificado": false,
+  "abster_inferido": false,
+  "simulacao_tardia_produzida": false,
+  "novos_snapshots": 0,
+  "sinais": 0,
+  "jogos_apurados": 0,
+  "integracoes": 0,
+  "pendencias_abertas": 16,
+  "dias_contados": 0,
+  "recency_lock": true,
+  "cobertura15ligas": "PARCIAL; ausencia em busca nao confirma dia sem jogos",
+  "metricas": "Rankings/Wilson/IC N/D; sem snapshots verificados para lote posjogo",
+  "base": "6013 preservada;6020 reconciliada documentalmente fora da coorte; sem nova integracao",
+  "retomada": "F360 PROSPECTIVO30D — RETOMAR ref/estado atuais. Preparar originais29dez Portugal CasaPia–Famalicao15h45BRT e Benfica–Sporting17h45; PL Hull–Leeds/Spurs–Brighton16h30 e Everton–City17h15. Resolver agenda15ligas e IDs/inicio efetivo; fechar28dez apos virada preservando lacunas."
+}

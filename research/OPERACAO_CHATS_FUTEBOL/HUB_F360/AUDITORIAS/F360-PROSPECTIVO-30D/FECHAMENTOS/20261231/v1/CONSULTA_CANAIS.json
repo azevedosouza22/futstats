@@ -1,0 +1,39 @@
+{
+  "ref": "d266dfeca0c780e013b57d7797e45e0ce0ed2c88",
+  "fila": [
+    {
+      "id": "1EAL6O7M3lKZ21JT1a2ll2lzCsNbgYA-X",
+      "title": "LEIA_PRIMEIRO_CAPTURA_F360_v1.md",
+      "mime_type": "text/markdown",
+      "size": "5337",
+      "url": "https://docs.google.com/document/d/1EAL6O7M3lKZ21JT1a2ll2lzCsNbgYA-X/edit?usp=drivesdk&ouid=116165943672446633954&rtpof=true&sd=true",
+      "file_or_folder": "file",
+      "created_time": "2026-12-30T13:11:32.079Z",
+      "modified_time": "2026-12-30T13:11:32.079Z",
+      "parent_ids": null,
+      "drive_id": null,
+      "current_user_can_share": null,
+      "has_augmented_permissions": null,
+      "shared": false,
+      "permissions": null,
+      "source_visibility_status": "not_shared",
+      "can_download": true,
+      "can_list_children": false
+    }
+  ],
+  "busca_drive": {
+    "results": []
+  },
+  "contexto_acessivel": {
+    "messages": [
+      {
+        "author_role": "tool",
+        "content": "[convo search]\nNo conversations matched the query.\n\n[gmail]\n[INSUFFICIENT] No matching Gmail emails found.\n\n[files]\nSources:\n[f0] B360_2026-12-31.html\n[f1] B360_2027-01-01.html\n\nEvidence:\n- [FILE_FACT] [f0] Arquivo é um boletim B360 de 31/12/2026, não identificado como “LV4 elite”; contém critérios, fontes e destaques, mas não prova o chat original integral das 12 células.\n- [FILE_FACT] [f1] Arquivo é uma prévia B360 de 01/01/2027, com referências e linhas de jogos; declara “Prévia de 31/12 · 19h35 BRT” e “Nenhuma cotação confirmada”, não correspondendo ao marco de 23h10 BRT.\n- [INSUFFICIENT] Não há evidência recuperada de arquivo nativo/bytes acessíveis, texto ORIGINAL COMPLETO das 12 células com legenda, ressalvas, base exata e horário, nem de entrega na fila F360; portanto, a prova original contemporânea solicitada está indisponível."
+      }
+    ],
+    "error": null
+  },
+  "consulta_brt": "2027-01-01T00:14:00.689548-03:00",
+  "novos_originais": 0,
+  "limite": "Busca não garante acesso integral a conversas externas."
+}

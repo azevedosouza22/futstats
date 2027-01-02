@@ -1,0 +1,46 @@
+{
+  "consultado_utc": "2026-12-30 18:13:44 UTC",
+  "ref": "407f427cce3699294a55f84e1c03d86ff586d4c0",
+  "originais_fila": [
+    {
+      "nome": "LEIA_PRIMEIRO_CAPTURA_F360_v1.md",
+      "id": "1EAL6O7M3lKZ21JT1a2ll2lzCsNbgYA-X",
+      "criado": "2026-12-30T13:11:32.079Z",
+      "modificado": "2026-12-30T13:11:32.079Z"
+    }
+  ],
+  "drive_busca": [
+    {
+      "nome": "F360_COMPLEMENTO_28DEZ2026_20261230_v1",
+      "id": "1ew0gaIMLGCmrmwY8U2daYinKGzvnwAfa"
+    }
+  ],
+  "chat_busca": "Nenhuma emissão original completa de 30/12 ou 31/12 retornada pela consulta contextual. Busca não demonstra inexistência de mensagens em canais não acessíveis.",
+  "snapshots_verificados": 0,
+  "sinais": 0,
+  "base": [
+    {
+      "tipo": "frozen",
+      "id": "1KUY6SyIWTkZxkyvrcLd1-rbyGC9rMLzO",
+      "nome": "BASE_EXPERIMENTAL_ATUALIZADA_55COL.csv",
+      "sha256": "93e1832730ce95776057817fe898e5e376415eb9c43871e2159376327e93763b",
+      "bytes": 3082216
+    },
+    {
+      "tipo": "experimental",
+      "id": "1enSwhcenRb2yKxKxoRJQSiOS-2VG9YQY",
+      "nome": "BASE_EXPERIMENTAL_ATUALIZADA_55COL.csv",
+      "sha256": "4d0528cd15c5edfade2953cb2a238ca69d9c286209d9c4a80544aa66c5561471",
+      "bytes": 3089831
+    },
+    {
+      "tipo": "egypt",
+      "id": "1nelcbWSOB_jJs6G-QwQ--dBckqujw74a",
+      "nome": "BASE_EXPERIMENTAL_EGITO.csv",
+      "sha256": "909cf4308e493b79490b4f80ed92ed4f880483c45d232be3751fba8233b4b042",
+      "bytes": 4644
+    }
+  ],
+  "processo": "Processo LV4/Elite não executado neste ciclo. Fonte e código das emissões ausentes ficam N/D.",
+  "horario_efetivo": "N/D nos próximos jogos"
+}

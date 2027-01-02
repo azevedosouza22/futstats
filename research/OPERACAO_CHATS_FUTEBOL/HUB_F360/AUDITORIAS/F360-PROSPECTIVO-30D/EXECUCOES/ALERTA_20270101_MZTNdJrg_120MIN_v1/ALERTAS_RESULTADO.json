@@ -1,0 +1,36 @@
+{
+  "eventos": [
+    {
+      "chave": "CAPTURA-20270101-MZTNdJrg",
+      "anterior": null,
+      "estado": "ORIGINAL_AUSENTE_ATE_120MIN",
+      "jogo": "Abha × Al Fateh",
+      "id_partida": "MZTNdJrg",
+      "prazo_brt": "2027-01-01T09:50:00-03:00",
+      "observado_brt": "2027-01-01T08:12:16.972156-03:00",
+      "evidencia": "Em01/01/2027 08h12 BRT, ref28f5a978d6e888240d300bc50f4447d69abdc9a8, fila listada integralmente com apenas LEIA_PRIMEIRO; PREJOGO vazio e índice sem snapshots. Busca Drive desde07h10 BRT e contexto LV4 acessível sem original integral novo. Consulta das15fontes oficiais preserva lacunas de cobertura. Abha x Al Fateh ID MZTNdJrg confirmado na agenda vigente para09h50 BRT. Não há pós-jogo com snapshot elegível.",
+      "acao": "Executar F360 PUBLICAR LV4 no chat de origem imediatamente."
+    }
+  ],
+  "estado": {
+    "ultima_observacao_brt": "2027-01-01T08:12:16.972156-03:00",
+    "estados": {
+      "CAPTURA-20261230-Ue3kzo5K": "PRAZO_ORIGINAL_ULTRAPASSADO",
+      "CAPTURA-20261230-QRlLUOSs": "PRAZO_ORIGINAL_ULTRAPASSADO",
+      "CAPTURA-20261230-K8jyRtS6": "PRAZO_ORIGINAL_ULTRAPASSADO",
+      "CAPTURA-20261230-zgn0s2Cm": "PRAZO_ORIGINAL_ULTRAPASSADO",
+      "CAPTURA-20261230-86p8uts0": "PRAZO_ORIGINAL_ULTRAPASSADO",
+      "CAPTURA-20261230-2kB3CsDD": "PRAZO_ORIGINAL_ULTRAPASSADO",
+      "CAPTURA-20261230-KStVnOlQ": "PRAZO_ORIGINAL_ULTRAPASSADO",
+      "CAPTURA-20261230-zF9xzKMi": "PRAZO_ORIGINAL_ULTRAPASSADO",
+      "INFRA-BASE_CANDIDATA_1edb0868": "NORMALIZADO",
+      "CAPTURA-20261231-KnkjrKTa": "PRAZO_ORIGINAL_ULTRAPASSADO",
+      "CAPTURA-20261231-h0mbtbbC": "PRAZO_ORIGINAL_ULTRAPASSADO",
+      "CAPTURA-20261231-SWOA2lFE": "PRAZO_ORIGINAL_ULTRAPASSADO",
+      "CAPTURA-20270101-MZTNdJrg": "ORIGINAL_AUSENTE_ATE_120MIN"
+    },
+    "referencia_evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/CICLO_20261230T171026_BRT_v1/EVENTOS_PRAZO.csv",
+    "notificar_mesmo_estado_novamente": false,
+    "proximo_evento": "Nova fonte, evidência de publicação ou mudança de prazo. Ausência de matriz não é ABSTER."
+  }
+}

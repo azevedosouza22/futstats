@@ -1,0 +1,222 @@
+[
+  {
+    "id": "QextR53S",
+    "league": "Espanha",
+    "home": "Atl. Madrid",
+    "away": "Valencia",
+    "date": "13.12.2026 10:00",
+    "values": [
+      [
+        2,
+        2,
+        12,
+        4,
+        2,
+        3,
+        3,
+        2
+      ],
+      [
+        2,
+        2,
+        3,
+        4,
+        1,
+        3,
+        1,
+        2
+      ],
+      [
+        0,
+        0,
+        9,
+        0,
+        1,
+        0,
+        2,
+        0
+      ]
+    ],
+    "url": "https://www.flashscore.com.br/jogo/futebol/atl-madrid-jaarqpLQ/valencia-CQeaytrD/?mid=QextR53S",
+    "status": "ENCERRADO",
+    "extra": false,
+    "title_date": "2026-12-13",
+    "at": "2026-12-15T09:27:19.610Z"
+  },
+  {
+    "id": "n9ab8Syo",
+    "league": "Franca",
+    "home": "Lyon",
+    "away": "Marseille",
+    "date": "13.12.2026 16:45",
+    "values": [
+      [
+        1,
+        2,
+        26,
+        6,
+        7,
+        3,
+        11,
+        2
+      ],
+      [
+        1,
+        2,
+        15,
+        3,
+        4,
+        3,
+        4,
+        0
+      ],
+      [
+        0,
+        0,
+        11,
+        3,
+        3,
+        0,
+        7,
+        2
+      ]
+    ],
+    "url": "https://www.flashscore.com.br/jogo/futebol/lyon-2akflumR/marseille-SblU3Hee/?mid=n9ab8Syo",
+    "status": "ENCERRADO",
+    "extra": false,
+    "title_date": "2026-12-13",
+    "at": "2026-12-15T09:27:19.610Z"
+  },
+  {
+    "id": "fgg0SmTG",
+    "league": "Franca",
+    "home": "Rennes",
+    "away": "Monaco",
+    "date": "13.12.2026 13:15",
+    "values": [
+      [
+        4,
+        2,
+        30,
+        8,
+        11,
+        5,
+        14,
+        3
+      ],
+      [
+        2,
+        1,
+        14,
+        3,
+        3,
+        2,
+        9,
+        1
+      ],
+      [
+        2,
+        1,
+        16,
+        5,
+        8,
+        3,
+        5,
+        2
+      ]
+    ],
+    "url": "https://www.flashscore.com.br/jogo/futebol/monaco-2PIvr8o4/rennes-d2nnj1IE/?mid=fgg0SmTG",
+    "status": "ENCERRADO",
+    "extra": false,
+    "title_date": "2026-12-13",
+    "at": "2026-12-15T09:27:19.610Z"
+  },
+  {
+    "id": "Ig9SDlEN",
+    "league": "Franca",
+    "home": "Lorient",
+    "away": "Lille",
+    "date": "13.12.2026 11:00",
+    "values": [
+      [
+        2,
+        0,
+        34,
+        7,
+        10,
+        2,
+        8,
+        1
+      ],
+      [
+        0,
+        0,
+        15,
+        6,
+        3,
+        2,
+        5,
+        1
+      ],
+      [
+        2,
+        0,
+        19,
+        1,
+        7,
+        0,
+        3,
+        0
+      ]
+    ],
+    "url": "https://www.flashscore.com.br/jogo/futebol/lille-pfDZL71o/lorient-jgNAYRGi/?mid=Ig9SDlEN",
+    "status": "ENCERRADO",
+    "extra": false,
+    "title_date": "2026-12-13",
+    "at": "2026-12-15T09:27:19.610Z"
+  },
+  {
+    "id": "AXyUYLNb",
+    "league": "Italia",
+    "home": "Juventus",
+    "away": "Monza",
+    "date": "14.12.2026 16:45",
+    "values": [
+      [
+        1,
+        2,
+        13,
+        5,
+        3,
+        2,
+        3,
+        2
+      ],
+      [
+        1,
+        0,
+        7,
+        2,
+        3,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        2,
+        6,
+        3,
+        0,
+        1,
+        2,
+        2
+      ]
+    ],
+    "url": "https://www.flashscore.com.br/jogo/futebol/juventus-C06aJvIB/monza-4YSMlwj7/?mid=AXyUYLNb",
+    "status": "ENCERRADO",
+    "extra": false,
+    "title_date": "2026-12-14",
+    "at": "2026-12-15T09:27:19.610Z"
+  }
+]

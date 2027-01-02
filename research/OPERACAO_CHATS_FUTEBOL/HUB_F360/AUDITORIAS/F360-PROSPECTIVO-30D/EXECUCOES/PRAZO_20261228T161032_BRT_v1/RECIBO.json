@@ -1,0 +1,30 @@
+{
+  "run_id": "PRAZO_20261228T161032_BRT_v1",
+  "iniciado_em": "2026-12-28T16:10:32-03:00",
+  "ref_lida": "3226958db755ad706f98ed99c4aea205e38b4f20",
+  "status": "PENDENTE_DOCUMENTAL_PRAZO_ORIGINAL_ULTRAPASSADO",
+  "partida": {
+    "mandante": "Gil Vicente",
+    "visitante": "FC Arouca",
+    "id_oficial": "11603",
+    "id_flashscore": null,
+    "inicio_previsto_original_brt": "2026-12-28T15:45:00-03:00",
+    "inicio_efetivo_brt": null
+  },
+  "matriz_original_acessivel": false,
+  "fonte_versao_matriz": "N/D",
+  "prospectivo_verificado": false,
+  "abster_inferido": false,
+  "simulacao_tardia_produzida": false,
+  "novos_snapshots": 0,
+  "sinais": 0,
+  "jogos_apurados": 0,
+  "integracoes": 0,
+  "pendencias_abertas": 15,
+  "dias_contados": 0,
+  "recency_lock": true,
+  "cobertura15ligas": "PARCIAL; ausencia na busca nao confirma dia sem jogos",
+  "metricas": "Rankings/Wilson/IC N/D; sem snapshots verificados para lote posjogo",
+  "base": "6013 preservada;6020 reconciliada documentalmente fora da coorte; sem nova integracao",
+  "retomada": "F360 PROSPECTIVO30D — RETOMAR ref/estado atuais. Priorizar original Porto–Nacional28dez17h45BRT. Resolver agenda15ligas e IDs/inicio efetivo; preservar5dias com lacunas e0completos."
+}

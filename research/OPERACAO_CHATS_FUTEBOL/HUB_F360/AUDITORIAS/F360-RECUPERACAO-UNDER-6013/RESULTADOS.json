@@ -1,0 +1,57 @@
+{
+  "classificacao_aceitacao": "C. PROTOCOLO ORIGINAL NÃO RECUPERADO — REPRODUÇÃO BLOQUEADA",
+  "escopo_decisao": "Seletor Under LV4/Elite que justificaria os 45 sinais de 20/12; não nega outros protocolos Under.",
+  "fontes_inventariadas": 129,
+  "branches_catalogadas": 103,
+  "estudos_hub_lidos": 23,
+  "comentarios_lidos": 135,
+  "PRs_relevantes": 18,
+  "base_preservada": 6013,
+  "base_sha256": "93e1832730ce95776057817fe898e5e376415eb9c43871e2159376327e93763b",
+  "over_auditoria_sha256": "58383d0536267d275e88a1174be28d4573ec4fa67b47366ce1bd7f004e48d25a",
+  "over_congelamento_sha256": "f8d9930653863dd900de39db8692dbbe2252b9b982431a9a313eae04be17352e",
+  "regras_under_lv4_suficientes": false,
+  "linhas_documentais_conciliadas": 45,
+  "contagens_conferidas": 32,
+  "reproducoes_exatas_seletor": 0,
+  "partidas_elegiveis_under": null,
+  "sinais_historicos_under_reproduzidos": 0,
+  "documental": {
+    "partidas": 13,
+    "datas": 1,
+    "acertos": 35,
+    "erros": 10,
+    "taxa": 0.7777777777777778,
+    "ic95": [
+      0.6373070782524372,
+      0.8745531446737361
+    ],
+    "por_metodo": {
+      "ELITE": {
+        "acertos": 18,
+        "erros": 6,
+        "sinais": 24
+      },
+      "LV4_CONVENCIONAL": {
+        "acertos": 17,
+        "erros": 4,
+        "sinais": 21
+      }
+    }
+  },
+  "grade_v12f_numericamente_compativeis": 18,
+  "models_changed": false,
+  "recencia_bloqueada": true,
+  "checks": {
+    "somasequipes": 72156,
+    "somasperiodos": 48104,
+    "alvo_limite": 36078
+  },
+  "limits": [
+    "Versão, hash da base e IDs históricos originais dos 45 sinais não recuperados.",
+    "Contagens compatíveis não comprovam a escolha da linha.",
+    "Radar, DailyPatternSignals, F360v1 e v1.2-F têm escopos diferentes; não atribuíveis automaticamente aos 45 sinais.",
+    "Elegibilidade histórica Under N/D; ausência de reprodução não equivale a 0% de acerto.",
+    "Sem comprovação de linhas negociáveis, odds ou apostas Under de 20/12."
+  ]
+}
