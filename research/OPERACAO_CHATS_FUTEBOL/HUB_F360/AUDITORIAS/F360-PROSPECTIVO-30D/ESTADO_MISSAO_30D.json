@@ -325,5 +325,14 @@
       "evidencia_normalizacao": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20270101_CMorptam_VENCIDO_v1/FONTES/TFF_RETENTATIVA.json",
       "ultimo_incidente_transitorio": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTA_20270101_CMorptam_VENCIDO_v1/ALERTAS_RESULTADO.json"
     }
+  },
+  "base_documental_6040_disponivel": {
+    "run_id": "CHECKPOINT_6040_20270101_2110_v1",
+    "status": "CANDIDATA_DOCUMENTAL_RECONCILIADA_SEM_PROMOCAO",
+    "partidas": 6040,
+    "sha256": "da337c028728f4fad10a0b9ea3956dd6aa2fc43de2f9032906bf84e4bacd8d42",
+    "drive_url": "https://drive.google.com/file/d/1skjjElBCuSO0LGnryd3PU9k3osP_igAr/view",
+    "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/CHECKPOINT_6040_20270101_2110_v1/RECONCILIACAO.json",
+    "uso_na_coorte": false
   }
 }

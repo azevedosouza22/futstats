@@ -1,0 +1,22 @@
+{
+  "id": "RECONCILIACAO_6040_20270101_2010",
+  "status": "CANDIDATA_DOCUMENTAL_CONFERIDA_SEM_PROMOCAO",
+  "sha256": "da337c028728f4fad10a0b9ea3956dd6aa2fc43de2f9032906bf84e4bacd8d42",
+  "prefixo_6036_exato": true,
+  "colunas": 55,
+  "partidas": 6040,
+  "ids_novos": [
+    "MZTNdJrg",
+    "CMorptam",
+    "lMVFbuEt",
+    "EVuRHc6j"
+  ],
+  "valores_validos": 96,
+  "fonte_documental": "https://drive.google.com/drive/folders/1G-9EgWI5K4PvcpJDeNT_pYFhVciAmzeT",
+  "coorte_principal": false,
+  "homologacoes": 0,
+  "pendencias_documentais": 36,
+  "inicio_efetivo": "N/D",
+  "limitacao": "Conferência estrutural dos dados existentes; não comprova publicação prospectiva nem substitui evidências Flashscore originais.",
+  "retomada": "F360 RETOMAR CAPTURA — preservar a candidata separada e conferir provas de origem; sem admissão retroativa."
+}
