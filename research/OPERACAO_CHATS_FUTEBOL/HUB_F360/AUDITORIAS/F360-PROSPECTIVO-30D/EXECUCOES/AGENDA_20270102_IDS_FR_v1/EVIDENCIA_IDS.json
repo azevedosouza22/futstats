@@ -1,0 +1,76 @@
+{
+  "id": "AGENDA_20270102_IDS_FR_v1",
+  "observado_brt": "2027-01-02T03:13:28-03:00",
+  "ref_origem": "5fa39cf7fcda94dbaf4f5e89e82d436545ff16bf",
+  "fonte": "https://www.flashscore.com/football/france/ligue-1/fixtures/",
+  "metodo": "Leitura do painel ao vivo e dos links DOM match-row-g_1_, com equipes e horários visíveis; IDs de partidas, não equipes.",
+  "jogos": [
+    {
+      "liga": "Ligue1",
+      "mandante": "Brest",
+      "visitante": "Marseille",
+      "inicio_previsto_brt": "2027-01-02T13:00:00-03:00",
+      "id_flashscore": "S6i8QRcT",
+      "motivo_id": null,
+      "inicio_efetivo": null,
+      "original": null,
+      "status": "AGUARDANDO_ORIGINAL",
+      "fonte": "https://ligue1.com/fr/articles/l1_article_6216-reprise-ou-et-quand-regarder-la-j15-ligue-1-2026-2027",
+      "evidencia_id": "https://www.flashscore.com/match/football/brest-Cr4VGaUl/marseille-SblU3Hee/?mid=S6i8QRcT"
+    },
+    {
+      "liga": "Ligue1",
+      "mandante": "Monaco",
+      "visitante": "Nice",
+      "inicio_previsto_brt": "2027-01-02T17:00:00-03:00",
+      "id_flashscore": "z7DCMIde",
+      "motivo_id": null,
+      "inicio_efetivo": null,
+      "original": null,
+      "status": "AGUARDANDO_ORIGINAL",
+      "fonte": "https://ligue1.com/fr/articles/l1_article_6216-reprise-ou-et-quand-regarder-la-j15-ligue-1-2026-2027",
+      "evidencia_id": "https://www.flashscore.com/match/football/monaco-2PIvr8o4/nice-YagoQJpq/?mid=z7DCMIde"
+    },
+    {
+      "liga": "Ligue1",
+      "mandante": "Troyes",
+      "visitante": "Rennes",
+      "inicio_previsto_brt": "2027-01-02T17:00:00-03:00",
+      "id_flashscore": "ri7EtvlR",
+      "motivo_id": null,
+      "inicio_efetivo": null,
+      "original": null,
+      "status": "AGUARDANDO_ORIGINAL",
+      "fonte": "https://ligue1.com/fr/articles/l1_article_6216-reprise-ou-et-quand-regarder-la-j15-ligue-1-2026-2027",
+      "evidencia_id": "https://www.flashscore.com/match/football/rennes-d2nnj1IE/troyes-fsfAHubD/?mid=ri7EtvlR"
+    },
+    {
+      "liga": "Ligue1",
+      "mandante": "Toulouse",
+      "visitante": "Angers",
+      "inicio_previsto_brt": "2027-01-02T17:00:00-03:00",
+      "id_flashscore": "zR36r0JE",
+      "motivo_id": null,
+      "inicio_efetivo": null,
+      "original": null,
+      "status": "AGUARDANDO_ORIGINAL",
+      "fonte": "https://ligue1.com/fr/articles/l1_article_6216-reprise-ou-et-quand-regarder-la-j15-ligue-1-2026-2027",
+      "evidencia_id": "https://www.flashscore.com/match/football/angers-SAlF91iL/toulouse-MLmY2yB1/?mid=zR36r0JE"
+    },
+    {
+      "liga": "Ligue1",
+      "mandante": "Lorient",
+      "visitante": "Auxerre",
+      "inicio_previsto_brt": "2027-01-02T17:00:00-03:00",
+      "id_flashscore": "rae5OvSr",
+      "motivo_id": null,
+      "inicio_efetivo": null,
+      "original": null,
+      "status": "AGUARDANDO_ORIGINAL",
+      "fonte": "https://ligue1.com/fr/articles/l1_article_6216-reprise-ou-et-quand-regarder-la-j15-ligue-1-2026-2027",
+      "evidencia_id": "https://www.flashscore.com/match/football/auxerre-MTLr36WA/lorient-jgNAYRGi/?mid=rae5OvSr"
+    }
+  ],
+  "fila": "Somente LEIA_PRIMEIRO_CAPTURA_F360_v1.md; sem novos hashes do emissor.",
+  "limites": "Nenhuma matriz emitida, início efetivo N/D, agenda parcial de duas ligas. 36 pendências documentais e 0 homologações preservadas."
+}

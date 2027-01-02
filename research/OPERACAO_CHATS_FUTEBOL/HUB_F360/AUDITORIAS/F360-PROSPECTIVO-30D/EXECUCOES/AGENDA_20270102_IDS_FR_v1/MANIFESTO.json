@@ -1,0 +1,30 @@
+{
+  "ESTADO_MISSAO_30D.json": {
+    "sha256": "c6bb8a19c5819a4e20ac96390c9c7b50f4bf9a0f87491416afef56b87156bbd7",
+    "bytes": 16236
+  },
+  "CONTROLE_AGENDA.csv": {
+    "sha256": "b87725622e38e929a5b9b2646084ab20f848381bb948346c69c90c9b4e1d7fe6",
+    "bytes": 17998
+  },
+  "ESTADO_ATUAL.json": {
+    "sha256": "65c9abebacba56b380ea851cd5792b845dfbdfb840396453fc8c2ddfa3c2806c",
+    "bytes": 61082
+  },
+  "INDICE_REGISTROS.csv": {
+    "sha256": "323ddfeb8d47a8636754b3dd95649291a1082958b5df0423babae1727a4f8fb8",
+    "bytes": 47908
+  },
+  "AGENDA.json": {
+    "sha256": "54133a11aee36cad89b124f29123e3b9da92b6e0e7a3574f27967b54af24e87d",
+    "bytes": 6924
+  },
+  "EVIDENCIA_IDS.json": {
+    "sha256": "18827ce5b9a652aa03d55c56ee79dd58873e6ed7f1f3ae4dce73240cc0764c47",
+    "bytes": 3301
+  },
+  "README.md": {
+    "sha256": "0c2980a697edbf35b50446e425cdb3264f9fa3a7243a5a2afabba4937bd132d6",
+    "bytes": 821
+  }
+}
