@@ -269,8 +269,8 @@
     "status": "PUBLICADO_PARCIAL",
     "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/BALANCOS/SEMANA_01_20261223_20261229/v1/README.md"
   },
-  "pendencias_atuais": 38,
-  "ultimo_estado_alertas": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTAS_20270102_1011_v1/ALERTAS_ESTADO.json",
+  "pendencias_atuais": 40,
+  "ultimo_estado_alertas": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTAS_20270102_1111_v1/ALERTAS_ESTADO.json",
   "integracao_prejogo": {
     "run_id": "INTEGRACAO_PREJOGO_20261230_v1",
     "estado": "INTEGRACAO_TECNICA_AGUARDA_EMISSAO_REAL",
@@ -307,77 +307,45 @@
     "completa": false
   },
   "ultimo_aviso_captura": {
-    "run_id": "ALERTAS_20270102_1011_v1",
+    "run_id": "ALERTAS_20270102_1111_v1",
     "eventos": [
       {
-        "chave": "CAPTURA-20270102-GhkXSNEi/ND/FALHA_EMISSOR",
+        "chave": "CAPTURA-20270102-S6i8QRcT/ND/FALHA_EMISSOR",
         "anterior": null,
         "estado": "FALHA_EMISSOR",
-        "jogo": "Arsenal × Ipswich",
-        "id_partida": "GhkXSNEi",
-        "prazo_brt": "2027-01-02T12:00:00-03:00",
-        "observado_brt": "2027-01-02T10:11:44.344389-03:00",
-        "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTAS_20270102_1011_v1/EVIDENCIA.json",
-        "acao": "Original íntegro não disponível nos canais consultados; executar F360 PUBLICAR LV4 no chat de origem antes do prazo;sem reconstrução."
+        "jogo": "Brest × Marseille",
+        "id_partida": "S6i8QRcT",
+        "prazo_brt": "2027-01-02T13:00:00-03:00",
+        "observado_brt": "2027-01-02T11:12:12.752275-03:00",
+        "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTAS_20270102_1111_v1/EVIDENCIA.json",
+        "acao": "Original íntegro não disponível nos canais consultados;F360 PUBLICAR LV4 no chat de origem antes do prazo;sem reconstrução."
       },
       {
-        "chave": "CAPTURA-20270102-29muR1q4/ND/FALHA_EMISSOR",
-        "anterior": null,
-        "estado": "FALHA_EMISSOR",
-        "jogo": "Brentford × Crystal Palace",
-        "id_partida": "29muR1q4",
-        "prazo_brt": "2027-01-02T12:00:00-03:00",
-        "observado_brt": "2027-01-02T10:11:44.344389-03:00",
-        "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTAS_20270102_1011_v1/EVIDENCIA.json",
-        "acao": "Original íntegro não disponível nos canais consultados; executar F360 PUBLICAR LV4 no chat de origem antes do prazo;sem reconstrução."
-      },
-      {
-        "chave": "CAPTURA-20270102-v9XCu1bc/ND/FALHA_EMISSOR",
-        "anterior": null,
-        "estado": "FALHA_EMISSOR",
-        "jogo": "Liverpool × Coventry",
-        "id_partida": "v9XCu1bc",
-        "prazo_brt": "2027-01-02T12:00:00-03:00",
-        "observado_brt": "2027-01-02T10:11:44.344389-03:00",
-        "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTAS_20270102_1011_v1/EVIDENCIA.json",
-        "acao": "Original íntegro não disponível nos canais consultados; executar F360 PUBLICAR LV4 no chat de origem antes do prazo;sem reconstrução."
-      },
-      {
-        "chave": "CAPTURA-20270102-KnZSyJcM/ND/FALHA_EMISSOR",
-        "anterior": null,
-        "estado": "FALHA_EMISSOR",
-        "jogo": "Nott'm Forest × Fulham",
-        "id_partida": "KnZSyJcM",
-        "prazo_brt": "2027-01-02T12:00:00-03:00",
-        "observado_brt": "2027-01-02T10:11:44.344389-03:00",
-        "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTAS_20270102_1011_v1/EVIDENCIA.json",
-        "acao": "Original íntegro não disponível nos canais consultados; executar F360 PUBLICAR LV4 no chat de origem antes do prazo;sem reconstrução."
-      },
-      {
-        "chave": "CAPTURA-20270102-jVPbWdLq/ND/FALHA_EMISSOR",
-        "anterior": null,
-        "estado": "FALHA_EMISSOR",
-        "jogo": "Sunderland × Hull",
-        "id_partida": "jVPbWdLq",
-        "prazo_brt": "2027-01-02T12:00:00-03:00",
-        "observado_brt": "2027-01-02T10:11:44.344389-03:00",
-        "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTAS_20270102_1011_v1/EVIDENCIA.json",
-        "acao": "Original íntegro não disponível nos canais consultados; executar F360 PUBLICAR LV4 no chat de origem antes do prazo;sem reconstrução."
-      },
-      {
-        "chave": "CAPTURA-20270102-AZjmPuEG",
+        "chave": "CAPTURA-20270102-YR21dywK",
         "anterior": null,
         "estado": "PRAZO_ORIGINAL_ULTRAPASSADO",
-        "jogo": "Brighton × Manchester United",
-        "id_partida": "AZjmPuEG",
-        "prazo_brt": "2027-01-02T09:30:00-03:00",
-        "observado_brt": "2027-01-02T10:11:17-03:00",
-        "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTAS_20270102_1011_v1/EVIDENCIA.json",
+        "jogo": "Fiorentina × Lazio",
+        "id_partida": "YR21dywK",
+        "prazo_brt": "2027-01-02T11:00:00-03:00",
+        "observado_brt": "2027-01-02T11:11:45-03:00",
+        "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTAS_20270102_1111_v1/EVIDENCIA.json",
         "acao": "PENDENTE DOCUMENTAL;sem captura dupla prévia comprovada;início efetivoN/D;sem aprovação retroativa.",
-        "origem": "Conferência documental adicional;alertas.py não gera vencimento comconsulta_completa=false;script preservado."
+        "origem": "Conferência documental adicional;alertas.py suprime vencimento comconsulta_completa=false;script preservado."
+      },
+      {
+        "chave": "CAPTURA-20270102-8rK5hSyn",
+        "anterior": null,
+        "estado": "PRAZO_ORIGINAL_ULTRAPASSADO",
+        "jogo": "Torino × Venezia",
+        "id_partida": "8rK5hSyn",
+        "prazo_brt": "2027-01-02T11:00:00-03:00",
+        "observado_brt": "2027-01-02T11:11:45-03:00",
+        "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTAS_20270102_1111_v1/EVIDENCIA.json",
+        "acao": "PENDENTE DOCUMENTAL;sem captura dupla prévia comprovada;início efetivoN/D;sem aprovação retroativa.",
+        "origem": "Conferência documental adicional;alertas.py suprime vencimento comconsulta_completa=false;script preservado."
       }
     ],
-    "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTAS_20270102_1011_v1/EVIDENCIA.json"
+    "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTAS_20270102_1111_v1/EVIDENCIA.json"
   },
   "falhas_acesso_atuais": {
     "AGENDA_TFF": {
@@ -422,5 +390,21 @@
     "motivo": "Prazo09h30 ultrapassado sem captura dupla prévia comprovada;início efetivoN/D",
     "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTAS_20270102_1011_v1/EVIDENCIA.json",
     "fora_denominador": true
-  }
+  },
+  "pendencias_italianos11h_20270102": [
+    {
+      "id_partida": "YR21dywK",
+      "status": "PENDENTE DOCUMENTAL",
+      "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTAS_20270102_1111_v1/EVIDENCIA.json",
+      "fora_denominador": true,
+      "inicio_efetivo": "N/D"
+    },
+    {
+      "id_partida": "8rK5hSyn",
+      "status": "PENDENTE DOCUMENTAL",
+      "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTAS_20270102_1111_v1/EVIDENCIA.json",
+      "fora_denominador": true,
+      "inicio_efetivo": "N/D"
+    }
+  ]
 }

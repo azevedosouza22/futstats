@@ -1,0 +1,37 @@
+{
+  "consulta_completa": false,
+  "evidencia_consulta": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTAS_20270102_1111_v1/EVIDENCIA.json",
+  "infra": [],
+  "jogos": {
+    "S6i8QRcT": {
+      "estado": "FALHA_EMISSOR",
+      "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTAS_20270102_1111_v1/EVIDENCIA.json",
+      "acao": "Original íntegro não disponível nos canais consultados;F360 PUBLICAR LV4 no chat de origem antes do prazo;sem reconstrução."
+    },
+    "GhkXSNEi": {
+      "estado": "FALHA_EMISSOR",
+      "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTAS_20270102_1111_v1/EVIDENCIA.json",
+      "acao": "Original íntegro não disponível nos canais consultados;F360 PUBLICAR LV4 no chat de origem antes do prazo;sem reconstrução."
+    },
+    "29muR1q4": {
+      "estado": "FALHA_EMISSOR",
+      "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTAS_20270102_1111_v1/EVIDENCIA.json",
+      "acao": "Original íntegro não disponível nos canais consultados;F360 PUBLICAR LV4 no chat de origem antes do prazo;sem reconstrução."
+    },
+    "v9XCu1bc": {
+      "estado": "FALHA_EMISSOR",
+      "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTAS_20270102_1111_v1/EVIDENCIA.json",
+      "acao": "Original íntegro não disponível nos canais consultados;F360 PUBLICAR LV4 no chat de origem antes do prazo;sem reconstrução."
+    },
+    "KnZSyJcM": {
+      "estado": "FALHA_EMISSOR",
+      "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTAS_20270102_1111_v1/EVIDENCIA.json",
+      "acao": "Original íntegro não disponível nos canais consultados;F360 PUBLICAR LV4 no chat de origem antes do prazo;sem reconstrução."
+    },
+    "jVPbWdLq": {
+      "estado": "FALHA_EMISSOR",
+      "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTAS_20270102_1111_v1/EVIDENCIA.json",
+      "acao": "Original íntegro não disponível nos canais consultados;F360 PUBLICAR LV4 no chat de origem antes do prazo;sem reconstrução."
+    }
+  }
+}
