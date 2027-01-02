@@ -1592,5 +1592,14 @@
     "dias_completos": 0,
     "sinais_elegiveis": 0,
     "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/FECHAMENTOS/20270101/v1/RELATORIO.json"
+  },
+  "prospectivo_proxima_agenda_20270102": {
+    "id": "AGENDA_20270102_PARCIAL_v1",
+    "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/AGENDA_20270102_PARCIAL_v1/AGENDA.json",
+    "confrontos": 12,
+    "completa": false,
+    "ids_pendentes": 12,
+    "primeiro_prazo_brt": "2027-01-02T09:30:00-03:00",
+    "primeiro_alerta_brt": "2027-01-02T07:30:00-03:00"
   }
 }

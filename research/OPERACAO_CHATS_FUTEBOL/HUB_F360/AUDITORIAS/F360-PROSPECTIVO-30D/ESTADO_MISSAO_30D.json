@@ -333,5 +333,14 @@
     "drive_url": "https://drive.google.com/file/d/1skjjElBCuSO0LGnryd3PU9k3osP_igAr/view",
     "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/CHECKPOINT_6040_20270101_2110_v1/RECONCILIACAO.json",
     "uso_na_coorte": false
+  },
+  "proxima_agenda_20270102": {
+    "id": "AGENDA_20270102_PARCIAL_v1",
+    "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/AGENDA_20270102_PARCIAL_v1/AGENDA.json",
+    "confrontos": 12,
+    "completa": false,
+    "ids_pendentes": 12,
+    "primeiro_prazo_brt": "2027-01-02T09:30:00-03:00",
+    "primeiro_alerta_brt": "2027-01-02T07:30:00-03:00"
   }
 }
