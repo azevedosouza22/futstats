@@ -1,0 +1,68 @@
+{
+  "eventos": [
+    {
+      "chave": "CAPTURA-20270102-YR21dywK/ND/FALHA_EMISSOR",
+      "anterior": null,
+      "estado": "FALHA_EMISSOR",
+      "jogo": "Fiorentina × Lazio",
+      "id_partida": "YR21dywK",
+      "prazo_brt": "2027-01-02T11:00:00-03:00",
+      "observado_brt": "2027-01-02T09:11:36.255423-03:00",
+      "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTAS_20270102_0911_v1/EVIDENCIA.json",
+      "acao": "Original íntegro não disponível nos canais consultados; F360 PUBLICAR LV4 no chat de origem antes do prazo; não reconstruir."
+    },
+    {
+      "chave": "CAPTURA-20270102-8rK5hSyn/ND/FALHA_EMISSOR",
+      "anterior": null,
+      "estado": "FALHA_EMISSOR",
+      "jogo": "Torino × Venezia",
+      "id_partida": "8rK5hSyn",
+      "prazo_brt": "2027-01-02T11:00:00-03:00",
+      "observado_brt": "2027-01-02T09:11:36.255423-03:00",
+      "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTAS_20270102_0911_v1/EVIDENCIA.json",
+      "acao": "Original íntegro não disponível nos canais consultados; F360 PUBLICAR LV4 no chat de origem antes do prazo; não reconstruir."
+    },
+    {
+      "chave": "CAPTURA-20270102-beL9jok1",
+      "anterior": null,
+      "estado": "PRAZO_ORIGINAL_ULTRAPASSADO",
+      "jogo": "Cagliari × Genoa",
+      "id_partida": "beL9jok1",
+      "prazo_brt": "2027-01-02T08:30:00-03:00",
+      "observado_brt": "2027-01-02T09:11:12-03:00",
+      "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTAS_20270102_0911_v1/EVIDENCIA.json",
+      "acao": "Registrar pendência sem captura dupla prévia comprovada; início efetivo N/D;sem homologação retroativa.",
+      "origem": "Conferência documental adicional de vencimento;alertas.py não gera vencimento comconsulta_completa=false;script preservado."
+    }
+  ],
+  "estado": {
+    "ultima_observacao_brt": "2027-01-02T09:11:36.255423-03:00",
+    "estados": {
+      "CAPTURA-20261230-Ue3kzo5K": "PRAZO_ORIGINAL_ULTRAPASSADO",
+      "CAPTURA-20261230-QRlLUOSs": "PRAZO_ORIGINAL_ULTRAPASSADO",
+      "CAPTURA-20261230-K8jyRtS6": "PRAZO_ORIGINAL_ULTRAPASSADO",
+      "CAPTURA-20261230-zgn0s2Cm": "PRAZO_ORIGINAL_ULTRAPASSADO",
+      "CAPTURA-20261230-86p8uts0": "PRAZO_ORIGINAL_ULTRAPASSADO",
+      "CAPTURA-20261230-2kB3CsDD": "PRAZO_ORIGINAL_ULTRAPASSADO",
+      "CAPTURA-20261230-KStVnOlQ": "PRAZO_ORIGINAL_ULTRAPASSADO",
+      "CAPTURA-20261230-zF9xzKMi": "PRAZO_ORIGINAL_ULTRAPASSADO",
+      "INFRA-BASE_CANDIDATA_1edb0868": "NORMALIZADO",
+      "CAPTURA-20261231-KnkjrKTa": "PRAZO_ORIGINAL_ULTRAPASSADO",
+      "CAPTURA-20261231-h0mbtbbC": "PRAZO_ORIGINAL_ULTRAPASSADO",
+      "CAPTURA-20261231-SWOA2lFE": "PRAZO_ORIGINAL_ULTRAPASSADO",
+      "CAPTURA-20270101-MZTNdJrg": "PRAZO_ORIGINAL_ULTRAPASSADO",
+      "INFRA-AGENDA_TFF": "NORMALIZADO",
+      "CAPTURA-20270101-CMorptam": "PRAZO_ORIGINAL_ULTRAPASSADO",
+      "CAPTURA-20270101-lMVFbuEt": "PRAZO_ORIGINAL_ULTRAPASSADO",
+      "CAPTURA-20270101-EVuRHc6j": "PRAZO_ORIGINAL_ULTRAPASSADO",
+      "CAPTURA-20270102-beL9jok1/ND/FALHA_EMISSOR": "FALHA_EMISSOR",
+      "CAPTURA-20270102-AZjmPuEG/ND/FALHA_EMISSOR": "FALHA_EMISSOR",
+      "CAPTURA-20270102-YR21dywK/ND/FALHA_EMISSOR": "FALHA_EMISSOR",
+      "CAPTURA-20270102-8rK5hSyn/ND/FALHA_EMISSOR": "FALHA_EMISSOR",
+      "CAPTURA-20270102-beL9jok1": "PRAZO_ORIGINAL_ULTRAPASSADO"
+    },
+    "referencia_evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/CICLO_20261230T171026_BRT_v1/EVENTOS_PRAZO.csv",
+    "notificar_mesmo_estado_novamente": false,
+    "proximo_evento": "Nova fonte, evidência de publicação ou mudança de prazo. Ausência de matriz não é ABSTER."
+  }
+}

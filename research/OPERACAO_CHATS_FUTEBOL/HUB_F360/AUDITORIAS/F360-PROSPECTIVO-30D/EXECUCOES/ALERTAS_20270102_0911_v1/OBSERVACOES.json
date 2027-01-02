@@ -1,0 +1,22 @@
+{
+  "consulta_completa": false,
+  "evidencia_consulta": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTAS_20270102_0911_v1/EVIDENCIA.json",
+  "infra": [],
+  "jogos": {
+    "YR21dywK": {
+      "estado": "FALHA_EMISSOR",
+      "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTAS_20270102_0911_v1/EVIDENCIA.json",
+      "acao": "Original íntegro não disponível nos canais consultados; F360 PUBLICAR LV4 no chat de origem antes do prazo; não reconstruir."
+    },
+    "8rK5hSyn": {
+      "estado": "FALHA_EMISSOR",
+      "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTAS_20270102_0911_v1/EVIDENCIA.json",
+      "acao": "Original íntegro não disponível nos canais consultados; F360 PUBLICAR LV4 no chat de origem antes do prazo; não reconstruir."
+    },
+    "AZjmPuEG": {
+      "estado": "FALHA_EMISSOR",
+      "evidencia": "research/OPERACAO_CHATS_FUTEBOL/HUB_F360/AUDITORIAS/F360-PROSPECTIVO-30D/EXECUCOES/ALERTAS_20270102_0911_v1/EVIDENCIA.json",
+      "acao": "Original íntegro não disponível nos canais consultados; F360 PUBLICAR LV4 no chat de origem antes do prazo; não reconstruir."
+    }
+  }
+}
